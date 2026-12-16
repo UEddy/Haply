@@ -10,7 +10,7 @@ Given a hearing being replayed sentence by sentence, Haply checks each sentence 
 - Model `auto` is Nexus Auto (Nexus picks the model per request). The response `model` field says which model actually served it: record it on every call.
 - First, call `GET https://api.fireworks.ai/inference/v1/models` once, save the list (ids only) to `data/nexus-models.json`, and pick from it: a FAST model for screening (prefer a "flash" model, e.g. deepseek-v4p1-flash or glm-5p3-flash, whichever is listed) and a STRONG fixed model for the baseline (e.g. kimi-k3 or glm-5p3). Record the exact ids used.
 - Every call records: model requested, model served, prompt and completion tokens, wall-clock ms, time to first token if streaming. Append to an in-memory call log that scripts write out.
-- Price table `pipeline/src/prices.ts` (USD per 1M input/output tokens) for the models used, taken from fireworks.ai pricing; if you cannot read it, leave a clearly marked TODO with null prices rather than inventing numbers.
+- Cost: use the Usage Savings API (`POST https://api.fireworks.ai/v1/accounts/<ACCOUNT_ID>/usageSavings:query`, same bearer key, body with startDate, endDate and groupBy ["MODEL"]) to read actual cost for the run's date. If you cannot find the account id or the call is refused, record per-call token counts only, set cost fields to null, and say so in the report. Never estimate or invent prices.
 - Retries with backoff on 429/5xx. Concurrency limit 4.
 
 ## Step A: the prior record as positions (`pipeline/src/positions.ts`, `npm run positions`)
