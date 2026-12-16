@@ -1,0 +1,13 @@
+{
+  "name": "haply",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "pipeline"
+  ],
+  "scripts": {
+    "corpus": "npm run fetch -w pipeline && npm run parse -w pipeline && npm run summary -w pipeline",
+    "test": "npm test -w pipeline"
+  }
+}

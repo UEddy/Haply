@@ -1,0 +1,74 @@
+[
+  {
+    "packageId": "CHRG-117shrg44741",
+    "committee": "Senate Banking",
+    "date": "2021-02-23",
+    "shrg": "117-18",
+    "title": "THE SEMIANNUAL MONETARY POLICY REPORT TO THE CONGRESS",
+    "note": "Powell, Monetary Policy Report",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg47083",
+    "committee": "Senate Banking",
+    "date": "2021-03-24",
+    "shrg": "117-215",
+    "title": "THE QUARTERLY CARES ACT REPORT TO CONGRESS",
+    "note": "Powell and Yellen, CARES Act oversight",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg48918",
+    "committee": "Senate Banking",
+    "date": "2021-07-15",
+    "shrg": "117-407",
+    "title": "THE SEMIANNUAL MONETARY POLICY REPORT TO THE CONGRESS",
+    "note": "Powell, Monetary Policy Report",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg52248",
+    "committee": "Senate Banking",
+    "date": "2021-11-30",
+    "shrg": "117-670",
+    "title": "CARES ACT OVERSIGHT OF TREASURY AND THE FEDERAL RESERVE: BUILDING A RESILIENT ECONOMY",
+    "note": "Powell and Yellen, CARES Act oversight (demo hearing)",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg55794",
+    "committee": "Senate Banking",
+    "date": "2022-06-22",
+    "shrg": "117-848",
+    "title": "THE SEMIANNUAL MONETARY POLICY REPORT TO THE CONGRESS",
+    "note": "Powell, Monetary Policy Report",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg51633",
+    "committee": "Senate Finance",
+    "date": "2021-06-16",
+    "shrg": "117-634",
+    "title": "THE PRESIDENT’S FISCAL YEAR 2022 BUDGET",
+    "note": "Yellen, budget",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117shrg52157",
+    "committee": "Senate Banking",
+    "date": "2021-09-28",
+    "shrg": "117-664",
+    "title": "Cares Act Oversight of the Treasury and Federal Reserve: Supporting an Equitable Pandemic Recovery",
+    "note": "Powell and Yellen, S. Hrg. 117-664",
+    "foundVia": "govinfo search API: collection:CHRG \"117-664\" (data/cache/search_117-664.json)"
+  },
+  {
+    "packageId": "CHRG-117shrg55411",
+    "committee": "Senate Finance",
+    "date": "2022-06-07",
+    "shrg": "117-428",
+    "title": "The President's Fiscal Year 2023 Budget",
+    "note": "Yellen, S. Hrg. 117-428",
+    "foundVia": "govinfo search API: collection:CHRG \"117-428\" (data/cache/search_117-428.json)"
+  }
+]
