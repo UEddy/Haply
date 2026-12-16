@@ -1,0 +1,110 @@
+name: agent
+
+# Runs Claude Code headless through Fireworks Nexus (model "auto") on one task file,
+# then commits whatever it changed. Only people with write access can trigger it.
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Task prompt file, e.g. .agent/tasks/001-scaffold.md"
+        required: true
+      max_turns:
+        description: "Max agent turns"
+        required: false
+        default: "80"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+
+      - name: Validate inputs
+        env:
+          TASK: ${{ inputs.task }}
+          MAX_TURNS: ${{ inputs.max_turns }}
+        run: |
+          [[ "$TASK" =~ ^\.agent/tasks/[a-z0-9-]+\.md$ ]] || { echo "bad task path"; exit 1; }
+          [[ -f "$TASK" ]] || { echo "task file missing"; exit 1; }
+          [[ "$MAX_TURNS" =~ ^[0-9]{1,3}$ ]] || { echo "bad max_turns"; exit 1; }
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.348
+
+      - name: Point Claude Code at Fireworks Nexus
+        run: |
+          mkdir -p ~/.claude
+          cat > ~/.claude/settings.json <<'JSON'
+          {
+            "model": "auto",
+            "includeCoAuthoredBy": false,
+            "env": {
+              "ANTHROPIC_BASE_URL": "https://api.fireworks.ai/inference",
+              "ENABLE_TOOL_SEARCH": "true",
+              "DISABLE_TELEMETRY": "1",
+              "DISABLE_ERROR_REPORTING": "1"
+            }
+          }
+          JSON
+
+      - name: Run agent (Nexus Auto)
+        env:
+          ANTHROPIC_AUTH_TOKEN: ${{ secrets.FIREWORKS_API_KEY }}
+          FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
+          TASK: ${{ inputs.task }}
+          MAX_TURNS: ${{ inputs.max_turns }}
+        run: |
+          set -o pipefail
+          [[ -n "$ANTHROPIC_AUTH_TOKEN" ]] || { echo "FIREWORKS_API_KEY secret is not set"; exit 1; }
+          claude -p "$(cat "$TASK")" \
+            --model auto \
+            --max-turns "$MAX_TURNS" \
+            --permission-mode acceptEdits \
+            --allowedTools "Bash" "Read" "Edit" "Write" "Glob" "Grep" \
+            --append-system-prompt-file .agent/rules.md \
+            --output-format stream-json --verbose \
+            > "$RUNNER_TEMP/transcript.jsonl" || echo "AGENT_EXIT=$?" >> "$GITHUB_ENV"
+
+      - name: Summarise run
+        if: always()
+        env:
+          TASK: ${{ inputs.task }}
+          RUN_ID: ${{ github.run_id }}
+        run: node scripts/agent/summarise.mjs "$RUNNER_TEMP/transcript.jsonl" "$TASK" "$RUN_ID" > ".agent/runs/${RUN_ID}.md" && cat ".agent/runs/${RUN_ID}.md"
+
+      - name: Secret guard
+        if: always()
+        env:
+          KEY: ${{ secrets.FIREWORKS_API_KEY }}
+        run: |
+          git add -A
+          if git diff --cached | grep -qF "$KEY"; then echo "API key found in changes, refusing to commit"; git reset -q; exit 1; fi
+          if git diff --cached | grep -qE '^\+.*fw_[A-Za-z0-9]{20,}'; then echo "Key-like string found, refusing to commit"; git reset -q; exit 1; fi
+
+      - name: Commit and push
+        if: always()
+        env:
+          TASK: ${{ inputs.task }}
+        run: |
+          git config user.name "Eddy"
+          git config user.email "108327203+UEddy@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -q -m "$(basename "$TASK" .md)"
+          git push -q origin HEAD:${GITHUB_REF_NAME}
+
+      - name: Fail if agent failed
+        if: env.AGENT_EXIT != ''
+        run: exit 1
