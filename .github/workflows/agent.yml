@@ -82,7 +82,7 @@ jobs:
         env:
           TASK: ${{ inputs.task }}
           RUN_ID: ${{ github.run_id }}
-        run: node scripts/agent/summarise.mjs "$RUNNER_TEMP/transcript.jsonl" "$TASK" "$RUN_ID" > ".agent/runs/${RUN_ID}.md" && cat ".agent/runs/${RUN_ID}.md"
+        run: mkdir -p .agent/runs && node scripts/agent/summarise.mjs "$RUNNER_TEMP/transcript.jsonl" "$TASK" "$RUN_ID" > ".agent/runs/${RUN_ID}.md" && cat ".agent/runs/${RUN_ID}.md"
 
       - name: Secret guard
         if: always()
@@ -90,7 +90,7 @@ jobs:
           KEY: ${{ secrets.FIREWORKS_API_KEY }}
         run: |
           git add -A
-          if git diff --cached | grep -qF "$KEY"; then echo "API key found in changes, refusing to commit"; git reset -q; exit 1; fi
+          if [[ -n "$KEY" ]] && git diff --cached | grep -qF "$KEY"; then echo "API key found in changes, refusing to commit"; git reset -q; exit 1; fi
           if git diff --cached | grep -qE '^\+.*fw_[A-Za-z0-9]{20,}'; then echo "Key-like string found, refusing to commit"; git reset -q; exit 1; fi
 
       - name: Commit and push
