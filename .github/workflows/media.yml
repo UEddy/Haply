@@ -61,7 +61,7 @@ jobs:
         env:
           NAME: ${{ inputs.name }}
         run: |
-          ffmpeg -hide_banner -loglevel error -i "src/$NAME.mp4" -vn -ac 1 -ar 16000 "src/$NAME.wav"
+          ffmpeg -hide_banner -loglevel error -i "src/$NAME.mp4" -vn -ac 1 -ar 16000 -c:a pcm_s16le "src/$NAME.wav"
           python3 -P scripts/media/transcribe.py "src/$NAME.wav" "out/$NAME.words.json" "out/$NAME.txt"
       - name: Cut clips
         if: ${{ inputs.clips != '' }}

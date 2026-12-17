@@ -5,12 +5,19 @@ The govinfo transcript stays the source of every quote; this output is a locator
 """
 import json
 import sys
+import wave
+
+import numpy as np
 
 from faster_whisper import WhisperModel
 
 audio, out_json, out_txt = sys.argv[1:4]
 model = WhisperModel("base.en", device="cpu", compute_type="int8")
-segments, info = model.transcribe(audio, word_timestamps=True, vad_filter=True)
+# Read the 16 kHz mono PCM wav ourselves; faster-whisper's own decoder breaks on newer PyAV.
+with wave.open(audio, "rb") as w:
+    assert w.getframerate() == 16000 and w.getnchannels() == 1 and w.getsampwidth() == 2
+    pcm = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+segments, info = model.transcribe(pcm, word_timestamps=True, vad_filter=True)
 rows = []
 with open(out_txt, "w") as txt:
     for s in segments:
