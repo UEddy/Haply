@@ -32,7 +32,7 @@ Here's the real Nov 30 hearing, replayed from the transcript.
 [Card lands on "retire that word".]
 Powell says it's time to retire that word, and the card lands about six seconds later: July 15, page 24, "clearly temporary", with a follow-up question ready.
 [Record screen: Powell's timeline on inflation.]
-This is his record on inflation across eight hearings, with the point where his position changed.
+This is his record on inflation across six hearings, with the point where his position changed.
 [Evals panel.]
 On four real reversals I labelled by hand, it caught two. I'd rather miss one than put a wrong card in front of a senator.
 
