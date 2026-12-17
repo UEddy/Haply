@@ -1,0 +1,312 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+const dataDir = resolve(root, "data");
+const outDir = resolve(root, "web/public/data");
+
+const REPLAY_ID = "CHRG-117shrg52248";
+const SPEAKER = "powell";
+
+interface HearingRow {
+  packageId: string;
+  committee: string;
+  date: string;
+  shrg?: string | null;
+  title: string;
+  note?: string;
+}
+
+interface ReplayEvent {
+  sentenceId: string;
+  turnId: string;
+  speaker: string;
+  page: number;
+  text: string;
+  tStart: number;
+  tEnd: number;
+  screen: {
+    positional: boolean;
+    modelServed: string;
+    ms: number;
+  };
+  judge: null | {
+    priorSentenceId: string | null;
+  };
+  outcome: string;
+  outcomeLabel: string | null;
+  card: null | {
+    label: string;
+    current: { text: string; page: number; hearing: string; date: string };
+    prior: {
+      text: string;
+      page: number;
+      hearing: string;
+      date: string;
+      govinfoUrl: string;
+    };
+    followUp: string;
+    servedBy: string;
+    msToCard: number;
+  };
+  cardIndex: number | null;
+  msToCard: number | null;
+}
+
+interface ReplayFile {
+  hearing: {
+    packageId: string;
+    shrg: string | null;
+    committee: string;
+    title: string;
+    date: string;
+    pdfUrl: string;
+  };
+  timeline: {
+    durationSeconds: number;
+    sentences: {
+      id: string;
+      speaker: string;
+      speakerLabel: string;
+      kind: string;
+      page: number;
+      text: string;
+      tStart: number;
+      tEnd: number;
+    }[];
+  };
+  events: ReplayEvent[];
+  metrics: {
+    sentencesScreened: number;
+    escalatedCount: number;
+    escalationRate: number | null;
+    cardsTotal: number;
+    cardsByLabel: Record<string, number>;
+    noPriorStatementCount: number;
+    p50MsToCard: number | null;
+    p95MsToCard: number | null;
+    cardsBeatingAnswer: number;
+    shareCardsBeatAnswer: number | null;
+    tokens: {
+      promptTokens: number;
+      completionTokens: number;
+      totalTokens: number;
+      calls: number;
+    };
+    modelsServed: Record<string, number>;
+  };
+}
+
+interface PositionEntry {
+  packageId: string;
+  date: string;
+  positions: {
+    topic: string;
+    claim: string;
+    sentenceIds: string[];
+    sentences: { id: string; text: string; page: number }[];
+    text: string;
+    page: number;
+  }[];
+}
+
+interface PositionsFile {
+  entries: Record<string, PositionEntry>;
+}
+
+function readJson<T>(path: string): T {
+  return JSON.parse(readFileSync(path, "utf8")) as T;
+}
+
+function shortName(title: string): string {
+  return title.replace(/^THE\s+/i, "");
+}
+
+function main(): void {
+  mkdirSync(outDir, { recursive: true });
+
+  const replay = readJson<ReplayFile>(
+    resolve(dataDir, "replays", `${REPLAY_ID}-${SPEAKER}-auto.json`),
+  );
+  const hearings = readJson<HearingRow[]>(resolve(dataDir, "hearings.json"));
+  const positionsFile = readJson<PositionsFile>(
+    resolve(dataDir, "positions", `${SPEAKER}.json`),
+  );
+
+  const hearingByPackage = new Map(hearings.map((h) => [h.packageId, h]));
+  const hearingMeta = (packageId: string): HearingRow | null =>
+    hearingByPackage.get(packageId) ?? null;
+
+  const exportHearings = hearings.map((h) => {
+    const row: Record<string, string> = {
+      packageId: h.packageId,
+      committee: h.committee,
+      date: h.date,
+      title: h.title,
+    };
+    if (h.shrg) row.shrg = h.shrg;
+    return row;
+  });
+
+  const labelBySentence = new Map(
+    replay.timeline.sentences.map((s) => [s.id, s.speakerLabel]),
+  );
+
+  const events = replay.events.map((e) => ({
+    sentenceId: e.sentenceId,
+    speaker: e.speaker,
+    speakerLabel: labelBySentence.get(e.sentenceId) ?? e.speaker,
+    text: e.text,
+    page: e.page,
+    tStart: e.tStart,
+    tEnd: e.tEnd,
+    positional: e.screen.positional,
+    outcome: e.outcome,
+    label: e.outcomeLabel,
+    model: e.screen.modelServed,
+    ms: e.screen.ms,
+    cardIndex: e.cardIndex,
+    msToCard: e.msToCard,
+  }));
+
+  const eventByCardIndex = new Map<number, ReplayEvent>();
+  for (const e of replay.events) {
+    if (e.card && e.cardIndex !== null) eventByCardIndex.set(e.cardIndex, e);
+  }
+
+  const cards = [...eventByCardIndex.keys()]
+    .sort((a, b) => a - b)
+    .map((index) => {
+      const e = eventByCardIndex.get(index)!;
+      const c = e.card!;
+      const priorHearing = hearingMeta(c.prior.hearing);
+      const currentHearing = hearingMeta(c.current.hearing);
+      return {
+        index,
+        label: c.label,
+        sentenceId: e.sentenceId,
+        current: {
+          text: c.current.text,
+          page: c.current.page,
+          date: c.current.date,
+          hearing: c.current.hearing,
+          hearingName: currentHearing ? shortName(currentHearing.title) : c.current.hearing,
+          committee: currentHearing?.committee ?? null,
+          sentenceId: e.sentenceId,
+        },
+        prior: {
+          text: c.prior.text,
+          page: c.prior.page,
+          date: c.prior.date,
+          hearing: c.prior.hearing,
+          hearingName: priorHearing ? shortName(priorHearing.title) : c.prior.hearing,
+          committee: priorHearing?.committee ?? null,
+          shrg: priorHearing?.shrg ?? null,
+          govinfoUrl: c.prior.govinfoUrl,
+          sentenceId: e.judge?.priorSentenceId ?? null,
+        },
+        followUp: c.followUp,
+        model: c.servedBy,
+        msToCard: c.msToCard,
+        appearAt: e.tEnd + c.msToCard / 1000,
+      };
+    });
+
+  const transcript = replay.timeline.sentences
+    .filter((s) => s.kind === "spoken")
+    .map((s) => ({
+      id: s.id,
+      speaker: s.speaker,
+      speakerLabel: s.speakerLabel,
+      text: s.text,
+      page: s.page,
+      tStart: s.tStart,
+      tEnd: s.tEnd,
+    }));
+
+  const m = replay.metrics;
+  const metrics = {
+    sentencesScreened: m.sentencesScreened,
+    escalatedCount: m.escalatedCount,
+    escalationRate: m.escalationRate,
+    cardsTotal: m.cardsTotal,
+    cardsByLabel: m.cardsByLabel,
+    noPriorStatementCount: m.noPriorStatementCount,
+    p50MsToCard: m.p50MsToCard,
+    p95MsToCard: m.p95MsToCard,
+    cardsBeatingAnswer: m.cardsBeatingAnswer,
+    shareCardsBeatAnswer: m.shareCardsBeatAnswer,
+    tokens: m.tokens,
+    modelsServed: m.modelsServed,
+  };
+
+  const positions: {
+    topic: string;
+    claim: string;
+    date: string;
+    page: number;
+    text: string;
+    sentenceId: string;
+    sentenceIds?: string[];
+    sentences?: { id: string; text: string; page: number }[];
+    packageId: string;
+  }[] = [];
+  for (const entry of Object.values(positionsFile.entries)) {
+    for (const pos of entry.positions) {
+      const row: {
+        topic: string;
+        claim: string;
+        date: string;
+        page: number;
+        text: string;
+        sentenceId: string;
+        sentenceIds?: string[];
+        sentences?: { id: string; text: string; page: number }[];
+        packageId: string;
+      } = {
+        topic: pos.topic,
+        claim: pos.claim,
+        date: entry.date,
+        page: pos.page,
+        text: pos.text,
+        sentenceId: pos.sentenceIds[0] ?? "",
+        packageId: entry.packageId,
+      };
+      if (pos.sentenceIds.length > 1) {
+        row.sentenceIds = pos.sentenceIds;
+        row.sentences = pos.sentences.map((x) => ({ id: x.id, text: x.text, page: x.page }));
+      }
+      positions.push(row);
+    }
+  }
+
+  const write = (name: string, value: unknown): void => {
+    writeFileSync(resolve(outDir, name), JSON.stringify(value));
+  };
+
+  write("replay.json", {
+    hearing: {
+      packageId: replay.hearing.packageId,
+      shrg: replay.hearing.shrg,
+      committee: replay.hearing.committee,
+      date: replay.hearing.date,
+      title: replay.hearing.title,
+      hearingName: shortName(replay.hearing.title),
+      pdfUrl: replay.hearing.pdfUrl,
+      durationSeconds: replay.timeline.durationSeconds,
+    },
+    events,
+    cards,
+    transcript,
+    metrics,
+  });
+  write("hearings.json", exportHearings);
+  write("positions.json", positions);
+
+  console.log(
+    `[export-web] events ${events.length}, cards ${cards.length}, transcript ${transcript.length}, positions ${positions.length}, hearings ${exportHearings.length}`,
+  );
+}
+
+main();

@@ -4,11 +4,14 @@
   "version": "0.1.0",
   "type": "module",
   "workspaces": [
-    "pipeline"
+    "pipeline",
+    "web"
   ],
   "scripts": {
     "corpus": "npm run fetch -w pipeline && npm run parse -w pipeline && npm run summary -w pipeline",
-    "test": "npm test -w pipeline",
-    "audit": "npm run audit -w pipeline"
+    "test": "npm run test -w pipeline && npm run test -w web",
+    "audit": "npm run audit -w pipeline",
+    "export:web": "npm run export:web -w pipeline",
+    "typecheck": "tsc -p pipeline/tsconfig.json --noEmit && npm run typecheck -w web"
   }
 }

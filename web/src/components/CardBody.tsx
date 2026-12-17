@@ -1,0 +1,58 @@
+import type { CardData } from "../types";
+import { formatMs } from "../format";
+import { CopyButton } from "./CopyButton";
+import { ExternalIcon } from "./Icons";
+
+export function CardBody({ card }: { card: CardData }) {
+  const { prior, current } = card;
+  return (
+    <div className="card-body">
+      <section className="quote-block quote-prior" aria-label="Earlier sworn statement">
+        <div className="quote-meta">
+          <span className="meta-date">{prior.date}</span>
+          <span className="meta-hearing">{prior.hearingName}</span>
+          {prior.committee ? <span className="meta-committee">{prior.committee}</span> : null}
+          <span className="folio folio-paper">p. {prior.page}</span>
+        </div>
+        <p className="quote-text">{prior.text}</p>
+        <a
+          className="pdf-link"
+          href={prior.govinfoUrl}
+          target="_blank"
+          rel="noreferrer"
+        >
+          <span>Govinfo PDF</span>
+          <ExternalIcon />
+        </a>
+      </section>
+
+      <div className="quote-link" aria-hidden={!0}>
+        <span className="quote-link-rule" />
+        <span className="quote-link-tag">Today</span>
+        <span className="quote-link-rule" />
+      </div>
+
+      <section className="quote-block quote-current" aria-label="Current statement">
+        <div className="quote-meta">
+          <span className="meta-date">{current.date}</span>
+          <span className="meta-hearing">{current.hearingName}</span>
+          <span className="folio folio-paper">p. {current.page}</span>
+        </div>
+        <p className="quote-text">{current.text}</p>
+      </section>
+
+      <section className="followup" aria-label="Drafted follow-up">
+        <div className="followup-head">
+          <span className="followup-label">Drafted follow-up</span>
+          <CopyButton text={card.followUp} />
+        </div>
+        <p className="followup-text">{card.followUp}</p>
+      </section>
+
+      <footer className="card-foot">
+        <span className="card-model">{card.model}</span>
+        <span className="card-ms">{formatMs(card.msToCard)} to card</span>
+      </footer>
+    </div>
+  );
+}
