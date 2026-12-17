@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00436\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00752\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00753\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence is only a generic offer to work with the senator and coordinate staff, not a substantive claim matching any earlier statement.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1945,
+    "completionTokens": 1735,
+    "totalTokens": 3680,
+    "cost": 0.0033318749999999998,
+    "finishReason": "stop"
+  }
+}

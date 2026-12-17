@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns Taylor-rule proximity and recent rate increases, while none of the earlier statements makes the same substantive claim or conflicts with it.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2140,
+    "completionTokens": 5362,
+    "totalTokens": 7502,
+    "cost": 0.008784495,
+    "finishReason": "stop"
+  }
+}

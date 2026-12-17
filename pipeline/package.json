@@ -14,7 +14,8 @@
     "export:web": "tsx src/export-web.ts",
     "topics": "tsx src/topics.ts",
     "eval": "tsx src/eval.ts",
-    "savings": "tsx src/savings.ts"
+    "savings": "tsx src/savings.ts",
+    "probe:effort": "tsx src/probe-effort.ts"
   },
   "devDependencies": {
     "@types/node": "26.6.12",

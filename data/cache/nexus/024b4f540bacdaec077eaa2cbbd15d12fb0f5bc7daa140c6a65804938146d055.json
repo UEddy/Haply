@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00579\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00538\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00194\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00908\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00223\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00297\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00341\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00302\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00139\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00579\", \"reason\": \"Powell affirms the three-part test for raising rates still stands, consistent with his earlier statements that the rate test is separate and higher than the test for asset purchases.\", \"followUp\": \"On 2021-07-15 you said \\\"We have set a separate test for raising interest rates, which is a higher test.\\\" — does the three-part test you reaffirm today remain fully intact even as tapering proceeds, and what specific evidence on employment and inflation would satisfy each of its three parts?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1571,
+    "completionTokens": 630,
+    "totalTokens": 2201,
+    "cost": 0.004971399999999999,
+    "finishReason": "stop"
+  }
+}

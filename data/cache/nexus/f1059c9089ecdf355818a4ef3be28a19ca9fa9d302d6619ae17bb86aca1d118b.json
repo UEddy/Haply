@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns a reported drop in child hunger after child tax credit payments, while each earlier statement addresses different outcomes or policies and none makes the same substantive claim.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1276,
+    "completionTokens": 1157,
+    "totalTokens": 2433,
+    "cost": 0.002214,
+    "finishReason": "stop"
+  }
+}

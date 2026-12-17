@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00247\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00872\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00249\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01056\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00871\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01110\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01162\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00868\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00929\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01086\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00249\", \"reason\": \"Powell's current framing that climate manifestations are here now but financial stability issues are still coming matches his earlier statement that the Fed is in the early stages of understanding climate implications for financial stability over a longer period.\", \"followUp\": \"On 2021-03-24 you said \\\"And as you know, we are in the early stages of trying to understand what the implications are both for financial stability and on a microprudential basis for individual financial institutions, how should they think about those risks and ultimately manage them over a longer period of time.\\\" — now that you say the manifestations of climate change are here today, what concrete steps has the Fed taken since March to move beyond the early stages and quantify these financial stability risks?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2043,
+    "completionTokens": 870,
+    "totalTokens": 2913,
+    "cost": 0.00660726,
+    "finishReason": "stop"
+  }
+}

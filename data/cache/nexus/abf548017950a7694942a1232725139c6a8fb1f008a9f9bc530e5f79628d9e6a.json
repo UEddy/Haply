@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00841\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00539\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00833\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00834\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00208\",\"reason\":\"The current statement repeats the earlier claim that the Fed does not spend public resources directly on such initiatives.\",\"followUp\":\"On 2021-02-23, you said: \\\"In addition, through our Consumer and Community Affairs Division and through the Federal Reserve Banks, we do not spend, you know, public resources, but we try to attract private resources around, for example, initiatives that will address economic issues of low- and moderate-income communities and racial minorities.\\\" How does that approach apply to housing in Indian Country?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1829,
+    "completionTokens": 1180,
+    "totalTokens": 3009,
+    "cost": 0.0024558749999999997,
+    "finishReason": "stop"
+  }
+}

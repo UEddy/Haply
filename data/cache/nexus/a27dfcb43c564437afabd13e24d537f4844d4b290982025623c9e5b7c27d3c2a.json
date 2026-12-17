@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s00412\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01094\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00691\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00618\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00899\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01021\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00586\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00075\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00509\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01179\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The current sentence concerns Treasury's priority to write Low-Income Housing Tax Credit average income regulations that capture Congress's intended flexibility, a subject none of the earlier tax policy statements address.\", \"followUp\": \"\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2117,
+    "completionTokens": 391,
+    "totalTokens": 2508,
+    "cost": 0.0046841999999999995,
+    "finishReason": "stop"
+  }
+}

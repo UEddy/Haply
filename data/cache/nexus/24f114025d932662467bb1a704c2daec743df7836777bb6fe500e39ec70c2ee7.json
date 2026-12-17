@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00438\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00419\",\"reason\":\"The current sentence restates Powell's earlier explanation that base effects from low spring 2020 readings dropping out would temporarily raise inflation; no candidate shows a changed position.\",\"followUp\":\"On 2021-03-24 you said, \\\"In the near term, we do expect, as many forecasters do, that there will be some upward pressure on prices, and also there will be a technical thing, base effects, as the very low readings from April and March of last year drop out of the 12-year calculation.\\\" How do you distinguish that temporary base effect from more persistent inflation now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2271,
+    "completionTokens": 3624,
+    "totalTokens": 5895,
+    "cost": 0.006244995,
+    "finishReason": "stop"
+  }
+}

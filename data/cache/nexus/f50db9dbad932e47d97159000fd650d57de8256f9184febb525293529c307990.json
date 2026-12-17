@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00362\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00053\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00455\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00046\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00362\",\"reason\":\"The current sentence echoes Yellen's March 2021 expectation that the long-term decline in interest rates would continue; the other candidates concern different economic topics.\",\"followUp\":\"On 2021-03-24, you said, 'And most economists and observers believe that interest rates have been trending down in developed countries now for several decades, but that trend predates the financial crisis, and is likely to continue.' Do you still expect that long-term decline in interest rates to continue?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2180,
+    "completionTokens": 1478,
+    "totalTokens": 3658,
+    "cost": 0.0030345,
+    "finishReason": "stop"
+  }
+}

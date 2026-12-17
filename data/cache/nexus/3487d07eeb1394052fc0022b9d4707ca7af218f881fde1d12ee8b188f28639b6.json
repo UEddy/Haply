@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01074\",\"reason\":\"The current sentence restates Powell's longstanding dual-mandate job and focus, matching the earlier statements; the framework-review and labor-market-distance statements are only loosely related.\",\"followUp\":\"On 2021-07-15 you said, \\\"Our jobs are maximum employment and price stability, and also financial stability, but we have got a long way to go.\\\" How does that square with your statement today that your job is to find price stability and maximum employment in this new economy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1800,
+    "completionTokens": 2364,
+    "totalTokens": 4164,
+    "cost": 0.004189394999999999,
+    "finishReason": "stop"
+  }
+}

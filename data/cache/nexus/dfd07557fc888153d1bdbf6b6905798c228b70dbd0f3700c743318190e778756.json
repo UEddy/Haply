@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00514\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00802\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00196\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that progress had occurred but the hardest-hit groups were still hurting.\",\"followUp\":\"On 2021-03-24 you said, \\\"We welcome this progress, but we will not lose sight of the millions of Americans who are still hurting, including lower-wage workers in the services sector, African Americans, Hispanics, and other minority groups that have been especially hard hit.\\\" Which groups does the Fed now see as having the most ground left to regain?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1987,
+    "completionTokens": 1852,
+    "totalTokens": 3839,
+    "cost": 0.003480495,
+    "finishReason": "stop"
+  }
+}

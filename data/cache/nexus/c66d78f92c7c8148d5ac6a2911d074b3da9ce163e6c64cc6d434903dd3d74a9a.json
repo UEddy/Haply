@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00314\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00396\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00147\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00396\",\"reason\":\"The current sentence restates Powell's earlier description of the pre-pandemic inflation environment—modest inflation despite unemployment well below 4 percent—and does not conflict with his other statements.\",\"followUp\":\"On 2021-09-28 you said, \\\"Well, we do, but if you saw, we had 3.5 percent unemployment and very modest inflation for a couple of years before the pandemic.\\\" Given that you now describe the pre-pandemic world as one where inflation did not move up even with unemployment well below 4 percent, how should that experience inform whether the Fed should push inflation below 2 percent to average 2 percent over time?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2203,
+    "completionTokens": 3550,
+    "totalTokens": 5753,
+    "cost": 0.00611952,
+    "finishReason": "stop"
+  }
+}

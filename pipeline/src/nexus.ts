@@ -114,6 +114,7 @@ export interface ChatOptions {
   tag?: string;
   json?: boolean;
   fresh?: boolean;
+  reasoningEffort?: "low" | "medium" | "high";
 }
 
 interface RawChatResult {
@@ -137,7 +138,7 @@ class HttpStatusError extends Error {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-function buildRequestBody(opts: ChatOptions): Record<string, unknown> {
+export function buildRequestBody(opts: ChatOptions): Record<string, unknown> {
   const body: Record<string, unknown> = {
     model: NEXUS_AUTO_MODEL,
     messages: opts.messages,
@@ -145,6 +146,7 @@ function buildRequestBody(opts: ChatOptions): Record<string, unknown> {
   };
   if (opts.maxTokens !== undefined) body.max_tokens = opts.maxTokens;
   if (opts.json) body.response_format = { type: "json_object" };
+  if (opts.reasoningEffort !== undefined) body.reasoning_effort = opts.reasoningEffort;
   return body;
 }
 
@@ -332,11 +334,22 @@ export function extractJson<T = unknown>(content: string): T {
   }
 }
 
+export class ChatJsonError extends Error {
+  constructor(
+    message: string,
+    public readonly attempts: CallRecord[],
+  ) {
+    super(message);
+    this.name = "ChatJsonError";
+  }
+}
+
 export async function chatJson<T = unknown>(
   opts: ChatOptions,
-): Promise<CallRecord & { content: string; data: T }> {
+): Promise<CallRecord & { content: string; data: T; attempts: CallRecord[] }> {
   let lastRes: (CallRecord & { content: string }) | null = null;
   let lastErr: unknown = null;
+  const attempts: CallRecord[] = [];
   for (let attempt = 0; attempt < 4; attempt++) {
     const maxTokens =
       attempt === 0
@@ -348,14 +361,17 @@ export async function chatJson<T = unknown>(
       tag: attempt === 0 ? opts.tag : `${opts.tag ?? "call"}:retry-json-${attempt}`,
     });
     lastRes = res;
+    const { content: _content, ...record } = res;
+    attempts.push(record);
     try {
-      return { ...res, data: extractJson<T>(res.content) };
+      return { ...res, data: extractJson<T>(res.content), attempts };
     } catch (err) {
       lastErr = err;
     }
   }
-  throw new Error(
+  throw new ChatJsonError(
     `Could not parse JSON from response (tag=${opts.tag}, model=${lastRes?.modelServed}, finish=${lastRes?.finishReason}, contentLen=${lastRes?.content.length}): ${lastRes?.content.slice(0, 200)} (${lastErr instanceof Error ? lastErr.message : String(lastErr)})`,
+    attempts,
   );
 }
 

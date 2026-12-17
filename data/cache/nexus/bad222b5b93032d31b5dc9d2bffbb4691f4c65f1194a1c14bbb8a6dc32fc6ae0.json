@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00938\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"All earlier statements concern clean energy policy, fossil fuel subsidies, or electricity decarbonization, not oil producers' current incentives to increase production.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1673,
+    "completionTokens": 1823,
+    "totalTokens": 3496,
+    "cost": 0.003361875,
+    "finishReason": "stop"
+  }
+}

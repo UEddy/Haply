@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00739\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00745\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00743\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00747\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00739\",\"reason\":\"The current sentence echoes the earlier statement that there are significant technical and policy questions to explore; the other candidates are only topically related.\",\"followUp\":\"You said on 2021-02-23, \\\"So there are significant both technical and policy questions to do with how we would go about doing that.\\\" What specific technology and policy issues will the Fed explore over the next couple of years?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1404,
+    "completionTokens": 3261,
+    "totalTokens": 4665,
+    "cost": 0.005418,
+    "finishReason": "stop"
+  }
+}

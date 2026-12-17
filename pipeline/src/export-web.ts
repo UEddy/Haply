@@ -76,6 +76,9 @@ interface ReplayFile {
     pdfUrl: string;
   };
   timeline: {
+    clock?: "video-length" | "simulated-150wpm";
+    scaleFactor?: number;
+    source?: string;
     durationSeconds: number;
     sentences: {
       id: string;
@@ -106,6 +109,7 @@ interface ReplayFile {
     shareCardsBeatAnswerWork?: number | null;
     cardsTimedCount?: number;
     stageMs?: Record<string, { median: number | null; p95: number | null }> | null;
+    anyQueueWait?: boolean;
     totalCost?: number | null;
     costPerHearingHour?: number | null;
     costPerCard?: number | null;
@@ -333,6 +337,7 @@ async function main(): Promise<void> {
     shareCardsBeatAnswerWork: m.shareCardsBeatAnswerWork ?? null,
     cardsTimedCount: m.cardsTimedCount ?? null,
     stageMs: m.stageMs ?? null,
+    anyQueueWait: m.anyQueueWait ?? null,
     totalCost: m.totalCost ?? null,
     costPerHearingHour: m.costPerHearingHour ?? null,
     costPerCard: m.costPerCard ?? null,
@@ -414,6 +419,9 @@ async function main(): Promise<void> {
       hearingName: shortName(replay.hearing.title),
       pdfUrl: replay.hearing.pdfUrl,
       durationSeconds: replay.timeline.durationSeconds,
+      clock: replay.timeline.clock ?? "simulated-150wpm",
+      scaleFactor: replay.timeline.scaleFactor ?? 1,
+      clockSource: replay.timeline.source ?? null,
     },
     events,
     cards,

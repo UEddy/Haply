@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00489\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01113\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00934\",\"reason\":\"Only the earlier statement that banks are highly capitalized is close to the current claim that loss-absorbing capital is about right; the others concern capital increases, policy expectations, or different subjects.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think we have highly capitalized banks, and we have done a lot to shore up the parts of the financial system that did not hold up during the prior crisis.\\\" How do you reconcile that with your statement today that the level of loss-absorbing capital in the system is about right?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2127,
+    "completionTokens": 4424,
+    "totalTokens": 6551,
+    "cost": 0.007433624999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00296\", \"relation\": \"changed\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00153\", \"relation\": \"changed\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00374\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00389\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00485\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": \"CHRG-117shrg48918-s00153\",\n  \"primaryConsistentId\": null,\n  \"reason\": \"Powell now says the concern is the speed of moving rates up toward neutral, having earlier sworn to keeping the funds rate near zero until employment and inflation conditions were met and to keeping policy accommodative, positions he has since abandoned.\",\n  \"followUp\": \"On 2021-07-15 you testified that \\\"We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee's assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time.\\\" Given that you are now raising rates rapidly and say your concern is the speed rather than the level, what changed from that earlier expectation, and how do you assure us the pace of tightening will not drive the economy into recession?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1843,
+    "completionTokens": 2012,
+    "totalTokens": 3855,
+    "cost": 0.01134522,
+    "finishReason": "stop"
+  }
+}

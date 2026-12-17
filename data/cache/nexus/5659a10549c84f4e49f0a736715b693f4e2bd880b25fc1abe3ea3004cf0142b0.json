@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00194\",\"reason\":\"The current statement that the fiscal and monetary response is orders of magnitude different from the past is consistent with Powell's earlier characterization of unprecedented fiscal and monetary actions.\",\"followUp\":\"On 2021-03-24 you said, \\\"This is due in significant part to the unprecedented fiscal and monetary policy actions I mentioned, which provided essential support to households, businesses, and communities.\\\" Today you describe the fiscal and monetary response as orders of magnitude different from the past—can you explain how those characterizations align?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1759,
+    "completionTokens": 5028,
+    "totalTokens": 6787,
+    "cost": 0.008201624999999999,
+    "finishReason": "stop"
+  }
+}

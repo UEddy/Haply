@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00503\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01120\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00744\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01120\",\"reason\":\"The current sentence endorses new regulatory frameworks for stablecoins, consistent with the earlier call for appropriate regulation.\",\"followUp\":\"On 2021-07-15 you said, “And if we are going to have something that looks just like a money market fund or a bank deposit or a narrow bank, and it is growing really fast, we really ought to have appropriate regulation, and today we do not.” You now say proposed frameworks for regulating stablecoins seem wise—what specific regulatory gaps remain, and what should Congress include in those frameworks?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2272,
+    "completionTokens": 1469,
+    "totalTokens": 3741,
+    "cost": 0.00301434,
+    "finishReason": "stop"
+  }
+}

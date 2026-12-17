@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00375\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00271\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00375\",\"reason\":\"The current proposal to add IRS controls protecting taxpayer information is consistent with the earlier statement that safeguarding taxpayer data is a top priority.\",\"followUp\":\"On 2021-06-16 you said, \\\"But it is absolutely top priority to safeguard taxpayer data.\\\" How will the proposed IRS investment and new controls ensure that taxpayer information is protected?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1957,
+    "completionTokens": 3125,
+    "totalTokens": 5082,
+    "cost": 0.005421375,
+    "finishReason": "stop"
+  }
+}

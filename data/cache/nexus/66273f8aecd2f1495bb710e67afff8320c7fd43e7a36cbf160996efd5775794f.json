@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s01132\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00940\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00936\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00937\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00933\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01129\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01130\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg51633-s01129\", \"reason\": \"The current statement that high prices let oil companies cover costs, made while arguing oil production is already profitable, aligns with her earlier position that there is no policy justification for subsidizing fossil fuels; the other candidates concern different subjects.\", \"followUp\": \"On 2021-06-16 you said \\\"The President is very concerned, as most countries around the world are, about climate change and sees no policy justification for subsidizing fossil fuels\\\" — given that you now say high prices already help oil companies cover their costs, do you still oppose adding new tax credits for oil production?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1596,
+    "completionTokens": 739,
+    "totalTokens": 2335,
+    "cost": 0.0053982200000000004,
+    "finishReason": "stop"
+  }
+}

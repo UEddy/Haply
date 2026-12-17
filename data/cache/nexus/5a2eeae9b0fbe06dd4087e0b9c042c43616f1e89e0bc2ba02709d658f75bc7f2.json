@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00397\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00840\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00763\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00399\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00249\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00405\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00875\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00402\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00403\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00404\", \"reason\": \"Powell's current claim that a housing supply shortfall at the right price is a longer-run issue for Congress matches his earlier statements that supply constraints predate the pandemic and will persist after other problems are solved.\", \"followUp\": \"In July 2021 you said \\\"And this problem is still going to be there when every other problem is solved, which is difficulty in getting zoning, in getting trained workers\\\" (2021-07-15); a year later, what specific actions by Congress would most effectively address the persistent housing supply constraints you identified?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1843,
+    "completionTokens": 884,
+    "totalTokens": 2727,
+    "cost": 0.00625092,
+    "finishReason": "stop"
+  }
+}

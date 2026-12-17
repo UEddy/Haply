@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00197\",\"reason\":\"The current sentence closely restates Powell's earlier commitment to doing everything possible to achieve maximum employment and price stability, and no candidate conflicts with it.\",\"followUp\":\"On 2021-11-30 you said, \\\"At the Fed we will do everything we can to support a full recovery in employment and achieve our price-stability goal.\\\" Today you say the Fed will do everything it can to achieve maximum-employment and price-stability goals—what specific actions are you taking now to meet those goals?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1739,
+    "completionTokens": 2437,
+    "totalTokens": 4176,
+    "cost": 0.00429807,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00907\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00487\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00221\",\"reason\":\"The current statement aligns with earlier claims that banks and the banking system are well capitalized and resilient; the remaining candidates concern different topics.\",\"followUp\":\"On 2021-02-23 you said, 'As a separate matter, as you know, we intervene to require the banks to limit their dividend growth to zero and also to limit their share buybacks, and the result of what you see now is a banking system that has higher capital than it did going into the pandemic, and particularly for the largest banks, and one where the banks have taken very large reserves against losses and so have proven themselves pretty resilient.' How does that earlier characterization support your current statement that the financial system and banks are strong?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2093,
+    "completionTokens": 4537,
+    "totalTokens": 6630,
+    "cost": 0.0075315749999999996,
+    "finishReason": "stop"
+  }
+}

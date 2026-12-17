@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Corpus, Sentence, Turn } from "./verify";
@@ -26,6 +26,7 @@ import { loadCorpora } from "./positions";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const corpusDir = resolve(root, "data/corpus");
 const replaysDir = resolve(root, "data/replays");
+const mediaDir = resolve(root, "data/media");
 
 export interface ReplayArgs {
   hearing: string;
@@ -70,19 +71,63 @@ function simulateTimeline(corpus: Corpus): {
   timing: Map<string, { tStart: number; tEnd: number }>;
   turnEnd: Map<string, number>;
   durationSeconds: number;
+  clock: "video-length" | "simulated-150wpm";
+  scaleFactor: number;
+  source: string;
 } {
-  const timing = new Map<string, { tStart: number; tEnd: number }>();
-  const turnEnd = new Map<string, number>();
-  let cursor = 0;
+  const rawTiming = new Map<string, { tStart: number; tEnd: number }>();
+  let rawCursor = 0;
   for (const s of corpus.sentences) {
     const duration = (wordCount(s.text) / 150) * 60;
-    const tStart = cursor;
-    const tEnd = cursor + duration;
+    const tStart = rawCursor;
+    const tEnd = rawCursor + duration;
+    rawTiming.set(s.id, { tStart, tEnd });
+    rawCursor = tEnd;
+  }
+  const mediaPath = resolve(mediaDir, `${corpus.packageId}.json`);
+  let clock: "video-length" | "simulated-150wpm" = "simulated-150wpm";
+  let scaleFactor = 1;
+  let source = "simulated at 150 words per minute";
+  if (existsSync(mediaPath)) {
+    try {
+      const media = JSON.parse(readFileSync(mediaPath, "utf8")) as {
+        videoDurationSeconds?: unknown;
+        source?: unknown;
+      };
+      if (
+        typeof media.videoDurationSeconds === "number" &&
+        Number.isFinite(media.videoDurationSeconds) &&
+        media.videoDurationSeconds > 0 &&
+        rawCursor > 0
+      ) {
+        clock = "video-length";
+        scaleFactor = media.videoDurationSeconds / rawCursor;
+        source =
+          typeof media.source === "string"
+            ? media.source
+            : `data/media/${corpus.packageId}.json`;
+      }
+    } catch {
+      // Fall back to the simulated clock if the media file cannot be read.
+    }
+  }
+  const timing = new Map<string, { tStart: number; tEnd: number }>();
+  const turnEnd = new Map<string, number>();
+  for (const s of corpus.sentences) {
+    const raw = rawTiming.get(s.id)!;
+    const tStart = raw.tStart * scaleFactor;
+    const tEnd = raw.tEnd * scaleFactor;
     timing.set(s.id, { tStart, tEnd });
     turnEnd.set(s.turnId, Math.max(turnEnd.get(s.turnId) ?? 0, tEnd));
-    cursor = tEnd;
   }
-  return { timing, turnEnd, durationSeconds: cursor };
+  return {
+    timing,
+    turnEnd,
+    durationSeconds: rawCursor * scaleFactor,
+    clock,
+    scaleFactor,
+    source,
+  };
 }
 
 function percentile(sorted: number[], p: number): number | null {
@@ -99,6 +144,35 @@ function sumCosts(records: (CallRecord | null)[]): number | null {
     sum += r.cost;
   }
   return sum;
+}
+
+function summarizeAttempts(attempts: CallRecord[]): {
+  attempts: number;
+  msAll: number;
+  tokensAll: number;
+  costAll: number | null;
+} {
+  let msAll = 0;
+  let tokensAll = 0;
+  let costAll = 0;
+  let anyCost = false;
+  let missingCost = false;
+  for (const a of attempts) {
+    msAll += a.ms;
+    tokensAll += a.totalTokens;
+    if (a.cost === null) {
+      missingCost = true;
+    } else {
+      costAll += a.cost;
+      anyCost = true;
+    }
+  }
+  return {
+    attempts: attempts.length,
+    msAll,
+    tokensAll,
+    costAll: attempts.length === 0 ? 0 : anyCost && !missingCost ? costAll : null,
+  };
 }
 
 interface SentenceEvent {
@@ -123,6 +197,11 @@ interface SentenceEvent {
     queueMs: number;
     cost: number | null;
     cached: boolean;
+    attempts: number;
+    msAll: number;
+    tokensAll: number;
+    costAll: number | null;
+    retryWaitMs: number;
   };
   screenFailed: boolean;
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
@@ -142,6 +221,11 @@ interface SentenceEvent {
     queueMs: number;
     cost: number | null;
     cached: boolean;
+    attempts: number;
+    msAll: number;
+    tokensAll: number;
+    costAll: number | null;
+    retryWaitMs: number;
   };
   check: null | {
     earlierKind: string;
@@ -162,6 +246,11 @@ interface SentenceEvent {
     queueMs: number;
     cost: number | null;
     cached: boolean;
+    attempts: number;
+    msAll: number;
+    tokensAll: number;
+    costAll: number | null;
+    retryWaitMs: number;
   };
   retrievalMs: number | null;
   gateMs: number | null;
@@ -176,6 +265,7 @@ interface SentenceEvent {
   msTotal: number;
   msToCard: number | null;
   msToCardWork: number | null;
+  residualMs: number | null;
   queueMs: number;
   promptTokens: number;
   completionTokens: number;
@@ -206,7 +296,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
 
   resetCallLog();
 
-  const { timing, turnEnd, durationSeconds } = simulateTimeline(corpus);
+  const { timing, turnEnd, durationSeconds, clock, scaleFactor, source } =
+    simulateTimeline(corpus);
   const turnsById = new Map(corpus.turns.map((t) => [t.id, t]));
   const sentencesByTurn = new Map<string, Sentence[]>();
   for (const s of corpus.sentences) {
@@ -241,7 +332,9 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
   console.log(
     `[replay] witness sentences: ${witnessSentences.length}; prior positions: ${positions.length}; topics: ${topics.length}`,
   );
-  console.log(`[replay] simulated duration: ${(durationSeconds / 60).toFixed(1)} minutes`);
+  console.log(
+    `[replay] timeline duration: ${(durationSeconds / 60).toFixed(1)} minutes (${clock}${clock === "video-length" ? `, scale ${scaleFactor.toFixed(4)}` : ""})`,
+  );
 
   const results: (SentenceEvent | null)[] = new Array(witnessSentences.length).fill(null);
   const cards: Card[] = [];
@@ -297,6 +390,25 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       outcomeLabel = "No prior statement";
     }
 
+    const screenAttempts = summarizeAttempts(screen.attempts);
+    const judgeAttempts = summarizeAttempts(processed.judgeAttempts);
+    const checkAttempts = summarizeAttempts(processed.check?.attempts ?? []);
+    const screenRetryWaitMs = screen.retryWaitMs;
+    const judgeRetryWaitMs = processed.judgeRetryWaitMs;
+    const checkRetryWaitMs = processed.check?.retryWaitMs ?? 0;
+    let residualMs: number | null = null;
+    if (processed.card) {
+      const stageMsAll =
+        screenAttempts.msAll + judgeAttempts.msAll + checkAttempts.msAll;
+      const waitMsAll = screenRetryWaitMs + judgeRetryWaitMs + checkRetryWaitMs;
+      residualMs =
+        processed.card.msToCard -
+        stageMsAll -
+        waitMsAll -
+        (processed.retrievalMs ?? 0) -
+        (processed.gateMs ?? 0);
+    }
+
     const event: SentenceEvent = {
       sentenceId: s.id,
       turnId: s.turnId,
@@ -319,6 +431,11 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         queueMs: screen.record.queueMs,
         cost: screen.record.cost,
         cached: screen.record.cached,
+        attempts: screenAttempts.attempts,
+        msAll: screenAttempts.msAll,
+        tokensAll: screenAttempts.tokensAll,
+        costAll: screenAttempts.costAll,
+        retryWaitMs: screenRetryWaitMs,
       },
       screenFailed: processed.screenFailed,
       candidates: processed.scoredCandidates,
@@ -339,6 +456,11 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             queueMs: judgeRecord.queueMs,
             cost: judgeRecord.cost,
             cached: judgeRecord.cached,
+            attempts: judgeAttempts.attempts,
+            msAll: judgeAttempts.msAll,
+            tokensAll: judgeAttempts.tokensAll,
+            costAll: judgeAttempts.costAll,
+            retryWaitMs: judgeRetryWaitMs,
           }
         : null,
       check: processed.check
@@ -361,6 +483,11 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             queueMs: checkRecord?.queueMs ?? 0,
             cost: checkRecord?.cost ?? null,
             cached: checkRecord?.cached ?? false,
+            attempts: checkAttempts.attempts,
+            msAll: checkAttempts.msAll,
+            tokensAll: checkAttempts.tokensAll,
+            costAll: checkAttempts.costAll,
+            retryWaitMs: checkRetryWaitMs,
           }
         : null,
       retrievalMs: processed.retrievalMs,
@@ -379,6 +506,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       msTotal: processed.msTotal,
       msToCard: processed.card?.msToCard ?? null,
       msToCardWork,
+      residualMs,
       queueMs: eventQueueMs,
       promptTokens:
         screen.record.promptTokens +
@@ -473,6 +601,9 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       events.map((e) => e.gateMs).filter((x): x is number => x !== null),
     ),
     queue: medianP95(events.map((e) => e.queueMs)),
+    other: medianP95(
+      events.map((e) => e.residualMs).filter((x): x is number => x !== null),
+    ),
   };
 
   const runEnd = Date.now();
@@ -510,6 +641,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       uncachedCardEvents.length > 0 ? beatsWorkCount / uncachedCardEvents.length : null,
     cardsTimedCount: uncachedCardEvents.length,
     stageMs,
+    anyQueueWait: events.some((e) => e.queueMs > 0),
     totalCost,
     perCallCostSum: stats.costSum,
     simulatedDurationSeconds: durationSeconds,
@@ -580,6 +712,9 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       canonical: topics,
     },
     timeline: {
+      clock,
+      scaleFactor,
+      source,
       simulatedWpm: 150,
       durationSeconds,
       sentences: timelineSentences,

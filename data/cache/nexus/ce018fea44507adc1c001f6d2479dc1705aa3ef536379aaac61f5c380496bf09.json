@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00461\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00240\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00347\",\"primaryConsistentId\":null,\"reason\":\"The current remark walks back the earlier “transitory” characterization; all other candidates concern different inflation topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.\\\" If you now say a better term than \\\"transitory\\\" could have been used, what term do you believe accurately describes those influences?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2057,
+    "completionTokens": 1906,
+    "totalTokens": 3963,
+    "cost": 0.003630375,
+    "finishReason": "stop"
+  }
+}

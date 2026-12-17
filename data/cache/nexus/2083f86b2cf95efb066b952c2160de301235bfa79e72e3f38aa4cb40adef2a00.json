@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00558\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00562\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00562\",\"reason\":\"The current commitment to a diversity-focused hiring process is consistent with the earlier statement that senior leadership focuses on diversity and hiring; the other candidates address broader diversity points rather than the same hiring-process commitment.\",\"followUp\":\"On 2021-09-28 you said, \\\"If you talk to any of our senior leadership, the people who do the hiring, the people in all the divisions, you will see that they talk about diversity, that they focus on diversity and hiring.\\\" Can you detail the specific hiring-process commitments you referred to today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1244,
+    "completionTokens": 2764,
+    "totalTokens": 4008,
+    "cost": 0.004558845,
+    "finishReason": "stop"
+  }
+}

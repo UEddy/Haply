@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01170\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01005\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01188\",\"reason\":\"The current remark echoes Powell's earlier characterization that temporary factors abate over time; the other candidates concern different inflation drivers or forecasts.\",\"followUp\":\"On 2021-07-15 you said, 'We can identify a half-dozen things just like that, and they look very much like temporary factors that will abate over time.' How does that assessment apply to today's commodity prices?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2320,
+    "completionTokens": 4444,
+    "totalTokens": 6764,
+    "cost": 0.00747867,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00444\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01005\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00161\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01045\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00261\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current statement concerns reallocating rental assistance within states, which does not match any earlier candidate's substantive claim.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2118,
+    "completionTokens": 2576,
+    "totalTokens": 4694,
+    "cost": 0.00465825,
+    "finishReason": "stop"
+  }
+}

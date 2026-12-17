@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00714\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00365\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00366\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00242\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00373\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00071\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00365\",\"reason\":\"The current sentence endorses real net interest cost as a better fiscal-sustainability measure, matching Yellen's earlier statement that interest payments relative to GDP are a more meaningful debt-burden metric; no candidate conflicts.\",\"followUp\":\"On 2021-03-24 you said, \\\"And so I think that is a more meaningful metric of the burden of the debt on society and on the Federal finances.\\\" Is the real net interest cost you now call a better measure of fiscal sustainability the same metric you had in mind then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1891,
+    "completionTokens": 2781,
+    "totalTokens": 4672,
+    "cost": 0.00486372,
+    "finishReason": "stop"
+  }
+}

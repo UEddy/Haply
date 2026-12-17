@@ -1,0 +1,454 @@
+{
+  "generatedAt": "2026-12-17T22:51:39.288Z",
+  "modelRequested": "auto",
+  "judgeMaxTokens": 9600,
+  "selection": "Judge requests whose 005 fresh replay events produced cards; the 005 fresh replay has 17 Position changed cards, so 16 of them were taken in replay order under the 16-request cap.",
+  "summary": {
+    "requested": 16,
+    "completed": 16,
+    "usageCapReached": false,
+    "lowAll200": true,
+    "lowAllParsed": true,
+    "asIsAllParsed": true,
+    "asIsMedianCompletionTokens": 4736,
+    "lowMedianCompletionTokens": 2772,
+    "completionTokensDropFraction": 0.41469594594594594,
+    "primaryChangedIdMatches": 9,
+    "total": 16,
+    "adoptReasoningEffortLow": false
+  },
+  "requests": [
+    {
+      "sentenceId": "CHRG-117shrg52248-s00177",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "glm-5p3",
+        "completionTokens": 976,
+        "ms": 8723,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00607"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 1385,
+        "ms": 1982,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00607"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00189",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 6063,
+        "ms": 5782,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00421"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5795,
+        "ms": 7306,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00420"
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00264",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4367,
+        "ms": 5888,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 1433,
+        "ms": 2272,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "s00421"
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00267",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2634,
+        "ms": 2698,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s00688"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2300,
+        "ms": 2644,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s00688"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00317",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5016,
+        "ms": 6590,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s01178"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2822,
+        "ms": 4126,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s01178"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00322",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2676,
+        "ms": 3076,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00622"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 1594,
+        "ms": 2482,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00371",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4031,
+        "ms": 4726,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "s00420"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3574,
+        "ms": 3717,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00420"
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00373",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 6201,
+        "ms": 6443,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2137,
+        "ms": 2559,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00374",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3308,
+        "ms": 3676,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2649,
+        "ms": 3365,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00379",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5235,
+        "ms": 6283,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00441"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3736,
+        "ms": 4454,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00381",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3716,
+        "ms": 5792,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00441"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3397,
+        "ms": 3697,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00441"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00408",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 7494,
+        "ms": 9883,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2105,
+        "ms": 2736,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00544",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 8109,
+        "ms": 9712,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00349"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4461,
+        "ms": 4600,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s00144"
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00545",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 6747,
+        "ms": 6584,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00474"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2820,
+        "ms": 3613,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00549",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 6376,
+        "ms": 5830,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5553,
+        "ms": 5580,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "primaryChangedIdMatches": true
+    },
+    {
+      "sentenceId": "CHRG-117shrg52248-s00952",
+      "cardLabel": "Position changed",
+      "asIs": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4456,
+        "ms": 4282,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "low": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2724,
+        "ms": 2961,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true
+    }
+  ]
+}

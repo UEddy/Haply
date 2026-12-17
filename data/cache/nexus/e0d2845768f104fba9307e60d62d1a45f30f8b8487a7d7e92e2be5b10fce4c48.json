@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01133\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current statement concerns whether the President's program will raise energy costs for typical families, while the earlier statements address clean-energy subsidies, fossil-fuel subsidy justification, a clean-energy standard, and small price impacts from phasing out fossil-fuel subsidies; none makes essentially the same claim.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1218,
+    "completionTokens": 1432,
+    "totalTokens": 2650,
+    "cost": 0.00260475,
+    "finishReason": "stop"
+  }
+}

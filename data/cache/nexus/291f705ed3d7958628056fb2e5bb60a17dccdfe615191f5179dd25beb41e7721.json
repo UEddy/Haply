@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00907\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00265\",\"reason\":\"The current sentence expresses support for IRS investments, consistent with earlier statements that the IRS needs more funding or resources and that such investments are required; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said, \\\"Well, really these are long-term investments that are just required.\\\" What specific IRS investments would you like to see funded now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1888,
+    "completionTokens": 2624,
+    "totalTokens": 4512,
+    "cost": 0.004584464999999999,
+    "finishReason": "stop"
+  }
+}

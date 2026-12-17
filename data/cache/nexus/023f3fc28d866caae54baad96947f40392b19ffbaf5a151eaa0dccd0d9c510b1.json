@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00623\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01080\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00819\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01085\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00623\",\"reason\":\"The current sentence matches the earlier 137-country agreement statement; the other candidates address different issues or earlier stages of China’s participation.\",\"followUp\":\"On 2021-11-30 you said, \\\"And this international tax agreement that has been endorsed by, I think, 137 countries, countries have agreed to hold hands and say, ‘‘Enough is enough.\\\" How does that 137-country endorsement support your confidence that China will comply with the OECD agreement?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1909,
+    "completionTokens": 8505,
+    "totalTokens": 10414,
+    "cost": 0.013473375,
+    "finishReason": "stop"
+  }
+}

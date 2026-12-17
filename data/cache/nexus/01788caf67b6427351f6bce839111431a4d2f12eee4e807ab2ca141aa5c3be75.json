@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"do not really see price pressures\",\"currentPhrase\":\"spread much more broadly in the recent few months\",\"reason\":\"The earlier last line reports the then-current absence of broad price pressures; the current last line reports newer conditions of broader price increases and states a view that inflation risk has increased, without departing from an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 711,
+    "completionTokens": 2429,
+    "totalTokens": 3140,
+    "cost": 0.00369624,
+    "finishReason": "stop"
+  }
+}

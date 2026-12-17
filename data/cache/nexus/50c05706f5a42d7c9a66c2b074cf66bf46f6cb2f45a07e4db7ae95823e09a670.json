@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00372\", \"relation\": \"changed\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00573\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00415\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00166\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00398\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00155\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00188\", \"relation\": \"changed\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00341\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00987\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00336\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": \"CHRG-117shrg52248-s00372\",\n  \"primaryConsistentId\": \"CHRG-117shrg48918-s00155\",\n  \"reason\": \"The current statement treats repeated above-target inflation as a reason to move aggressively, conflicting with the earlier forecast that inflation would move back down closer to target over the next year, while aligning with the earlier readiness to adjust policy if inflation persisted beyond goal.\",\n  \"followUp\": \"On 2021-11-30 you said, \\\"I think my baseline expectation is still, as I mentioned, and of most forecasters, is still that inflation will move back down over the course of next year, closer to our target.\\\" Given that inflation has come in above target over and over again, how do you reconcile that earlier expectation with your current call to move more aggressively now?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2078,
+    "completionTokens": 7386,
+    "totalTokens": 9464,
+    "cost": 0.01183032,
+    "finishReason": "stop"
+  }
+}

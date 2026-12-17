@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00500\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00499\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00854\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00039\",\"reason\":\"The current generic accomplishment claim is consistent with the earlier statement that the American Rescue Plan put the country well on its way, while the other candidates concern different specific issues.\",\"followUp\":\"On 2021-06-16 you said, \\\"Thanks to this Congress and its passage of the American Rescue Plan, we are well on our way towards that goal.\\\" When you now say \\\"we have accomplished a lot,\\\" which accomplishments are you referring to?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2173,
+    "completionTokens": 5704,
+    "totalTokens": 7877,
+    "cost": 0.009370874999999999,
+    "finishReason": "stop"
+  }
+}

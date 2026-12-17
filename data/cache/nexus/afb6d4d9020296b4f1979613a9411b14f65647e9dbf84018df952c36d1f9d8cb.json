@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01062\",\"reason\":\"The current statement matches Powell's earlier position that the Fed takes fiscal policy into account while not commenting on it; the other candidates are unrelated or only loosely related.\",\"followUp\":\"On 2021-02-23 you said, \\\"So we take fiscal policy into account.\\\" Today you said you take whatever Congress does into your policy considerations but do not comment on it one way or another; how does the Fed incorporate fiscal policy into its policy considerations while declining to comment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2012,
+    "completionTokens": 5989,
+    "totalTokens": 8001,
+    "cost": 0.009738,
+    "finishReason": "stop"
+  }
+}

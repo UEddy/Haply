@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00969\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00276\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00272\",\"primaryConsistentId\":\"CHRG-117shrg47083-s00195\",\"reason\":\"The current sentence updates the same claim that elevated unemployment understates the shortfall amid low participation, but conflicts with the earlier statement that participation was expanding.\",\"followUp\":\"On 2021-03-24 you said, \\\"So the reason that unemployment does not go down further given the level of growth is really just that we see participation expanding.\\\" Today you say participation has not moved up from low rates over the past year; how do you reconcile those statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2200,
+    "completionTokens": 4936,
+    "totalTokens": 7136,
+    "cost": 0.00818637,
+    "finishReason": "stop"
+  }
+}

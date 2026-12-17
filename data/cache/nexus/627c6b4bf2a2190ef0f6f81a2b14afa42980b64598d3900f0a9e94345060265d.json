@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00362\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The candidate concerns the long-term trend in developed-country interest rates, while the current sentence concerns confidence in the U.S. government and the dollar.\", \"followUp\": \"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 748,
+    "completionTokens": 168,
+    "totalTokens": 916,
+    "cost": 0.0005325,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00786\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00851\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00709\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00798\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00892\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00686\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00273\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00690\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00890\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00274\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00274\", \"reason\": \"Powell's openness to labor force participation getting back aligns with his earlier observation that people are coming back into the labor market and participation is expanding; the other candidates address different subjects.\", \"followUp\": \"In March you said \\\"It is people coming back into the labor market, and that actually holds the unemployment rate up\\\" (2021-03-24); what evidence would convince you that participation can fully return to its pre-pandemic trend, and how would that affect your timeline for maximum employment?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2191,
+    "completionTokens": 786,
+    "totalTokens": 2977,
+    "cost": 0.00644486,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00783\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00319\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00787\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00789\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00787\",\"reason\":\"The current sentence reaffirms that technology/automation has been entering these service industries, matching Powell's earlier statement that computers and automated answers are becoming more common; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"We hear that all the time, that computers and automated answers are becoming more and more common.\\\" How does that automation trend factor into your current assessment of displaced service workers?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2172,
+    "completionTokens": 2396,
+    "totalTokens": 4568,
+    "cost": 0.0044085,
+    "finishReason": "stop"
+  }
+}

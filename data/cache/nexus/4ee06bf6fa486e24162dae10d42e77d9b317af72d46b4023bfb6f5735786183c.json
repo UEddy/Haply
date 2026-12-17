@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"people coming back into the labor market\",\"currentPhrase\":\"Labor force participation tends to lag\",\"reason\":\"The earlier last line describes people re-entering the labor market and holding unemployment up at that time; the current last line states a general tendency for labor force participation and unemployment recovery to lag, a different point rather than a revision or repetition.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 822,
+    "completionTokens": 3371,
+    "totalTokens": 4193,
+    "cost": 0.00536475,
+    "finishReason": "stop"
+  }
+}

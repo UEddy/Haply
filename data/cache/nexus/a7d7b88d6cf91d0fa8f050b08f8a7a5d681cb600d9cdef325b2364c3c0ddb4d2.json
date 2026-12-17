@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier statement expected inflation pressure to be transitory or temporary, while the current statement says inflationary pressures are now seen as sustained well into next year, revising the earlier expectation on persistence.\"}",
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier last line expected the price pressures to be transitory or temporary, while the current last line says they are now seen as sustained well into next year, replacing the earlier expectation.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 771,
-    "completionTokens": 476,
-    "totalTokens": 1247,
-    "cost": 0.0007671900000000001,
+    "completionTokens": 414,
+    "totalTokens": 1185,
+    "cost": 0.0006741900000000001,
     "finishReason": "stop"
   }
 }

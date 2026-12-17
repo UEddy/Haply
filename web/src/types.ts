@@ -101,6 +101,7 @@ export interface Metrics {
   shareCardsBeatAnswerWork: number | null;
   cardsTimedCount: number | null;
   stageMs: Record<string, StageTiming> | null;
+  anyQueueWait: boolean | null;
   totalCost: number | null;
   costPerHearingHour: number | null;
   costPerCard: number | null;
@@ -144,6 +145,9 @@ export interface HearingInfo {
   hearingName: string;
   pdfUrl: string;
   durationSeconds: number;
+  clock?: "video-length" | "simulated-150wpm";
+  scaleFactor?: number;
+  clockSource?: string | null;
 }
 
 export interface ReplayData {

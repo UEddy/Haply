@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00663\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00602\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00607\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00358\",\"reason\":\"The current statement that growth is slowing is consistent with Powell's earlier description of monetary policy tools being used to slow demand.\",\"followUp\":\"On 2021-07-15 you said, \\\"Always, the tools we have are, you know, in monetary policy, is to raise interest rates, to tighten financial conditions more broadly, to slow demand down.\\\" Today you say you are slowing down growth—how do you reconcile slowing demand with slowing growth?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1695,
+    "completionTokens": 1981,
+    "totalTokens": 3676,
+    "cost": 0.0036071249999999997,
+    "finishReason": "stop"
+  }
+}

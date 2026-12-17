@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00514\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00467\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00291\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00572\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00573\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00574\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00572\",\"primaryConsistentId\":null,\"reason\":\"The current long-term expectation about closing the racial wealth gap conflicts with the earlier statement that Fed tools cannot address broader inequality, while the other candidates are only loosely related or address different time frames or subjects.\",\"followUp\":\"On 2021-02-23 you said, \\\"You are getting farther and farther from the kinds of inequality that we focus on and, frankly, the ones that we can do anything about with our tools.\\\" How do you reconcile that with saying today that it will help close the racial wealth gap over time?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1294,
+    "completionTokens": 5776,
+    "totalTokens": 7070,
+    "cost": 0.00914925,
+    "finishReason": "stop"
+  }
+}

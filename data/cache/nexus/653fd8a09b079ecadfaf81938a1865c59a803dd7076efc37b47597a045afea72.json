@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00326\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00389\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00326\",\"reason\":\"The current sentence reiterates the earlier need for price stability and does not conflict with any prior statement; the remaining candidate is about a different matter.\",\"followUp\":\"On 2021-11-30 you said, \\\"We are going to need price stability.\\\" Today you say we need to get back to price stability and that will help everybody. What is your plan for achieving that while supporting employment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1933,
+    "completionTokens": 4191,
+    "totalTokens": 6124,
+    "cost": 0.006948899999999999,
+    "finishReason": "stop"
+  }
+}

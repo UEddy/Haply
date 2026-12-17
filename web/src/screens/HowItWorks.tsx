@@ -27,14 +27,14 @@ const STEPS = [
 ];
 
 const LABELS = ["Position changed", "Consistent with the record", "No prior statement"] as const;
-const STAGES = ["screen", "retrieval", "judge", "check", "gate", "queue"] as const;
+const STAGES = ["screen", "retrieval", "judge", "check", "gate", "queue", "other"] as const;
 
 function NotMeasured() {
   return <span className="metric-not">not measured</span>;
 }
 
 function formatMs(ms: number): string {
-  return `${formatNumber(ms)} ms`;
+  return `${formatNumber(Math.round(ms))} ms`;
 }
 
 function formatUsd(n: number): string {
@@ -54,6 +54,8 @@ export function HowItWorks({ data }: { data: ReplayData }) {
   const cards = m.cardsTotal ?? null;
   const savings = data.accountSavings ?? null;
   const savingsTotal = savings?.total ?? null;
+  const videoClock = data.hearing.clock === "video-length";
+  const noQueueWait = m.anyQueueWait === false;
 
   return (
     <div className="how-screen">
@@ -122,6 +124,9 @@ export function HowItWorks({ data }: { data: ReplayData }) {
             <span className="metric-value mono">{formatMs(m.p50MsToCard)}</span>
           )}
           <span className="metric-sub mono">including queue</span>
+          {noQueueWait ? (
+            <span className="metric-sub mono">no call waited for a slot in this run</span>
+          ) : null}
           <span className="metric-sub mono">
             source: uncached fresh replay cards, msToCard
           </span>
@@ -135,36 +140,43 @@ export function HowItWorks({ data }: { data: ReplayData }) {
             <span className="metric-value mono">{formatMs(m.p95MsToCard)}</span>
           )}
           <span className="metric-sub mono">including queue</span>
+          {noQueueWait ? (
+            <span className="metric-sub mono">no call waited for a slot in this run</span>
+          ) : null}
           <span className="metric-sub mono">
             source: uncached fresh replay cards, msToCard
           </span>
         </div>
 
-        <div className="metric">
-          <span className="metric-label mono">Time to card, p50</span>
-          {m.p50MsToCardWork === null ? (
-            <NotMeasured />
-          ) : (
-            <span className="metric-value mono">{formatMs(m.p50MsToCardWork)}</span>
-          )}
-          <span className="metric-sub mono">work only, queue excluded</span>
-          <span className="metric-sub mono">
-            source: msToCard minus queue wait before the card
-          </span>
-        </div>
+        {!noQueueWait ? (
+          <>
+            <div className="metric">
+              <span className="metric-label mono">Time to card, p50</span>
+              {m.p50MsToCardWork === null ? (
+                <NotMeasured />
+              ) : (
+                <span className="metric-value mono">{formatMs(m.p50MsToCardWork)}</span>
+              )}
+              <span className="metric-sub mono">work only, queue excluded</span>
+              <span className="metric-sub mono">
+                source: msToCard minus queue wait before the card
+              </span>
+            </div>
 
-        <div className="metric">
-          <span className="metric-label mono">Time to card, p95</span>
-          {m.p95MsToCardWork === null ? (
-            <NotMeasured />
-          ) : (
-            <span className="metric-value mono">{formatMs(m.p95MsToCardWork)}</span>
-          )}
-          <span className="metric-sub mono">work only, queue excluded</span>
-          <span className="metric-sub mono">
-            source: msToCard minus queue wait before the card
-          </span>
-        </div>
+            <div className="metric">
+              <span className="metric-label mono">Time to card, p95</span>
+              {m.p95MsToCardWork === null ? (
+                <NotMeasured />
+              ) : (
+                <span className="metric-value mono">{formatMs(m.p95MsToCardWork)}</span>
+              )}
+              <span className="metric-sub mono">work only, queue excluded</span>
+              <span className="metric-sub mono">
+                source: msToCard minus queue wait before the card
+              </span>
+            </div>
+          </>
+        ) : null}
 
         <div className="metric">
           <span className="metric-label mono">Cost of the run</span>
@@ -179,14 +191,18 @@ export function HowItWorks({ data }: { data: ReplayData }) {
         </div>
 
         <div className="metric">
-          <span className="metric-label mono">Cost per hearing hour</span>
+          <span className="metric-label mono">
+            {videoClock ? "Cost per hour of hearing video" : "Cost per hearing hour"}
+          </span>
           {m.costPerHearingHour === null ? (
             <NotMeasured />
           ) : (
             <span className="metric-value mono">{formatUsd(m.costPerHearingHour)}</span>
           )}
           <span className="metric-sub mono">
-            source: sum of usage.cost over the replay timeline duration
+            {videoClock
+              ? "source: sum of usage.cost over the hearing video duration"
+              : "source: sum of usage.cost over the replay timeline duration"}
           </span>
         </div>
 

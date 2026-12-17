@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"will not go away overnight\",\"currentPhrase\":\"had been replaced, at least temporarily\",\"reason\":\"The earlier line expected the quarter-century inflation dynamics not to disappear overnight, while the current line says the dis-inflationary forces had been replaced, at least temporarily, by different forces.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 901,
+    "completionTokens": 775,
+    "totalTokens": 1676,
+    "cost": 0.001500375,
+    "finishReason": "stop"
+  }
+}

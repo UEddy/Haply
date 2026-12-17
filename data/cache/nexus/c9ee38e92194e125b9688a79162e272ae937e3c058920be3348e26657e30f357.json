@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00640\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00178\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01078\",\"reason\":\"The current sentence restates Powell's earlier general view that fiscal policy provided strong support during the recovery, and none of the candidates conflicts with it.\",\"followUp\":\"On 2021-02-23 you said, \\\"Yes, and that is really been the story of this recovery, is fiscal policy has really stepped up and done that.\\\" Today you say fiscal policy really did step in strongly and support people in their time of need. Could you explain how those two descriptions fit together?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1906,
+    "completionTokens": 4828,
+    "totalTokens": 6734,
+    "cost": 0.007956749999999999,
+    "finishReason": "stop"
+  }
+}

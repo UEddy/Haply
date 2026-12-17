@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00645\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00177\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00652\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00336\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00640\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00655\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00372\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00946\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00392\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01078\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg44741-s00640\",\n  \"reason\": \"The current timing condition for fiscal consolidation is consistent with Powell's earlier statements that sustainable fiscal action should wait until better economic conditions, especially his February 2021 statement that it need not happen now.\",\n  \"followUp\": \"On 2021-02-23 you said, \\\"I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.\\\" Given your statement today that the time is when the economy is strong, unemployment is low, and taxes are rolling in, what specific conditions would tell you that time has arrived?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2056,
+    "completionTokens": 5592,
+    "totalTokens": 7648,
+    "cost": 0.009096525,
+    "finishReason": "stop"
+  }
+}

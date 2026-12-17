@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00480\",\"reason\":\"The current sentence reiterates that broad inflation pressures are not currently visible, matching Powell's earlier statement that inflation is not a problem at this time; the other candidates concern different forecasts or policy commitments.\",\"followUp\":\"On 2021-02-23 you said, \\\"But I think this is not a problem for this time, as near as I can figure, and if it does turn out to be, then we do have the tools we need.\\\" Given that you now say \\\"We do not see that now,\\\" what specific categories would you need to see broad inflation pressures in before you would consider inflation a problem?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2155,
+    "completionTokens": 1976,
+    "totalTokens": 4131,
+    "cost": 0.00373464,
+    "finishReason": "stop"
+  }
+}

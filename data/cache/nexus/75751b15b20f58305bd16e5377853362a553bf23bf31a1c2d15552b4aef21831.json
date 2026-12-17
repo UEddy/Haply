@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00826\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s01112\",\"reason\":\"The current sentence echoes Yellen's earlier statements that IRS strains stem from a decade of reduced resources; the tax-gap and investment statements concern different subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"The decrease over the last decade of about 20 percent in real terms of resources, and more recently the pandemic, has put special strains on the IRS.\\\" How does that decade-long resource decline relate to your statement today that this is really a reflection of decades of underfunding?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1875,
+    "completionTokens": 4574,
+    "totalTokens": 6449,
+    "cost": 0.007564125,
+    "finishReason": "stop"
+  }
+}

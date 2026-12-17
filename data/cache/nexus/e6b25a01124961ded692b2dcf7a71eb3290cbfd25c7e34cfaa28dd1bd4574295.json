@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00969\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00913\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00709\",\"reason\":\"The current statement reiterates that maximum employment remains ahead, matching earlier 'ground to cover' and 'long way' statements without retracting any earlier characterization.\",\"followUp\":\"On 2021-02-23 you said, 'We think we have significant ground to cover before we get even close to maximum employment, and we hope to do everything we can to speed that process.' Today you say there is still ground to cover for both employment and labor force participation; what specific indicators will you use to judge when that ground has been covered?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2015,
+    "completionTokens": 3134,
+    "totalTokens": 5149,
+    "cost": 0.005456625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00515\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00356\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00261\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00515\",\"reason\":\"The current sentence about developing software for non-filers aligns with Yellen's earlier statement that the IRS was developing a non-filer portal; the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16, you said: \\\"But they are developing that portal, and it will be available to non-filers.\\\" How does that portal effort relate to the software you now say must be developed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1891,
+    "completionTokens": 2306,
+    "totalTokens": 4197,
+    "cost": 0.004168125,
+    "finishReason": "stop"
+  }
+}

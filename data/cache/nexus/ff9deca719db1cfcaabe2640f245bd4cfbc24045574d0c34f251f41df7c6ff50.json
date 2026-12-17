@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00708\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00535\",\"reason\":\"The current sentence reiterates that monetary policy should remain accommodative and supportive, matching Powell's earlier sworn statement.\",\"followUp\":\"On 2021-02-23 you said, \\\"Monetary policy is accommodative, and it needs to continue to be accommodative.\\\" Today you describe remaining accommodative as appropriate \\\"for now\\\"—what would need to change for you to move away from that stance?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2160,
+    "completionTokens": 2303,
+    "totalTokens": 4463,
+    "cost": 0.00420423,
+    "finishReason": "stop"
+  }
+}

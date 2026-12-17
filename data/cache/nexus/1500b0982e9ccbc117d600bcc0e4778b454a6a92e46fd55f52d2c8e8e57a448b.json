@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00328\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00684\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00796\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00590\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00251\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00145\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00590\",\"reason\":\"No changed relation; the current support for the international tax initiative is consistent with earlier support for congressional changes to the global minimum tax, while most other candidates address different implementation details.\",\"followUp\":\"You said on 2021-06-16, \\\"And I am hopeful that Congress will adopt changes to make—we have a global minimum tax, but we need to make changes to make it more effective.\\\" Is that still the action you believe Congress should take this year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2074,
+    "completionTokens": 4935,
+    "totalTokens": 7009,
+    "cost": 0.00818025,
+    "finishReason": "stop"
+  }
+}

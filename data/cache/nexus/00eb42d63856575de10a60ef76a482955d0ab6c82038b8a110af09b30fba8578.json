@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00522\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00849\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00311\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00412\",\"reason\":\"The current sentence is consistent with Yellen's earlier statements favoring a fairer tax system and raising revenue to finance important expenditures, while the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16, you said, \\\"We have tried to make the tax system fairer in our proposals.\\\" How does that commitment shape the fair and stable tax system you described today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1938,
+    "completionTokens": 2133,
+    "totalTokens": 4071,
+    "cost": 0.0038689199999999997,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00426\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00987\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00278\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00331\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00476\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00441\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00855\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00477\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00838\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00314\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00441\", \"reason\": \"The current sentence reiterates that pandemic-related inflation effects are temporary and will pass, matching the earlier claim that such effects should not be large or persistent, while the other candidates address long-run inflation dynamics or unrelated subjects.\", \"followUp\": \"On 2021-02-23 you said \\\"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations\\\" — given that you now say you do not know when these temporary effects will go away, how much fiscal spending would it take before you revise that view?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2072,
+    "completionTokens": 781,
+    "totalTokens": 2853,
+    "cost": 0.006337199999999999,
+    "finishReason": "stop"
+  }
+}

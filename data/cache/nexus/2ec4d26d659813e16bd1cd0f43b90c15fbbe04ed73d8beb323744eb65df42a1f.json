@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00639\",\"reason\":\"The current statement that debt growing faster than the economy is unsustainable in the long run is consistent with Powell's earlier call to return to a sustainable fiscal path by growing the economy faster than debt.\",\"followUp\":\"On 2021-02-23, you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Given that you now say debt growing faster than the economy is not sustainable in the long run, when do you expect that return to a sustainable path to begin?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1856,
+    "completionTokens": 2107,
+    "totalTokens": 3963,
+    "cost": 0.0037940249999999995,
+    "finishReason": "stop"
+  }
+}

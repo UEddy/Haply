@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00422\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00828\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00616\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00760\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00208\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00423\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00421\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s01110\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00618\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00563\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg47083-s00563\",\n  \"reason\": \"The current sentence reiterates the earlier view that the IRS needs resources to handle its burdens and address the tax gap; no candidate contradicts it.\",\n  \"followUp\": \"On 2021-03-24 you said, \\\"It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?\\\" Do you still maintain that IRS funding should be a high priority for Congress to manage those burdens and close the tax gap?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1881,
+    "completionTokens": 6533,
+    "totalTokens": 8414,
+    "cost": 0.010504874999999999,
+    "finishReason": "stop"
+  }
+}

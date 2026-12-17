@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00860\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00686\",\"reason\":\"The current sentence echoes Powell's earlier positive characterization of a tight or strong labor market, while the other candidates concern different labor-market developments.\",\"followUp\":\"On 2021-02-23 you said, \\\"Great things happening from a tight labor market, and I just think we saw that, and that is one of the reasons we are so eager to get back to that, you know, consistent with also maintaining price stability.\\\" Today you say there is so much to like about a really strong labor market. Which specific labor-market benefits are you most focused on now, and how are you balancing them with price stability?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2080,
+    "completionTokens": 1653,
+    "totalTokens": 3733,
+    "cost": 0.00319776,
+    "finishReason": "stop"
+  }
+}

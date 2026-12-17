@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00301\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00687\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s00144\",\"primaryConsistentId\":null,\"reason\":\"The current statement acknowledges a missed forecast on supply-side inflation, conflicting with the earlier expectation that bottleneck-driven price increases would partially reverse as bottlenecks unwound.\",\"followUp\":\"On 2021-07-15 you said, \\\"In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind.\\\" Given your current statement that you did not predict the supply-side problems, do you still expect those price increases to partially reverse as bottlenecks unwind?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2182,
-    "completionTokens": 9600,
-    "totalTokens": 11782,
-    "cost": 0.01446414,
-    "finishReason": "length"
+    "completionTokens": 9153,
+    "totalTokens": 11335,
+    "cost": 0.01379364,
+    "finishReason": "stop"
   }
 }

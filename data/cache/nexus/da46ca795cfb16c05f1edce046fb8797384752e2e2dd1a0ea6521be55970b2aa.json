@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00556\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01045\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00510\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00512\",\"reason\":\"The current sentence echoes Yellen's earlier statements about Treasury and IRS efforts to reach non-filers and distribute Child Tax Credit payments, with no conflicting candidate.\",\"followUp\":\"On 2021-06-16 you said, \\\"Special attention has gone to how to create awareness and make sure that the families that did not file a tax return this year or last year know about their eligibility for the Child Tax Credit, and to apply for it.\\\" What specific steps did Treasury and the IRS take to ensure those non-filers actually received the credit?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2469,
+    "completionTokens": 4418,
+    "totalTokens": 6887,
+    "cost": 0.00749334,
+    "finishReason": "stop"
+  }
+}

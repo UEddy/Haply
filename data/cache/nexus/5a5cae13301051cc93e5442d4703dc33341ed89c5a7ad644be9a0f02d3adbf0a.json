@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00160\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00147\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00162\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00158\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00168\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00281\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52248-s00192\",\n  \"reason\": \"The current statement restates the dual-mandate soft-landing goal, consistent with earlier commitments to price stability and a strong labor market; no earlier statement is contradicted.\",\n  \"followUp\": \"On 2021-11-30 you said, \\\"We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched.\\\" Given that you now say a soft landing is your goal, what specific path do you see for achieving 2 percent inflation while keeping the labor market strong without a recession?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1747,
+    "completionTokens": 3214,
+    "totalTokens": 4961,
+    "cost": 0.005476125,
+    "finishReason": "stop"
+  }
+}

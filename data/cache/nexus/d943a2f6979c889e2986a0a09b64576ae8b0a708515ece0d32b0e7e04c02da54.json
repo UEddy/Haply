@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00888\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00420\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00458\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00295\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00228\",\"reason\":\"The current statement aligns with earlier support for closing estate-tax loopholes such as stepped-up basis; the other candidates concern different tax subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\\\" Which estate and gift tax loopholes do you believe should be closed now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1956,
+    "completionTokens": 1605,
+    "totalTokens": 3561,
+    "cost": 0.0031409999999999997,
+    "finishReason": "stop"
+  }
+}

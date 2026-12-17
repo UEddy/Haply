@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01029\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01139\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01029\",\"reason\":\"The current sentence is compatible with Powell's earlier acknowledgment of Treasury market selling pressure and insufficient capacity, while the second candidate concerns demand and Treasury issuance rather than market functionality.\",\"followUp\":\"On 2021-02-23 you said, \\\"We are doing a lot of thinking these days, along with colleagues from other agencies, about the structure of the Treasury market, given what happened during the acute phase of the pandemic when there was so much selling pressure and there was not the capacity to handle it.\\\" How does that assessment square with your statement today that the Treasury market really lost functionality?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 911,
+    "completionTokens": 2602,
+    "totalTokens": 3513,
+    "cost": 0.004235805,
+    "finishReason": "stop"
+  }
+}

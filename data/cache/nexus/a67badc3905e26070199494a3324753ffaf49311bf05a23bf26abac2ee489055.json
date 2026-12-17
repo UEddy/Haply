@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00373\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00765\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00373\",\"primaryConsistentId\":null,\"reason\":\"Only candidate 1 concerns the ProPublica disclosure investigation; its earlier statement that no facts were known conflicts with the current assertion that it is an illegal act, while the rest are unrelated.\",\"followUp\":\"On 2021-06-16 you said, \\\"We do not have any facts at this point.\\\" What facts now support your statement that it is an illegal act?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2238,
+    "completionTokens": 5483,
+    "totalTokens": 7721,
+    "cost": 0.009001275,
+    "finishReason": "stop"
+  }
+}

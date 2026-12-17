@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00506\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00487\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00487\",\"reason\":\"The current sentence echoes Powell's earlier statements that large financial institutions proved resilient and that banks are strongly capitalized; the other candidates concern different topics.\",\"followUp\":\"On 2021-02-23, you said, 'Well, I think that the large financial institutions that are at the heart of our financial system proved resilient.' When you say today that the experience of the pandemic bears that out, are you reaffirming that assessment of the financial system and banks?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2190,
+    "completionTokens": 2156,
+    "totalTokens": 4346,
+    "cost": 0.00405525,
+    "finishReason": "stop"
+  }
+}

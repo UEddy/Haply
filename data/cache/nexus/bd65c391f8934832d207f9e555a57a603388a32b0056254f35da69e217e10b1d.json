@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00535\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00708\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00296\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00663\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00197\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00708\",\"reason\":\"The current sentence restates continued monetary policy accommodation and is consistent with Powell's earlier pledge to keep policy accommodative; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"I would agree, and, you know, as I have said, we will keep our policy accommodative.\\\" What does \\\"quite a while\\\" mean for how long policy will remain accommodative after the Fed begins raising rates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1609,
+    "completionTokens": 5961,
+    "totalTokens": 7570,
+    "cost": 0.009544875,
+    "finishReason": "stop"
+  }
+}

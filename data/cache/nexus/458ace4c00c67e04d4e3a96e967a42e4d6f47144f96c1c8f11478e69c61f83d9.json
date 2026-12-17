@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00645\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00860\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00645\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that the budget must eventually be right-sized, adding a condition for when to do so; the other candidates concern different subjects.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think in the fullness of time, we will need to right-size our budget relative to our—so that the economy is growing faster in nominal terms than the debt.\\\" Today you say the time to do that is when the economy is strong, unemployment is low, and taxes are rolling in. What specific conditions would you identify as strong enough to begin that right-sizing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2203,
+    "completionTokens": 2231,
+    "totalTokens": 4434,
+    "cost": 0.004172624999999999,
+    "finishReason": "stop"
+  }
+}

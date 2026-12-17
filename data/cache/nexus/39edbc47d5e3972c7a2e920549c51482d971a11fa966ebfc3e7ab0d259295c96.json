@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00756\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00790\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00750\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01158\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00790\",\"reason\":\"The current refusal to comment on oil-company fuel-cost policy aligns with Powell's earlier limited-mandate principle, and no earlier statement is contradicted.\",\"followUp\":\"You said on 2021-03-24: \\\"I also would agree that getting off of our home base and straying from our mandate is something that will put independence at risk over the long term, because we have this precious independence because we have a limited mandate and we stick to it.\\\" Does that same limited-mandate principle explain why you will not comment on oil companies' role in fuel costs?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2072,
+    "completionTokens": 3203,
+    "totalTokens": 5275,
+    "cost": 0.0055815,
+    "finishReason": "stop"
+  }
+}

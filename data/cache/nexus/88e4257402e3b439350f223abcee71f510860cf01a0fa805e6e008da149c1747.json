@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00763\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00404\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00875\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00402\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00400\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00405\",\"reason\":\"The current sentence is consistent with Powell’s earlier statements that housing supply constraints are a persistent longer-term problem; the remaining candidates address different housing topics.\",\"followUp\":\"On 2021-07-15 you said: \\\"The raw material shortages and high prices and bottlenecks will probably abate over time, but it was—it is not—I have heard from many of you that this was a problem before the pandemic, and I think that is probably going to remain the case.\\\" How should that persistent housing-supply problem shape the Fed’s response to higher mortgage rates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1840,
+    "completionTokens": 2594,
+    "totalTokens": 4434,
+    "cost": 0.0045251399999999995,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00206\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00509\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00206\",\"reason\":\"The current $7 trillion estimate is consistent with Yellen's earlier estimates of about $7.5 trillion and at least $7 trillion; the remaining candidates concern different tax-policy subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\\\" Today you described the tax gap as estimated at $7 trillion; is that the same estimate, or has it been revised?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1997,
+    "completionTokens": 2204,
+    "totalTokens": 4201,
+    "cost": 0.003991665,
+    "finishReason": "stop"
+  }
+}

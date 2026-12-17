@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00230\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00330\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00500\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00721\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00230\",\"reason\":\"The current sentence echoes the earlier assurance that family farms and small businesses would be protected through exemptions, so it is consistent with the June 16 statement.\",\"followUp\":\"On 2021-06-16, you said, \\\"And in the case of family farms and businesses, there would be no tax levied as long as it stays in the family.\\\" Can you explain how the substantial exemptions you mention today protect family farms and small businesses from the proposed stepped-up basis change?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1983,
+    "completionTokens": 1897,
+    "totalTokens": 3880,
+    "cost": 0.003589125,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01068\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00987\",\"primaryConsistentId\":null,\"reason\":\"The current sentence acknowledges that the quarter-century disinflationary forces were replaced, conflicting with Powell's earlier expectation that longer-run inflation dynamics would persist; the other candidates are unrelated.\",\"followUp\":\"On 2021-02-23 you said, 'And we would expect that the longer-run inflation dynamics that we have seen for more than a quarter century, where inflation expectations are grounded and inflation does not move up very much or it does not move down in bad times, does not move up that much in good times, we think those will not go away overnight.' How do you reconcile that with today's statement that the disinflationary forces had been replaced?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2041,
+    "completionTokens": 8945,
+    "totalTokens": 10986,
+    "cost": 0.014182875,
+    "finishReason": "stop"
+  }
+}

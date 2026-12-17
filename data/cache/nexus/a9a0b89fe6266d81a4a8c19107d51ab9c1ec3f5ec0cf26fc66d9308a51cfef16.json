@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00421\",\"reason\":\"The current statement reiterates that the inflation overshoot factors are temporary, matching earlier temporary or transitory characterizations; the remaining candidates concern different topics.\",\"followUp\":\"On 2021-03-24 you said, \\\"We expect that they will be transitory or temporary.\\\" Today you say those things are clearly temporary—which specific hotel-room and other overshoot components are you counting, and what would make you stop calling them temporary?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2088,
+    "completionTokens": 1792,
+    "totalTokens": 3880,
+    "cost": 0.00343278,
+    "finishReason": "stop"
+  }
+}

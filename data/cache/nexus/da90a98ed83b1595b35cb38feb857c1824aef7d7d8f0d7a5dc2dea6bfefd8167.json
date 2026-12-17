@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00167\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00475\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00167\",\"reason\":\"The current sentence restates the same average-inflation-targeting aim as earlier sworn statements, with no conflict.\",\"followUp\":\"On 2021-02-23 you said, \\\"This means that following periods when inflation has been running below 2 percent, appropriate monetary policy will likely aim to achieve inflation moderately above 2 percent for some time.\\\" How does today's statement that you will aim for inflation moderately above 2 percent for some time so that it averages 2 percent over time differ, if at all?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2197,
+    "completionTokens": 4913,
+    "totalTokens": 7110,
+    "cost": 0.008150745,
+    "finishReason": "stop"
+  }
+}

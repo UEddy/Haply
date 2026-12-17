@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00688\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01026\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00267\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00346\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s00267\",\"primaryConsistentId\":\"CHRG-117shrg47083-s00421\",\"reason\":\"The current sentence repeats the earlier transitory/temporary expectation, but conflicts with the 2021-11-30 statement that it was time to retire the word 'transitory'.\",\"followUp\":\"On 2021-11-30 you said, \\\"I think it is probably a good time to retire that word and try to explain more clearly what we mean.\\\" Today you say you expect \\\"they will be transitory or temporary.\\\" Are you reinstating the word \\\"transitory\\\" after saying it should be retired?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1883,
+    "completionTokens": 6061,
+    "totalTokens": 7944,
+    "cost": 0.009797624999999999,
+    "finishReason": "stop"
+  }
+}

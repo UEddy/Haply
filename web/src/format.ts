@@ -32,7 +32,7 @@ export function formatClock(totalSeconds: number): string {
 }
 
 export function formatMs(ms: number): string {
-  return `${ms.toLocaleString("en-US")} ms`;
+  return `${Math.round(ms).toLocaleString("en-US")} ms`;
 }
 
 export function formatNumber(n: number): string {

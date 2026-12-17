@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-17T22:48:58.444Z",
+  "source": "005 fresh replay (data/replays/CHRG-117shrg52248-powell-fresh.json) requests rebuilt exactly and matched to cached responses in data/cache/nexus; no API calls",
+  "judge": {
+    "requests": 129,
+    "requestsMatched": 126,
+    "requestsMissing": 3,
+    "attempts": 221,
+    "lengthAttempts": 95,
+    "parsedAttempts": 126,
+    "completionTokens": {
+      "min": 490,
+      "p50": 2370,
+      "p95": 5678,
+      "p98": 7427,
+      "max": 9524
+    },
+    "candidateLimits": [
+      4800,
+      9600,
+      19200
+    ],
+    "chosenFirstAttemptMaxTokens": 9600,
+    "freshReplayFinalCompletionTokens": {
+      "count": 129,
+      "p98": 8961,
+      "max": 10199
+    }
+  },
+  "check": {
+    "requests": 25,
+    "requestsMatched": 16,
+    "requestsMissing": 9,
+    "attempts": 30,
+    "lengthAttempts": 14,
+    "parsedAttempts": 16,
+    "completionTokens": {
+      "min": 372,
+      "p50": 750,
+      "p95": 1748,
+      "p98": 1748,
+      "max": 1748
+    },
+    "candidateLimits": [
+      1200,
+      2400,
+      4800
+    ],
+    "chosenFirstAttemptMaxTokens": 2400,
+    "freshReplayFinalCompletionTokens": {
+      "count": 25,
+      "p98": 2165,
+      "max": 2165
+    }
+  }
+}

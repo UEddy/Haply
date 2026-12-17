@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00162\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00197\",\"reason\":\"The current sentence links the Fed’s monetary-policy goals to financial-system stability and monitoring, which is compatible with Powell’s earlier statement that Fed action is guided by both the employment/price-stability mandate and financial-stability responsibilities; the others are only topically related.\",\"followUp\":\"On 2021-03-24 you said, “The Fed’s response has been guided by our mandate to promote maximum employment and price stability for the American people, along with our responsibilities to promote the stability of the financial system.” How does your current emphasis on monitoring financial-system vulnerabilities fit with that dual responsibility?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1931,
+    "completionTokens": 2725,
+    "totalTokens": 4656,
+    "cost": 0.004768995,
+    "finishReason": "stop"
+  }
+}

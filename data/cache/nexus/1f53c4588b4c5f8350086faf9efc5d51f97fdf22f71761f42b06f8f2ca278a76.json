@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00419\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00828\",\"reason\":\"The current sentence directly echoes Yellen's earlier statement that the IRS has been starved of resources; the other candidates are only loosely related or about different subjects.\",\"followUp\":\"On 2021-11-30 you said, \\\"And the IRS has been starved of resources over the last decade, so that they are not able to conduct meaningful audits of either high-income individuals or complex partnerships or corporations.\\\" Today you say the IRS is tremendously under-resourced; what specific additional resources are you requesting?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1580,
+    "completionTokens": 2555,
+    "totalTokens": 4135,
+    "cost": 0.004425,
+    "finishReason": "stop"
+  }
+}

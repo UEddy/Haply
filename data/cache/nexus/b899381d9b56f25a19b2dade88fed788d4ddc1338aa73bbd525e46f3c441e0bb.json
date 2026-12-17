@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01068\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00162\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01068\",\"reason\":\"The current sentence is consistent with Powell's earlier commitment to the same goals and his earlier data-based approach; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"But we will be looking at the actual data in our forecast.\\\" Today you say the Fed pursues its goals based solely on data and objective analysis—what role does objective analysis play beyond the actual data?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1889,
+    "completionTokens": 3620,
+    "totalTokens": 5509,
+    "cost": 0.006095745,
+    "finishReason": "stop"
+  }
+}

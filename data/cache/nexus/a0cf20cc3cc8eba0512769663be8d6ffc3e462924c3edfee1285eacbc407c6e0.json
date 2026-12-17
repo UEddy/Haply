@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00198\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00194\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00295\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01124\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00535\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00245\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00158\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00708\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00296\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00288\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00535\", \"reason\": \"The current sentence reaffirms that monetary policy remains supportive/accommodative, matching Powell's earlier sworn characterizations of the policy stance, with no walk-back.\", \"followUp\": \"On 2021-02-23 you said \\\"Monetary policy is accommodative, and it needs to continue to be accommodative\\\"; given that house prices are up 13.9 percent over the 12 months ending in March 2021, do you still believe accommodative policy should continue even if it is fueling an overheated housing market?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1828,
+    "completionTokens": 905,
+    "totalTokens": 2733,
+    "cost": 0.00645342,
+    "finishReason": "stop"
+  }
+}

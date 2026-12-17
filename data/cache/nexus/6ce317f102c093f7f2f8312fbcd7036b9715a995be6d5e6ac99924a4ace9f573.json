@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01187\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00975\",\"reason\":\"Powell's current agreement that the listed factors are among the major ones is consistent with his earlier statement that transportation and supply-chain bottlenecks were one of the major factors.\",\"followUp\":\"On 2021-09-28 you said, \\\"It is certainly one of the major factors.\\\" Do you still regard transportation and supply-chain bottlenecks as among the major factors driving inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2051,
+    "completionTokens": 1977,
+    "totalTokens": 4028,
+    "cost": 0.0037346249999999997,
+    "finishReason": "stop"
+  }
+}

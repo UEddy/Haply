@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00578\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00392\",\"reason\":\"The current statement that asset purchases remain in the toolkit near the effective lower bound aligns with the earlier characterization of asset purchases as a fundamental monetary-policy tool; the other candidates concern tapering or forward guidance rather than this claim.\",\"followUp\":\"On 2021-03-24, you said, \\\"So that is interest rates, and it is also asset purchases.\\\" How do you weigh the costs of asset purchases—including effects on asset valuations and inequality—against their benefits while they remain in the toolkit near the effective lower bound?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1805,
+    "completionTokens": 1425,
+    "totalTokens": 3230,
+    "cost": 0.00279159,
+    "finishReason": "stop"
+  }
+}

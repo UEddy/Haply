@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01006\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00823\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00186\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01006\",\"reason\":\"The current statement is consistent with the earlier distinction that energy moves headline inflation but not necessarily underlying inflation; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"It would not necessarily change the rate of underlying inflation.\\\" Given your statement today that core inflation is a better indicator of headline inflation because food and energy are volatile, how should the Committee understand the relationship between headline and core inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2116,
+    "completionTokens": 4158,
+    "totalTokens": 6274,
+    "cost": 0.007030499999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00046\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00136\",\"reason\":\"The current statement echoes Yellen's earlier concern about long-lasting scarring and inability to feed families, while the other candidates address different economic topics.\",\"followUp\":\"On 2021-03-24, you said, \\\"I looked at data like these, and I worried that the COVID economy was going to keep hurting millions of people now and haunt them long after the health emergency was over.\\\" How does that concern about long-lasting harm compare with your statement today that the overwhelming risk was Americans would be scarred by a deep and long recession?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2088,
+    "completionTokens": 4789,
+    "totalTokens": 6877,
+    "cost": 0.007956945,
+    "finishReason": "stop"
+  }
+}

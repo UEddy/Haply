@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00938\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01146\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s01131\",\"reason\":\"The current sentence supports clean energy credits to boost renewables, aligning with Yellen's earlier support for green energy production subsidies; no candidate conflicts.\",\"followUp\":\"On 2021-06-16 you said, \\\"So you know, his proposal includes subsidies for green energy production and will create jobs in a new and expanding sector.\\\" Today you say clean energy credits that boost renewables are critical to addressing climate change and household energy costs. Do you still support those clean energy subsidies as part of the administration's proposal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2014,
+    "completionTokens": 4762,
+    "totalTokens": 6776,
+    "cost": 0.00789825,
+    "finishReason": "stop"
+  }
+}

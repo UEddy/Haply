@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00959\",\"reason\":\"The current sentence echoes the earlier claim that support/childcare helps children succeed long-term; the other candidates concern different topics.\",\"followUp\":\"On 2021-03-24, you said, \\\"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\\\" How does that relate to your statement today that quality childcare influences the course of children’s success over their whole lives?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1424,
+    "completionTokens": 2039,
+    "totalTokens": 3463,
+    "cost": 0.0035925,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00478\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00422\",\"reason\":\"The current sentence is consistent with earlier statements that the Fed would use its monetary policy tools to bring inflation under control; no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, \\\"If it turns out that we do see substantially higher inflation, you know, that would risk persistent inflation materially above our goal, then, of course, we would use our tools to bring inflation back down to 2 percent.\\\" Is that the same toolset you are describing today when you say raising rates and tightening financial conditions is how you get control of inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2053,
+    "completionTokens": 4651,
+    "totalTokens": 6704,
+    "cost": 0.007746375,
+    "finishReason": "stop"
+  }
+}

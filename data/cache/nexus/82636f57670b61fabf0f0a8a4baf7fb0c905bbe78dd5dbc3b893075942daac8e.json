@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00341\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00416\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00187\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00987\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00190\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00146\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00336\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00921\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01064\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00815\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00416\", \"reason\": \"The current statement reaffirms the Fed's 2 percent inflation goal as the anchor for wage growth, matching Powell's earlier sworn commitment to 2 percent inflation over time; no candidate conflicts with it.\", \"followUp\": \"On 2021-03-24 you stated \\\"It is half of our mandate, so we are strongly committed to inflation at 2 percent over time\\\" — given that commitment, what wage growth rate do you believe is the highest sustainable level consistent with 2 percent inflation today?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2089,
+    "completionTokens": 1083,
+    "totalTokens": 3172,
+    "cost": 0.0076898,
+    "finishReason": "stop"
+  }
+}

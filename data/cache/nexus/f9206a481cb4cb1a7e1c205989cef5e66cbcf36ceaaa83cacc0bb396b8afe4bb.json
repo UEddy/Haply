@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00509\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00551\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00509\",\"reason\":\"The current sentence positively characterizes the Child Tax Credit's impact on families, consistent with earlier statements that it is an important step and helps families with burdens; the other candidates concern unrelated tax-fairness, revenue, or community-development topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\\\" Since the payments expire at the end of the year, how do you reconcile that with your statement now that it makes a huge difference?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1809,
+    "completionTokens": 3561,
+    "totalTokens": 5370,
+    "cost": 0.006019875,
+    "finishReason": "stop"
+  }
+}

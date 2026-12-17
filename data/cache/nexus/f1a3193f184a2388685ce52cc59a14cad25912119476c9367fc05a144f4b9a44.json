@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00708\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00288\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00535\",\"reason\":\"The current sentence reiterates that policy is accommodative, matching earlier sworn statements that monetary policy is and should remain accommodative; the remaining candidates concern different aspects of policy.\",\"followUp\":\"On 2021-02-23 you said, 'Monetary policy is accommodative, and it needs to continue to be accommodative.' Given your statement today that policy is 'so accommodative,' what specific conditions would lead the Committee to reduce that accommodation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1943,
+    "completionTokens": 2416,
+    "totalTokens": 4359,
+    "cost": 0.004352625,
+    "finishReason": "stop"
+  }
+}

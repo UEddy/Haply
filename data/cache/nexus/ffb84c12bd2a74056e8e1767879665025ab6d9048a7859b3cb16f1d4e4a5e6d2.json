@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00739\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00739\",\"reason\":\"The current sentence continues Powell's earlier commitment to examine technical and policy questions before deciding on a digital dollar; the other candidates address different aspects and do not conflict.\",\"followUp\":\"On 2021-02-23 you said, \\\"So there are significant both technical and policy questions to do with how we would go about doing that.\\\" How will the Fed's planned exploration over the next couple of years resolve those questions before making an informed recommendation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1407,
+    "completionTokens": 3498,
+    "totalTokens": 4905,
+    "cost": 0.005774625,
+    "finishReason": "stop"
+  }
+}

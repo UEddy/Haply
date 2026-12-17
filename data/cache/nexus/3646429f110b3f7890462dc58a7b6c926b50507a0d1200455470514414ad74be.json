@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00738\",\"reason\":\"The current sentence states an open cost-benefit view, consistent with the earlier careful-evaluation statement; the other candidates concern process, priority, research, benefits, or risks rather than the same undecided cost-benefit claim.\",\"followUp\":\"On 2021-02-23 you said, “So we are looking carefully, very carefully, at the question of whether we should issue a digital dollar, and it is something that central banks around the world are looking at and doing so appropriately because the technology now enables us to do that, and it also enables private sector actors to create their own kind of digital quasi-money type of instruments.” How does that careful evaluation bear on your statement today that you are legitimately undecided on whether the benefits outweigh the costs?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1553,
+    "completionTokens": 2238,
+    "totalTokens": 3791,
+    "cost": 0.003939375,
+    "finishReason": "stop"
+  }
+}

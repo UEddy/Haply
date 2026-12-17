@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00659\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00651\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00959\",\"reason\":\"The current statement repeats Powell's earlier positive characterizations of bank capitalization and risk management; the remaining candidates concern different topics.\",\"followUp\":\"On 2021-09-28 you said, 'We have a very highly capitalized banking system, one that is much better at measuring its risks, so that more traditional—making bad loans, losing money, and things like that, that will happen, but the banks are really well fortified against that.' Today you add that the banking system is highly liquid and better at managing risks than before the global financial crisis; what specific liquidity and risk-management metrics support that comparison?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2013,
+    "completionTokens": 1911,
+    "totalTokens": 3924,
+    "cost": 0.0036213749999999996,
+    "finishReason": "stop"
+  }
+}

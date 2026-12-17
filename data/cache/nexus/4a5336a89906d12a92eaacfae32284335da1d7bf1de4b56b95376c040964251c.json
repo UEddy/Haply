@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00652\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00645\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00137\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00639\",\"reason\":\"The current sentence restates Powell's earlier view that the debt is outpacing the economy and the fiscal path is unsustainable, while the other candidates concern fiscal support or are only loosely related.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Given your current statement that the debt is growing substantially faster than the economy, how do you reconcile those?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1899,
+    "completionTokens": 2215,
+    "totalTokens": 4114,
+    "cost": 0.004034625,
+    "finishReason": "stop"
+  }
+}

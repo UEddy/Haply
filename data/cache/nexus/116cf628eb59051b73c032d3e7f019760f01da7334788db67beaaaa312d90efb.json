@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00969\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00681\",\"reason\":\"The current remark echoes Powell's earlier statement that labor force participation had moved up despite expectations, while the other candidates address different labor-market points.\",\"followUp\":\"On 2021-02-23 you said, “And as we have discussed, in that last couple of years when unemployment was routinely below 4 percent, as low as 3.5 percent, and where labor force participation was high, had moved up actually, despite expectations that it would not, we saw lots of virtuous effects in the labor market.” How does that experience inform your current statement that we do not know the trend labor force participation rate?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2233,
+    "completionTokens": 1554,
+    "totalTokens": 3787,
+    "cost": 0.00311031,
+    "finishReason": "stop"
+  }
+}

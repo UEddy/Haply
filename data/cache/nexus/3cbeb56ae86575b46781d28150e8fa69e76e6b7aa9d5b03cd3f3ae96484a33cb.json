@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00349\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00838\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00268\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00855\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00399\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00334\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00372\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00324\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00349\", \"primaryConsistentId\": \"CHRG-117shrg48918-s00675\", \"reason\": \"Powell now concedes that nonlinear, infrequent dynamics are hard to model, stepping away from his earlier confident characterization of price pressure as modest and temporary, while this echoes his July statement that no one has experience with reopening the economy.\", \"followUp\": \"Chairman Powell, on March 24, 2021 you said \\\"The sense of it, though, really is that there will be a little bit slower growth and maybe some modest upward pressure on prices of those goods, but that should be something that is temporary\\\" — given you now say such nonlinear, infrequent dynamics are hard to model, why should the public trust the Fed's current assurances about the path of inflation?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2179,
+    "completionTokens": 1107,
+    "totalTokens": 3286,
+    "cost": 0.00783362,
+    "finishReason": "stop"
+  }
+}

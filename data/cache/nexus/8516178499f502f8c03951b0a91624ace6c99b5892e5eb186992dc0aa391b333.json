@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00069\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00242\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00305\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00482\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00476\",\"reason\":\"The current pay-for-itself claim matches Yellen's earlier statement that every dollar of proposed budget spending is paid for over 15 years, and no earlier statement conflicts.\",\"followUp\":\"On 2021-06-16, you said, \\\"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\\\" Does that same 15-year pay-for commitment apply to the Build Back Better agenda you now say will pay for itself?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1902,
+    "completionTokens": 3375,
+    "totalTokens": 5277,
+    "cost": 0.0057757500000000005,
+    "finishReason": "stop"
+  }
+}

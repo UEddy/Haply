@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00558\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00553\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00509\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01065\",\"reason\":\"The current sentence is consistent with earlier statements that the administration is making substantial efforts to expand affordable housing production; the remaining candidates are only loosely related or concern different subjects.\",\"followUp\":\"On 2021-11-30, you said, \\\"And that proposal contains really the most ambitious investments in affordable housing production that this country has ever seen.\\\" How do the Low-Income Housing Tax Credit and New Markets initiative fit into the administration's current efforts to promote affordable housing construction?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2040,
+    "completionTokens": 4213,
+    "totalTokens": 6253,
+    "cost": 0.0070845,
+    "finishReason": "stop"
+  }
+}

@@ -3,9 +3,11 @@ import { loadPositionsFile } from "./positions";
 import { canonicalTopic, ensureTopicMap } from "./topics";
 import {
   chatJson,
+  ChatJsonError,
   NEXUS_AUTO_MODEL,
   UsageCapError,
   type CallRecord,
+  type ChatMessage,
 } from "./nexus";
 import {
   gateCard,
@@ -215,17 +217,17 @@ export interface ScreenResult {
   positional: boolean;
   topics: string[];
   record: CallRecord;
+  attempts: CallRecord[];
+  retryWaitMs: number;
 }
 
-export async function screenSentence(args: {
+export function buildScreenMessages(args: {
   speaker: string;
   sentenceText: string;
   contextSentences: string[];
   question: string;
   topics: string[];
-  tag: string;
-  fresh?: boolean;
-}): Promise<ScreenResult> {
+}): ChatMessage[] {
   const contextBlock =
     args.contextSentences.length > 0
       ? args.contextSentences.map((s) => `- ${s}`).join("\n")
@@ -247,19 +249,30 @@ Set positional to false for everything else, including:
 When in doubt, set positional to false.
 If positional is true, list applicable topic labels chosen only from Topics. If positional is false, return an empty topics array.
 Return JSON only: {"positional": boolean, "topics": string[]}`;
+  return [
+    {
+      role: "system",
+      content: "You screen testimony sentences. Return only valid JSON.",
+    },
+    { role: "user", content: prompt },
+  ];
+}
 
+export async function screenSentence(args: {
+  speaker: string;
+  sentenceText: string;
+  contextSentences: string[];
+  question: string;
+  topics: string[];
+  tag: string;
+  fresh?: boolean;
+}): Promise<ScreenResult> {
   const res = await chatJson<{ positional?: unknown; topics?: unknown }>({
     tag: args.tag,
     maxTokens: 400,
     temperature: 0,
     fresh: args.fresh,
-    messages: [
-      {
-        role: "system",
-        content: "You screen testimony sentences. Return only valid JSON.",
-      },
-      { role: "user", content: prompt },
-    ],
+    messages: buildScreenMessages(args),
   });
 
   const positional = res.data.positional === true;
@@ -286,7 +299,13 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
     finishReason: res.finishReason,
     cached: res.cached,
   };
-  return { positional, topics, record };
+  return {
+    positional,
+    topics,
+    record,
+    attempts: res.attempts,
+    retryWaitMs: 0,
+  };
 }
 
 const VALID_RELATIONS = new Set(["consistent", "changed", "unrelated"]);
@@ -305,16 +324,18 @@ function cleanRelation(raw: unknown): string {
   return VALID_RELATIONS.has(value) ? value : "unrelated";
 }
 
-export async function judgeCandidates(args: {
+export const JUDGE_MAX_TOKENS = 9600;
+export const CHECK_MAX_TOKENS = 2400;
+
+
+export function buildJudgeMessages(args: {
   speaker: string;
   replayDate: string;
   sentenceText: string;
   contextSentences: string[];
   question: string;
   candidates: PriorCandidate[];
-  tag: string;
-  fresh?: boolean;
-}): Promise<{ judge: JudgeResult; record: CallRecord }> {
+}): ChatMessage[] {
   const contextBlock =
     args.contextSentences.length > 0
       ? args.contextSentences.map((s) => `- ${s}`).join("\n")
@@ -351,20 +372,32 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
 - primaryConsistentId: the exact sentence id of the single strongest consistent candidate, or null if none. Do not use the same id for both.
 - reason: one short sentence.
 - followUp: one question a senator could ask now. If primaryChangedId is set, quote that earlier sentence word for word and name its hearing date in YYYY-MM-DD form. Otherwise quote the primary consistent sentence word for word and name its date. Empty string if neither id is set.`;
+  return [
+    {
+      role: "system",
+      content:
+        "You compare a speaker only with their own earlier sworn words. Return only valid JSON.",
+    },
+    { role: "user", content: prompt },
+  ];
+}
 
+export async function judgeCandidates(args: {
+  speaker: string;
+  replayDate: string;
+  sentenceText: string;
+  contextSentences: string[];
+  question: string;
+  candidates: PriorCandidate[];
+  tag: string;
+  fresh?: boolean;
+}): Promise<{ judge: JudgeResult; record: CallRecord; attempts: CallRecord[]; retryWaitMs: number }> {
   const res = await chatJson<Record<string, unknown>>({
     tag: args.tag,
-    maxTokens: 2400,
+    maxTokens: JUDGE_MAX_TOKENS,
     temperature: 0,
     fresh: args.fresh,
-    messages: [
-      {
-        role: "system",
-        content:
-          "You compare a speaker only with their own earlier sworn words. Return only valid JSON.",
-      },
-      { role: "user", content: prompt },
-    ],
+    messages: buildJudgeMessages(args),
   });
 
   const candidateSentenceIds = new Set<string>();
@@ -433,6 +466,8 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
       followUp,
     },
     record,
+    attempts: res.attempts,
+    retryWaitMs: 0,
   };
 }
 
@@ -447,6 +482,8 @@ export interface CheckResult {
   currentPhraseMatched: boolean;
   reason: string;
   record: CallRecord | null;
+  attempts: CallRecord[];
+  retryWaitMs: number;
 }
 
 const CHECK_RELATIONS = new Set(["revised", "new_conditions", "same", "unrelated"]);
@@ -468,7 +505,7 @@ export function phraseAppearsInSentence(phrase: string, sentence: string): boole
   return normalizeForMatch(sentence).includes(needle);
 }
 
-export async function checkRelation(args: {
+export function buildCheckMessages(args: {
   currentSentenceText: string;
   currentContext: string[];
   currentDate: string;
@@ -476,20 +513,7 @@ export async function checkRelation(args: {
   priorContext: string[];
   priorDate: string;
   question: string;
-  tag: string;
-  fresh?: boolean;
-}): Promise<{
-  earlierKind: string;
-  currentStatesView: boolean | null;
-  wordingOnly: boolean | null;
-  relation: string;
-  earlierPhrase: string;
-  currentPhrase: string;
-  earlierPhraseMatched: boolean;
-  currentPhraseMatched: boolean;
-  reason: string;
-  record: CallRecord;
-}> {
+}): ChatMessage[] {
   const block = (context: string[], sentence: string): string =>
     [...context, sentence].map((s) => `- ${s}`).join("\n");
   const prompt = `Current statement (date ${args.currentDate}):
@@ -517,7 +541,40 @@ Then pick the one relation that fits best:
 - "unrelated": the two statements are about different points.
 Copy the shortest phrase from the last line of each statement that shows your answer, character for character.
 Return JSON only: {"earlierKind": "view" | "report", "currentStatesView": boolean, "wordingOnly": boolean, "relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
+  return [
+    {
+      role: "system",
+      content:
+        "You compare an earlier and a current statement by the same speaker. Return only valid JSON.",
+    },
+    { role: "user", content: prompt },
+  ];
+}
 
+export async function checkRelation(args: {
+  currentSentenceText: string;
+  currentContext: string[];
+  currentDate: string;
+  priorSentenceText: string;
+  priorContext: string[];
+  priorDate: string;
+  question: string;
+  tag: string;
+  fresh?: boolean;
+}): Promise<{
+  earlierKind: string;
+  currentStatesView: boolean | null;
+  wordingOnly: boolean | null;
+  relation: string;
+  earlierPhrase: string;
+  currentPhrase: string;
+  earlierPhraseMatched: boolean;
+  currentPhraseMatched: boolean;
+  reason: string;
+  record: CallRecord;
+  attempts: CallRecord[];
+  retryWaitMs: number;
+}> {
   const res = await chatJson<{
     earlierKind?: unknown;
     currentStatesView?: unknown;
@@ -528,17 +585,10 @@ Return JSON only: {"earlierKind": "view" | "report", "currentStatesView": boolea
     reason?: unknown;
   }>({
     tag: args.tag,
-    maxTokens: 400,
+    maxTokens: CHECK_MAX_TOKENS,
     temperature: 0,
     fresh: args.fresh,
-    messages: [
-      {
-        role: "system",
-        content:
-          "You compare an earlier and a current statement by the same speaker. Return only valid JSON.",
-      },
-      { role: "user", content: prompt },
-    ],
+    messages: buildCheckMessages(args),
   });
 
   const record: CallRecord = {
@@ -579,6 +629,8 @@ Return JSON only: {"earlierKind": "view" | "report", "currentStatesView": boolea
     currentPhraseMatched: phraseAppearsInSentence(currentPhrase, args.currentSentenceText),
     reason: typeof res.data.reason === "string" ? res.data.reason.trim() : "",
     record,
+    attempts: res.attempts,
+    retryWaitMs: 0,
   };
 }
 
@@ -610,6 +662,8 @@ export interface ProcessedSentence {
   escalated: boolean;
   judge: JudgeResult | null;
   judgeRecord: CallRecord | null;
+  judgeAttempts: CallRecord[];
+  judgeRetryWaitMs: number;
   check: CheckResult | null;
   gate: GateResult | null;
   card: Card | null;
@@ -639,6 +693,8 @@ export async function processSentence(args: {
   let lastScreenErr: unknown = null;
   let screenFailure: string | undefined;
   let screenFailed = false;
+  const screenAttempts: CallRecord[] = [];
+  let screenRetryWaitMs = 0;
   if (args.noScreen) {
     screen = {
       positional: true,
@@ -657,11 +713,13 @@ export async function processSentence(args: {
         finishReason: null,
         cached: false,
       },
+      attempts: [],
+      retryWaitMs: 0,
     };
   } else {
     for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
       try {
-        screen = await screenSentence({
+        const result = await screenSentence({
           speaker: args.speaker,
           sentenceText: args.sentence.text,
           contextSentences: args.contextSentences,
@@ -673,10 +731,16 @@ export async function processSentence(args: {
               : `screen:${args.sentence.id}:retry-${attempt}`,
           fresh: args.fresh,
         });
+        screenAttempts.push(...result.attempts);
+        screen = { ...result, attempts: screenAttempts, retryWaitMs: screenRetryWaitMs };
       } catch (err) {
         if (err instanceof UsageCapError) throw err;
+        if (err instanceof ChatJsonError) screenAttempts.push(...err.attempts);
         lastScreenErr = err;
-        if (attempt < 2) await new Promise((r) => setTimeout(r, 1500));
+        if (attempt < 2) {
+          await new Promise((r) => setTimeout(r, 1500));
+          screenRetryWaitMs += 1500;
+        }
       }
     }
   }
@@ -701,6 +765,8 @@ export async function processSentence(args: {
         finishReason: null,
         cached: false,
       },
+      attempts: screenAttempts,
+      retryWaitMs: screenRetryWaitMs,
     };
     screenFailure = `screen_error:${message}`;
     screenFailed = true;
@@ -711,6 +777,8 @@ export async function processSentence(args: {
   let escalated = false;
   let judge: JudgeResult | null = null;
   let judgeRecord: CallRecord | null = null;
+  let judgeAttempts: CallRecord[] = [];
+  let judgeRetryWaitMs = 0;
   let check: CheckResult | null = null;
   let gate: GateResult | null = null;
   let card: Card | null = null;
@@ -750,6 +818,8 @@ export async function processSentence(args: {
         });
         judge = judged.judge;
         judgeRecord = judged.record;
+        judgeAttempts = judged.attempts;
+        judgeRetryWaitMs = judged.retryWaitMs;
 
         let gatingJudge: JudgeResult = judge;
         if (judge.primaryChangedId) {
@@ -794,6 +864,8 @@ export async function processSentence(args: {
               currentPhraseMatched: checked.currentPhraseMatched,
               reason: checked.reason,
               record: checked.record,
+              attempts: checked.attempts,
+              retryWaitMs: checked.retryWaitMs,
             };
           } catch (err) {
             if (err instanceof UsageCapError) throw err;
@@ -808,6 +880,8 @@ export async function processSentence(args: {
               currentPhraseMatched: false,
               reason: `check_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
               record: null,
+              attempts: err instanceof ChatJsonError ? err.attempts : [],
+              retryWaitMs: 0,
             };
           }
           const revisedAccepted =
@@ -832,7 +906,6 @@ export async function processSentence(args: {
           outcome = "no_card";
           reason = check && check.relation !== "" ? "relation_not_revised" : "judge_unrelated";
         } else {
-          const msToCard = Date.now() - started;
           const gateStarted = performance.now();
           gate = gateCard({
             currentCorpus: args.currentCorpus,
@@ -843,10 +916,12 @@ export async function processSentence(args: {
             speaker: args.speaker,
             replayedDate: args.replayDate,
             servedBy: judgeRecord.modelServed,
-            msToCard,
+            msToCard: Date.now() - started,
           });
           gateMs = performance.now() - gateStarted;
+          const msToCard = Date.now() - started;
           if (gate.ok) {
+            gate.card.msToCard = msToCard;
             card = gate.card;
             outcome = "card";
           } else {
@@ -856,6 +931,7 @@ export async function processSentence(args: {
         }
       } catch (err) {
         if (err instanceof UsageCapError) throw err;
+        if (err instanceof ChatJsonError) judgeAttempts = err.attempts;
         judge = null;
         judgeRecord = null;
         outcome = "no_card";
@@ -871,6 +947,8 @@ export async function processSentence(args: {
     escalated,
     judge,
     judgeRecord,
+    judgeAttempts,
+    judgeRetryWaitMs,
     check,
     gate,
     card,

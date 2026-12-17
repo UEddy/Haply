@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00895\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01062\",\"reason\":\"The current statement repeats Powell's earlier priority on ending the pandemic and notes a participation surprise without contradicting any earlier sworn claim.\",\"followUp\":\"On 2021-09-28 you said, 'In my view, the most important thing is to get control of the pandemic.' Today you say getting past the pandemic is the single most important thing—what does the weaker-than-expected participation recovery imply for how you weigh that priority?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00895\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01062\",\"reason\":\"The current statement repeats Powell's earlier pandemic-first priority and does not contradict his earlier participation remarks.\",\"followUp\":\"On 2021-09-28 you said, 'In my view, the most important thing is to get control of the pandemic.' Today you say the single most important thing is to get past the pandemic—what does 'get past' mean relative to the control you described then?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1917,
-    "completionTokens": 5345,
-    "totalTokens": 7262,
-    "cost": 0.008079285,
+    "completionTokens": 4820,
+    "totalTokens": 6737,
+    "cost": 0.007291784999999999,
     "finishReason": "stop"
   }
 }

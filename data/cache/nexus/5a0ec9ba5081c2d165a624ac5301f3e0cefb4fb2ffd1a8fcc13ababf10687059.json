@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00950\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00950\",\"reason\":\"The current sentence repeats the earlier substantive position that getting money out of politics is important and necessary.\",\"followUp\":\"On 2021-06-16, you said, \\\"We really need to get that money out of politics, and this is an important area.\\\" What specific actions are you now supporting to accomplish that?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 671,
+    "completionTokens": 426,
+    "totalTokens": 1097,
+    "cost": 0.0008906249999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00956\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":null,\"reason\":\"The current sentence directly contradicts earlier statements that broad price increases were not observed and that inflation was more idiosyncratic than broad.\",\"followUp\":\"On 2021-07-15 you said, 'We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.' Today you say price increases have spread much more broadly across the economy; what changed?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00956\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":null,\"reason\":\"The current sentence directly contradicts Powell's July statement that broad price increases were not being seen, while the other candidates are only loosely related or compatible.\",\"followUp\":\"On 2021-07-15 you said, 'We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.' Today you say price increases have spread much more broadly across the economy; what changed in your assessment?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2405,
-    "completionTokens": 6690,
-    "totalTokens": 9095,
-    "cost": 0.010100445,
+    "completionTokens": 7591,
+    "totalTokens": 9996,
+    "cost": 0.01227588,
     "finishReason": "stop"
   }
 }

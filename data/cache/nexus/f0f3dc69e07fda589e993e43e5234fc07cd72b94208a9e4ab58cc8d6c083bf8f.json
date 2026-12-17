@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00510\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00805\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00922\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00510\",\"reason\":\"The current statement updates monthly Child Tax Credit payment totals and impact, consistent with Yellen's earlier statements that the IRS was ready to begin monthly payments and that the credit was already having an effect; the other candidates concern different programs or tax issues.\",\"followUp\":\"On 2021-06-16, you said, \\\"We have worked very hard with the IRS to begin monthly payments to eligible families, starting July 15th.\\\" Can you update the committee on how those monthly payments are reaching eligible families and what impact you are seeing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1756,
+    "completionTokens": 5034,
+    "totalTokens": 6790,
+    "cost": 0.0082095,
+    "finishReason": "stop"
+  }
+}

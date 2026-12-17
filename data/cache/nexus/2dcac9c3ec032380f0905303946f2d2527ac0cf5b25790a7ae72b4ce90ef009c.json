@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"inflation is expected to drop back\",\"currentPhrase\":\"I no longer believe that it will come down\",\"reason\":\"The earlier statement expected inflation to fall as supply bottlenecks abated; the current statement explicitly withdraws that expectation and says it was wrong.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 634,
+    "completionTokens": 520,
+    "totalTokens": 1154,
+    "cost": 0.00101775,
+    "finishReason": "stop"
+  }
+}

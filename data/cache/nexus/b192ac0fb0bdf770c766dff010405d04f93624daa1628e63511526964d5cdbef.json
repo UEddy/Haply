@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00163\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00364\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00371\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00714\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00235\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00071\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00956\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00371\",\"reason\":\"The current sentence is consistent with Yellen's earlier statement that excessive debt can raise interest rates and crowd out housing and other interest-sensitive sectors; the other candidates concern different topics.\",\"followUp\":\"On 2021-03-24 you said, \\\"Well, if a country has too much debt, it may drive up interest rates, and in the process of doing that, it can crowd out other forms of productive investment in the economy, capital investment, housing, or other interest-sensitive sectors.\\\" How does that interest-rate mechanism apply to the mortgage, auto, and credit-card payments you just described?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2037,
+    "completionTokens": 4389,
+    "totalTokens": 6426,
+    "cost": 0.007287105,
+    "finishReason": "stop"
+  }
+}

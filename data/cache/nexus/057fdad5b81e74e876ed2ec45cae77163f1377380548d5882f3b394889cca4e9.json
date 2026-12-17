@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"inflation will move back down over the course of next year\",\"currentPhrase\":\"still way higher than it needs to be\",\"reason\":\"The earlier line states an expectation that inflation will decline toward target; the current line gives a present judgment that inflation remains too high, without withdrawing that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 687,
+    "completionTokens": 1114,
+    "totalTokens": 1801,
+    "cost": 0.001928625,
+    "finishReason": "stop"
+  }
+}

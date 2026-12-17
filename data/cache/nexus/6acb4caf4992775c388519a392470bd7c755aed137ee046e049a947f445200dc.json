@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01020\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00622\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01094\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00591\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00880\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01094\",\"reason\":\"The current claim that taxing foreign corporations in the U.S. market will raise revenue is consistent with Yellen's earlier proposal for international tax reform to raise revenue; the other candidates address different tax issues.\",\"followUp\":\"On 2021-09-28 you said: 'And as we have articulated, this involves increases in the corporate tax rate, a reform of international provisions that will reduce the incentives we currently have in the tax code to export jobs and export profits to lowtaxed areas, and to export jobs abroad and raise revenue, and additional revenue raised from high-tax, high-income individuals, well above $400,000, for example, by raising back the highest income tax rate to where it was before 2017, and will go in 2026, under current law to increase the tax rate on capital gains, and importantly to improve tax compliance.' How does the revenue from taxing foreign corporations doing business in the United States where we consume those services fit into that international tax reform?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2076,
+    "completionTokens": 7138,
+    "totalTokens": 9214,
+    "cost": 0.0114855,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00421\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00195\",\"reason\":\"Powell now describes inflationary pressures as sustained well into next year, shifting from his earlier 'transitory or temporary' characterization, while remaining broadly aligned with his September statement that inflation would stay elevated for months before moderating.\",\"followUp\":\"On 2021-03-24 you said, 'We expect that they will be transitory or temporary.' How do you reconcile that with your statement today that inflationary pressures are now being sustained well into next year?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00421\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00195\",\"reason\":\"The current sentence says inflationary pressures are sustained well into next year, matching the September persistence claim but conflicting with the March transitory/temporary expectation.\",\"followUp\":\"In your 2021-03-24 testimony you said, 'We expect that they will be transitory or temporary.' How do you reconcile that with your statement today that inflationary pressures are now sustained well into next year?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1972,
-    "completionTokens": 6085,
-    "totalTokens": 8057,
-    "cost": 0.009190065,
+    "completionTokens": 7504,
+    "totalTokens": 9476,
+    "cost": 0.011973449999999998,
     "finishReason": "stop"
   }
 }

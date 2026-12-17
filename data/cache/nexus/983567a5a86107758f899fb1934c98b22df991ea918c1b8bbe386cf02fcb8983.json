@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00271\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00828\",\"reason\":\"The current sentence aligns with earlier statements that the IRS is starved, shrunk, or deprived of resources; the remaining candidates are only loosely related or about different subjects.\",\"followUp\":\"On 2021-11-30 you said, \\\"And the IRS has been starved of resources over the last decade, so that they are not able to conduct meaningful audits of either high-income individuals or complex partnerships or corporations.\\\" Today you say the fundamental problem is that the IRS is tremendously under-resourced—what specific resource level would you now consider adequate?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1867,
+    "completionTokens": 2502,
+    "totalTokens": 4369,
+    "cost": 0.0043877099999999995,
+    "finishReason": "stop"
+  }
+}

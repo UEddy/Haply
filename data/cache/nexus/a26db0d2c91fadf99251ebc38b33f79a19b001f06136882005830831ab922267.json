@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00688\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00310\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00349\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00371\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg55794-s01086\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00199\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00346\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01188\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01189\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00691\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg48918-s00688\",\n  \"reason\": \"The current sentence repeats the same 'those things are clearly temporary' characterization from 2021-07-15; the other candidates address different specific factors, risks, or policy consequences.\",\n  \"followUp\": \"On 2021-07-15 you said, 'So—and we think that those things are clearly temporary.' Which specific inflation drivers did 'those things' refer to, and do you still include them in that characterization today?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1539,
+    "completionTokens": 6484,
+    "totalTokens": 8023,
+    "cost": 0.010303125,
+    "finishReason": "stop"
+  }
+}

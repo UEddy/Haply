@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00645\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00518\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00639\",\"reason\":\"The current sentence says the U.S. has long been off a sustainable fiscal path, consistent with Powell's earlier statement that it will need to get back on a sustainable fiscal path; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Today you say we have not been on a sustainable path for a long time—what does that imply for when Congress should act?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1895,
+    "completionTokens": 4310,
+    "totalTokens": 6205,
+    "cost": 0.007175625,
+    "finishReason": "stop"
+  }
+}

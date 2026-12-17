@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00209\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00326\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00327\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00154\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01073\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00204\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00197\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00894\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01065\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00192\", \"reason\": \"The current claim that the Fed has the tools and resolve to restore price stability matches Powell's earlier sworn commitment to the price-stability goal and to using the Fed's tools to keep inflation from becoming entrenched, while other candidates are only topically related.\", \"followUp\": \"On 2021-11-30 you testified that \\\"We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched\\\" — given that inflation has continued to rise since then, what specific tools and resolve do you now believe were missing, and how will restoring price stability be achieved without undermining the strong labor market you also pledged to support?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1811,
+    "completionTokens": 1240,
+    "totalTokens": 3051,
+    "cost": 0.00790362,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00236\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00354\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00053\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00360\",\"reason\":\"The current sentence confirms inflation this year is above 2 percent, matching Yellen's June 16 statement that this year's inflation would be higher than the earlier projection; the other candidates concern different topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\\\" What year-end inflation forecast do you now expect?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1864,
+    "completionTokens": 1864,
+    "totalTokens": 3728,
+    "cost": 0.003495,
+    "finishReason": "stop"
+  }
+}

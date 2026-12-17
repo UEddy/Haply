@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01146\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00916\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01148\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00930\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s01146\",\"reason\":\"The current statement characterizes climate change as an existential threat, consistent with the earlier characterization of it as a global threat; the other candidates concern different aspects of climate policy or financial regulation.\",\"followUp\":\"On 2021-06-16, you said, \\\"Well, climate change is a global threat.\\\" Do you continue to characterize climate change as both a global threat and an existential threat?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1682,
+    "completionTokens": 3249,
+    "totalTokens": 4931,
+    "cost": 0.00550425,
+    "finishReason": "stop"
+  }
+}

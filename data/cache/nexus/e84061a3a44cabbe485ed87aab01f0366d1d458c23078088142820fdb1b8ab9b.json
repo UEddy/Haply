@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"appropriate to maintain the current target range for the Fed funds rate\", \"currentPhrase\": \"It was with the speed.\", \"reason\": \"The earlier line states a plan to keep rates near zero until employment and inflation conditions are met; the current line states a judgment that the concern is the speed of rate increases, not their level. These address different specific points, so the current line does not depart from or repeat the earlier view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 813,
+    "completionTokens": 241,
+    "totalTokens": 1054,
+    "cost": 0.00218492,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00236\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00890\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00071\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00128\",\"reason\":\"The current sentence's claim that the country has been through a difficult period and is on the road to recovery is consistent with earlier recovery statements; the other candidates concern different subjects and no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, \\\"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\\\" Do you still hold that view now that you describe the country as on the road to recovery and warn that a debt-limit crisis would be a self-inflicted wound?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1789,
+    "completionTokens": 5582,
+    "totalTokens": 7371,
+    "cost": 0.009033585,
+    "finishReason": "stop"
+  }
+}

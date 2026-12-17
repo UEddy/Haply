@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01058\",\"reason\":\"The current cyber-risk concern is consistent with Powell's July 2021 statement that cyber is what he worries about most; all other candidates concern different financial-stability topics.\",\"followUp\":\"On 2021-07-15, you said, \\\"And we have not had to face a significant cyberevent from a financial stability standpoint, and I hope we do not, but that is the thing I worry the most about.\\\" Today you call cyber risk difficult to quantify and hard to have a great playbook—what specific playbook gaps are you most focused on?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1834,
+    "completionTokens": 1712,
+    "totalTokens": 3546,
+    "cost": 0.00325575,
+    "finishReason": "stop"
+  }
+}

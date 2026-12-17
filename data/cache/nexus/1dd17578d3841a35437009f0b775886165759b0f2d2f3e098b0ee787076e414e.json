@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00436\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00261\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00165\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00434\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s01047\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s01005\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00888\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s01044\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00465\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00218\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg47083-s00436\",\n  \"reason\": \"The current sentence restates Yellen’s earlier claim that Congress intended substantial flexibility in how state and local funds are used.\",\n  \"followUp\": \"On 2021-03-24, you said, “Congress intended for there to be a lot of flexibility in how States and localities can use those funds, and we will certainly try to make sure that they are distributed as Congress intended and that the flexibility is there, although we also want to make sure that there—you know, we have requirements to make sure the money is used responsibly in accordance with Congress’ direction.” Do you still maintain that Congress intended substantial flexibility in how states and localities use these funds?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1979,
+    "completionTokens": 2398,
+    "totalTokens": 4377,
+    "cost": 0.00431781,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00393\",\"reason\":\"The current answer affirms confidence in the Fed's tools to address inflation, consistent with Powell's earlier statement that the Fed has and would use tools to guide inflation back to 2 percent; no candidate conflicts.\",\"followUp\":\"On 2021-03-24, you said: 'Let me just say we do not expect the kind of inflation that you talked about, but we have those tools, and if we were to face inflation that moved up and that threatened to de-anchor inflation expectations materially above 2 percent, then we would have those tools, and we would use them in a way to guide inflation back to 2 percent.' Does that mean you are confident those same tools can address inflation even if it proves more persistent than transitory?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1778,
+    "completionTokens": 2194,
+    "totalTokens": 3972,
+    "cost": 0.0039577499999999995,
+    "finishReason": "stop"
+  }
+}

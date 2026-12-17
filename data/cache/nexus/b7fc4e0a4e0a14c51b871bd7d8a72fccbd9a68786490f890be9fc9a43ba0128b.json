@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00227\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00915\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00910\",\"reason\":\"The current statement echoes Powell's earlier claim that labor force participation recovery lags unemployment recovery and requires a long expansion; the other candidates are only topically related.\",\"followUp\":\"On 2021-07-15 you said, \\\"Labor force participation tends to lag—recovery tends to lag, you know, unemployment recovery.\\\" What specific causes of the participation decline will a long expansion address, and how will you gauge whether participation is actually recovering?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00227\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00915\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00910\",\"reason\":\"The current statement continues the earlier view that labor force participation recovery lags unemployment recovery and requires a sustained tight labor market, while the other candidates are only topically related or about different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"Labor force participation tends to lag—recovery tends to lag, you know, unemployment recovery.\\\" Given that you now say we are probably on track and need a long expansion, what specific causes of the participation decline do you expect that expansion to reverse?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1995,
-    "completionTokens": 3531,
-    "totalTokens": 5526,
-    "cost": 0.006044625,
+    "completionTokens": 3595,
+    "totalTokens": 5590,
+    "cost": 0.00545487,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01045\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00332\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00161\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00442\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00333\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00870\",\"reason\":\"The current statement repeats Yellen's earlier commitment to working with state and local agencies to make rental assistance programs effective; no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24, you said, \\\"We are conducting outreach to State housing agencies to understand their needs and to make sure these funds are quickly and effectively distributed to communities in need.\\\" What has that outreach shown, and what is Treasury doing now to ensure remaining emergency rental assistance reaches families in Minnesota?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2192,
+    "completionTokens": 6640,
+    "totalTokens": 8832,
+    "cost": 0.010782,
+    "finishReason": "stop"
+  }
+}

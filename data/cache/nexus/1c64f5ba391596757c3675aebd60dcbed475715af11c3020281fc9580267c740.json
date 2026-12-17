@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00423\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00622\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00622\",\"reason\":\"The current sentence is consistent with earlier statements that the added reporting is limited and not detailed transaction-level data; the other candidates are only loosely related or about different subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"So it is not detailed information.\\\" Can you confirm that the current proposal still reports only a small amount of aggregate information and not every transaction under $600?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2223,
+    "completionTokens": 4186,
+    "totalTokens": 6409,
+    "cost": 0.00705456,
+    "finishReason": "stop"
+  }
+}

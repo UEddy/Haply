@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00361\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00158\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00361\",\"reason\":\"The current remark treats 75-year fiscal unsustainability as already known, consistent with her earlier call for a sustainable long-run fiscal path; no candidate conflicts.\",\"followUp\":\"You said on 2021-03-24: 'So, of course, our finances need to be on a sustainable long-run path, and that is a very critical responsibility for all of us. My views on the amount of fiscal space that the United States has, though, I would say have changed somewhat since 2017 when I said that, and it is partly because the interest rate environment has been so very low.' Given that, how should Congress address the 75-year deficit?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2154,
+    "completionTokens": 3816,
+    "totalTokens": 5970,
+    "cost": 0.00653175,
+    "finishReason": "stop"
+  }
+}

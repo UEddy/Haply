@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00461\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00645\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00334\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00606\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00461\",\"reason\":\"The current sentence echoes Powell's earlier statement that broadband infrastructure can support growth; the other candidates concern different topics or time horizons.\",\"followUp\":\"On 2021-02-23 you said, \\\"So as you and I have discussed on a number of occasions, I would agree that broadband is kind of a classic 21st century infrastructure and one of those things that can support growth.\\\" Today you say well-invested infrastructure can raise the potential growth rate over time. How do you see infrastructure investment affecting potential growth?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1981,
+    "completionTokens": 2419,
+    "totalTokens": 4400,
+    "cost": 0.004371374999999999,
+    "finishReason": "stop"
+  }
+}

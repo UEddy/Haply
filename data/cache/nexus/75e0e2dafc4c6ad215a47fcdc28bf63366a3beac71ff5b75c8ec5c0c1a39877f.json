@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00532\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00191\",\"reason\":\"The current sentence is consistent with earlier statements that labor-market conditions had improved and that substantial distance remained; no candidate conflicts with it.\",\"followUp\":\"On 2021-03-24 you said, \\\"As with overall economic activity, conditions in the labor market have recently improved.\\\" Today you say conditions have continued to improve but there is still a long way to go. Which labor-market indicators best show the remaining distance?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2237,
+    "completionTokens": 4447,
+    "totalTokens": 6684,
+    "cost": 0.0074667449999999995,
+    "finishReason": "stop"
+  }
+}

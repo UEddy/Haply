@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00639\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00790\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00214\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00628\",\"reason\":\"The current sentence aligns with Powell's earlier statement that it is not appropriate for the Fed to play a role in fiscal discussions; the other candidates concern different fiscal or governance points.\",\"followUp\":\"On 2021-02-23 you said, 'As I have said since the December press conference, I think, on every public occasion when I have been asked about it, I have said that it is not appropriate for the Fed to be playing a role in these fiscal discussions about particular provisions in particular laws.' Today you said you 'swore it off' and that the Fed does not play a role in fiscal policies—what practice were you swearing off, and does that alter your earlier position?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2162,
+    "completionTokens": 4389,
+    "totalTokens": 6551,
+    "cost": 0.00739425,
+    "finishReason": "stop"
+  }
+}

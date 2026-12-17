@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00640\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00640\",\"primaryConsistentId\":null,\"reason\":\"The current statement says Powell has avoided giving fiscal advice this year, which conflicts with his February 2021 statement that fiscal consolidation should happen later; the other candidates concern fiscal support's effects rather than advice.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.\\\" How is that consistent with your statement today that you have succeeded this year in not giving fiscal advice?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1968,
+    "completionTokens": 5033,
+    "totalTokens": 7001,
+    "cost": 0.0082875,
+    "finishReason": "stop"
+  }
+}

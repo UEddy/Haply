@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00370\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00597\",\"reason\":\"The current EITC-audit unfairness claim aligns with Yellen's earlier statement that honest wage earners feel unfair treatment when high-income taxpayers evade responsibilities; no candidate contradicts it.\",\"followUp\":\"On 2021-06-16 you said: \\\"Having the IRS collect just a few additional pieces of information that will be simple for financial institutions to provide will help the IRS target their audits on the individuals who are not paying their fair share and who lead honest taxpayers—who earn mainly wage income that is accurately reported to the IRS—lead them to feel that they are not getting fair treatment because high-income individuals and companies, either because of our tax laws or because they do not accurately report their income, are able to evade their responsibilities.\\\" Given your statement today that a large share of audits are for the EITC is very unfair, how should the IRS reallocate audit resources to ensure honest wage earners are not bearing the burden?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2124,
+    "completionTokens": 4493,
+    "totalTokens": 6617,
+    "cost": 0.007536,
+    "finishReason": "stop"
+  }
+}
