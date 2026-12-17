@@ -1,0 +1,62 @@
+name: video
+
+# Renders the Remotion demo video, or stills from it for review. Output is a workflow artifact.
+
+on:
+  workflow_dispatch:
+    inputs:
+      stills:
+        description: "composition:frame pairs, space separated (e.g. Problem:500 Built:300). Empty renders the full video."
+        required: false
+        default: ""
+      props:
+        description: "optional JSON props for the Haply composition"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Validate inputs
+        env:
+          STILLS: ${{ inputs.stills }}
+        run: |
+          [[ -z "$STILLS" || "$STILLS" =~ ^([A-Za-z]+:[0-9]+ ?)+$ ]] || { echo "bad stills"; exit 1; }
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Install
+        working-directory: video
+        run: npm ci
+      - name: Stills
+        if: ${{ inputs.stills != '' }}
+        working-directory: video
+        env:
+          STILLS: ${{ inputs.stills }}
+        run: |
+          mkdir -p out
+          for p in $STILLS; do
+            npx remotion still "${p%%:*}" "out/${p%%:*}-${p##*:}.png" --frame="${p##*:}"
+          done
+      - name: Render
+        if: ${{ inputs.stills == '' }}
+        working-directory: video
+        env:
+          PROPS: ${{ inputs.props }}
+        run: |
+          mkdir -p out
+          if [[ -n "$PROPS" ]]; then printf '%s' "$PROPS" > out/props.json; npx remotion render Haply out/haply.mp4 --props=out/props.json
+          else npx remotion render Haply out/haply.mp4; fi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: video-${{ github.run_id }}
+          path: video/out/
+          retention-days: 14
