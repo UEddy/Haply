@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"inflation\", \"energy prices\"]}",
+    "content": "{\"positional\": false, \"topics\": []}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 358,
-    "completionTokens": 865,
-    "totalTokens": 1223,
-    "cost": 0.00143175,
+    "completionTokens": 292,
+    "totalTokens": 650,
+    "cost": 0.00048846,
     "finishReason": "stop"
   }
 }

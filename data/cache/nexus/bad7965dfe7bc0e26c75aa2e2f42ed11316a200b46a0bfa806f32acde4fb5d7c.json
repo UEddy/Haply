@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"not expect\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier statement did not expect the inflationary effects to be persistent, while the current statement says inflationary pressures are now sustained well into next year, revising that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 632,
+    "completionTokens": 361,
+    "totalTokens": 993,
+    "cost": 0.0007785,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"inflation will move back down over the course of next year\",\"currentPhrase\":\"Inflation has obviously surprised to the upside over the past year\",\"reason\":\"The earlier line expected inflation to move back down over the next year, while the current line says inflation surprised to the upside, indicating that earlier expectation did not hold.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 565,
+    "completionTokens": 1375,
+    "totalTokens": 1940,
+    "cost": 0.002274375,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00811\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00815\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00441\",\"primaryConsistentId\":\"s00195\",\"reason\":\"The current expectation of lingering inflation through mid-2022 is consistent with the September statement that inflation would remain elevated in coming months, but conflicts with the February statement that pandemic effects would not be persistent.\",\"followUp\":\"On 2021-02-23 you said, \\\"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.\\\" How do you reconcile that with your expectation today that inflation pressures will linger through the middle of next year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1850,
+    "completionTokens": 4196,
+    "totalTokens": 6046,
+    "cost": 0.00635565,
+    "finishReason": "stop"
+  }
+}

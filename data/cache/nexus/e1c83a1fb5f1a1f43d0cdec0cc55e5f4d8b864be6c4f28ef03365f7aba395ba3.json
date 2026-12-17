@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"That will be a temporary effect\",\"currentPhrase\":\"whether it is something that will",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 711,
+    "completionTokens": 400,
+    "totalTokens": 1111,
+    "cost": 0.0007666649999999999,
+    "finishReason": "length"
+  }
+}

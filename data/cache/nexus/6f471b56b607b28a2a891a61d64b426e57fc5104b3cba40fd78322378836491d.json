@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation, not subtract it\",\"currentPhrase\":\"wrapping up the taper of our asset purchases\",\"reason\":\"The earlier statement planned continued accommodation well into next year, while the current statement says it is appropriate to consider ending the taper sooner.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 786,
+    "completionTokens": 488,
+    "totalTokens": 1274,
+    "cost": 0.00078567,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"not think that those effects should either be large or persistent\",\"currentPhrase\":\"through the middle of next year\",\"reason\":\"Earlier the speaker judged inflation effects would not be persistent; now the speaker expects inflation pressures to linger through the middle of next year, departing from that view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 537,
+    "completionTokens": 625,
+    "totalTokens": 1162,
+    "cost": 0.00110286,
+    "finishReason": "stop"
+  }
+}

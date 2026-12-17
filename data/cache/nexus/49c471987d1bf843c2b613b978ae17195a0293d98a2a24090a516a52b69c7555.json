@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"fragile\",\"currentPhrase\":\"situation of strength\",\"reason\":\"The earlier statement characterized the recovery as fragile, while the current statement characterizes the situation as one of strength, replacing the earlier characterization on the same economic point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 574,
+    "completionTokens": 1277,
+    "totalTokens": 1851,
+    "cost": 0.002081505,
+    "finishReason": "stop"
+  }
+}

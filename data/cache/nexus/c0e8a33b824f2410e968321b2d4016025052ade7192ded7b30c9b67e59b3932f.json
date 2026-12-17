@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"sustainable debt path\",\"currentPhrase\":\"not sustainable on the 75-year basis\",\"reason\":\"The earlier statement judged the debt path sustainable, while the current statement says it is not sustainable on a 75-year basis, revising the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 541,
+    "completionTokens": 400,
+    "totalTokens": 941,
+    "cost": 0.0006514649999999999,
+    "finishReason": "stop"
+  }
+}

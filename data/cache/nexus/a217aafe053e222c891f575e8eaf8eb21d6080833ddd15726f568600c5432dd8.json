@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"no longer expect that they will be transitory or temporary\",\"reason\":\"",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 506,
+    "completionTokens": 400,
+    "totalTokens": 906,
+    "cost": 0.00078975,
+    "finishReason": "length"
+  }
+}

@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"labor market\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 403,
-    "completionTokens": 246,
-    "totalTokens": 649,
-    "cost": 0.000520125,
+    "completionTokens": 176,
+    "totalTokens": 579,
+    "cost": 0.00041512499999999997,
     "finishReason": "stop"
   }
 }

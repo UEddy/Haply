@@ -100,6 +100,7 @@ export interface ChatOptions {
   temperature?: number;
   tag?: string;
   json?: boolean;
+  fresh?: boolean;
 }
 
 interface RawChatResult {
@@ -256,7 +257,8 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
   const tag = opts.tag ?? "call";
   const body = buildRequestBody(opts);
   const key = cacheKeyForBody(body);
-  const hit = readCache(key);
+  const fresh = opts.fresh === true;
+  const hit = fresh ? null : readCache(key);
   if (hit) {
     const record = cachedRecord(tag, hit);
     callLog.push(record);
@@ -264,7 +266,7 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
   }
   const started = Date.now();
   return limiter.run(async () => {
-    const hitInside = readCache(key);
+    const hitInside = fresh ? null : readCache(key);
     if (hitInside) {
       const record = cachedRecord(tag, hitInside);
       callLog.push(record);

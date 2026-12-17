@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01015\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00663\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01015\",\"reason\":\"The current sentence echoes Powell's earlier statement that interest-rate transmission supports economic activity; the other candidates concern broader policy support or different topics.\",\"followUp\":\"On 2021-02-23 you said, 'We change interest rates, and that works its way through the economy, and that supports economic activity or restrains it, depending on where interest rates are.' Today you describe bond purchases lowering long-term rates and say that supports economic activity—do you view QE as operating through that same interest-rate channel, and how do you assess its distributional costs?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1797,
+    "completionTokens": 3245,
+    "totalTokens": 5042,
+    "cost": 0.0049283849999999995,
+    "finishReason": "stop"
+  }
+}

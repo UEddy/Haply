@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": false, \"topics\": []}",
+    "content": "{\"positional\": true, \"topics\": [\"digital currency policy review\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 413,
-    "completionTokens": 348,
-    "totalTokens": 761,
-    "cost": 0.000676875,
+    "completionTokens": 311,
+    "totalTokens": 724,
+    "cost": 0.000621375,
     "finishReason": "stop"
   }
 }

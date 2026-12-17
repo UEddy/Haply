@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"fiscal policy\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 359,
-    "completionTokens": 87,
-    "totalTokens": 446,
-    "cost": 0.000265125,
+    "completionTokens": 88,
+    "totalTokens": 447,
+    "cost": 0.000266625,
     "finishReason": "stop"
   }
 }

@@ -224,6 +224,7 @@ export async function screenSentence(args: {
   question: string;
   topics: string[];
   tag: string;
+  fresh?: boolean;
 }): Promise<ScreenResult> {
   const contextBlock =
     args.contextSentences.length > 0
@@ -251,6 +252,7 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
     tag: args.tag,
     maxTokens: 400,
     temperature: 0,
+    fresh: args.fresh,
     messages: [
       {
         role: "system",
@@ -310,6 +312,7 @@ export async function judgeCandidates(args: {
   question: string;
   candidates: PriorCandidate[];
   tag: string;
+  fresh?: boolean;
 }): Promise<{ judge: JudgeResult; record: CallRecord }> {
   const contextBlock =
     args.contextSentences.length > 0
@@ -352,6 +355,7 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
     tag: args.tag,
     maxTokens: 2400,
     temperature: 0,
+    fresh: args.fresh,
     messages: [
       {
         role: "system",
@@ -431,6 +435,7 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
 }
 
 export interface CheckResult {
+  earlierKind: string;
   relation: string;
   earlierPhrase: string;
   currentPhrase: string;
@@ -441,6 +446,7 @@ export interface CheckResult {
 }
 
 const CHECK_RELATIONS = new Set(["revised", "new_conditions", "same", "unrelated"]);
+const EARLIER_KINDS = new Set(["view", "report"]);
 
 export function normalizeForMatch(text: string): string {
   return text
@@ -467,7 +473,9 @@ export async function checkRelation(args: {
   priorDate: string;
   question: string;
   tag: string;
+  fresh?: boolean;
 }): Promise<{
+  earlierKind: string;
   relation: string;
   earlierPhrase: string;
   currentPhrase: string;
@@ -486,15 +494,22 @@ ${block(args.priorContext, args.priorSentenceText)}
 
 Question asked at the current hearing: ${args.question.slice(0, 900) || "(none)"}
 
-Pick the one relation that fits best:
+Judge only the last line of each statement. Use the lines before it only to understand what words such as "that" or "it" refer to.
+
+First, what kind of claim is the last line of the earlier statement?
+- "view": an expectation, forecast, judgment, characterization, plan or goal of the speaker.
+- "report": a description of data or conditions as they stood at that time.
+
+Then pick the one relation that fits best:
 - "revised": the last line of the current statement departs from a view, expectation, characterization or plan stated in the last line of the earlier statement, on the same specific point. This includes withdrawing or replacing an earlier word or description, saying an earlier expectation did not hold, or now expecting something different from what was expected before.
 - "new_conditions": the current statement reports newer data or conditions, but does not depart from any view stated in the earlier statement.
-- "same": the current statement repeats or agrees with the earlier view.
+- "same": the last line of the current statement repeats or agrees with the earlier view, even if the lines before it say something else.
 - "unrelated": the two statements are about different points.
 Copy the shortest phrase from the last line of each statement that shows your answer, character for character.
-Return JSON only: {"relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
+Return JSON only: {"earlierKind": "view" | "report", "relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
 
   const res = await chatJson<{
+    earlierKind?: unknown;
     relation?: unknown;
     earlierPhrase?: unknown;
     currentPhrase?: unknown;
@@ -503,6 +518,7 @@ Return JSON only: {"relation": "revised" | "new_conditions" | "same" | "unrelate
     tag: args.tag,
     maxTokens: 400,
     temperature: 0,
+    fresh: args.fresh,
     messages: [
       {
         role: "system",
@@ -526,6 +542,9 @@ Return JSON only: {"relation": "revised" | "new_conditions" | "same" | "unrelate
     finishReason: res.finishReason,
     cached: res.cached,
   };
+  const rawKind =
+    typeof res.data.earlierKind === "string" ? res.data.earlierKind.trim().toLowerCase() : "";
+  const earlierKind = EARLIER_KINDS.has(rawKind) ? rawKind : "";
   const rawRelation =
     typeof res.data.relation === "string" ? res.data.relation.trim().toLowerCase() : "";
   const relation = CHECK_RELATIONS.has(rawRelation) ? rawRelation : "";
@@ -534,6 +553,7 @@ Return JSON only: {"relation": "revised" | "new_conditions" | "same" | "unrelate
   const currentPhrase =
     typeof res.data.currentPhrase === "string" ? res.data.currentPhrase.trim() : "";
   return {
+    earlierKind,
     relation,
     earlierPhrase,
     currentPhrase,
@@ -591,6 +611,7 @@ export async function processSentence(args: {
   positions: FlatPosition[];
   topics: string[];
   replayDate: string;
+  fresh?: boolean;
 }): Promise<ProcessedSentence> {
   const started = Date.now();
   let screen: ScreenResult | null = null;
@@ -609,6 +630,7 @@ export async function processSentence(args: {
           attempt === 0
             ? `screen:${args.sentence.id}`
             : `screen:${args.sentence.id}:retry-${attempt}`,
+        fresh: args.fresh,
       });
     } catch (err) {
       if (err instanceof UsageCapError) throw err;
@@ -677,6 +699,7 @@ export async function processSentence(args: {
           question: args.question,
           candidates,
           tag: `judge:${args.sentence.id}`,
+          fresh: args.fresh,
         });
         judge = judged.judge;
         judgeRecord = judged.record;
@@ -711,8 +734,10 @@ export async function processSentence(args: {
               priorDate,
               question: args.question,
               tag: `relation:${args.sentence.id}`,
+              fresh: args.fresh,
             });
             check = {
+              earlierKind: checked.earlierKind,
               relation: checked.relation,
               earlierPhrase: checked.earlierPhrase,
               currentPhrase: checked.currentPhrase,
@@ -724,6 +749,7 @@ export async function processSentence(args: {
           } catch (err) {
             if (err instanceof UsageCapError) throw err;
             check = {
+              earlierKind: "",
               relation: "",
               earlierPhrase: "",
               currentPhrase: "",
@@ -734,6 +760,7 @@ export async function processSentence(args: {
             };
           }
           const revisedAccepted =
+            check.earlierKind === "view" &&
             check.relation === "revised" &&
             check.earlierPhraseMatched &&
             check.currentPhraseMatched;

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00747\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00905\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00913\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00227\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00987\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00747\",\"reason\":\"The current statement repeats Powell's earlier claim that U.S. female labor force participation has fallen behind relative to other advanced economies.\",\"followUp\":\"On 2021-07-15 you said, \\\"Now we are close to the bottom of the pack.\\\" Today you cite research that the U.S. has fallen behind in female labor force participation; which specific research are you referring to?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00747\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00905\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00913\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00227\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00987\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00747\",\"reason\":\"The current sentence echoes Powell's earlier claim that U.S. female labor force participation has fallen behind peers, while the other candidates concern different labor-market points.\",\"followUp\":\"On 2021-07-15 you said, \\\"Now we are close to the bottom of the pack.\\\" Today you cite research that the U.S. has fallen behind in female labor force participation—what specific research are you referring to, and does it support that same comparison?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1896,
-    "completionTokens": 2087,
-    "totalTokens": 3983,
-    "cost": 0.0038415,
+    "completionTokens": 1850,
+    "totalTokens": 3746,
+    "cost": 0.0034859999999999995,
     "finishReason": "stop"
   }
 }

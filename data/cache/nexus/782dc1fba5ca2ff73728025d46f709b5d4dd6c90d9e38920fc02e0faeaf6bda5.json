@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"do not expect\",\"currentPhrase\":\"has grown\",\"reason\":\"Earlier the speaker did not expect persistent upward price effects; now the speaker says the threat of persistently higher inflation has grown, revising that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 658,
+    "completionTokens": 476,
+    "totalTokens": 1134,
+    "cost": 0.00076671,
+    "finishReason": "stop"
+  }
+}

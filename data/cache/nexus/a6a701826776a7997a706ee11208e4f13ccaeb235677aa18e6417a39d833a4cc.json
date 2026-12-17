@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"was a mistake\",\"reason\":\"The earlier statement expected prices to be transitory or temporary, while the current statement says that expectation was a mistake and has been abandoned.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 505,
+    "completionTokens": 258,
+    "totalTokens": 763,
+    "cost": 0.000576375,
+    "finishReason": "stop"
+  }
+}

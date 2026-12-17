@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"highest priority\",\"currentPhrase\":\"number one priority\",\"reason\":\"The earlier statement characterized protecting taxpayer information as the IRS's highest priority, while the current statement says its number one priority right now is dealing with the tax-return backlog, replacing the earlier priority on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 498,
+    "completionTokens": 319,
+    "totalTokens": 817,
+    "cost": 0.0006652499999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"not tied to\",\"currentPhrase\":\"without strong demand\",\"reason\":\"The earlier statement characterized inflation as not tied to a tight labor market or economy, while the current statement says high inflation could not occur without strong demand and supply issues.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 727,
+    "completionTokens": 839,
+    "totalTokens": 1566,
+    "cost": 0.001531125,
+    "finishReason": "stop"
+  }
+}

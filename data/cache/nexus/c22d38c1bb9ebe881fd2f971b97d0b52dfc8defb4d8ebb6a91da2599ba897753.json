@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01058\",\"reason\":\"The current sentence is consistent only with the July 2021 statement identifying cyber risk as his top worry; the other candidates concern different financial-stability topics.\",\"followUp\":\"On 2021-07-15, you said: \\\"And we have not had to face a significant cyberevent from a financial stability standpoint, and I hope we do not, but that is the thing I worry the most about.\\\" How do you now assess cyber risk as a systemic threat and the difficulty of quantifying it?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01058\",\"reason\":\"The current sentence continues the earlier characterization of cyber risk as a top concern, now emphasizing its difficulty to quantify and prepare for.\",\"followUp\":\"On 2021-07-15 you said, \\\"And we have not had to face a significant cyberevent from a financial stability standpoint, and I hope we do not, but that is the thing I worry the most about.\\\" Given your statement today that cyber risk is difficult to quantify and hard to have a great playbook, what concrete steps is the Fed taking to ensure a cyber event does not become a financial stability event?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1834,
-    "completionTokens": 1523,
-    "totalTokens": 3357,
-    "cost": 0.00297225,
+    "completionTokens": 1147,
+    "totalTokens": 2981,
+    "cost": 0.00239796,
     "finishReason": "stop"
   }
 }

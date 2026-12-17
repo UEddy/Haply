@@ -28,19 +28,22 @@ const replaysDir = resolve(root, "data/replays");
 export interface ReplayArgs {
   hearing: string;
   speaker: string;
+  fresh?: boolean;
 }
 
 function parseArgs(argv: string[]): ReplayArgs {
   let hearing = "";
   let speaker = "";
+  let fresh = false;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
     else if (a === "--speaker") speaker = argv[++i] ?? "";
+    else if (a === "--fresh") fresh = true;
   }
   if (!hearing) throw new Error("Missing --hearing");
   if (!speaker) throw new Error("Missing --speaker");
-  return { hearing, speaker: speaker.toLowerCase() };
+  return { hearing, speaker: speaker.toLowerCase(), fresh };
 }
 
 function wordCount(text: string): number {
@@ -123,6 +126,7 @@ interface SentenceEvent {
     cached: boolean;
   };
   check: null | {
+    earlierKind: string;
     relation: string;
     earlierPhrase: string;
     currentPhrase: string;
@@ -238,6 +242,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       positions,
       topics,
       replayDate: corpus.date,
+      fresh: args.fresh,
     });
 
     const screen = processed.screen;
@@ -299,6 +304,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         : null,
       check: processed.check
         ? {
+            earlierKind: processed.check.earlierKind,
             relation: processed.check.relation,
             earlierPhrase: processed.check.earlierPhrase,
             currentPhrase: processed.check.currentPhrase,
@@ -458,6 +464,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       govinfoUrl: corpus.pdfUrl,
     },
     speaker: args.speaker,
+    fresh: args.fresh === true,
     generatedAt: new Date().toISOString(),
     models: {
       requested: NEXUS_AUTO_MODEL,

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to be accommodative\",\"currentPhrase\":\"continue to adapt\",\"reason\":\"The earlier statement says policy needs to remain accommodative, while the current statement says policy will continue to adapt, shifting the stated policy approach in response to inflation risk.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 686,
+    "completionTokens": 694,
+    "totalTokens": 1380,
+    "cost": 0.00109392,
+    "finishReason": "stop"
+  }
+}

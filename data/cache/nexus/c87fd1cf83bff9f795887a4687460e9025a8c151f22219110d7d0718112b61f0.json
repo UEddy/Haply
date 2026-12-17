@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"different meanings to different people\",\"reason\":\"The earlier statement expected price pressures to be transitory or temporary, while the current statement recasts “transitory” as ambiguous rather than maintaining that unqualified characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 709,
+    "completionTokens": 1109,
+    "totalTokens": 1818,
+    "cost": 0.0017162249999999998,
+    "finishReason": "stop"
+  }
+}

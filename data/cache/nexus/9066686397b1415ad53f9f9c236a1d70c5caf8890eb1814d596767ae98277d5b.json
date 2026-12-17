@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"what we are trying to get back to\",\"currentPhrase\":\"not going right back to the same economy\",\"reason\":\"The earlier statement framed returning to the precrisis trend as the goal, while the current statement says the economy will not go right back to the same economy, revising that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 509,
+    "completionTokens": 396,
+    "totalTokens": 905,
+    "cost": 0.00075915,
+    "finishReason": "stop"
+  }
+}

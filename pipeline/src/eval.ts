@@ -218,6 +218,7 @@ interface ReplayEvent {
     cached?: boolean;
   };
   check?: null | {
+    earlierKind?: string;
     relation: string;
     earlierPhrase: string;
     currentPhrase: string;
@@ -239,6 +240,7 @@ interface ReplayEvent {
 interface ReplayFile {
   hearing: { packageId: string; date: string };
   speaker: string;
+  fresh?: boolean;
   generatedAt: string;
   models?: { requested?: string };
   events: ReplayEvent[];
@@ -256,6 +258,7 @@ interface ReplayFile {
     p95MsToCard: number | null;
     cardsBeatingAnswer: number;
     shareCardsBeatAnswer: number | null;
+    cardsTimedCount?: number;
     perCallCostSum: number | null;
     simulatedDurationSeconds: number;
     modelsServed: Record<string, number>;
@@ -350,6 +353,7 @@ interface SyntheticResult {
   candidateSentenceIds: string[][];
   judge: JudgeResult | null;
   check: {
+    earlierKind: string;
     relation: string;
     earlierPhrase: string;
     currentPhrase: string;
@@ -439,6 +443,7 @@ async function runSynthetic(
       judge: processed.judge,
       check: processed.check
         ? {
+            earlierKind: processed.check.earlierKind,
             relation: processed.check.relation,
             earlierPhrase: processed.check.earlierPhrase,
             currentPhrase: processed.check.currentPhrase,
@@ -581,12 +586,17 @@ async function main(): Promise<void> {
   const replayFiles = new Map<string, ReplayFile>();
   const incomplete: string[] = [];
   let capHit = false;
+  const demoSessionKey = "CHRG-117shrg52248:powell";
+  let freshReplay: { generatedAt: string; metrics: ReplayFile["metrics"] } | null = null;
   for (const s of sessions) {
     const key = `${s.hearing}:${s.speaker}`;
     const path = replayPath(s.hearing, s.speaker);
     if (existsSync(path)) {
       const existing = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
       priorRuns[key] = existing.metrics;
+      if (key === demoSessionKey && existing.fresh === true) {
+        freshReplay = { generatedAt: existing.generatedAt, metrics: existing.metrics };
+      }
     }
     if (capHit) {
       incomplete.push(`replay ${key}`);
@@ -872,6 +882,22 @@ async function main(): Promise<void> {
         escalationRate: demoSession.escalationRate,
       }
     : null;
+  const freshMetrics = freshReplay?.metrics ?? null;
+  const freshEscalation =
+    freshReplay && freshMetrics
+      ? {
+          sentencesScreened: freshMetrics.sentencesScreened,
+          escalatedCount: freshMetrics.escalatedCount,
+          escalationRate: freshMetrics.escalationRate,
+        }
+      : null;
+  const freshDate = freshReplay ? freshReplay.generatedAt.slice(0, 10) : null;
+  const reportEscalation = freshEscalation ?? escalationAfter;
+  const reportP50 = freshMetrics?.p50MsToCard ?? null;
+  const reportP95 = freshMetrics?.p95MsToCard ?? null;
+  const reportBeats = freshMetrics?.cardsBeatingAnswer ?? null;
+  const reportShareBeats = freshMetrics?.shareCardsBeatAnswer ?? null;
+  const reportCardsTimed = freshMetrics?.cardsTimedCount ?? null;
 
   const topicMaps: Record<string, { labelCount: number; canonical: string[]; fallbacks: string[] }> = {};
   for (const speaker of ["powell", "yellen"]) {
@@ -929,6 +955,7 @@ async function main(): Promise<void> {
     },
     topics: topicMaps,
     previousRun,
+    freshReplay,
     usageCapHit: capHit,
     incomplete,
   };
@@ -938,6 +965,7 @@ async function main(): Promise<void> {
   const checkRows: {
     session: string;
     sentenceId: string;
+    earlierKind: string;
     relation: string;
     earlierPhrase: string;
     earlierPhraseMatched: boolean;
@@ -954,6 +982,7 @@ async function main(): Promise<void> {
       checkRows.push({
         session: key,
         sentenceId: e.sentenceId,
+        earlierKind: e.check.earlierKind ?? "",
         relation: e.check.relation,
         earlierPhrase: e.check.earlierPhrase,
         earlierPhraseMatched: e.check.earlierPhraseMatched,
@@ -968,6 +997,7 @@ async function main(): Promise<void> {
     checkRows.push({
       session: `synthetic:${r.id}`,
       sentenceId: r.sentenceId,
+      earlierKind: r.check.earlierKind,
       relation: r.check.relation,
       earlierPhrase: r.check.earlierPhrase,
       earlierPhraseMatched: r.check.earlierPhraseMatched,
@@ -999,9 +1029,9 @@ async function main(): Promise<void> {
   } else {
     lines.push("- Before (previous pipeline run): null (no prior replay file found)");
   }
-  if (escalationAfter) {
+  if (reportEscalation) {
     lines.push(
-      `- After (this run): ${escalationAfter.escalatedCount} of ${escalationAfter.sentencesScreened} sentences (${fmtPct(escalationAfter.escalationRate)})`,
+      `- After (this run): ${reportEscalation.escalatedCount} of ${reportEscalation.sentencesScreened} sentences (${fmtPct(reportEscalation.escalationRate)})`,
     );
   } else {
     lines.push("- After (this run): null");
@@ -1060,16 +1090,16 @@ async function main(): Promise<void> {
   lines.push("## Relation checks made in this run");
   lines.push("");
   lines.push(
-    "This check's wording was chosen after seeing the 004c results on these same cases.",
+    "The check wording was revised twice (task 004d and task 004e) after seeing results on these same cases.",
   );
   lines.push("");
   lines.push(
-    "| Session | Current sentence | Relation | Earlier phrase | Earlier matched | Current phrase | Current matched | Final label |",
+    "| Session | Current sentence | Earlier kind | Relation | Earlier phrase | Earlier matched | Current phrase | Current matched | Final label |",
   );
-  lines.push("|---|---|---|---|---|---|---|---|");
+  lines.push("|---|---|---|---|---|---|---|---|---|");
   for (const r of checkRows) {
     lines.push(
-      `| ${mdCell(r.session)} | ${mdCell(r.sentenceId)} | ${mdCell(r.relation || "(invalid)")} | "${mdCell(r.earlierPhrase)}" | ${r.earlierPhraseMatched ? "yes" : "no"} | "${mdCell(r.currentPhrase)}" | ${r.currentPhraseMatched ? "yes" : "no"} | ${mdCell(r.finalLabel)} |`,
+      `| ${mdCell(r.session)} | ${mdCell(r.sentenceId)} | ${mdCell(r.earlierKind || "(missing)")} | ${mdCell(r.relation || "(invalid)")} | "${mdCell(r.earlierPhrase)}" | ${r.earlierPhraseMatched ? "yes" : "no"} | "${mdCell(r.currentPhrase)}" | ${r.currentPhraseMatched ? "yes" : "no"} | ${mdCell(r.finalLabel)} |`,
     );
   }
   lines.push("");
@@ -1149,18 +1179,22 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  lines.push("## Comparison: task 004, task 004b, task 004c, this run");
+  lines.push("## Comparison: task 004, task 004b, task 004c, task 004d, this run");
   lines.push("");
   lines.push(
-    "Task 004, task 004b and task 004c values are taken from git history of the report at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file; the committed report and results supply the task 004c values). Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
+    "Task 004, task 004b, task 004c and task 004d values are taken from git history of the report at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file; the committed report and results supply the task 004c and task 004d values). Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
   );
   lines.push("");
   lines.push(
-    "The relation check wording used in this run was chosen after seeing the 004c results on these same cases.",
+    "The relation check wording was revised twice (task 004d and task 004e) after seeing results on these same cases.",
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | Task 004c | This run (004d) |");
-  lines.push("|---|---|---|---|---|");
+  lines.push(
+    `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
+  );
+  lines.push("");
+  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | This run (004e) |");
+  lines.push("|---|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
   const fmtEsc = (
@@ -1173,37 +1207,37 @@ async function main(): Promise<void> {
   };
   const curNov30Changed = demoReplay ? String(demoChanged.length) : "not run";
   lines.push(
-    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | ${fmtCatch(results.catchRate)} |`,
+    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) | ${fmtCatch(results.catchRate)} |`,
   );
   lines.push(
-    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
+    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
   );
-  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | ${curControl("control-powell-48918")} |`);
-  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | ${curControl("control-yellen-52157")} |`);
-  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 | ${curNov30Changed} |`);
+  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 | 18 | ${curNov30Changed} |`);
   lines.push(
-    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | ${fmtEsc(escalationAfter)} |`,
-  );
-  lines.push(
-    `| p50 ms to card | 2547 | 8807 | 9086 | ${results.metrics.p50MsToCard ?? "null"} |`,
+    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | ${fmtEsc(reportEscalation)} |`,
   );
   lines.push(
-    `| p95 ms to card | 7332 | 17082 | 21603 | ${results.metrics.p95MsToCard ?? "null"} |`,
+    `| p50 ms to card | 2547 | 8807 | 9086 | null | ${reportP50 ?? "null"} |`,
   );
   lines.push(
-    `| Tokens | 4365216 | 11244793 | 9142340 | ${results.metrics.tokens.totalTokens} |`,
+    `| p95 ms to card | 7332 | 17082 | 21603 | null | ${reportP95 ?? "null"} |`,
   );
   lines.push(
-    `| Calls (total) | 3401 | 4285 | 4037 | ${results.metrics.tokens.calls} |`,
+    `| Tokens | 4365216 | 11244793 | 9142340 | 101706 | ${results.metrics.tokens.totalTokens} |`,
   );
   lines.push(
-    `| Calls cached | 0 | 0 | 497 | ${results.metrics.tokens.cachedCalls} |`,
+    `| Calls (total) | 3401 | 4285 | 4037 | 4045 | ${results.metrics.tokens.calls} |`,
   );
   lines.push(
-    `| Calls uncached | 3401 | 4285 | 3540 | ${results.metrics.tokens.uncachedCalls} |`,
+    `| Calls cached | 0 | 0 | 497 | 3951 | ${results.metrics.tokens.cachedCalls} |`,
   );
   lines.push(
-    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | ${results.metrics.usageCostSum ?? "null"} |`,
+    `| Calls uncached | 3401 | 4285 | 3540 | 94 | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 | ${results.metrics.usageCostSum ?? "null"} |`,
   );
   lines.push("");
   lines.push("## Comparison with previous run");
@@ -1273,10 +1307,13 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push("## Metrics");
   lines.push("");
-  lines.push(`- p50 ms to card: ${results.metrics.p50MsToCard ?? "null"}`);
-  lines.push(`- p95 ms to card: ${results.metrics.p95MsToCard ?? "null"}`);
   lines.push(
-    `- Cards that beat the answer: ${results.metrics.cardsBeatingAnswer} of ${results.metrics.cardsTotal} (${fmtPct(results.metrics.shareCardsBeatAnswer)})`,
+    `Latency and answer-timing below come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
+  );
+  lines.push(`- p50 ms to card: ${reportP50 ?? "null"}`);
+  lines.push(`- p95 ms to card: ${reportP95 ?? "null"}`);
+  lines.push(
+    `- Cards that appeared before the answer ended: ${reportBeats ?? "null"} of ${reportCardsTimed ?? "null"} timed cards (${fmtPct(reportShareBeats)})`,
   );
   lines.push(
     `- Tokens: prompt ${results.metrics.tokens.promptTokens}, completion ${results.metrics.tokens.completionTokens}, total ${results.metrics.tokens.totalTokens}`,

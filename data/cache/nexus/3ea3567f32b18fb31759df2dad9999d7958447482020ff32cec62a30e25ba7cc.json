@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"pandemic conditions\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 526,
-    "completionTokens": 140,
-    "totalTokens": 666,
-    "cost": 0.00037637999999999994,
+    "completionTokens": 141,
+    "totalTokens": 667,
+    "cost": 0.00040875,
     "finishReason": "stop"
   }
 }

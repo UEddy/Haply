@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s00475\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00154\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00167\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00153\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00422\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00171\",\"reason\":\"The current sentence is consistent with earlier statements that the Fed aimed for inflation above 2 percent for some time and with the February rate-lift-off conditions; no earlier position is abandoned.\",\"followUp\":\"On 2021-02-23 you said, “As noted in our January policy statement, we expect that it will be appropriate to maintain the current accommodative target range of the federal funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment, and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time.” Given your statement today that the Committee will soon say the inflation conditions have been met, do you still require maximum employment to be reached before raising rates?\"}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2215,
-    "completionTokens": 4079,
-    "totalTokens": 6294,
-    "cost": 0.0061825199999999995,
-    "finishReason": "stop"
+    "completionTokens": 4800,
+    "totalTokens": 7015,
+    "cost": 0.008030625,
+    "finishReason": "length"
   }
 }

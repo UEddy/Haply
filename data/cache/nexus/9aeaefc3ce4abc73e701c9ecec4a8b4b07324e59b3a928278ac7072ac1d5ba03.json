@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
-    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
-    "promptTokens": 1973,
-    "completionTokens": 9600,
-    "totalTokens": 11573,
-    "cost": 0.014462204999999999,
-    "finishReason": "length"
+    "content": "```json\n{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00419\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00131\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00312\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00315\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"changed\"}\n  ],\n  \"primaryChangedId\": \"CHRG-117shrg47083-s00421\",\n  \"primaryConsistentId\": \"CHRG-117shrg52157-s00197\",\n  \"reason\": \"Powell now says upward inflation factors will linger well into next year, walking back his March characterization that the effects would be transitory or temporary, while remaining consistent with his September acknowledgment that supply-driven effects were larger and longer lasting than anticipated but should abate.\",\n  \"followUp\": \"On March 24, 2021 you testified, \\\"We expect that they will be transitory or temporary.\\\" Given that you now say factors pushing inflation upward will linger well into next year, do you still consider inflation transitory, and if not, why did the Fed retain that characterization for so long?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2014,
+    "completionTokens": 1424,
+    "totalTokens": 3438,
+    "cost": 0.00907608,
+    "finishReason": "stop"
   }
 }

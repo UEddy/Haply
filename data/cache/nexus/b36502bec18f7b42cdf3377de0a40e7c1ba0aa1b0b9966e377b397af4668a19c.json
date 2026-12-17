@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s01141\",\"reason\":\"Powell now says it is appropriate to discuss ending purchases a few months earlier, whereas in September he said the Fed would continue adding accommodation until well into mid-2022; his July statement about evaluating taper timing is consistent.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" Now you say it is appropriate to discuss wrapping up purchases a few months earlier—what changed?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s01141\",\"reason\":\"Powell's current statement continues his earlier evaluation of when to reduce asset purchases, but it conflicts with his September statement that the Fed would keep adding accommodation until well into mid-2022.\",\"followUp\":\"On 2021-09-28, you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" You now say it is appropriate to discuss wrapping up purchases a few months earlier—what changed?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1982,
-    "completionTokens": 9567,
-    "totalTokens": 11549,
-    "cost": 0.014413139999999998,
+    "completionTokens": 6524,
+    "totalTokens": 8506,
+    "cost": 0.009848639999999999,
     "finishReason": "stop"
   }
 }

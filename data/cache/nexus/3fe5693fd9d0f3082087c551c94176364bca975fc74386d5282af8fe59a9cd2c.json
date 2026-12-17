@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"pandemic conditions\"]}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 415,
-    "completionTokens": 267,
-    "totalTokens": 682,
-    "cost": 0.000556125,
-    "finishReason": "stop"
+    "completionTokens": 400,
+    "totalTokens": 815,
+    "cost": 0.000755625,
+    "finishReason": "length"
   }
 }

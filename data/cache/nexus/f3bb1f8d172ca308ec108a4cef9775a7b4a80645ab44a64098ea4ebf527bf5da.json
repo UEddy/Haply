@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"move patiently over time\",\"currentPhrase\":\"expeditious progress\",\"reason\":\"The earlier statement expected a patient pace, while the current statement expects expeditious progress toward higher rates, revising the pace on the same policy point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 496,
+    "completionTokens": 324,
+    "totalTokens": 820,
+    "cost": 0.00065142,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"should either be large or persistent\",\"currentPhrase\":\"well above 2 percent\",\"reason\":\"Earlier he expected reopening price effects not to be large or persistent; now he characterizes inflation as driven well above 2 percent, departing from that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 773,
+    "completionTokens": 460,
+    "totalTokens": 1233,
+    "cost": 0.0007432049999999999,
+    "finishReason": "stop"
+  }
+}

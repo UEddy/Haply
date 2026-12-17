@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00921\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00168\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00415\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00398\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00835\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00474\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00815\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00573\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00476\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00393\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00573\", \"primaryConsistentId\": \"CHRG-117shrg48918-s00835\", \"reason\": \"Powell now characterizes the inflation trend as lower, stepping away from his July 2021 statement that inflation was well above target, while his July point that underlying trend inflation was in the mid-2s remains consistent.\", \"followUp\": \"On 2021-07-15 you said \\\"We note that inflation is well above target, and we have discussed that.\\\" Today you say we have a lower inflation trend — what changed in your assessment since July?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 1863,
-    "completionTokens": 561,
-    "totalTokens": 2424,
-    "cost": 0.005067479999999999,
-    "finishReason": "stop"
+    "content": "",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1841,
+    "completionTokens": 2400,
+    "totalTokens": 4241,
+    "cost": 0.004290375,
+    "finishReason": "length"
   }
 }

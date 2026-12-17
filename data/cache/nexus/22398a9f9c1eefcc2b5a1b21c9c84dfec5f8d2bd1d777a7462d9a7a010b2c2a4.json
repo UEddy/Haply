@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"good problem\",\"currentPhrase\":\"not comfortable with that\",\"reason\":\"Earlier characterized reopening-related inflation as a good problem; current says inflation well above 2 percent is not comfortable, departing from that characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 723,
+    "completionTokens": 404,
+    "totalTokens": 1127,
+    "cost": 0.00065883,
+    "finishReason": "stop"
+  }
+}
