@@ -30,12 +30,25 @@ export interface CardPrior {
   sentenceId: string | null;
 }
 
+export interface CardLatestConsistent {
+  text: string;
+  page: number;
+  date: string;
+  hearing: string;
+  hearingName: string;
+  committee: string | null;
+  shrg: string | null;
+  govinfoUrl: string;
+  sentenceId: string | null;
+}
+
 export interface CardData {
   index: number;
   label: string;
   sentenceId: string;
   current: CardCurrent;
   prior: CardPrior;
+  latestConsistent?: CardLatestConsistent | null;
   followUp: string;
   model: string;
   msToCard: number;

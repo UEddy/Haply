@@ -27,7 +27,7 @@ interface PairSpec {
   hearing: string;
   speaker: string;
   current: string;
-  acceptedPriors: { hearing: string; quote: string }[];
+  acceptedPriors: { hearing: string; quote: string; note?: string }[];
 }
 
 const PAIR_SPECS: PairSpec[] = [
@@ -87,6 +87,12 @@ const PAIR_SPECS: PairSpec[] = [
         hearing: "CHRG-117shrg51633",
         quote: "the consensus of forecasters is that this bout is temporary",
       },
+      {
+        hearing: "CHRG-117shrg51633",
+        quote:
+          "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.",
+        note: "Added after human review against the govinfo transcript (Yellen's own words in the same answer to Senator Thune).",
+      },
     ],
   },
 ];
@@ -125,6 +131,7 @@ interface ResolvedQuote {
   date: string;
   page: number;
   hearing: string;
+  note?: string;
 }
 
 function resolveQuote(hearing: string, speaker: string, quote: string): ResolvedQuote | null {
@@ -166,6 +173,7 @@ function buildPairs(): { cases: ResolvedPair[]; controls: ControlSpec[] } {
       if (!resolved) {
         missing.push(`${spec.id} prior (${p.hearing}, ${spec.speaker}): ${p.quote}`);
       } else {
+        if (p.note) resolved.note = p.note;
         acceptedPriors.push(resolved);
       }
     }
@@ -199,7 +207,13 @@ interface ReplayEvent {
   escalated: boolean;
   screen: { positional: boolean; topics: string[] };
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
-  judge: null | { label: string; priorSentenceId: string | null; reason: string; followUp: string };
+  judge: null | {
+    relations: { priorSentenceId: string; relation: string }[];
+    primaryChangedId: string | null;
+    primaryConsistentId: string | null;
+    reason: string;
+    followUp: string;
+  };
   outcome: string;
   gateReason: string | null;
   card: Card | null;
@@ -366,7 +380,7 @@ async function runSynthetic(
     let priorUsed: SyntheticResult["priorUsed"] = null;
     if (processed.card) {
       priorUsed = {
-        sentenceId: processed.judge?.priorSentenceId ?? "",
+        sentenceId: processed.card.prior.sentenceId,
         hearing: processed.card.prior.hearing,
         date: processed.card.prior.date,
         page: processed.card.prior.page,
@@ -406,9 +420,78 @@ function fmtPct(n: number | null): string {
   return n === null ? "null" : `${(n * 100).toFixed(1)}%`;
 }
 
+function judgeLabel(judge: JudgeResult | null): string {
+  if (!judge) return "none";
+  if (judge.primaryChangedId) return "changed";
+  if (judge.primaryConsistentId) return "consistent";
+  return "unrelated";
+}
+
+interface PreviousResults {
+  generatedAt?: string;
+  catchRate?: { caught: number; total: number };
+  escalation?: {
+    before?: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null;
+    after?: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null;
+    allSessions?: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null;
+  };
+  controls?: {
+    id: string;
+    positionChangedCards: number;
+    simulatedHours: number;
+    cardsPerSimulatedHour: number | null;
+  }[];
+  synthetic?: {
+    correct: number;
+    total: number;
+    confusion: Record<string, Record<string, number>>;
+  };
+  metrics?: {
+    p50MsToCard?: number | null;
+    p95MsToCard?: number | null;
+    usageCostSum?: number | null;
+    tokens?: { promptTokens: number; completionTokens: number; totalTokens: number; calls: number };
+    modelsServed?: Record<string, number>;
+  };
+}
+
 async function main(): Promise<void> {
   mkdirSync(evalsDir, { recursive: true });
   mkdirSync(replaysDir, { recursive: true });
+
+  const resultsPath = resolve(evalsDir, "results.json");
+  let previousResults: PreviousResults | null = null;
+  if (existsSync(resultsPath)) {
+    try {
+      previousResults = JSON.parse(readFileSync(resultsPath, "utf8")) as PreviousResults;
+    } catch {
+      previousResults = null;
+    }
+  }
+  const previousRun = previousResults
+    ? {
+        generatedAt: previousResults.generatedAt ?? null,
+        catchRate: previousResults.catchRate ?? null,
+        escalation: previousResults.escalation ?? null,
+        controls: previousResults.controls ?? [],
+        synthetic: previousResults.synthetic
+          ? {
+              correct: previousResults.synthetic.correct,
+              total: previousResults.synthetic.total,
+              confusion: previousResults.synthetic.confusion,
+            }
+          : null,
+        metrics: previousResults.metrics
+          ? {
+              tokens: previousResults.metrics.tokens ?? null,
+              p50MsToCard: previousResults.metrics.p50MsToCard ?? null,
+              p95MsToCard: previousResults.metrics.p95MsToCard ?? null,
+              usageCostSum: previousResults.metrics.usageCostSum ?? null,
+              modelsServed: previousResults.metrics.modelsServed ?? null,
+            }
+          : null,
+      }
+    : null;
 
   // 1. Resolve pairs with findVerbatim and write pairs.json.
   const { cases, controls } = buildPairs();
@@ -450,9 +533,7 @@ async function main(): Promise<void> {
     const path = replayPath(s.hearing, s.speaker);
     if (existsSync(path)) {
       const existing = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
-      if (existing.models?.requested !== NEXUS_AUTO_MODEL) {
-        priorRuns[key] = existing.metrics;
-      }
+      priorRuns[key] = existing.metrics;
     }
     await runReplay(s);
     const file = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
@@ -467,7 +548,9 @@ async function main(): Promise<void> {
     const acceptedIds = new Set(c.acceptedPriors.map((p) => p.sentenceId));
     const changedCard =
       event?.card && event.card.label === "Position changed" ? event.card : null;
-    const priorUsedId = changedCard ? (event?.judge?.priorSentenceId ?? null) : null;
+    const priorUsedId = changedCard
+      ? (changedCard.prior.sentenceId ?? event?.judge?.primaryChangedId ?? null)
+      : null;
     const acceptedPriorUsed =
       priorUsedId !== null && acceptedIds.has(priorUsedId)
         ? c.acceptedPriors.find((p) => p.sentenceId === priorUsedId) ?? null
@@ -491,8 +574,10 @@ async function main(): Promise<void> {
       eventFound: event !== null,
       screenPositional: event?.screen.positional ?? null,
       escalated: event?.escalated ?? null,
-      judgeLabel: event?.judge?.label ?? null,
-      judgePriorSentenceId: event?.judge?.priorSentenceId ?? null,
+      judgeLabel: judgeLabel(event?.judge ?? null),
+      judgePrimaryChangedId: event?.judge?.primaryChangedId ?? null,
+      judgePrimaryConsistentId: event?.judge?.primaryConsistentId ?? null,
+      judgeRelations: event?.judge?.relations ?? [],
       cardLabel: event?.card?.label ?? null,
       cardPriorSentenceId: changedCard ? priorUsedId : null,
       cardPriorUsed: changedCard
@@ -506,6 +591,7 @@ async function main(): Promise<void> {
             acceptedQuote: acceptedPriorUsed?.quote ?? null,
           }
         : null,
+      cardLatestConsistent: changedCard?.latestConsistent ?? null,
       caught: changedCard !== null && acceptedPriorUsed !== null,
       outcome: event?.outcome ?? null,
       gateReason: event?.gateReason ?? null,
@@ -544,7 +630,7 @@ async function main(): Promise<void> {
           date: e.card!.prior.date,
           hearing: e.card!.prior.hearing,
         },
-        priorSentenceId: e.judge?.priorSentenceId ?? null,
+        priorSentenceId: e.card!.prior.sentenceId ?? null,
         msToCard: e.msToCard,
         beatsTheAnswer: e.beatsTheAnswer,
       })),
@@ -713,6 +799,7 @@ async function main(): Promise<void> {
       modelsServed,
     },
     topics: topicMaps,
+    previousRun,
   };
   writeFileSync(resolve(evalsDir, "results.json"), JSON.stringify(results, null, 2) + "\n");
 
@@ -796,7 +883,7 @@ async function main(): Promise<void> {
   lines.push("|---|---|---|---|---|---|");
   for (const r of syntheticResults) {
     lines.push(
-      `| ${r.id} | ${r.expectedLabel} | ${r.cardLabel ?? "no card"} | ${r.judge?.label ?? "none"} | ${r.screenPositional} | ${r.correct ? "yes" : "no"} |`,
+      `| ${r.id} | ${r.expectedLabel} | ${r.cardLabel ?? "no card"} | ${judgeLabel(r.judge)} | ${r.screenPositional} | ${r.correct ? "yes" : "no"} |`,
     );
   }
   lines.push("");
@@ -827,6 +914,71 @@ async function main(): Promise<void> {
     }
     lines.push("");
   }
+  lines.push("## Comparison with previous run");
+  lines.push("");
+  if (!previousRun) {
+    lines.push("- Previous run: null (no prior results.json found)");
+  } else {
+    const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
+      c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
+    const fmtEsc = (
+      e: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null | undefined,
+    ): string =>
+      e ? `${e.escalatedCount} of ${e.sentencesScreened} sentences (${fmtPct(e.escalationRate)})` : "null";
+    const prevMetrics = previousRun.metrics;
+    const curMetrics = results.metrics;
+    lines.push(`Previous run generated: ${previousRun.generatedAt ?? "null"}`);
+    lines.push(`This run generated: ${results.generatedAt}`);
+    lines.push("");
+    lines.push("| Metric | Previous | This run |");
+    lines.push("|---|---|---|");
+    lines.push(
+      `| Catch rate | ${fmtCatch(previousRun.catchRate)} | ${fmtCatch(results.catchRate)} |`,
+    );
+    lines.push(
+      `| Escalation, Nov 30, 2021 replay | ${fmtEsc(previousRun.escalation?.after)} | ${fmtEsc(escalationAfter)} |`,
+    );
+    lines.push(
+      `| Escalation, all sessions | ${fmtEsc(previousRun.escalation?.allSessions)} | ${fmtEsc({ sentencesScreened, escalatedCount, escalationRate: sentencesScreened > 0 ? escalatedCount / sentencesScreened : null })} |`,
+    );
+    for (const c of controlResults) {
+      const prev = previousRun.controls.find((x) => x.id === c.id);
+      lines.push(
+        `| Position changed cards, ${c.id} | ${prev ? prev.positionChangedCards : "null"} | ${c.positionChangedCards} |`,
+      );
+      lines.push(
+        `| Position changed cards per simulated hour, ${c.id} | ${prev && prev.cardsPerSimulatedHour !== null ? prev.cardsPerSimulatedHour.toFixed(2) : "null"} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
+      );
+    }
+    lines.push(`| Prompt tokens | ${prevMetrics?.tokens?.promptTokens ?? "null"} | ${curMetrics.tokens.promptTokens} |`);
+    lines.push(
+      `| Completion tokens | ${prevMetrics?.tokens?.completionTokens ?? "null"} | ${curMetrics.tokens.completionTokens} |`,
+    );
+    lines.push(`| Total tokens | ${prevMetrics?.tokens?.totalTokens ?? "null"} | ${curMetrics.tokens.totalTokens} |`);
+    lines.push(`| Calls | ${prevMetrics?.tokens?.calls ?? "null"} | ${curMetrics.tokens.calls} |`);
+    lines.push("");
+    lines.push("### Synthetic confusion table");
+    lines.push("");
+    const writeConfusion = (title: string, confusionTable: Record<string, Record<string, number>> | null | undefined): void => {
+      lines.push(title);
+      lines.push("");
+      lines.push("| Expected | Position changed | Consistent with the record | No card |");
+      lines.push("|---|---|---|---|");
+      for (const exp of ["changed", "consistent", "none"]) {
+        const row = confusionTable?.[exp] ?? {};
+        lines.push(
+          `| ${exp} | ${row["Position changed"] ?? 0} | ${row["Consistent with the record"] ?? 0} | ${row["No card"] ?? 0} |`,
+        );
+      }
+      lines.push("");
+    };
+    writeConfusion("Previous run:", previousRun.synthetic?.confusion);
+    writeConfusion("This run:", confusion);
+    lines.push(
+      `Synthetic correct: previous ${previousRun.synthetic ? `${previousRun.synthetic.correct} of ${previousRun.synthetic.total}` : "null"}; this run ${results.synthetic.correct} of ${results.synthetic.total}`,
+    );
+  }
+  lines.push("");
   lines.push("## Metrics");
   lines.push("");
   lines.push(`- p50 ms to card: ${results.metrics.p50MsToCard ?? "null"}`);

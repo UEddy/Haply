@@ -61,6 +61,21 @@ describe("web data export", () => {
       ).toBe(true);
       expect(card.prior.govinfoUrl).toContain(card.prior.hearing);
 
+      if (card.latestConsistent) {
+        const latest = card.latestConsistent;
+        const latestCorpus = corpus(latest.hearing);
+        const latestMatches = findVerbatim(latestCorpus, "powell", latest.text);
+        expect(
+          latestMatches,
+          `latestConsistent text of card ${card.index}`,
+        ).not.toBeNull();
+        expect(
+          latestMatches!.some((m) => m.page === latest.page),
+          `latestConsistent page of card ${card.index}`,
+        ).toBe(true);
+        expect(latest.govinfoUrl).toContain(latest.hearing);
+      }
+
       const currentCorpus = corpus(card.current.hearing);
       const currentMatches = findVerbatim(currentCorpus, "powell", card.current.text);
       expect(currentMatches, `current text of card ${card.index}`).not.toBeNull();

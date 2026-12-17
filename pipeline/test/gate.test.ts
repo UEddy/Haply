@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gateCard, type PriorCandidate } from "../src/gate";
+import { gateCard, type JudgeResult, type PriorCandidate } from "../src/gate";
 import type { Corpus, Sentence, Turn } from "../src/verify";
 
 function makeCorpus(opts: {
@@ -66,6 +66,19 @@ const priorCorpus = makeCorpus({
   ],
 });
 
+const consistentCorpus = makeCorpus({
+  packageId: "CHRG-117shrg52157",
+  date: "2021-09-28",
+  speaker: "powell",
+  sentences: [
+    {
+      id: "consistent-s1",
+      text: "We do believe that it will.",
+      page: 11,
+    },
+  ],
+});
+
 function candidate(overrides: Partial<PriorCandidate> = {}): PriorCandidate {
   return {
     sentenceIds: ["prior-s1"],
@@ -88,9 +101,45 @@ function candidate(overrides: Partial<PriorCandidate> = {}): PriorCandidate {
   };
 }
 
+function consistentCandidate(): PriorCandidate {
+  return {
+    sentenceIds: ["consistent-s1"],
+    sentences: [
+      {
+        id: "consistent-s1",
+        text: "We do believe that it will.",
+        page: 11,
+      },
+    ],
+    text: "We do believe that it will.",
+    page: 11,
+    hearing: "CHRG-117shrg52157",
+    date: "2021-09-28",
+    govinfoUrl: consistentCorpus.pdfUrl,
+    speaker: "powell",
+    topic: "inflation persistence",
+    claim: "Inflation will come down.",
+  };
+}
+
+function judge(overrides: Partial<JudgeResult> = {}): JudgeResult {
+  return {
+    relations: [{ priorSentenceId: "prior-s1", relation: "changed" }],
+    primaryChangedId: "prior-s1",
+    primaryConsistentId: null,
+    reason: "The earlier statement called inflation temporary.",
+    followUp: "On 2021-07-15, you said those things are clearly temporary. What changed?",
+    ...overrides,
+  };
+}
+
 const baseArgs = {
   currentCorpus,
   priorCorpus,
+  corporaByPackage: new Map([
+    [priorCorpus.packageId, priorCorpus],
+    [consistentCorpus.packageId, consistentCorpus],
+  ]),
   currentSentence: {
     id: "cur-s1",
     speaker: "powell",
@@ -106,15 +155,7 @@ const baseArgs = {
 
 describe("gateCard", () => {
   it("accepts a valid changed card with verbatim quotes from an earlier hearing", () => {
-    const res = gateCard({
-      ...baseArgs,
-      judge: {
-        label: "changed",
-        priorSentenceId: "prior-s1",
-        reason: "The earlier statement called inflation temporary.",
-        followUp: "On 2021-07-15, you said those things are clearly temporary. What changed?",
-      },
-    });
+    const res = gateCard({ ...baseArgs, judge: judge() });
     expect(res.ok).toBe(true);
     if (res.ok) {
       expect(res.card.label).toBe("Position changed");
@@ -123,18 +164,71 @@ describe("gateCard", () => {
       expect(res.card.prior.govinfoUrl).toBe(priorCorpus.pdfUrl);
       expect(res.card.servedBy).toBe("test-model");
       expect(res.card.msToCard).toBe(1234);
+      expect(res.card.latestConsistent).toBeNull();
+    }
+  });
+
+  it("carries the most recent consistent prior on a changed card", () => {
+    const res = gateCard({
+      ...baseArgs,
+      candidates: [candidate(), consistentCandidate()],
+      judge: judge({
+        relations: [
+          { priorSentenceId: "prior-s1", relation: "changed" },
+          { priorSentenceId: "consistent-s1", relation: "consistent" },
+        ],
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.latestConsistent).not.toBeNull();
+      expect(res.card.latestConsistent!.date).toBe("2021-09-28");
+      expect(res.card.latestConsistent!.page).toBe(11);
+      expect(res.card.latestConsistent!.text).toBe("We do believe that it will.");
+    }
+  });
+
+  it("quotes the changed prior exactly and names its date in the follow-up", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({ followUp: "What changed since then?" }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUp).toContain("And we think that those things are clearly temporary.");
+      expect(res.card.followUp).toContain("2021-07-15");
     }
   });
 
   it("accepts a valid consistent card", () => {
     const res = gateCard({
       ...baseArgs,
-      judge: {
-        label: "consistent",
-        priorSentenceId: "prior-s1",
+      candidates: [consistentCandidate()],
+      judge: judge({
+        relations: [{ priorSentenceId: "consistent-s1", relation: "consistent" }],
+        primaryChangedId: null,
+        primaryConsistentId: "consistent-s1",
         reason: "Same position.",
-        followUp: "On 2021-07-15, you said those things are clearly temporary. Is that still your view?",
-      },
+        followUp:
+          "On 2021-09-28, you said we do believe that it will. Is that still your view?",
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) expect(res.card.label).toBe("Consistent with the record");
+  });
+
+  it("falls back to a consistent card when the changed primary fails the gate", () => {
+    const res = gateCard({
+      ...baseArgs,
+      candidates: [candidate(), consistentCandidate()],
+      judge: judge({
+        relations: [
+          { priorSentenceId: "prior-s1", relation: "changed" },
+          { priorSentenceId: "consistent-s1", relation: "consistent" },
+        ],
+        primaryChangedId: "missing-id",
+        primaryConsistentId: "consistent-s1",
+      }),
     });
     expect(res.ok).toBe(true);
     if (res.ok) expect(res.card.label).toBe("Consistent with the record");
@@ -154,12 +248,7 @@ describe("gateCard", () => {
     const res = gateCard({
       ...baseArgs,
       candidates: [badCandidate],
-      judge: {
-        label: "changed",
-        priorSentenceId: "prior-s1",
-        reason: "Changed.",
-        followUp: "On 2021-07-15 you said something different.",
-      },
+      judge: judge({ followUp: "On 2021-07-15 you said something different." }),
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("prior_not_verbatim");
@@ -172,12 +261,7 @@ describe("gateCard", () => {
         ...baseArgs.currentSentence,
         text: "I think it is probably a good time to retire that word entirely.",
       },
-      judge: {
-        label: "changed",
-        priorSentenceId: "prior-s1",
-        reason: "Changed.",
-        followUp: "On 2021-07-15 you said something different.",
-      },
+      judge: judge({ followUp: "On 2021-07-15 you said something different." }),
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("current_not_verbatim");
@@ -200,13 +284,9 @@ describe("gateCard", () => {
     const res = gateCard({
       ...baseArgs,
       priorCorpus: laterCorpus,
+      corporaByPackage: new Map([[laterCorpus.packageId, laterCorpus]]),
       candidates: [laterCandidate],
-      judge: {
-        label: "changed",
-        priorSentenceId: "prior-s1",
-        reason: "Changed.",
-        followUp: "On 2022-06-22 you said something different.",
-      },
+      judge: judge({ followUp: "On 2022-06-22 you said something different." }),
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("prior_not_before_replayed_date");
@@ -217,12 +297,7 @@ describe("gateCard", () => {
     const res = gateCard({
       ...baseArgs,
       candidates: [otherSpeakerCandidate],
-      judge: {
-        label: "changed",
-        priorSentenceId: "prior-s1",
-        reason: "Changed.",
-        followUp: "On 2021-07-15 you said something different.",
-      },
+      judge: judge({ followUp: "On 2021-07-15 you said something different." }),
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("prior_wrong_speaker");
@@ -231,30 +306,27 @@ describe("gateCard", () => {
   it("rejects a prior sentence id that is not in the candidate list", () => {
     const res = gateCard({
       ...baseArgs,
-      judge: {
-        label: "changed",
-        priorSentenceId: "not-a-candidate",
-        reason: "Changed.",
+      judge: judge({
+        primaryChangedId: "not-a-candidate",
         followUp: "On 2021-07-15 you said something different.",
-      },
+      }),
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("prior_not_in_candidates");
   });
 
-  it("rejects none and decline labels", () => {
-    for (const label of ["none", "decline"]) {
-      const res = gateCard({
-        ...baseArgs,
-        judge: {
-          label,
-          priorSentenceId: "prior-s1",
-          reason: "Not a card.",
-          followUp: "",
-        },
-      });
-      expect(res.ok).toBe(false);
-      if (!res.ok) expect(res.reason).toBe(`label_not_card:${label}`);
-    }
+  it("rejects a card with neither primary id", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        relations: [{ priorSentenceId: "prior-s1", relation: "unrelated" }],
+        primaryChangedId: null,
+        primaryConsistentId: null,
+        reason: "Unrelated.",
+        followUp: "",
+      }),
+    });
+    expect(res.ok).toBe(false);
+    if (!res.ok) expect(res.reason).toBe("no_primary_id");
   });
 });

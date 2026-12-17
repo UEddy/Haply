@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:26:17.676Z",
+  "generatedAt": "2026-12-17T09:25:20.614Z",
   "cases": [
     {
       "id": "A",
@@ -136,6 +136,18 @@
           "date": "2021-06-16",
           "page": 16,
           "hearing": "CHRG-117shrg51633"
+        },
+        {
+          "quote": "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.",
+          "sentenceId": "CHRG-117shrg51633-s00347",
+          "sentenceIds": [
+            "CHRG-117shrg51633-s00347"
+          ],
+          "text": "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.",
+          "date": "2021-06-16",
+          "page": 16,
+          "hearing": "CHRG-117shrg51633",
+          "note": "Added after human review against the govinfo transcript (Yellen's own words in the same answer to Senator Thune)."
         }
       ]
     }

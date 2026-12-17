@@ -33,7 +33,8 @@ interface ReplayEvent {
     ms: number;
   };
   judge: null | {
-    priorSentenceId: string | null;
+    primaryChangedId: string | null;
+    primaryConsistentId: string | null;
   };
   outcome: string;
   outcomeLabel: string | null;
@@ -46,6 +47,15 @@ interface ReplayEvent {
       hearing: string;
       date: string;
       govinfoUrl: string;
+      sentenceId?: string;
+    };
+    latestConsistent: null | {
+      text: string;
+      page: number;
+      hearing: string;
+      date: string;
+      govinfoUrl: string;
+      sentenceId?: string;
     };
     followUp: string;
     servedBy: string;
@@ -183,6 +193,13 @@ async function main(): Promise<void> {
       const c = e.card!;
       const priorHearing = hearingMeta(c.prior.hearing);
       const currentHearing = hearingMeta(c.current.hearing);
+      const priorSentenceId =
+        c.prior.sentenceId ??
+        (c.label === "Position changed"
+          ? e.judge?.primaryChangedId ?? null
+          : e.judge?.primaryConsistentId ?? null);
+      const latest = c.latestConsistent ?? null;
+      const latestHearing = latest ? hearingMeta(latest.hearing) : null;
       return {
         index,
         label: c.label,
@@ -205,8 +222,21 @@ async function main(): Promise<void> {
           committee: priorHearing?.committee ?? null,
           shrg: priorHearing?.shrg ?? null,
           govinfoUrl: c.prior.govinfoUrl,
-          sentenceId: e.judge?.priorSentenceId ?? null,
+          sentenceId: priorSentenceId,
         },
+        latestConsistent: latest
+          ? {
+              text: latest.text,
+              page: latest.page,
+              date: latest.date,
+              hearing: latest.hearing,
+              hearingName: latestHearing ? shortName(latestHearing.title) : latest.hearing,
+              committee: latestHearing?.committee ?? null,
+              shrg: latestHearing?.shrg ?? null,
+              govinfoUrl: latest.govinfoUrl,
+              sentenceId: latest.sentenceId ?? null,
+            }
+          : null,
         followUp: c.followUp,
         model: c.servedBy,
         msToCard: c.msToCard,

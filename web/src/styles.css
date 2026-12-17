@@ -788,6 +788,39 @@ button {
   font-size: 15px;
 }
 
+.latest-consistent {
+  margin-top: 6px;
+}
+
+.latest-consistent-line {
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+  color: var(--paper-muted);
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.latest-consistent-line:hover {
+  color: var(--paper-ink);
+}
+
+.latest-consistent-quote {
+  margin-top: 6px;
+  padding-left: 8px;
+  border-left: 1px solid var(--paper-line);
+}
+
+.latest-consistent-quote .quote-text {
+  font-size: 14px;
+}
+
 .pdf-link {
   display: inline-flex;
   align-items: center;

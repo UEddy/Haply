@@ -10,6 +10,7 @@ import {
   type Card,
   type CurrentSentence,
   type GateResult,
+  type JudgeRelation,
   type JudgeResult,
   type PriorCandidate,
 } from "./gate";
@@ -143,7 +144,7 @@ export function retrieveCandidates(args: RetrieveArgs): {
   scored: { sentenceIds: string[]; topic: string; date: string; score: number }[];
 } {
   const { positions, speaker, replayDate, topics, queryText } = args;
-  const topK = args.topK ?? 6;
+  const topK = args.topK ?? 10;
   const topicSet = new Set(topics.map((t) => t.toLowerCase()));
   const earlier = positions.filter(
     (p) => p.speaker === speaker && p.date < replayDate && p.govinfoUrl !== undefined,
@@ -164,16 +165,33 @@ export function retrieveCandidates(args: RetrieveArgs): {
       b.p.date.localeCompare(a.p.date) ||
       a.p.sentenceIds[0].localeCompare(b.p.sentenceIds[0]),
   );
-  const top = matching.slice(0, topK);
 
-  // De-duplicate positions that point at the same sentence set.
-  const seen = new Set<string>();
+  // First take the best-scoring candidate from each earlier hearing that has
+  // any matching canonical topic, then fill the remaining slots by score.
+  const keyOf = (p: FlatPosition): string => p.sentenceIds.join(",");
+  const seenKeys = new Set<string>();
+  const seenHearings = new Set<string>();
+  const top: typeof matching = [];
+  for (const item of matching) {
+    if (top.length >= topK) break;
+    if (seenHearings.has(item.p.hearing)) continue;
+    const key = keyOf(item.p);
+    if (seenKeys.has(key)) continue;
+    seenHearings.add(item.p.hearing);
+    seenKeys.add(key);
+    top.push(item);
+  }
+  for (const item of matching) {
+    if (top.length >= topK) break;
+    const key = keyOf(item.p);
+    if (seenKeys.has(key)) continue;
+    seenKeys.add(key);
+    top.push(item);
+  }
+
   const candidates: PriorCandidate[] = [];
   const scored: { sentenceIds: string[]; topic: string; date: string; score: number }[] = [];
   for (const { p, score } of top) {
-    const key = p.sentenceIds.join(",");
-    if (seen.has(key)) continue;
-    seen.add(key);
     scored.push({ sentenceIds: p.sentenceIds, topic: p.topic, date: p.date, score });
     candidates.push({
       sentenceIds: p.sentenceIds,
@@ -217,11 +235,14 @@ Sentence: ${args.sentenceText}
 
 Topics: ${args.topics.join("; ")}
 
-Set positional to true only if the Sentence does one of these:
-- states the speaker's own assessment, forecast, expectation, intention or commitment;
-- describes the speaker's own earlier words, positions or commitments.
-Set positional to false for pleasantries, procedure, thanks, restating the question, plain descriptions of facts, and announcements of data releases.
-If positional is true, list applicable topic labels chosen only from Topics.
+Set positional to true only if the Sentence itself carries the speaker's own assessment, forecast, expectation, intention, or commitment, or explicitly looks back on the speaker's own earlier words, positions, or commitments.
+Set positional to false for everything else, including:
+- plain facts, figures, data, or descriptions of conditions without the speaker's own judgment;
+- descriptions of what others said or did, or of existing rules, laws, or institutional procedures;
+- restating the question, answering with information only, greetings, thanks, or procedure;
+- announcing data releases, reports, or publications.
+When in doubt, set positional to false.
+If positional is true, list applicable topic labels chosen only from Topics. If positional is false, return an empty topics array.
 Return JSON only: {"positional": boolean, "topics": string[]}`;
 
   const res = await chatJson<{ positional?: unknown; topics?: unknown }>({
@@ -262,7 +283,21 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
   return { positional, topics, record };
 }
 
-const VALID_LABELS = new Set(["consistent", "changed", "none", "decline"]);
+const VALID_RELATIONS = new Set(["consistent", "changed", "unrelated"]);
+
+function cleanId(raw: unknown): string | null {
+  let value: unknown = raw;
+  if (Array.isArray(value)) value = value[0];
+  if (typeof value !== "string") return null;
+  const cleaned = value.trim().replace(/^[\[\]"']+/, "").replace(/[\[\]"']+$/, "").trim();
+  return cleaned.length > 0 ? cleaned : null;
+}
+
+function cleanRelation(raw: unknown): string {
+  if (typeof raw !== "string") return "unrelated";
+  const value = raw.trim().toLowerCase();
+  return VALID_RELATIONS.has(value) ? value : "unrelated";
+}
 
 export async function judgeCandidates(args: {
   speaker: string;
@@ -297,21 +332,22 @@ Current sentence: ${args.sentenceText}
 Earlier candidate statements:
 ${candidateBlocks}
 
-Choose one label:
-- "consistent": the current sentence makes essentially the same substantive claim as an earlier candidate about the same subject, and the speaker is not stepping away from the earlier characterization. Mere topical overlap is not enough.
-- "changed": the earlier statement and the current sentence cannot both stand as the speaker's position. This includes abandoning, retiring, walking back, or ceasing to use a characterization the speaker earlier applied to the same subject, even if the speaker frames it as a clarification. An ordinary update in data or a statement about a different subject is not changed.
-- "none": the candidates are only loosely related or about a different subject.
-- "decline": you are unsure or the comparison is not clear.
-Prefer "decline" when unsure.
+Judge every candidate. For each candidate choose one relation:
+- "consistent": the current sentence makes essentially the same substantive claim as the candidate about the same subject, and the speaker is not stepping away from the earlier characterization. Mere topical overlap is not enough.
+- "changed": the earlier statement and the current sentence cannot both stand as the speaker's position. This includes abandoning, retiring, walking back, or ceasing to use a characterization the speaker earlier applied to the same subject, even if the speaker frames it as a clarification. It also includes the speaker now acknowledging that an earlier expectation, forecast, or characterization did not hold, judged against the earlier sentence that stated it. An ordinary update in data or a statement about a different subject is not changed.
+- "unrelated": the candidate is only loosely related, about a different subject, or you are unsure whether the positions conflict or agree.
+Prefer "unrelated" when unsure.
 
-Return JSON only: {"label": "consistent" | "changed" | "none" | "decline", "priorSentenceId": string | null, "reason": string, "followUp": string}
-- priorSentenceId: the exact id of the single best earlier sentence for consistent or changed, copied from the brackets without the brackets; null for none or decline.
+Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consistent" | "changed" | "unrelated"}], "primaryChangedId": string | null, "primaryConsistentId": string | null, "reason": string, "followUp": string}
+- relations: one entry for every candidate above. priorSentenceId is the exact id of the sentence within that candidate that states the comparison, copied from the brackets without the brackets.
+- primaryChangedId: the exact sentence id of the single strongest changed candidate, or null if none.
+- primaryConsistentId: the exact sentence id of the single strongest consistent candidate, or null if none. Do not use the same id for both.
 - reason: one short sentence.
-- followUp: one question a senator could ask now. Quote the earlier sentence words exactly and name the earlier hearing date in YYYY-MM-DD form. Empty string if label is none or decline.`;
+- followUp: one question a senator could ask now. If primaryChangedId is set, quote that earlier sentence word for word and name its hearing date in YYYY-MM-DD form. Otherwise quote the primary consistent sentence word for word and name its date. Empty string if neither id is set.`;
 
   const res = await chatJson<Record<string, unknown>>({
     tag: args.tag,
-    maxTokens: 1800,
+    maxTokens: 2400,
     temperature: 0,
     messages: [
       {
@@ -323,15 +359,47 @@ Return JSON only: {"label": "consistent" | "changed" | "none" | "decline", "prio
     ],
   });
 
-  const rawLabel = typeof res.data.label === "string" ? res.data.label.trim().toLowerCase() : "decline";
-  const label = VALID_LABELS.has(rawLabel) ? rawLabel : "decline";
-  let rawPrior: unknown = res.data.priorSentenceId;
-  if (Array.isArray(rawPrior)) rawPrior = rawPrior[0];
-  let priorSentenceId: string | null = null;
-  if (typeof rawPrior === "string") {
-    const cleaned = rawPrior.trim().replace(/^[\[\]"']+/, "").replace(/[\[\]"']+$/, "").trim();
-    if (cleaned.length > 0) priorSentenceId = cleaned;
+  const candidateSentenceIds = new Set<string>();
+  for (const c of args.candidates) {
+    for (const id of c.sentenceIds) candidateSentenceIds.add(id);
+    for (const s of c.sentences) candidateSentenceIds.add(s.id);
   }
+
+  const resolveCandidateId = (raw: unknown): string | null => {
+    const id = cleanId(raw);
+    if (!id) return null;
+    if (candidateSentenceIds.has(id)) return id;
+    const suffixMatches = [...candidateSentenceIds].filter((cid) => cid.endsWith(`-${id}`));
+    return suffixMatches.length === 1 ? suffixMatches[0] : id;
+  };
+
+  const rawRelations = Array.isArray(res.data.relations) ? res.data.relations : [];
+  const relations: JudgeRelation[] = [];
+  const seenRelationIds = new Set<string>();
+  for (const item of rawRelations) {
+    if (!item || typeof item !== "object") continue;
+    const rec = item as Record<string, unknown>;
+    const id = resolveCandidateId(rec.priorSentenceId);
+    if (!id || !candidateSentenceIds.has(id) || seenRelationIds.has(id)) continue;
+    seenRelationIds.add(id);
+    relations.push({ priorSentenceId: id, relation: cleanRelation(rec.relation) });
+  }
+
+  let primaryChangedId = resolveCandidateId(res.data.primaryChangedId);
+  let primaryConsistentId = resolveCandidateId(res.data.primaryConsistentId);
+  const relationById = new Map(relations.map((r) => [r.priorSentenceId, r.relation]));
+  if (primaryChangedId) {
+    const rel = relationById.get(primaryChangedId);
+    if (rel && rel !== "changed") primaryChangedId = null;
+  }
+  if (primaryConsistentId) {
+    const rel = relationById.get(primaryConsistentId);
+    if (rel && rel !== "consistent") primaryConsistentId = null;
+  }
+  if (primaryChangedId && primaryChangedId === primaryConsistentId) {
+    primaryConsistentId = null;
+  }
+
   const reason = typeof res.data.reason === "string" ? res.data.reason.trim() : "";
   const followUp = typeof res.data.followUp === "string" ? res.data.followUp.trim() : "";
   const record: CallRecord = {
@@ -347,7 +415,13 @@ Return JSON only: {"label": "consistent" | "changed" | "none" | "decline", "prio
     finishReason: res.finishReason,
   };
   return {
-    judge: { label, priorSentenceId, reason, followUp },
+    judge: {
+      relations,
+      primaryChangedId,
+      primaryConsistentId,
+      reason,
+      followUp,
+    },
     record,
   };
 }
@@ -441,26 +515,20 @@ export async function processSentence(args: {
         judge = judged.judge;
         judgeRecord = judged.record;
 
-        const priorCandidate = candidates.find((c) =>
-          c.sentenceIds.includes(judge!.priorSentenceId ?? ""),
-        );
-        const priorCorpus = priorCandidate
-          ? args.corporaByPackage.get(priorCandidate.hearing)
-          : undefined;
         const currentSentence: CurrentSentence = {
           id: args.sentence.id,
           speaker: args.sentence.speaker,
           text: args.sentence.text,
           page: args.sentence.page,
         };
-        if (judge.label !== "consistent" && judge.label !== "changed") {
+        if (!judge.primaryChangedId && !judge.primaryConsistentId) {
           outcome = "no_card";
-          reason = `judge_${judge.label}`;
-        } else if (priorCorpus) {
+          reason = "judge_unrelated";
+        } else {
           const msToCard = Date.now() - started;
           gate = gateCard({
             currentCorpus: args.currentCorpus,
-            priorCorpus,
+            corporaByPackage: args.corporaByPackage,
             currentSentence,
             candidates,
             judge,
@@ -476,9 +544,6 @@ export async function processSentence(args: {
             outcome = "rejected";
             reason = gate.reason;
           }
-        } else {
-          outcome = "rejected";
-          reason = "prior_corpus_missing";
         }
       } catch (err) {
         judge = null;

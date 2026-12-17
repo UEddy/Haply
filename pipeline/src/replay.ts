@@ -106,8 +106,9 @@ interface SentenceEvent {
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   escalated: boolean;
   judge: null | {
-    label: string;
-    priorSentenceId: string | null;
+    relations: { priorSentenceId: string; relation: string }[];
+    primaryChangedId: string | null;
+    primaryConsistentId: string | null;
     reason: string;
     followUp: string;
     modelRequested: string;
@@ -258,8 +259,9 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       escalated: processed.escalated,
       judge: processed.judge && judgeRecord
         ? {
-            label: processed.judge.label,
-            priorSentenceId: processed.judge.priorSentenceId,
+            relations: processed.judge.relations,
+            primaryChangedId: processed.judge.primaryChangedId,
+            primaryConsistentId: processed.judge.primaryConsistentId,
             reason: processed.judge.reason,
             followUp: processed.judge.followUp,
             modelRequested: judgeRecord.modelRequested,
@@ -287,7 +289,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     results[index] = event;
   };
 
-  const workers = Array.from({ length: 4 }, async () => {
+  const workers = Array.from({ length: 8 }, async () => {
     while (true) {
       const idx = nextIdx++;
       if (idx >= witnessSentences.length) return;

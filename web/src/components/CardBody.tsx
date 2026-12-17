@@ -1,10 +1,12 @@
+import { useState } from "react";
 import type { CardData } from "../types";
 import { formatDate, formatMs } from "../format";
 import { CopyButton } from "./CopyButton";
 import { ExternalIcon } from "./Icons";
 
 export function CardBody({ card }: { card: CardData }) {
-  const { prior, current } = card;
+  const { prior, current, latestConsistent } = card;
+  const [latestOpen, setLatestOpen] = useState(false);
   return (
     <div className="card-body">
       <section className="quote-block quote-prior" aria-label="Earlier sworn statement">
@@ -15,6 +17,33 @@ export function CardBody({ card }: { card: CardData }) {
           <span className="folio folio-paper">p. {prior.page}</span>
         </div>
         <p className="quote-text">{prior.text}</p>
+        {latestConsistent ? (
+          <div className="latest-consistent">
+            <button
+              type="button"
+              className="latest-consistent-line"
+              aria-expanded={latestOpen}
+              onClick={() => setLatestOpen((open) => !open)}
+            >
+              Consistent with this record since {formatDate(latestConsistent.date)}, p.{" "}
+              {latestConsistent.page}
+            </button>
+            {latestOpen ? (
+              <div className="latest-consistent-quote">
+                <p className="quote-text">{latestConsistent.text}</p>
+                <a
+                  className="pdf-link"
+                  href={latestConsistent.govinfoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span>Govinfo PDF</span>
+                  <ExternalIcon />
+                </a>
+              </div>
+            ) : null}
+          </div>
+        ) : null}
         <a
           className="pdf-link"
           href={prior.govinfoUrl}
