@@ -1,0 +1,50 @@
+name: media
+
+# Fetches public U.S. Senate committee video (a U.S. government work) for the demo video.
+# Output is a workflow artifact, never committed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "senate.gov ISVP URL"
+        required: true
+      name:
+        description: "output base name"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Validate inputs
+        env:
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          [[ "$URL" =~ ^https://www\.senate\.gov/isvp/\?[A-Za-z0-9=\&_.-]+$ ]] || { echo "bad url"; exit 1; }
+          [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "bad name"; exit 1; }
+      - name: Install tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install --quiet "yt-dlp==2026.12.12"
+      - name: Fetch
+        env:
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          mkdir -p out
+          yt-dlp --list-subs "$URL" | tee out/subs-list.txt || true
+          yt-dlp --write-subs --write-auto-subs --sub-langs all --sub-format vtt/srt/best \
+            -f "best[height<=720]/best" -o "out/$NAME.%(ext)s" "$URL"
+          ls -la out
+          for f in out/*.mp4 out/*.mkv out/*.ts; do [[ -f "$f" ]] && ffprobe -hide_banner "$f" 2>&1 | tail -5; done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.name }}
+          path: out/
+          retention-days: 7
