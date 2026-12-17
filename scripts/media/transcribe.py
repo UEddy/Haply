@@ -33,3 +33,11 @@ with open(out_txt, "w") as txt:
 with open(out_json, "w") as f:
     json.dump({"duration": info.duration, "segments": rows}, f)
 print("segments", len(rows), "duration", info.duration)
+
+# Print the segments around the demo lines in the job log, so the timestamps can be read from the run.
+for i, r in enumerate(rows):
+    t = r["text"].lower()
+    if "retire" in t or "transitory" in t or "temporary" in t:
+        for k in range(max(0, i - 1), min(len(rows), i + 2)):
+            print(f'{rows[k]["start"]:9.2f} {rows[k]["end"]:9.2f}  {rows[k]["text"]}')
+        print("--")
