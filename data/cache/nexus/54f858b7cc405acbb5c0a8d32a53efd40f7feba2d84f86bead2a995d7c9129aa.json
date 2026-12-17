@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"inflation\", \"supply chain\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 453,
-    "completionTokens": 267,
-    "totalTokens": 720,
-    "cost": 0.0005703749999999999,
+    "completionTokens": 258,
+    "totalTokens": 711,
+    "cost": 0.00054585,
     "finishReason": "stop"
   }
 }

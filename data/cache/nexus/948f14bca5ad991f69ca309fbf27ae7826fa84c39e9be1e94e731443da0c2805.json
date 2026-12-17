@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00865\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00396\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns a planned discussion about accelerating taper and seeing more data, while the earlier statements address different subjects or earlier stages of taper; no substantive agreement or conflict is established.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2192,
+    "completionTokens": 3590,
+    "totalTokens": 5782,
+    "cost": 0.0061776,
+    "finishReason": "stop"
+  }
+}

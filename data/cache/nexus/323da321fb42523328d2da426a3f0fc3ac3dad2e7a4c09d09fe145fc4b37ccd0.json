@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s00612\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00988\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00367\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01188\",\"reason\":\"The current expectation that inflationary pressures will subside in the second half of next year is consistent with the earlier characterization of pandemic-related factors as temporary and expected to abate over time.\",\"followUp\":\"On 2021-07-15 you said, \\\"We can identify a half-dozen things just like that, and they look very much like temporary factors that will abate over time.\\\" Which of those factors do you now expect to subside in the second half of next year, and what changed in your timeline?\"}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2080,
-    "completionTokens": 2186,
-    "totalTokens": 4266,
-    "cost": 0.004059,
-    "finishReason": "stop"
+    "completionTokens": 2400,
+    "totalTokens": 4480,
+    "cost": 0.00438,
+    "finishReason": "length"
   }
 }

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence asserts a need for price stability in the context of labor-market recovery, while the earlier statements concern the Fed’s mandate, focus, or inflation expectations; none makes the same substantive claim.\",\"followUp\":\"\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1964,
-    "completionTokens": 4800,
-    "totalTokens": 6764,
-    "cost": 0.007262505,
-    "finishReason": "length"
+    "completionTokens": 4687,
+    "totalTokens": 6651,
+    "cost": 0.0070930049999999994,
+    "finishReason": "stop"
   }
 }

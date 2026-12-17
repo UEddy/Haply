@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00450\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00459\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00354\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01028\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00655\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00134\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current remark concerns the short-term stimulative effect of unfunded spending, while the candidates address fiscal sustainability, the Fed's fiscal role, deficit funding or definition, or household spending, so none makes the same substantive claim.\",\"followUp\":\"\"}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1922,
-    "completionTokens": 1122,
-    "totalTokens": 3044,
-    "cost": 0.0024037499999999996,
-    "finishReason": "stop"
+    "completionTokens": 2400,
+    "totalTokens": 4322,
+    "cost": 0.00432075,
+    "finishReason": "length"
   }
 }

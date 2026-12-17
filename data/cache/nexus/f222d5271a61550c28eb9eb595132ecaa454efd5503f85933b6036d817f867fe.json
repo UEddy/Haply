@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"banking system strength\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 362,
-    "completionTokens": 123,
-    "totalTokens": 485,
-    "cost": 0.00032025,
+    "completionTokens": 130,
+    "totalTokens": 492,
+    "cost": 0.00024549,
     "finishReason": "stop"
   }
 }

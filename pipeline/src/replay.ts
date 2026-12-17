@@ -482,7 +482,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     metrics,
   };
 
-  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-auto.json`);
+  const suffix = args.fresh ? "fresh" : "auto";
+  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-${suffix}.json`);
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
 
   console.log(`[replay] wrote ${outPath}`);

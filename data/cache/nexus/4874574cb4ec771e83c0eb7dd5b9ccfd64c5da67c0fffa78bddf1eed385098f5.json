@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00201\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00201\",\"reason\":\"The current statement that the new variant is a risk to the baseline is consistent with Powell's earlier statement that risks to the outlook remain.\",\"followUp\":\"On 2021-09-28 you said, \\\"The path of the economy continues to depend on the course of the virus, and risks to the outlook remain.\\\" How does the new variant risk to the baseline compare with the risks you described then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2084,
+    "completionTokens": 1822,
+    "totalTokens": 3906,
+    "cost": 0.0034534949999999996,
+    "finishReason": "stop"
+  }
+}

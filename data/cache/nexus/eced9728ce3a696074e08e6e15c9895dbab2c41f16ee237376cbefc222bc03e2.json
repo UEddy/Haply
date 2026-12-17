@@ -3,9 +3,9 @@
     "content": "{\"positional\": false, \"topics\": []}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 393,
-    "completionTokens": 87,
-    "totalTokens": 480,
-    "cost": 0.000277875,
+    "completionTokens": 85,
+    "totalTokens": 478,
+    "cost": 0.00027193499999999995,
     "finishReason": "stop"
   }
 }

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
-    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
-    "promptTokens": 1973,
-    "completionTokens": 2400,
-    "totalTokens": 4373,
-    "cost": 0.004339875,
-    "finishReason": "length"
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00419\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00131\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00312\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00314\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"changed\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00421\", \"primaryConsistentId\": \"CHRG-117shrg52157-s00195\", \"reason\": \"Powell now says inflationary factors will linger well into next year, stepping away from his March characterization of the pressure as transitory or temporary, while remaining consistent with his September statement that elevated inflation would persist before moderating.\", \"followUp\": \"In March you said \\\"We expect that they will be transitory or temporary\\\" (2021-03-24); given that you now say factors pushing inflation upward will linger well into next year, do you still consider this inflation transitory, and if not, when did that view change?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2014,
+    "completionTokens": 597,
+    "totalTokens": 2611,
+    "cost": 0.005437279999999999,
+    "finishReason": "stop"
   }
 }

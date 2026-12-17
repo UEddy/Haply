@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00607\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00607\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00128\",\"reason\":\"Powell now puts 2021 GDP growth at about 5 percent, below his earlier 6-to-7 percent range, while his fastest-in-years characterization remains consistent with his July statement.\",\"followUp\":\"In your 2021-02-23 testimony, you said, \\\"In the range of 6 to 7 percent.\\\" Today you say GDP appears on track to grow about 5 percent in 2021—what changed in your forecast?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00607\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00607\",\"primaryConsistentId\":\"s00128\",\"reason\":\"The current 5 percent 2021 GDP forecast matches Powell's earlier fastest-in-decades claim but is below his February 6 to 7 percent range.\",\"followUp\":\"On 2021-02-23, you said, \\\"In the range of 6 to 7 percent.\\\" What changed in your assessment of 2021 GDP growth?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1775,
-    "completionTokens": 4041,
-    "totalTokens": 5816,
-    "cost": 0.00612222,
+    "completionTokens": 6112,
+    "totalTokens": 7887,
+    "cost": 0.00922872,
     "finishReason": "stop"
   }
 }

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"The current sentence says asset purchases served the purpose of supporting the economy through lower rates, consistent with Powell's earlier statement that the purchases add to accommodation; no candidate conflicts.\",\"followUp\":\"On 2021-09-28 you said, \\\"Right now, we are buying $120 billion worth of securities every month, and all of those purchases add to accommodation.\\\" With tapering underway, do you still say the remaining purchases are adding accommodation to support the economy?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"The current sentence says the asset purchases served their economic-support purpose, consistent with Powell's earlier statement that those purchases add to accommodation; the other candidates concern different aspects of policy.\",\"followUp\":\"On 2021-09-28 you said, \\\"Right now, we are buying $120 billion worth of securities every month, and all of those purchases add to accommodation.\\\" How do you assess the accommodation still being added as tapering proceeds?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1902,
-    "completionTokens": 4167,
-    "totalTokens": 6069,
-    "cost": 0.00693435,
+    "completionTokens": 3027,
+    "totalTokens": 4929,
+    "cost": 0.005224349999999999,
     "finishReason": "stop"
   }
 }

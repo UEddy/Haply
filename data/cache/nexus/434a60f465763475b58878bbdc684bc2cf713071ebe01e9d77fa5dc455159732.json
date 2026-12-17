@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00956\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":null,\"reason\":\"The current sentence directly reverses Powell's July 15 statement",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00956\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s01191\",\"primaryConsistentId\":null,\"reason\":\"The current sentence directly contradicts Powell's July statement that broad price pressures were not yet visible, while the other candidates concern different inflation topics or are only loosely related.\",\"followUp\":\"On 2021-07-15 you said, \\\"We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.\\\" Today you say price increases have spread much more broadly; what changed in your assessment?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2405,
-    "completionTokens": 4800,
-    "totalTokens": 7205,
-    "cost": 0.007265445,
-    "finishReason": "length"
+    "completionTokens": 4645,
+    "totalTokens": 7050,
+    "cost": 0.00785688,
+    "finishReason": "stop"
   }
 }

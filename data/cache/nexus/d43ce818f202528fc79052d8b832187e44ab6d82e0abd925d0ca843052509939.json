@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"fed governance\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 379,
-    "completionTokens": 262,
-    "totalTokens": 641,
-    "cost": 0.000535125,
+    "completionTokens": 141,
+    "totalTokens": 520,
+    "cost": 0.000353625,
     "finishReason": "stop"
   }
 }

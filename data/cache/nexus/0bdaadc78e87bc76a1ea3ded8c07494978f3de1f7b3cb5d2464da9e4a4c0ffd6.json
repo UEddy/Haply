@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00915\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00895\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01062\",\"reason\":\"The current statement reiterates that ending the pandemic is the top priority and notes slower-than-expected participation recovery, which is compatible with earlier statements; no clear reversal appears.\",\"followUp\":\"On 2021-09-28 you said, \\\"In my view, the most important thing is to get control of the pandemic.\\\" Today you said getting past the pandemic is the single most important thing; how does the slower-than-expected recovery in labor force participation affect your view of when the labor market can fully recover?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1917,
-    "completionTokens": 4800,
-    "totalTokens": 6717,
-    "cost": 0.007918875,
-    "finishReason": "length"
+    "completionTokens": 4602,
+    "totalTokens": 6519,
+    "cost": 0.006964784999999999,
+    "finishReason": "stop"
   }
 }

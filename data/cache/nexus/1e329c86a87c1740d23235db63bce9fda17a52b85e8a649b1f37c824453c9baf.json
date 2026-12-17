@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00535\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00259\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00184\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00204\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00196\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01013\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00800\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01143\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00296\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00155\", \"relation\": \"consistent\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00535\", \"primaryConsistentId\": \"CHRG-117shrg48918-s00155\", \"reason\": \"Powell now says policy is adapting to elevated inflation risk, stepping away from his earlier stance that policy must remain accommodative, while remaining consistent with his stated readiness to adjust policy if inflation moved persistently beyond goal.\", \"followUp\": \"On 2021-02-23 you said \\\"Monetary policy is accommodative, and it needs to continue to be accommodative\\\" — what specifically changed between then and now that requires policy to adapt rather than remain accommodative?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 2064,
-    "completionTokens": 481,
-    "totalTokens": 2545,
-    "cost": 0.00265418,
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00155\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00155\",\"reason\":\"The current statement that policy will continue to adapt is consistent with Powell's earlier statement that the Fed would be prepared to adjust policy if inflation moved materially and persistently beyond goal-consistent levels.\",\"followUp\":\"On 2021-07-15 you said, \\\"As always, in assessing the appropriate stance of monetary policy, we will continue to monitor the implications of incoming information for the economic outlook and would be prepared to adjust the stance of monetary policy as appropriate if we saw signs that the path of inflation or longer-term inflation expectations were moving materially and persistently beyond levels consistent with our goal.\\\" What specific inflation signs would cause the Fed to adjust policy now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2053,
+    "completionTokens": 2129,
+    "totalTokens": 4182,
+    "cost": 0.0032563049999999997,
     "finishReason": "stop"
   }
 }

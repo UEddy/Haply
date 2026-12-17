@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s00709\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00132\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00223\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00913\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00709\",\"reason\":\"The current sentence restates Powell's earlier view that maximum employment remains unmet and that employment and labor force participation still have ground to cover; no earlier characterization is walked back.\",\"followUp\":\"On 2021-02-23 you said, 'We think we have significant ground to cover before we get even close to maximum employment, and we hope to do everything we can to speed that process.' Today you say there is still ground to cover for both employment and labor force participation; which indicators will you use to judge when that ground has been covered?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00913\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00709\",\"reason\":\"The current statement reiterates that maximum employment has not yet been reached and that employment and labor force participation still have ground to cover, matching earlier sworn statements without abandoning any prior characterization.\",\"followUp\":\"On 2021-02-23, you said, 'We think we have significant ground to cover before we get even close to maximum employment, and we hope to do everything we can to speed that process.' What specific progress toward maximum employment and labor force participation have you seen since then?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2015,
-    "completionTokens": 3618,
-    "totalTokens": 5633,
-    "cost": 0.006182625,
+    "completionTokens": 3568,
+    "totalTokens": 5583,
+    "cost": 0.00541452,
     "finishReason": "stop"
   }
 }

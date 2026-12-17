@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00439\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00965\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00300\",\"reason\":\"The current sentence restates the earlier pandemic/reopening supply-demand imbalance explanation and does not walk back any prior characterization.\",\"followUp\":\"On 2021-09-28 you said, 'And this is really a mismatch between demand and supply, and we need those supply blockages to alleviate, to abate before inflation can come down.' Do you still attribute today's higher prices to that same demand-supply mismatch?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2095,
-    "completionTokens": 4800,
-    "totalTokens": 6895,
-    "cost": 0.00726312,
-    "finishReason": "length"
+    "completionTokens": 3679,
+    "totalTokens": 5774,
+    "cost": 0.00558162,
+    "finishReason": "stop"
   }
 }

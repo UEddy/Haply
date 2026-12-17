@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation, not subtract it\",\"currentPhrase\":\"wrapping up the taper of our asset purchases\",\"reason\":\"The earlier statement planned continued accommodation well into next year, while the current statement says it is appropriate to consider ending the taper sooner.\"}",
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation\",\"currentPhrase\":\"wrapping up the taper\",\"reason\":\"Earlier he planned to keep adding accommodation until well into the middle of next year; now he says it is appropriate to consider ending asset purchases sooner.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 786,
-    "completionTokens": 488,
-    "totalTokens": 1274,
-    "cost": 0.00078567,
+    "completionTokens": 482,
+    "totalTokens": 1268,
+    "cost": 0.00077667,
     "finishReason": "stop"
   }
 }

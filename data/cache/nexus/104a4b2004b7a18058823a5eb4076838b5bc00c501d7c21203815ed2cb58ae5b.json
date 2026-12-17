@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"labor market\", \"supply chain\", \"pandemic conditions\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 421,
-    "completionTokens": 252,
-    "totalTokens": 673,
-    "cost": 0.000535875,
+    "completionTokens": 210,
+    "totalTokens": 631,
+    "cost": 0.000472875,
     "finishReason": "stop"
   }
 }

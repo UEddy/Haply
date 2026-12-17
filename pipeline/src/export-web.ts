@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalTopic, ensureTopicMap } from "./topics";
@@ -63,6 +63,7 @@ interface ReplayEvent {
   };
   cardIndex: number | null;
   msToCard: number | null;
+  allCallsUncached?: boolean;
 }
 
 interface ReplayFile {
@@ -104,6 +105,8 @@ interface ReplayFile {
       completionTokens: number;
       totalTokens: number;
       calls: number;
+      cachedCalls?: number;
+      uncachedCalls?: number;
     };
     modelsServed: Record<string, number>;
   };
@@ -163,9 +166,29 @@ function shortName(title: string): string {
 async function main(): Promise<void> {
   mkdirSync(outDir, { recursive: true });
 
-  const replay = readJson<ReplayFile>(
-    resolve(dataDir, "replays", `${REPLAY_ID}-${SPEAKER}-auto.json`),
+  const replayPath = resolve(
+    dataDir,
+    "replays",
+    `${REPLAY_ID}-${SPEAKER}-fresh.json`,
   );
+  if (!existsSync(replayPath)) {
+    throw new Error(
+      `Missing fresh replay file ${replayPath}. Run the replay with --fresh first; cached replays are not exported to web/.`,
+    );
+  }
+  const replay = readJson<ReplayFile>(replayPath);
+  const cachedCalls = replay.metrics.tokens.cachedCalls ?? 0;
+  const uncachedCalls = replay.metrics.tokens.uncachedCalls;
+  const cachedEvents = replay.events.filter((e) => e.allCallsUncached === false);
+  if (
+    cachedCalls > 0 ||
+    (uncachedCalls !== undefined && uncachedCalls < replay.metrics.tokens.calls) ||
+    cachedEvents.length > 0
+  ) {
+    throw new Error(
+      `Refusing to export ${replayPath}: it contains cached calls (cachedCalls=${cachedCalls}, events with cached calls=${cachedEvents.length}). Re-run the replay with --fresh.`,
+    );
+  }
   const hearings = readJson<HearingRow[]>(resolve(dataDir, "hearings.json"));
   const positionsFile = readJson<PositionsFile>(
     resolve(dataDir, "positions", `${SPEAKER}.json`),

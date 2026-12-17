@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"middle of next year\",\"currentPhrase\":\"a few months earlier\",\"reason\":\"The earlier statement planned to keep adding accommodation until well into the middle of next year, while the current statement says it is appropriate to discuss ending purchases a few months earlier.\"}",
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation\",\"currentPhrase\":\"wrap up our purchases\",\"reason\":\"The earlier statement planned continued accommodation until well into the middle of next year, while the current statement says it may be appropriate to end purchases a few months earlier.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 684,
-    "completionTokens": 647,
-    "totalTokens": 1331,
-    "cost": 0.001023405,
+    "completionTokens": 1264,
+    "totalTokens": 1948,
+    "cost": 0.001948905,
     "finishReason": "stop"
   }
 }

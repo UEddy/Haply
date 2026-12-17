@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"pandemic conditions\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 434,
-    "completionTokens": 203,
-    "totalTokens": 637,
-    "cost": 0.00046725,
+    "completionTokens": 255,
+    "totalTokens": 689,
+    "cost": 0.0005452499999999999,
     "finishReason": "stop"
   }
 }

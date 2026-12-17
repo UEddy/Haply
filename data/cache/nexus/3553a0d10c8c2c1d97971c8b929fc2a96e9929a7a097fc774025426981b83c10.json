@@ -3,9 +3,9 @@
     "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"clearly temporary\",\"currentPhrase\":\"retire that word\",\"reason\":\"The earlier statement characterized the relevant items as clearly temporary, while the current statement withdraws the word used for that characterization and calls for explaining it differently.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 674,
-    "completionTokens": 382,
-    "totalTokens": 1056,
-    "cost": 0.0008257499999999999,
+    "completionTokens": 376,
+    "totalTokens": 1050,
+    "cost": 0.0007307549999999999,
     "finishReason": "stop"
   }
 }

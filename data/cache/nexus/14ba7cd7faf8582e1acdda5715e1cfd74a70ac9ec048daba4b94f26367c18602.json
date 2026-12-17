@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"pulls those people in\",\"currentPhrase\":\"without any improvement in labor supply\",\"reason\":\"The earlier statement characterized a strong labor market as pulling people into the labor force, while the current statement reports strong labor market data without any improvement in labor supply, departing from that characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 604,
+    "completionTokens": 683,
+    "totalTokens": 1287,
+    "cost": 0.0010768050000000001,
+    "finishReason": "stop"
+  }
+}

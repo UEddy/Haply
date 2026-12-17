@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00915\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00786\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00190\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00910\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00905\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00227\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00690\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00912\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00987\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00910\", \"reason\": \"Powell's current statement that participation recovery will take longer aligns with his earlier view that participation recovery lags and remains possible, with no conflict.\", \"followUp\": \"In July you said \\\"Labor force participation tends to lag—recovery tends to lag, you know, unemployment recovery\\\" (2021-07-15); given that it is now taking longer than expected, what specific causes are now holding participation back, and what would you now estimate the timeline to be?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 1960,
-    "completionTokens": 536,
-    "totalTokens": 2496,
-    "cost": 0.0051024,
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00915\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00905\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00227\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00912\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00987\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00910\",\"reason\":\"The current statement aligns with Powell's earlier statement that labor force participation recovery lags unemployment recovery, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, 'Labor force participation tends to lag—recovery tends to lag, you know, unemployment recovery.' Given your statement today that it will take longer to get labor force participation back, what specific causes are now delaying that recovery?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1943,
+    "completionTokens": 3788,
+    "totalTokens": 5731,
+    "cost": 0.005743979999999999,
     "finishReason": "stop"
   }
 }

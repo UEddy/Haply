@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00191\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00920\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00253\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00140\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00975\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01064\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00910\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00686\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00138\", \"primaryConsistentId\": \"CHRG-117shrg47083-s00191\", \"reason\": \"Powell now describes rapid labor market improvement with diminishing slack, whereas in February 2021 he said the pace of improvement in the labor market had slowed, though by March he had already noted recent improvement.\", \"followUp\": \"In February you testified that \\\"As with overall economic activity, the pace of improvement in the labor market has slowed\\\" (2021-02-23); what changed between then and now that led you to describe rapid improvement and diminishing slack?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 1851,
-    "completionTokens": 465,
-    "totalTokens": 2316,
-    "cost": 0.0046374,
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00920\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00911\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00191\",\"reason\":\"The current sentence is consistent with the March 2021 statement that labor market conditions had improved, while the other candidates address different labor-market topics or earlier data updates.\",\"followUp\":\"On 2021-03-24 you said, 'As with overall economic activity, conditions in the labor market have recently improved.' Today you describe rapid improvement and diminishing slack—what measures show that the improvement is now rapid and broad-based?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1835,
+    "completionTokens": 2360,
+    "totalTokens": 4195,
+    "cost": 0.004228124999999999,
     "finishReason": "stop"
   }
 }

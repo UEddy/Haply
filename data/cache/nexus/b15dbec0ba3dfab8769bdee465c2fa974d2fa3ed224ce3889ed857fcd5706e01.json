@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"not subtract it\",\"currentPhrase\":\"so yes\",\"reason\":\"The earlier statement planned to keep adding accommodation and not subtract it until well into",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 642,
+    "completionTokens": 400,
+    "totalTokens": 1042,
+    "cost": 0.0008407499999999999,
+    "finishReason": "length"
+  }
+}

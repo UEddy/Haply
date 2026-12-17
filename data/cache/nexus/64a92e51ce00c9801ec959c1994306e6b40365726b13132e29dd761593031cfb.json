@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00907\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00659\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00190\",\"reason\":\"The current statement aligns with earlier sworn characterizations that the banking system is strong and well capitalized, and no candidate contradicts it.\",\"followUp\":\"On 2021-07-15 you said, \\\"So the financial system is strong, and the banks are strong.\\\" What specific measures of capital, liquidity, and asset quality support your current statement that the banking system is strong?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00907\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00659\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00190\",\"reason\":\"The current statement aligns most directly with Powell's earlier statement that the financial system and banks are strong; the other candidates are either consistent strength characterizations or unrelated narrower topics.\",\"followUp\":\"On 2021-07-15 you said, \\\"So the financial system is strong, and the banks are strong.\\\" What are the most significant systemic threats to that strength today?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1881,
-    "completionTokens": 2123,
-    "totalTokens": 4004,
-    "cost": 0.0038898749999999997,
+    "completionTokens": 2048,
+    "totalTokens": 3929,
+    "cost": 0.003133515,
     "finishReason": "stop"
   }
 }

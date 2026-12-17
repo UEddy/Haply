@@ -120,6 +120,8 @@ The check wording was revised twice (task 004d and task 004e) after seeing resul
 
 Correct: 22 of 24 (synthetic cases evaluated in memory only; never exported to web/)
 
+The synthetic cases are dated 2022-12-01, after the Nov 30, 2021 hearing, so for `syn-c02` and `syn-c08` the record already holds "I think it is probably a good time to retire that word" and the check matched against it. The synthetic cases, their expected labels and the scoring are unchanged.
+
 | Case | Expected | Card label | Judge label | Screen positional | Correct |
 |---|---|---|---|---|---|
 | syn-r01 | changed | Position changed | changed | true | yes |
@@ -291,3 +293,71 @@ Latency and answer-timing below come from one uncached run of the Nov 30, 2021 r
 | CHRG-117shrg55411 | yellen | 396 | 233 | 58.8% | 96 | 0 | 18492 | 851 | 837 | 0.017440964999999996 |
 | CHRG-117shrg48918 | powell | 429 | 286 | 66.7% | 130 | 1 | 23683 | 955 | 941 | 0.024260089999999998 |
 | CHRG-117shrg52157 | yellen | 257 | 152 | 59.1% | 56 | 0 | 13193 | 514 | 508 | 0.014738745 |
+
+## Web replay (uncached run)
+
+- Run date: 2026-12-17 (generated 2026-12-17T13:24:51.000Z)
+- Source file: `data/replays/CHRG-117shrg52248-powell-fresh.json`
+- Calls: 484 (cached 0, uncached 484)
+- Escalation: 126 of 215 sentences (58.6%)
+- p50 ms to card: 10057
+- p95 ms to card: 22806
+- Cards that appeared before the answer ended: 45 of 71 timed cards (63.4%)
+- Sum of `usage.cost`: 1.1518751100000002
+- Models served: deepseek-v4p1-flash-1214-ultrafast (481), glm-5p3 (3)
+- Card for "I think it is probably a good time to retire that word" against "So—and we think that those things are clearly temporary.": present, `msToCard` 6277
+
+### Position changed cards (13)
+
+- Current: "Recent data suggest that the post-September decline in cases corresponded to a pickup in economic growth, and GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117shrg52248, 2021-11-30, page 7)
+  Prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
+  `msToCard`: 22806
+  Follow-up: "On 2021-02-23, you said, \"In the range of 6 to 7 percent.\" What changed in your assessment of 2021 GDP growth?"
+- Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248, 2021-11-30, page 8)
+  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
+  `msToCard`: 8253
+  Follow-up: "On 2021-03-24, you said: \"We expect that they will be transitory or temporary.\" Do you still stand by that?"
+- Current: "So I think the word ‘‘transitory’’ has different meanings to different people." (CHRG-117shrg52248, 2021-11-30, page 11)
+  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
+  `msToCard`: 12458
+  Follow-up: "You said on 2021-03-24: “We expect that they will be transitory or temporary.” What did you mean by “transitory” then, and does it have the same meaning now?"
+- Current: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." (CHRG-117shrg52248, 2021-11-30, page 11)
+  Prior: "So—and we think that those things are clearly temporary." (CHRG-117shrg48918, 2021-07-15, page 24)
+  `msToCard`: 6277
+  Follow-up: "On 2021-07-15 you said, \"So—and we think that those things are clearly temporary.\" Now you say it is time to retire the word \"transitory\"; what exactly do you mean now, and are you stepping away from that earlier characterization?"
+- Current: "I think when enhanced unemployment insurance ran off and schools reopened and vaccination came, we all thought there would be a significant increase in labor supply and it has not happened." (CHRG-117shrg52248, 2021-11-30, page 12)
+  Prior: "It is also schools reopening in the fall, which should help as well." (CHRG-117shrg48918, 2021-07-15, page 40)
+  `msToCard`: 15565
+  Follow-up: "On 2021-07-15 you said, \"It is also schools reopening in the fall, which should help as well.\" Given that schools have reopened and you now say the expected significant increase in labor supply has not happened, what explains why that help did not materialize?"
+- Current: "I do think that the threat of persistently higher inflation has grown." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+  `msToCard`: 12495
+  Follow-up: "On 2021-03-24 you said, \"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\" Given your statement today that the threat of persistently higher inflation has grown, what changed in your assessment?"
+- Current: "I think we can now see, certainly through the middle of next year, it is an expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+  `msToCard`: 21437
+  Follow-up: "On 2021-02-23 you said, \"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.\" How do you reconcile that with your statement today that inflation pressures will linger through the middle of next year?"
+- Current: "But yes, right into the middle of next year, and that is our expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+  `msToCard`: 13527
+  Follow-up: "On 2021-02-23 you said, \"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.\" How do you reconcile that with your expectation today that inflation pressures will linger into the middle of next year?"
+- Current: "Remember that every dollar of asset purchases actually adds accommodation to the economy, but at this point the economy is very strong and inflationary pressures are high, and it is therefore appropriate, in my view, to consider wrapping up the taper of our asset purchases, which we actually announced at the November meeting, perhaps a few months sooner." (CHRG-117shrg52248, 2021-11-30, page 15)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+  `msToCard`: 12179
+  Follow-up: "On 2021-09-28 you said, \"We would continue to add accommodation, not subtract it, until well into the middle of next year.\" Given your statement today about considering wrapping up the taper a few months sooner, what changed in your assessment?"
+- Current: "You asked about the taper, so yes." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+  `msToCard`: 22120
+  Follow-up: "On 2021-09-28 you said, \"We would continue to add accommodation, not subtract it, until well into the middle of next year.\" Are you now walking that back by considering a faster taper?"
+- Current: "As I mentioned earlier, since the last meeting, we have seen basically elevated inflation pressures, we have seen very strong labor market data without any improvement in labor supply, and we have seen strong spending data too." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "We saw that what a really strong labor market does is it pulls those people in and also pulls people in who are on the sidelines or keeps people from leaving." (CHRG-117shrg48918, 2021-07-15, page 32)
+  `msToCard`: 25823
+  Follow-up: "On 2021-07-15 you said, \"We saw that what a really strong labor market does is it pulls those people in and also pulls people in who are on the sidelines or keeps people from leaving.\" Today you say we have seen very strong labor market data without any improvement in labor supply—how do you reconcile those?"
+- Current: "That means it is appropriate, I think, for us to discuss at our next meeting, which is in a couple weeks, whether it will be appropriate to wrap up our purchases a few months earlier, as I mentioned." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+  `msToCard`: 19308
+  Follow-up: "On 2021-09-28 you said, \"We would continue to add accommodation, not subtract it, until well into the middle of next year.\" Given today's discussion of wrapping up purchases a few months earlier, what changed?"
+- Current: "And also we have said that we do see these inflationary pressures as now being sustained well into next year." (CHRG-117shrg52248, 2021-11-30, page 36)
+  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
+  `msToCard`: 21697
+  Follow-up: "On 2021-03-24 you said, 'We expect that they will be transitory or temporary.' How do you reconcile that with your statement today that inflationary pressures are now being sustained well into next year?"
