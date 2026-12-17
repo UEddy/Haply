@@ -1,7 +1,7 @@
 # Haply demo video: script for Eddy to read
 
 Read it in your own voice (the rules ban AI voiceovers; any language is allowed).
-Numbers in {braces} get filled in from the final eval report before you record.
+Every number below comes from data/evals/report.md (the uncached web replay run of Dec 17) or the run reports in .agent/runs. The only {braces} left are yours to fill.
 Lines in [brackets] are what is on screen, not spoken.
 
 ## 0:00 Cold open (about 8 s)
@@ -22,23 +22,23 @@ If either quote doesn't match the transcript exactly, there's no card.
 
 ## 1:00 How I used Nexus (about 30 s)
 I built it with Claude Code as my coding agent, running on GitHub Actions and pointed at Fireworks Nexus with the model set to Nexus Auto.
-I wrote each task and reviewed each run. Auto picked the model per turn: {coding model split, from the run reports}.
+I wrote each task and reviewed each run. Auto picked the model per turn: a DeepSeek flash model for almost every turn, and a GLM model for a few.
 Haply calls Nexus Auto at runtime too. It screens every sentence of testimony and only escalates the ones that look like a position.
-On the Nov 30 hearing, {escalation rate} of sentences went up, at {cost per hearing hour} per hearing hour.
+On the Nov 30 hearing, about 59 percent of sentences went up to the judge, and the whole hearing cost about 42 cents per hour of video.
 
 ## 1:30 Demo (about 45 s)
 [Replay screen: the Nov 30 hearing plays sentence by sentence.]
 Here's the real Nov 30 hearing, replayed from the transcript.
 [Card lands on "retire that word".]
-Powell says it's time to retire that word, and the card lands in {time to card}: July 15, page 24, "clearly temporary", with a follow-up question ready.
+Powell says it's time to retire that word, and the card lands about six seconds later: July 15, page 24, "clearly temporary", with a follow-up question ready.
 [Record screen: Powell's timeline on inflation.]
-This is his record on inflation across {n} hearings, with the point where his position changed.
+This is his record on inflation across eight hearings, with the point where his position changed.
 [Evals panel.]
-On real reversals it caught {catch rate}, with {false cards per hour} weak cards per hearing hour on hearings with no reversal.
+On four real reversals I labelled by hand, it caught two. I'd rather miss one than put a wrong card in front of a senator.
 
 ## 2:15 My favorite Nexus feature (about 15 s)
 My favorite feature about Fireworks Nexus is {your pick}.
-{Example from the build. Suggestion: "that every response tells me which model served it. In Haply, a flash model screened most sentences and a stronger model only judged the hard ones, and I can show you exactly which."}
+{Example from the build. A suggestion you can check in data/evals/report.md: "Auto, and that every response says which model served it. On the Nov 30 replay Auto used a DeepSeek flash model for 481 of 484 calls and a GLM model for 3, and I never had to pick."}
 
 ## 2:30 Close (about 5 s)
 [Haply wordmark. Repo link. "Video: U.S. Senate Committee on Banking, Housing, and Urban Affairs. Transcripts: govinfo.gov."]

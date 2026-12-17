@@ -32,9 +32,22 @@ Haply records, for every call, which model Nexus Auto served, the tokens used, t
 
 ## Evaluation
 
-_Results to be added from `data/evals/report.md` after the final run._
+Every number here comes from [`data/evals/report.md`](data/evals/report.md).
 
-The test set has three parts: real reversals with both statements under oath, made-up cases, and hearings with no reversal (to count wrong cards per hearing hour).
+**The Nov 30, 2021 replay.** One uncached run on Dec 17, 2026. It is the run the live replay shows.
+- Sentences: 215 of Powell's sentences were screened, and 126 (58.6%) went up to the judge.
+- Cards: 71 in all, 13 of them "Position changed".
+- Time to card: p50 10.1 s, p95 22.8 s. 45 of 71 cards appeared before the answer ended on the replay clock.
+- Cost: 484 Nexus calls. The API's `usage.cost` came to $1.15, about $0.42 per hour of the committee's 2 h 46 min video.
+- Models: Nexus Auto served 481 calls with `deepseek-v4p1-flash-1214-ultrafast` and 3 with `glm-5p3`.
+
+**Real reversals.** Four pairs, labelled by hand, with both statements under oath. Haply caught 2 of 4 (A and D). For B and C it showed a "Position changed" card against a different earlier sentence than the labelled one, so those don't count.
+
+**Made-up cases.** 22 of 24 correct. The two misses are restatements dated after Nov 30, 2021, when the record already holds "retire that word". The report explains them.
+
+**Control hearings.** The Jul 15, 2021 Powell hearing and the Sep 28, 2021 Yellen hearing were chosen as hearings with no reversal. They got 5 and 0 "Position changed" cards. In our reading, at least two of the five Jul 15 cards are real revisions, for example "bigger than certainly I expected". So that hearing was not free of reversals, and 5 is an upper bound on wrong cards there.
+
+**How the check was tuned.** The check that runs before a "Position changed" card was reworded twice after seeing results on these same cases (tasks 004d and 004e). These numbers are not from a held-out set.
 
 ## How it was built
 

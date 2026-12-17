@@ -14,7 +14,7 @@ const size = { width: 1920, height: 1080, fps: FPS };
 
 // Totals from the "Models chosen by Nexus Auto" tables in .agent/runs/ (recount before the final render).
 const codingModels = [
-  { model: "deepseek-v4p1-flash-1214-ultrafast", messages: 1019 },
+  { model: "deepseek-v4p1-flash-1214-ultrafast", messages: 1412 },
   { model: "glm-5p3", messages: 23 },
 ];
 

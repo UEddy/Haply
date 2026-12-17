@@ -74,7 +74,7 @@ export const Nexus: React.FC<NexusProps> = ({ codingModels, escalation, costPerH
           opacity: interpolate(f, [s(20), s(21)], [0, 1], clamp),
         }}
       >
-        {costPerHour} per hearing hour
+        {costPerHour} per hour of hearing video
       </div>
     </AbsoluteFill>
   );
