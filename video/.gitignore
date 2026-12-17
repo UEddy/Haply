@@ -8,3 +8,5 @@ out
 
 # Senate clips are fetched at render time, never committed.
 public/clips
+# The app recording is made at render time.
+public/app

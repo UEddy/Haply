@@ -19,7 +19,7 @@ const codingModels = [
 ];
 
 // cold.mp4 is cut at render time by .github/workflows/video.yml; "I think it's probably" starts 0.46 s in.
-const mainDefaults: MainProps = { draft: true, clip: "clips/cold.mp4", clipStart: 0.46, recording: null, codingModels };
+const mainDefaults: MainProps = { draft: true, clip: "clips/cold.mp4", clipStart: 0.46, recording: "app/demo.mp4", codingModels };
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -35,7 +35,7 @@ export const RemotionRoot: React.FC = () => (
         defaultProps={{ codingModels, escalation: "[pending]", costPerHour: "[pending]" }}
         {...size}
       />
-      <Composition id="Demo" component={Demo} durationInFrames={DEMO_LEN} defaultProps={{ recording: null }} {...size} />
+      <Composition id="Demo" component={Demo} durationInFrames={DEMO_LEN} defaultProps={{ recording: "app/demo.mp4" }} {...size} />
       <Composition id="Favorite" component={Favorite} durationInFrames={FAVORITE_LEN} {...size} />
       <Composition id="Close" component={Close} durationInFrames={CLOSE_LEN} {...size} />
     </Folder>
