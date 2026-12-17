@@ -6,8 +6,7 @@ import type { Corpus, Sentence, Turn } from "./verify";
 import {
   callLog,
   chatJson,
-  fetchAndSaveModels,
-  getModelSelection,
+  NEXUS_AUTO_MODEL,
   queryUsageSavings,
   resetCallLog,
   sumCallTokens,
@@ -63,17 +62,6 @@ const SPEAKER_NAMES: Record<string, string> = {
   yellen: "Janet Yellen",
 };
 
-export const CANONICAL_TOPICS = [
-  "inflation outlook",
-  "inflation persistence",
-  "bank capital requirements",
-  "rate path",
-  "balance sheet",
-  "labor market",
-  "debt limit",
-  "deposit insurance",
-];
-
 export function loadCorpora(): Corpus[] {
   const files = readdirSync(corpusDir).filter((f) => f.endsWith(".json"));
   const corpora = files.map(
@@ -99,7 +87,7 @@ A position statement is a claim about policy, the economy, a financial instituti
 Skip greetings, thanks, procedural remarks, and pure courtesies.
 
 Return JSON only: an array of objects {"topic": string, "claim": string, "sentenceIds": string[]}.
-- topic: short lowercase canonical label. Prefer one of: ${CANONICAL_TOPICS.map((t) => `"${t}"`).join(", ")}. Use "inflation persistence" for claims about whether inflation is transitory, temporary, or persistent. Use another short label only if none fit.
+- topic: short lowercase label for the subject of the claim.
 - claim: one-line neutral paraphrase of the position, not a quote.
 - sentenceIds: exact ids from the bracketed list above that state this position (one or more).
 If there are no position statements, return [].
@@ -163,11 +151,7 @@ export function loadPositionsFile(speaker: string): PositionsFile | null {
 
 export async function buildPositions(): Promise<void> {
   mkdirSync(positionsDir, { recursive: true });
-  const ids = await fetchAndSaveModels();
-  const selection = getModelSelection();
-  console.log(`Models listed: ${ids.length}`);
-  console.log(`Selected FAST model: ${selection.fast}`);
-  console.log(`Selected STRONG model: ${selection.strong}`);
+  console.log(`Model requested: ${NEXUS_AUTO_MODEL}`);
 
   const corpora = loadCorpora();
   const runStart = Date.now();
@@ -182,7 +166,7 @@ export async function buildPositions(): Promise<void> {
       : {
           speaker,
           generatedAt: new Date().toISOString(),
-          model: { requested: selection.fast, servedCounts: {} },
+          model: { requested: NEXUS_AUTO_MODEL, servedCounts: {} },
           entries: {},
         };
 
@@ -225,7 +209,6 @@ export async function buildPositions(): Promise<void> {
         const prompt = buildPrompt(speaker, job.corpus.date, job.sentences);
         try {
           const res = await chatJson<unknown>({
-            kind: "fast",
             tag: `positions:${speaker}:${job.turn.id}`,
             maxTokens: 4000,
             temperature: 0,
@@ -275,7 +258,7 @@ export async function buildPositions(): Promise<void> {
     for (const entry of Object.values(existing.entries)) {
       cachedServed[entry.modelServed] = (cachedServed[entry.modelServed] ?? 0) + 1;
     }
-    existing.model = { requested: selection.fast, servedCounts: cachedServed };
+    existing.model = { requested: NEXUS_AUTO_MODEL, servedCounts: cachedServed };
     flush();
 
     console.log(

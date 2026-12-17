@@ -12,6 +12,8 @@
     "test": "npm run test -w pipeline && npm run test -w web",
     "audit": "npm run audit -w pipeline",
     "export:web": "npm run export:web -w pipeline",
-    "typecheck": "tsc -p pipeline/tsconfig.json --noEmit && npm run typecheck -w web"
+    "typecheck": "tsc -p pipeline/tsconfig.json --noEmit && npm run typecheck -w web",
+    "eval": "npm run eval -w pipeline",
+    "topics": "npm run topics -w pipeline"
   }
 }

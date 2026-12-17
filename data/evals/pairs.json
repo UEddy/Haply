@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-17T08:26:17.676Z",
+  "cases": [
+    {
+      "id": "A",
+      "hearing": "CHRG-117shrg52248",
+      "speaker": "powell",
+      "current": {
+        "quote": "it is probably a good time to retire that word",
+        "sentenceId": "CHRG-117shrg52248-s00267",
+        "sentenceIds": [
+          "CHRG-117shrg52248-s00267"
+        ],
+        "text": "I think it is probably a good time to retire that word and try to explain more clearly what we mean.",
+        "date": "2021-11-30",
+        "page": 11,
+        "hearing": "CHRG-117shrg52248"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "we think that those things are clearly temporary",
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "sentenceIds": [
+            "CHRG-117shrg48918-s00688"
+          ],
+          "text": "So—and we think that those things are clearly temporary.",
+          "date": "2021-07-15",
+          "page": 24,
+          "hearing": "CHRG-117shrg48918"
+        },
+        {
+          "quote": "We expect that they will be transitory or temporary.",
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00421"
+          ],
+          "text": "We expect that they will be transitory or temporary.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "We do believe that it will.",
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "sentenceIds": [
+            "CHRG-117shrg52157-s00301"
+          ],
+          "text": "We do believe that it will.",
+          "date": "2021-09-28",
+          "page": 11,
+          "hearing": "CHRG-117shrg52157"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "hearing": "CHRG-117shrg52248",
+      "speaker": "powell",
+      "current": {
+        "quote": "what we missed about inflation was we did not predict the supply side problems",
+        "sentenceId": "CHRG-117shrg52248-s00544",
+        "sentenceIds": [
+          "CHRG-117shrg52248-s00544"
+        ],
+        "text": "So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things.",
+        "date": "2021-11-30",
+        "page": 20,
+        "hearing": "CHRG-117shrg52248"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "it does not seem likely that would result in very large increases or that they would be persistent",
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00313"
+          ],
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.",
+          "date": "2021-02-23",
+          "page": 13,
+          "hearing": "CHRG-117shrg44741"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "hearing": "CHRG-117shrg55794",
+      "speaker": "powell",
+      "current": {
+        "quote": "Inflation has obviously surprised to the upside over the past year",
+        "sentenceId": "CHRG-117shrg55794-s00166",
+        "sentenceIds": [
+          "CHRG-117shrg55794-s00166"
+        ],
+        "text": "Inflation has obviously surprised to the upside over the past year, and further surprises could be in store.",
+        "date": "2022-06-22",
+        "page": 7,
+        "hearing": "CHRG-117shrg55794"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "I really do not expect that we will be in a situation where inflation rises to troubling levels.",
+          "sentenceId": "CHRG-117shrg44741-s00474",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00474"
+          ],
+          "text": "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels.",
+          "date": "2021-02-23",
+          "page": 18,
+          "hearing": "CHRG-117shrg44741"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "hearing": "CHRG-117shrg55411",
+      "speaker": "yellen",
+      "current": {
+        "quote": "could have used a better term than",
+        "sentenceId": "CHRG-117shrg55411-s00977",
+        "sentenceIds": [
+          "CHRG-117shrg55411-s00977"
+        ],
+        "text": "So, as Chair Powell indicated himself, both of us probably could have used a better term than ‘‘transitory.’’",
+        "date": "2022-06-07",
+        "page": 35,
+        "hearing": "CHRG-117shrg55411"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "the consensus of forecasters is that this bout is temporary",
+          "sentenceId": "CHRG-117shrg51633-s00349",
+          "sentenceIds": [
+            "CHRG-117shrg51633-s00349"
+          ],
+          "text": "And I think the consensus of forecasters is that this bout is temporary.",
+          "date": "2021-06-16",
+          "page": 16,
+          "hearing": "CHRG-117shrg51633"
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "control-powell-48918",
+      "hearing": "CHRG-117shrg48918",
+      "speaker": "powell"
+    },
+    {
+      "id": "control-yellen-52157",
+      "hearing": "CHRG-117shrg52157",
+      "speaker": "yellen"
+    }
+  ]
+}

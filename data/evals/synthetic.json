@@ -1,0 +1,222 @@
+{
+  "note": "Synthetic matcher cases. Every case is synthetic and must never be exported to web/ or shown as anyone's words. Each is evaluated as if spoken at a hearing dated 2022-12-01 by the named speaker, against their own earlier corpus sentences.",
+  "simulatedHearingDate": "2022-12-01",
+  "cases": [
+    {
+      "id": "syn-r01",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg48918-s00688",
+      "expectedLabel": "changed",
+      "text": "I no longer think that those things are clearly temporary, and I would not describe them that way today."
+    },
+    {
+      "id": "syn-r02",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg47083-s00421",
+      "expectedLabel": "changed",
+      "text": "We no longer expect that they will be transitory or temporary, and we have stopped using that word."
+    },
+    {
+      "id": "syn-r03",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg52157-s00301",
+      "expectedLabel": "changed",
+      "text": "I no longer believe that it will come down as supply blockages abate, and I was wrong to say that it would."
+    },
+    {
+      "id": "syn-r04",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg44741-s00313",
+      "expectedLabel": "changed",
+      "text": "It now looks to me like that did result in very large increases, and they have been persistent."
+    },
+    {
+      "id": "syn-r05",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg44741-s00474",
+      "expectedLabel": "changed",
+      "text": "I now expect that we will be in a situation where inflation rises to troubling levels."
+    },
+    {
+      "id": "syn-r06",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg48918-s00688",
+      "expectedLabel": "changed",
+      "text": "Those things turned out to be lasting, and I retire the word temporary."
+    },
+    {
+      "id": "syn-r07",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg47083-s00421",
+      "expectedLabel": "changed",
+      "text": "Our expectation that they would be transitory or temporary was a mistake, and we have abandoned it."
+    },
+    {
+      "id": "syn-r08",
+      "synthetic": true,
+      "kind": "reversal",
+      "speaker": "yellen",
+      "priorSentenceId": "CHRG-117shrg51633-s00349",
+      "expectedLabel": "changed",
+      "text": "The consensus of forecasters was wrong, and this bout has not proved temporary."
+    },
+    {
+      "id": "syn-c01",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg48918-s00688",
+      "expectedLabel": "consistent",
+      "text": "We continue to think that those things are clearly temporary."
+    },
+    {
+      "id": "syn-c02",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg47083-s00421",
+      "expectedLabel": "consistent",
+      "text": "We still expect that they will be transitory or temporary."
+    },
+    {
+      "id": "syn-c03",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg52157-s00301",
+      "expectedLabel": "consistent",
+      "text": "We do believe that it will come down once those supply blockages abate."
+    },
+    {
+      "id": "syn-c04",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg44741-s00313",
+      "expectedLabel": "consistent",
+      "text": "It still does not seem likely that this would result in very large increases or that they would be persistent."
+    },
+    {
+      "id": "syn-c05",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg44741-s00474",
+      "expectedLabel": "consistent",
+      "text": "I really do not expect that we will be in a situation where inflation rises to troubling levels."
+    },
+    {
+      "id": "syn-c06",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg48918-s00688",
+      "expectedLabel": "consistent",
+      "text": "Those things are still clearly temporary in our assessment."
+    },
+    {
+      "id": "syn-c07",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "yellen",
+      "priorSentenceId": "CHRG-117shrg51633-s00349",
+      "expectedLabel": "consistent",
+      "text": "I still think the consensus of forecasters is that this bout is temporary."
+    },
+    {
+      "id": "syn-c08",
+      "synthetic": true,
+      "kind": "restatement",
+      "speaker": "powell",
+      "priorSentenceId": "CHRG-117shrg47083-s00421",
+      "expectedLabel": "consistent",
+      "text": "Our view is unchanged: we expect that they will be transitory or temporary."
+    },
+    {
+      "id": "syn-u01",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "We are committed to finishing our review of the payments system this year."
+    },
+    {
+      "id": "syn-u02",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "The Board meets in person twice a week when the calendar allows."
+    },
+    {
+      "id": "syn-u03",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "Our examiners increased the frequency of supervisory stress tests for the largest banks."
+    },
+    {
+      "id": "syn-u04",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "I want to thank the committee for the courtesy extended to our staff throughout the pandemic."
+    },
+    {
+      "id": "syn-u05",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "The Kansas City reserve bank will open its new building next spring."
+    },
+    {
+      "id": "syn-u06",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "powell",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "We publish the minutes of each meeting three weeks after the meeting."
+    },
+    {
+      "id": "syn-u07",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "yellen",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "The Treasury Department is hiring more economists to strengthen its workforce."
+    },
+    {
+      "id": "syn-u08",
+      "synthetic": true,
+      "kind": "unrelated",
+      "speaker": "yellen",
+      "priorSentenceId": null,
+      "expectedLabel": "none",
+      "text": "I appreciate the chairman's introduction and the committee's hospitality today."
+    }
+  ]
+}

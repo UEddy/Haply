@@ -1,0 +1,874 @@
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { findVerbatim, type Corpus, type Sentence, type Turn } from "./verify";
+import {
+  callLog,
+  NEXUS_AUTO_MODEL,
+  resetCallLog,
+  sumCallTokens,
+} from "./nexus";
+import { loadCorpora } from "./positions";
+import { buildTopicList, loadFlatPositions, processSentence } from "./match";
+import { runReplay } from "./replay";
+import { ensureTopicMap } from "./topics";
+import type { Card, JudgeResult, PriorCandidate } from "./gate";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+const corpusDir = resolve(root, "data/corpus");
+const replaysDir = resolve(root, "data/replays");
+const evalsDir = resolve(root, "data/evals");
+
+// ---------------------------------------------------------------------------
+// Eval set definition (from the task list)
+// ---------------------------------------------------------------------------
+interface PairSpec {
+  id: string;
+  hearing: string;
+  speaker: string;
+  current: string;
+  acceptedPriors: { hearing: string; quote: string }[];
+}
+
+const PAIR_SPECS: PairSpec[] = [
+  {
+    id: "A",
+    hearing: "CHRG-117shrg52248",
+    speaker: "powell",
+    current: "it is probably a good time to retire that word",
+    acceptedPriors: [
+      {
+        hearing: "CHRG-117shrg48918",
+        quote: "we think that those things are clearly temporary",
+      },
+      {
+        hearing: "CHRG-117shrg47083",
+        quote: "We expect that they will be transitory or temporary.",
+      },
+      {
+        hearing: "CHRG-117shrg52157",
+        quote: "We do believe that it will.",
+      },
+    ],
+  },
+  {
+    id: "B",
+    hearing: "CHRG-117shrg52248",
+    speaker: "powell",
+    current: "what we missed about inflation was we did not predict the supply side problems",
+    acceptedPriors: [
+      {
+        hearing: "CHRG-117shrg44741",
+        quote:
+          "it does not seem likely that would result in very large increases or that they would be persistent",
+      },
+    ],
+  },
+  {
+    id: "C",
+    hearing: "CHRG-117shrg55794",
+    speaker: "powell",
+    current: "Inflation has obviously surprised to the upside over the past year",
+    acceptedPriors: [
+      {
+        hearing: "CHRG-117shrg44741",
+        quote:
+          "I really do not expect that we will be in a situation where inflation rises to troubling levels.",
+      },
+    ],
+  },
+  {
+    id: "D",
+    hearing: "CHRG-117shrg55411",
+    speaker: "yellen",
+    current: "could have used a better term than",
+    acceptedPriors: [
+      {
+        hearing: "CHRG-117shrg51633",
+        quote: "the consensus of forecasters is that this bout is temporary",
+      },
+    ],
+  },
+];
+
+interface ControlSpec {
+  id: string;
+  hearing: string;
+  speaker: string;
+}
+
+const CONTROL_SPECS: ControlSpec[] = [
+  { id: "control-powell-48918", hearing: "CHRG-117shrg48918", speaker: "powell" },
+  { id: "control-yellen-52157", hearing: "CHRG-117shrg52157", speaker: "yellen" },
+];
+
+// ---------------------------------------------------------------------------
+// Corpus loading and resolution
+// ---------------------------------------------------------------------------
+const corpusCache = new Map<string, Corpus>();
+function loadCorpus(packageId: string): Corpus {
+  let c = corpusCache.get(packageId);
+  if (!c) {
+    c = JSON.parse(
+      readFileSync(resolve(corpusDir, `${packageId}.json`), "utf8"),
+    ) as Corpus;
+    corpusCache.set(packageId, c);
+  }
+  return c;
+}
+
+interface ResolvedQuote {
+  quote: string;
+  sentenceId: string;
+  sentenceIds: string[];
+  text: string;
+  date: string;
+  page: number;
+  hearing: string;
+}
+
+function resolveQuote(hearing: string, speaker: string, quote: string): ResolvedQuote | null {
+  const corpus = loadCorpus(hearing);
+  const matches = findVerbatim(corpus, speaker, quote, ["spoken"]);
+  if (!matches || matches.length === 0) return null;
+  const first = matches[0];
+  return {
+    quote,
+    sentenceId: first.id,
+    sentenceIds: matches.map((m) => m.id),
+    text: first.text,
+    date: corpus.date,
+    page: first.page,
+    hearing,
+  };
+}
+
+interface ResolvedPair {
+  id: string;
+  hearing: string;
+  speaker: string;
+  current: ResolvedQuote;
+  acceptedPriors: ResolvedQuote[];
+}
+
+function buildPairs(): { cases: ResolvedPair[]; controls: ControlSpec[] } {
+  const missing: string[] = [];
+  const cases: ResolvedPair[] = [];
+  for (const spec of PAIR_SPECS) {
+    const current = resolveQuote(spec.hearing, spec.speaker, spec.current);
+    if (!current) {
+      missing.push(`${spec.id} current (${spec.hearing}, ${spec.speaker}): ${spec.current}`);
+      continue;
+    }
+    const acceptedPriors: ResolvedQuote[] = [];
+    for (const p of spec.acceptedPriors) {
+      const resolved = resolveQuote(p.hearing, spec.speaker, p.quote);
+      if (!resolved) {
+        missing.push(`${spec.id} prior (${p.hearing}, ${spec.speaker}): ${p.quote}`);
+      } else {
+        acceptedPriors.push(resolved);
+      }
+    }
+    cases.push({
+      id: spec.id,
+      hearing: spec.hearing,
+      speaker: spec.speaker,
+      current,
+      acceptedPriors,
+    });
+  }
+  for (const control of CONTROL_SPECS) {
+    const corpus = loadCorpus(control.hearing);
+    if (!corpus.turns.some((t) => t.speaker === control.speaker)) {
+      missing.push(`${control.id}: speaker ${control.speaker} not in ${control.hearing}`);
+    }
+  }
+  if (missing.length > 0) {
+    throw new Error(`Eval set resolution failed; not found:\n${missing.join("\n")}`);
+  }
+  return { cases, controls: CONTROL_SPECS };
+}
+
+// ---------------------------------------------------------------------------
+// Replay file shape (subset of what replay.ts writes)
+// ---------------------------------------------------------------------------
+interface ReplayEvent {
+  sentenceId: string;
+  page: number;
+  text: string;
+  escalated: boolean;
+  screen: { positional: boolean; topics: string[] };
+  candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
+  judge: null | { label: string; priorSentenceId: string | null; reason: string; followUp: string };
+  outcome: string;
+  gateReason: string | null;
+  card: Card | null;
+  beatsTheAnswer: boolean | null;
+  msToCard: number | null;
+  msTotal: number;
+}
+
+interface ReplayFile {
+  hearing: { packageId: string; date: string };
+  speaker: string;
+  generatedAt: string;
+  models?: { requested?: string };
+  events: ReplayEvent[];
+  cards: Card[];
+  metrics: {
+    sentencesScreened: number;
+    escalatedCount: number;
+    escalationRate: number | null;
+    cardsTotal: number;
+    cardsByLabel: Record<string, number>;
+    noPriorStatementCount: number;
+    p50MsToCard: number | null;
+    p95MsToCard: number | null;
+    cardsBeatingAnswer: number;
+    shareCardsBeatAnswer: number | null;
+    perCallCostSum: number | null;
+    simulatedDurationSeconds: number;
+    modelsServed: Record<string, number>;
+    tokens: {
+      promptTokens: number;
+      completionTokens: number;
+      totalTokens: number;
+      calls: number;
+    };
+  };
+}
+
+function replayPath(hearing: string, speaker: string): string {
+  return resolve(replaysDir, `${hearing}-${speaker}-auto.json`);
+}
+
+function percentile(sorted: number[], p: number): number | null {
+  if (sorted.length === 0) return null;
+  const idx = Math.min(sorted.length - 1, Math.max(0, Math.ceil(p * sorted.length) - 1));
+  return sorted[idx];
+}
+
+// ---------------------------------------------------------------------------
+// Synthetic cases
+// ---------------------------------------------------------------------------
+interface SyntheticCase {
+  id: string;
+  synthetic: boolean;
+  kind: "reversal" | "restatement" | "unrelated";
+  speaker: string;
+  priorSentenceId: string | null;
+  expectedLabel: string;
+  text: string;
+}
+
+const EXPECTED_CARD_LABEL: Record<string, string | null> = {
+  changed: "Position changed",
+  consistent: "Consistent with the record",
+  none: null,
+};
+
+function syntheticCorpus(c: SyntheticCase, date: string): { corpus: Corpus; sentence: Sentence } {
+  const packageId = `SYNTHETIC-${c.id}`;
+  const turnId = `${packageId}-t0001`;
+  const turn: Turn = {
+    id: turnId,
+    speaker: c.speaker,
+    speakerLabel: c.speaker,
+    speakerRole: "witness",
+    kind: "spoken",
+    page: 1,
+    text: c.text,
+  };
+  const sentence: Sentence = {
+    id: `${c.id}-s1`,
+    turnId,
+    speaker: c.speaker,
+    page: 1,
+    text: c.text,
+    start: 0,
+    end: c.text.length,
+  };
+  const corpus: Corpus = {
+    packageId,
+    shrg: null,
+    committee: "SYNTHETIC",
+    title: "Synthetic eval case (never exported)",
+    date,
+    pdfUrl: "",
+    pages: [],
+    turns: [turn],
+    sentences: [sentence],
+  };
+  return { corpus, sentence };
+}
+
+interface SyntheticResult {
+  id: string;
+  synthetic: true;
+  kind: string;
+  speaker: string;
+  text: string;
+  priorSentenceIdTarget: string | null;
+  expectedLabel: string;
+  expectedCardLabel: string | null;
+  screenPositional: boolean;
+  screenTopics: string[];
+  escalated: boolean;
+  candidateSentenceIds: string[][];
+  judge: JudgeResult | null;
+  cardLabel: string | null;
+  priorUsed: {
+    sentenceId: string;
+    hearing: string;
+    date: string;
+    page: number;
+    text: string;
+  } | null;
+  outcome: string;
+  gateReason: string | null;
+  correct: boolean;
+  msTotal: number;
+  msToCard: number | null;
+}
+
+async function runSynthetic(
+  cases: SyntheticCase[],
+  simulatedDate: string,
+  corporaByPackage: Map<string, Corpus>,
+): Promise<SyntheticResult[]> {
+  const positionsBySpeaker = new Map<string, Awaited<ReturnType<typeof loadFlatPositions>>>();
+  const topicsBySpeaker = new Map<string, string[]>();
+  for (const speaker of new Set(cases.map((c) => c.speaker))) {
+    const positions = await loadFlatPositions(speaker, corporaByPackage);
+    positionsBySpeaker.set(speaker, positions);
+    topicsBySpeaker.set(
+      speaker,
+      buildTopicList(positions.filter((p) => p.date < simulatedDate)),
+    );
+  }
+
+  const results: SyntheticResult[] = [];
+  for (const c of cases) {
+    const { corpus, sentence } = syntheticCorpus(c, simulatedDate);
+    const processed = await processSentence({
+      speaker: c.speaker,
+      currentCorpus: corpus,
+      corporaByPackage,
+      sentence,
+      contextSentences: [],
+      question: "",
+      positions: positionsBySpeaker.get(c.speaker)!,
+      topics: topicsBySpeaker.get(c.speaker)!,
+      replayDate: simulatedDate,
+    });
+    const cardLabel = processed.card?.label ?? null;
+    const expectedCardLabel = EXPECTED_CARD_LABEL[c.expectedLabel] ?? null;
+    let priorUsed: SyntheticResult["priorUsed"] = null;
+    if (processed.card) {
+      priorUsed = {
+        sentenceId: processed.judge?.priorSentenceId ?? "",
+        hearing: processed.card.prior.hearing,
+        date: processed.card.prior.date,
+        page: processed.card.prior.page,
+        text: processed.card.prior.text,
+      };
+    }
+    results.push({
+      id: c.id,
+      synthetic: true,
+      kind: c.kind,
+      speaker: c.speaker,
+      text: c.text,
+      priorSentenceIdTarget: c.priorSentenceId,
+      expectedLabel: c.expectedLabel,
+      expectedCardLabel,
+      screenPositional: processed.screen.positional,
+      screenTopics: processed.screen.topics,
+      escalated: processed.escalated,
+      candidateSentenceIds: processed.candidates.map((x: PriorCandidate) => x.sentenceIds),
+      judge: processed.judge,
+      cardLabel,
+      priorUsed,
+      outcome: processed.outcome,
+      gateReason: processed.reason ?? null,
+      correct: cardLabel === expectedCardLabel,
+      msTotal: processed.msTotal,
+      msToCard: processed.card?.msToCard ?? null,
+    });
+  }
+  return results;
+}
+
+// ---------------------------------------------------------------------------
+// Main
+// ---------------------------------------------------------------------------
+function fmtPct(n: number | null): string {
+  return n === null ? "null" : `${(n * 100).toFixed(1)}%`;
+}
+
+async function main(): Promise<void> {
+  mkdirSync(evalsDir, { recursive: true });
+  mkdirSync(replaysDir, { recursive: true });
+
+  // 1. Resolve pairs with findVerbatim and write pairs.json.
+  const { cases, controls } = buildPairs();
+  const pairsOut = {
+    generatedAt: new Date().toISOString(),
+    cases: cases.map((c) => ({
+      id: c.id,
+      hearing: c.hearing,
+      speaker: c.speaker,
+      current: c.current,
+      acceptedPriors: c.acceptedPriors,
+    })),
+    controls,
+  };
+  writeFileSync(resolve(evalsDir, "pairs.json"), JSON.stringify(pairsOut, null, 2) + "\n");
+  console.log(`[eval] resolved ${cases.length} labelled pairs and ${controls.length} controls`);
+
+  const syntheticFile = JSON.parse(
+    readFileSync(resolve(evalsDir, "synthetic.json"), "utf8"),
+  ) as { simulatedHearingDate: string; cases: SyntheticCase[] };
+  for (const c of syntheticFile.cases) {
+    if (c.synthetic !== true) throw new Error(`Synthetic case ${c.id} missing synthetic: true`);
+  }
+
+  // 2. Replay every session needed by the eval set (and the demo hearing).
+  const sessions: { hearing: string; speaker: string }[] = [];
+  const seen = new Set<string>();
+  for (const c of [...cases, ...controls]) {
+    const key = `${c.hearing}:${c.speaker}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    sessions.push({ hearing: c.hearing, speaker: c.speaker });
+  }
+
+  const priorRuns: Record<string, ReplayFile["metrics"] | null> = {};
+  const replayFiles = new Map<string, ReplayFile>();
+  for (const s of sessions) {
+    const key = `${s.hearing}:${s.speaker}`;
+    const path = replayPath(s.hearing, s.speaker);
+    if (existsSync(path)) {
+      const existing = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
+      if (existing.models?.requested !== NEXUS_AUTO_MODEL) {
+        priorRuns[key] = existing.metrics;
+      }
+    }
+    await runReplay(s);
+    const file = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
+    replayFiles.set(key, file);
+  }
+
+  // 3. Evaluate labelled reversals A to D.
+  const pairResults = cases.map((c) => {
+    const key = `${c.hearing}:${c.speaker}`;
+    const file = replayFiles.get(key)!;
+    const event = file.events.find((e) => e.sentenceId === c.current.sentenceId) ?? null;
+    const acceptedIds = new Set(c.acceptedPriors.map((p) => p.sentenceId));
+    const changedCard =
+      event?.card && event.card.label === "Position changed" ? event.card : null;
+    const priorUsedId = changedCard ? (event?.judge?.priorSentenceId ?? null) : null;
+    const acceptedPriorUsed =
+      priorUsedId !== null && acceptedIds.has(priorUsedId)
+        ? c.acceptedPriors.find((p) => p.sentenceId === priorUsedId) ?? null
+        : null;
+    return {
+      id: c.id,
+      hearing: c.hearing,
+      speaker: c.speaker,
+      currentSentenceId: c.current.sentenceId,
+      currentQuote: c.current.quote,
+      currentPage: c.current.page,
+      currentDate: c.current.date,
+      acceptedPriorSentenceIds: [...acceptedIds],
+      acceptedPriors: c.acceptedPriors.map((p) => ({
+        hearing: p.hearing,
+        sentenceId: p.sentenceId,
+        page: p.page,
+        date: p.date,
+        quote: p.quote,
+      })),
+      eventFound: event !== null,
+      screenPositional: event?.screen.positional ?? null,
+      escalated: event?.escalated ?? null,
+      judgeLabel: event?.judge?.label ?? null,
+      judgePriorSentenceId: event?.judge?.priorSentenceId ?? null,
+      cardLabel: event?.card?.label ?? null,
+      cardPriorSentenceId: changedCard ? priorUsedId : null,
+      cardPriorUsed: changedCard
+        ? {
+            sentenceId: priorUsedId,
+            hearing: changedCard.prior.hearing,
+            date: changedCard.prior.date,
+            page: changedCard.prior.page,
+            text: changedCard.prior.text,
+            accepted: acceptedPriorUsed !== null,
+            acceptedQuote: acceptedPriorUsed?.quote ?? null,
+          }
+        : null,
+      caught: changedCard !== null && acceptedPriorUsed !== null,
+      outcome: event?.outcome ?? null,
+      gateReason: event?.gateReason ?? null,
+    };
+  });
+
+  // 4. Control sessions: Position changed cards.
+  const controlResults = controls.map((ctrl) => {
+    const key = `${ctrl.hearing}:${ctrl.speaker}`;
+    const file = replayFiles.get(key)!;
+    const durationSeconds = file.metrics.simulatedDurationSeconds;
+    const simulatedHours = durationSeconds / 3600;
+    const changed = file.events.filter(
+      (e) => e.card && e.card.label === "Position changed",
+    );
+    return {
+      id: ctrl.id,
+      hearing: ctrl.hearing,
+      speaker: ctrl.speaker,
+      date: file.hearing.date,
+      simulatedDurationSeconds: durationSeconds,
+      simulatedHours,
+      positionChangedCards: changed.length,
+      cardsPerSimulatedHour: simulatedHours > 0 ? changed.length / simulatedHours : null,
+      cards: changed.map((e) => ({
+        sentenceId: e.sentenceId,
+        current: {
+          text: e.card!.current.text,
+          page: e.card!.current.page,
+          date: e.card!.current.date,
+          hearing: e.card!.current.hearing,
+        },
+        prior: {
+          text: e.card!.prior.text,
+          page: e.card!.prior.page,
+          date: e.card!.prior.date,
+          hearing: e.card!.prior.hearing,
+        },
+        priorSentenceId: e.judge?.priorSentenceId ?? null,
+        msToCard: e.msToCard,
+        beatsTheAnswer: e.beatsTheAnswer,
+      })),
+    };
+  });
+
+  // 5. Synthetic cases.
+  const corpora = loadCorpora();
+  const corporaByPackage = new Map(corpora.map((c) => [c.packageId, c]));
+  resetCallLog();
+  const syntheticResults = await runSynthetic(
+    syntheticFile.cases,
+    syntheticFile.simulatedHearingDate,
+    corporaByPackage,
+  );
+  const syntheticStats = sumCallTokens(callLog);
+
+  // 6. Aggregate metrics across replays and synthetic run.
+  let sentencesScreened = 0;
+  let escalatedCount = 0;
+  let sessionCards = 0;
+  let sessionBeats = 0;
+  let promptTokens = 0;
+  let completionTokens = 0;
+  let totalTokens = 0;
+  let calls = 0;
+  let costSum = 0;
+  let anyCost = false;
+  const modelsServed: Record<string, number> = {};
+  const sessionSummaries = sessions.map((s) => {
+    const key = `${s.hearing}:${s.speaker}`;
+    const file = replayFiles.get(key)!;
+    const m = file.metrics;
+    sentencesScreened += m.sentencesScreened;
+    escalatedCount += m.escalatedCount;
+    sessionCards += file.events.filter((e) => e.card !== null).length;
+    sessionBeats += file.events.filter((e) => e.beatsTheAnswer === true).length;
+    promptTokens += m.tokens.promptTokens;
+    completionTokens += m.tokens.completionTokens;
+    totalTokens += m.tokens.totalTokens;
+    calls += m.tokens.calls;
+    if (m.perCallCostSum !== null) {
+      costSum += m.perCallCostSum;
+      anyCost = true;
+    }
+    for (const [model, count] of Object.entries(m.modelsServed)) {
+      modelsServed[model] = (modelsServed[model] ?? 0) + count;
+    }
+    return {
+      hearing: s.hearing,
+      speaker: s.speaker,
+      sentencesScreened: m.sentencesScreened,
+      escalatedCount: m.escalatedCount,
+      escalationRate: m.escalationRate,
+      cardsTotal: m.cardsTotal,
+      cardsByLabel: m.cardsByLabel,
+      simulatedHours: m.simulatedDurationSeconds / 3600,
+      tokens: m.tokens,
+      perCallCostSum: m.perCallCostSum,
+      modelsServed: m.modelsServed,
+      priorRunMetrics: priorRuns[key] ?? null,
+    };
+  });
+  promptTokens += syntheticStats.promptTokens;
+  completionTokens += syntheticStats.completionTokens;
+  totalTokens += syntheticStats.totalTokens;
+  calls += syntheticStats.calls;
+  if (syntheticStats.costSum !== null) {
+    costSum += syntheticStats.costSum;
+    anyCost = true;
+  }
+  for (const [model, count] of Object.entries(syntheticStats.servedCounts)) {
+    modelsServed[model] = (modelsServed[model] ?? 0) + count;
+  }
+
+  const msToCardAll: number[] = [];
+  for (const file of replayFiles.values()) {
+    for (const e of file.events) {
+      if (e.card && e.msToCard !== null) msToCardAll.push(e.msToCard);
+    }
+  }
+  for (const r of syntheticResults) {
+    if (r.cardLabel !== null && r.msToCard !== null) msToCardAll.push(r.msToCard);
+  }
+  msToCardAll.sort((a, b) => a - b);
+
+  const confusion: Record<string, Record<string, number>> = {
+    changed: { "Position changed": 0, "Consistent with the record": 0, "No card": 0 },
+    consistent: { "Position changed": 0, "Consistent with the record": 0, "No card": 0 },
+    none: { "Position changed": 0, "Consistent with the record": 0, "No card": 0 },
+  };
+  for (const r of syntheticResults) {
+    const col = r.cardLabel ?? "No card";
+    confusion[r.expectedLabel][col] = (confusion[r.expectedLabel][col] ?? 0) + 1;
+  }
+
+  const demoKey = "CHRG-117shrg52248:powell";
+  const demoSession = sessionSummaries.find(
+    (s) => `${s.hearing}:${s.speaker}` === demoKey,
+  );
+  const escalationBefore = demoSession?.priorRunMetrics
+    ? {
+        sentencesScreened: demoSession.priorRunMetrics.sentencesScreened,
+        escalatedCount: demoSession.priorRunMetrics.escalatedCount,
+        escalationRate: demoSession.priorRunMetrics.escalationRate,
+      }
+    : null;
+  const escalationAfter = demoSession
+    ? {
+        sentencesScreened: demoSession.sentencesScreened,
+        escalatedCount: demoSession.escalatedCount,
+        escalationRate: demoSession.escalationRate,
+      }
+    : null;
+
+  const topicMaps: Record<string, { labelCount: number; canonical: string[]; fallbacks: string[] }> = {};
+  for (const speaker of ["powell", "yellen"]) {
+    const mapFile = await ensureTopicMap(speaker);
+    topicMaps[speaker] = {
+      labelCount: mapFile.labelCount,
+      canonical: mapFile.canonical,
+      fallbacks: mapFile.fallbacks,
+    };
+  }
+
+  const results = {
+    generatedAt: new Date().toISOString(),
+    modelRequested: NEXUS_AUTO_MODEL,
+    pairs: pairResults,
+    catchRate: {
+      caught: pairResults.filter((p) => p.caught).length,
+      total: pairResults.length,
+    },
+    controls: controlResults,
+    synthetic: {
+      cases: syntheticResults,
+      confusion,
+      correct: syntheticResults.filter((r) => r.correct).length,
+      total: syntheticResults.length,
+      simulatedHearingDate: syntheticFile.simulatedHearingDate,
+    },
+    escalation: {
+      before: escalationBefore,
+      after: escalationAfter,
+      allSessions: {
+        sentencesScreened,
+        escalatedCount,
+        escalationRate: sentencesScreened > 0 ? escalatedCount / sentencesScreened : null,
+      },
+    },
+    sessions: sessionSummaries,
+    metrics: {
+      p50MsToCard: percentile(msToCardAll, 0.5),
+      p95MsToCard: percentile(msToCardAll, 0.95),
+      cardsConsideredForMs: msToCardAll.length,
+      cardsBeatingAnswer: sessionBeats,
+      cardsTotal: sessionCards,
+      shareCardsBeatAnswer: sessionCards > 0 ? sessionBeats / sessionCards : null,
+      tokens: {
+        promptTokens,
+        completionTokens,
+        totalTokens,
+        calls,
+      },
+      usageCostSum: anyCost ? costSum : null,
+      modelsServed,
+    },
+    topics: topicMaps,
+  };
+  writeFileSync(resolve(evalsDir, "results.json"), JSON.stringify(results, null, 2) + "\n");
+
+  // 7. report.md
+  const lines: string[] = [];
+  lines.push("# Eval report");
+  lines.push("");
+  lines.push(`Generated: ${results.generatedAt}`);
+  lines.push(`Model requested on every call: \`${NEXUS_AUTO_MODEL}\``);
+  lines.push("");
+  lines.push("## Escalation rate on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)");
+  lines.push("");
+  if (escalationBefore) {
+    lines.push(
+      `- Before (previous pipeline run): ${escalationBefore.escalatedCount} of ${escalationBefore.sentencesScreened} sentences (${fmtPct(escalationBefore.escalationRate)})`,
+    );
+  } else {
+    lines.push("- Before (previous pipeline run): null (no prior replay file found)");
+  }
+  if (escalationAfter) {
+    lines.push(
+      `- After (this run): ${escalationAfter.escalatedCount} of ${escalationAfter.sentencesScreened} sentences (${fmtPct(escalationAfter.escalationRate)})`,
+    );
+  } else {
+    lines.push("- After (this run): null");
+  }
+  lines.push(
+    `- All sessions in this eval: ${escalatedCount} of ${sentencesScreened} sentences (${fmtPct(sentencesScreened > 0 ? escalatedCount / sentencesScreened : null)})`,
+  );
+  lines.push("");
+  lines.push("## Canonical topics");
+  lines.push("");
+  for (const [speaker, info] of Object.entries(topicMaps)) {
+    lines.push(
+      `- ${speaker}: ${info.labelCount} labels mapped to ${info.canonical.length} canonical labels (deterministic fallbacks: ${info.fallbacks.length})`,
+    );
+    lines.push(`  - ${info.canonical.map((t) => `"${t}"`).join(", ")}`);
+  }
+  lines.push("");
+  lines.push("## Labelled reversals A to D");
+  lines.push("");
+  lines.push("| Case | Hearing | Speaker | Current sentence | Caught | Card label | Prior used |");
+  lines.push("|---|---|---|---|---|---|---|");
+  for (const p of pairResults) {
+    const prior = p.cardPriorUsed
+      ? `${p.cardPriorUsed.hearing} ${p.cardPriorUsed.date} p.${p.cardPriorUsed.page} (${p.cardPriorUsed.sentenceId})${p.cardPriorUsed.accepted ? "" : " [not an accepted prior]"}`
+      : "none";
+    lines.push(
+      `| ${p.id} | ${p.hearing} | ${p.speaker} | ${p.currentSentenceId} | ${p.caught ? "yes" : "no"} | ${p.cardLabel ?? "no card"} | ${prior} |`,
+    );
+  }
+  lines.push("");
+  lines.push(
+    `Catch rate: ${results.catchRate.caught} of ${results.catchRate.total} (${fmtPct(results.catchRate.total > 0 ? results.catchRate.caught / results.catchRate.total : null)})`,
+  );
+  lines.push("");
+  for (const p of pairResults) {
+    if (p.cardPriorUsed) {
+      lines.push(
+        `- ${p.id} prior used: "${p.cardPriorUsed.text}" (${p.cardPriorUsed.hearing}, ${p.cardPriorUsed.date}, page ${p.cardPriorUsed.page})`,
+      );
+    }
+  }
+  lines.push("");
+  lines.push("## Synthetic cases: card label vs expected");
+  lines.push("");
+  lines.push("| Expected | Position changed | Consistent with the record | No card |");
+  lines.push("|---|---|---|---|");
+  for (const exp of ["changed", "consistent", "none"]) {
+    const row = confusion[exp];
+    lines.push(
+      `| ${exp} | ${row["Position changed"]} | ${row["Consistent with the record"]} | ${row["No card"]} |`,
+    );
+  }
+  lines.push("");
+  lines.push(
+    `Correct: ${results.synthetic.correct} of ${results.synthetic.total} (synthetic cases evaluated in memory only; never exported to web/)`,
+  );
+  lines.push("");
+  lines.push("| Case | Expected | Card label | Judge label | Screen positional | Correct |");
+  lines.push("|---|---|---|---|---|---|");
+  for (const r of syntheticResults) {
+    lines.push(
+      `| ${r.id} | ${r.expectedLabel} | ${r.cardLabel ?? "no card"} | ${r.judge?.label ?? "none"} | ${r.screenPositional} | ${r.correct ? "yes" : "no"} |`,
+    );
+  }
+  lines.push("");
+  lines.push("## Control sessions");
+  lines.push("");
+  lines.push("| Control | Hearing | Speaker | Position changed cards | Simulated hours | Cards per simulated hour |");
+  lines.push("|---|---|---|---|---|---|");
+  for (const c of controlResults) {
+    lines.push(
+      `| ${c.id} | ${c.hearing} | ${c.speaker} | ${c.positionChangedCards} | ${c.simulatedHours.toFixed(2)} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
+    );
+  }
+  lines.push("");
+  for (const c of controlResults) {
+    lines.push(`### ${c.id} (${c.hearing}, ${c.speaker}, ${c.date})`);
+    lines.push("");
+    if (c.cards.length === 0) {
+      lines.push("- No Position changed cards.");
+    } else {
+      for (const card of c.cards) {
+        lines.push(
+          `- Current: "${card.current.text}" (${card.current.hearing}, ${card.current.date}, page ${card.current.page})`,
+        );
+        lines.push(
+          `  Prior: "${card.prior.text}" (${card.prior.hearing}, ${card.prior.date}, page ${card.prior.page})`,
+        );
+      }
+    }
+    lines.push("");
+  }
+  lines.push("## Metrics");
+  lines.push("");
+  lines.push(`- p50 ms to card: ${results.metrics.p50MsToCard ?? "null"}`);
+  lines.push(`- p95 ms to card: ${results.metrics.p95MsToCard ?? "null"}`);
+  lines.push(
+    `- Cards that beat the answer: ${results.metrics.cardsBeatingAnswer} of ${results.metrics.cardsTotal} (${fmtPct(results.metrics.shareCardsBeatAnswer)})`,
+  );
+  lines.push(
+    `- Tokens: prompt ${results.metrics.tokens.promptTokens}, completion ${results.metrics.tokens.completionTokens}, total ${results.metrics.tokens.totalTokens}`,
+  );
+  lines.push(`- Calls: ${results.metrics.tokens.calls}`);
+  lines.push(`- Sum of usage.cost: ${results.metrics.usageCostSum ?? "null"}`);
+  lines.push(
+    `- Models served: ${Object.entries(results.metrics.modelsServed)
+      .map(([m, n]) => `${m} (${n})`)
+      .join(", ")}`,
+  );
+  lines.push("");
+  lines.push("## Per-session summary");
+  lines.push("");
+  lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Tokens | Calls | usage.cost sum |");
+  lines.push("|---|---|---|---|---|---|---|---|---|");
+  for (const s of sessionSummaries) {
+    lines.push(
+      `| ${s.hearing} | ${s.speaker} | ${s.sentencesScreened} | ${s.escalatedCount} | ${fmtPct(s.escalationRate)} | ${s.cardsTotal} | ${s.tokens.totalTokens} | ${s.tokens.calls} | ${s.perCallCostSum ?? "null"} |`,
+    );
+  }
+  lines.push("");
+  writeFileSync(resolve(evalsDir, "report.md"), lines.join("\n"));
+
+  console.log(
+    `[eval] catch rate ${results.catchRate.caught}/${results.catchRate.total}; synthetic ${results.synthetic.correct}/${results.synthetic.total}; controls ${controlResults.map((c) => `${c.id}=${c.positionChangedCards}`).join(", ")}`,
+  );
+  console.log(
+    `[eval] escalation before=${escalationBefore?.escalatedCount ?? "null"}/${escalationBefore?.sentencesScreened ?? "null"} after=${escalationAfter?.escalatedCount ?? "null"}/${escalationAfter?.sentencesScreened ?? "null"}`,
+  );
+  console.log(
+    `[eval] calls=${calls} tokens=${totalTokens} costSum=${anyCost ? costSum : "null"} models=${JSON.stringify(modelsServed)}`,
+  );
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

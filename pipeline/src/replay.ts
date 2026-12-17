@@ -4,10 +4,9 @@ import { fileURLToPath } from "node:url";
 import type { Corpus, Sentence, Turn } from "./verify";
 import {
   callLog,
-  getModelSelection,
+  NEXUS_AUTO_MODEL,
   queryUsageSavings,
   resetCallLog,
-  resolveModelInfo,
   sumCallTokens,
   usageRangeAround,
   type CallRecord,
@@ -26,28 +25,22 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const corpusDir = resolve(root, "data/corpus");
 const replaysDir = resolve(root, "data/replays");
 
-interface Args {
+export interface ReplayArgs {
   hearing: string;
   speaker: string;
-  mode: "auto" | "baseline";
 }
 
-function parseArgs(argv: string[]): Args {
+function parseArgs(argv: string[]): ReplayArgs {
   let hearing = "";
   let speaker = "";
-  let mode = "auto";
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
     else if (a === "--speaker") speaker = argv[++i] ?? "";
-    else if (a === "--mode") mode = argv[++i] ?? "auto";
   }
   if (!hearing) throw new Error("Missing --hearing");
   if (!speaker) throw new Error("Missing --speaker");
-  if (mode !== "auto" && mode !== "baseline") {
-    throw new Error(`Invalid --mode ${mode}; expected auto or baseline`);
-  }
-  return { hearing, speaker: speaker.toLowerCase(), mode };
+  return { hearing, speaker: speaker.toLowerCase() };
 }
 
 function wordCount(text: string): number {
@@ -139,7 +132,7 @@ interface SentenceEvent {
   cost: number | null;
 }
 
-async function runReplay(args: Args): Promise<void> {
+export async function runReplay(args: ReplayArgs): Promise<void> {
   mkdirSync(replaysDir, { recursive: true });
   const corpusPath = resolve(corpusDir, `${args.hearing}.json`);
   const corpus = JSON.parse(readFileSync(corpusPath, "utf8")) as Corpus;
@@ -151,9 +144,8 @@ async function runReplay(args: Args): Promise<void> {
   const corporaByPackage = new Map(corpora.map((c) => [c.packageId, c]));
   corporaByPackage.set(corpus.packageId, corpus);
 
-  const positions = loadFlatPositions(args.speaker, corporaByPackage);
+  const positions = await loadFlatPositions(args.speaker, corporaByPackage);
   const topics = buildTopicList(positions.filter((p) => p.date < corpus.date));
-  const selection = getModelSelection();
 
   const runStart = Date.now();
   const preRange = usageRangeAround(runStart, runStart);
@@ -191,7 +183,7 @@ async function runReplay(args: Args): Promise<void> {
   });
 
   console.log(
-    `[replay] hearing ${corpus.packageId} (${corpus.date}), speaker ${args.speaker}, mode ${args.mode}`,
+    `[replay] hearing ${corpus.packageId} (${corpus.date}), speaker ${args.speaker}, model ${NEXUS_AUTO_MODEL}`,
   );
   console.log(
     `[replay] witness sentences: ${witnessSentences.length}; prior positions: ${positions.length}; topics: ${topics.length}`,
@@ -217,7 +209,6 @@ async function runReplay(args: Args): Promise<void> {
 
     const processed: ProcessedSentence = await processSentence({
       speaker: args.speaker,
-      mode: args.mode,
       currentCorpus: corpus,
       corporaByPackage,
       sentence: s,
@@ -357,9 +348,7 @@ async function runReplay(args: Args): Promise<void> {
       totalCost !== null && simulatedHours > 0 ? totalCost / simulatedHours : null,
     modelsServed: stats.servedCounts,
     modelsRequested: {
-      fast: selection.fast,
-      strong: selection.strong,
-      auto: "auto",
+      auto: NEXUS_AUTO_MODEL,
     },
     tokens: {
       promptTokens: stats.promptTokens,
@@ -401,11 +390,12 @@ async function runReplay(args: Args): Promise<void> {
       govinfoUrl: corpus.pdfUrl,
     },
     speaker: args.speaker,
-    mode: args.mode,
     generatedAt: new Date().toISOString(),
     models: {
-      selected: { fast: selection.fast, strong: selection.strong, auto: "auto" },
-      resolved: resolveModelInfo(),
+      requested: NEXUS_AUTO_MODEL,
+    },
+    topics: {
+      canonical: topics,
     },
     timeline: {
       simulatedWpm: 150,
@@ -417,7 +407,7 @@ async function runReplay(args: Args): Promise<void> {
     metrics,
   };
 
-  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-${args.mode}.json`);
+  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-auto.json`);
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
 
   console.log(`[replay] wrote ${outPath}`);

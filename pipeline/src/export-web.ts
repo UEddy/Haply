@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { canonicalTopic, ensureTopicMap } from "./topics";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const dataDir = resolve(root, "data");
@@ -122,7 +123,7 @@ function shortName(title: string): string {
   return title.replace(/^THE\s+/i, "");
 }
 
-function main(): void {
+async function main(): Promise<void> {
   mkdirSync(outDir, { recursive: true });
 
   const replay = readJson<ReplayFile>(
@@ -132,6 +133,7 @@ function main(): void {
   const positionsFile = readJson<PositionsFile>(
     resolve(dataDir, "positions", `${SPEAKER}.json`),
   );
+  const topicMap = await ensureTopicMap(SPEAKER);
 
   const hearingByPackage = new Map(hearings.map((h) => [h.packageId, h]));
   const hearingMeta = (packageId: string): HearingRow | null =>
@@ -262,7 +264,7 @@ function main(): void {
         sentences?: { id: string; text: string; page: number }[];
         packageId: string;
       } = {
-        topic: pos.topic,
+        topic: canonicalTopic(pos.topic, topicMap),
         date: entry.date,
         page: pos.page,
         text: pos.text,
@@ -305,4 +307,7 @@ function main(): void {
   );
 }
 
-main();
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

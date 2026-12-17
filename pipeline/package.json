@@ -11,7 +11,9 @@
     "audit": "tsx src/audit.ts",
     "positions": "tsx src/positions.ts",
     "replay": "tsx src/replay.ts",
-    "export:web": "tsx src/export-web.ts"
+    "export:web": "tsx src/export-web.ts",
+    "topics": "tsx src/topics.ts",
+    "eval": "tsx src/eval.ts"
   },
   "devDependencies": {
     "@types/node": "26.6.12",

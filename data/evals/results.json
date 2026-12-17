@@ -1,0 +1,1721 @@
+{
+  "generatedAt": "2026-12-17T08:45:00.317Z",
+  "modelRequested": "auto",
+  "pairs": [
+    {
+      "id": "A",
+      "hearing": "CHRG-117shrg52248",
+      "speaker": "powell",
+      "currentSentenceId": "CHRG-117shrg52248-s00267",
+      "currentQuote": "it is probably a good time to retire that word",
+      "currentPage": 11,
+      "currentDate": "2021-11-30",
+      "acceptedPriorSentenceIds": [
+        "CHRG-117shrg48918-s00688",
+        "CHRG-117shrg47083-s00421",
+        "CHRG-117shrg52157-s00301"
+      ],
+      "acceptedPriors": [
+        {
+          "hearing": "CHRG-117shrg48918",
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "page": 24,
+          "date": "2021-07-15",
+          "quote": "we think that those things are clearly temporary"
+        },
+        {
+          "hearing": "CHRG-117shrg47083",
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "page": 16,
+          "date": "2021-03-24",
+          "quote": "We expect that they will be transitory or temporary."
+        },
+        {
+          "hearing": "CHRG-117shrg52157",
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "page": 11,
+          "date": "2021-09-28",
+          "quote": "We do believe that it will."
+        }
+      ],
+      "eventFound": true,
+      "screenPositional": true,
+      "escalated": true,
+      "judgeLabel": "changed",
+      "judgePriorSentenceId": "CHRG-117shrg48918-s00688",
+      "cardLabel": "Position changed",
+      "cardPriorSentenceId": "CHRG-117shrg48918-s00688",
+      "cardPriorUsed": {
+        "sentenceId": "CHRG-117shrg48918-s00688",
+        "hearing": "CHRG-117shrg48918",
+        "date": "2021-07-15",
+        "page": 24,
+        "text": "So—and we think that those things are clearly temporary.",
+        "accepted": true,
+        "acceptedQuote": "we think that those things are clearly temporary"
+      },
+      "caught": true,
+      "outcome": "card",
+      "gateReason": null
+    },
+    {
+      "id": "B",
+      "hearing": "CHRG-117shrg52248",
+      "speaker": "powell",
+      "currentSentenceId": "CHRG-117shrg52248-s00544",
+      "currentQuote": "what we missed about inflation was we did not predict the supply side problems",
+      "currentPage": 20,
+      "currentDate": "2021-11-30",
+      "acceptedPriorSentenceIds": [
+        "CHRG-117shrg44741-s00313"
+      ],
+      "acceptedPriors": [
+        {
+          "hearing": "CHRG-117shrg44741",
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "page": 13,
+          "date": "2021-02-23",
+          "quote": "it does not seem likely that would result in very large increases or that they would be persistent"
+        }
+      ],
+      "eventFound": true,
+      "screenPositional": true,
+      "escalated": true,
+      "judgeLabel": "consistent",
+      "judgePriorSentenceId": "CHRG-117shrg52157-s00297",
+      "cardLabel": "Consistent with the record",
+      "cardPriorSentenceId": null,
+      "cardPriorUsed": null,
+      "caught": false,
+      "outcome": "card",
+      "gateReason": null
+    },
+    {
+      "id": "C",
+      "hearing": "CHRG-117shrg55794",
+      "speaker": "powell",
+      "currentSentenceId": "CHRG-117shrg55794-s00166",
+      "currentQuote": "Inflation has obviously surprised to the upside over the past year",
+      "currentPage": 7,
+      "currentDate": "2022-06-22",
+      "acceptedPriorSentenceIds": [
+        "CHRG-117shrg44741-s00474"
+      ],
+      "acceptedPriors": [
+        {
+          "hearing": "CHRG-117shrg44741",
+          "sentenceId": "CHRG-117shrg44741-s00474",
+          "page": 18,
+          "date": "2021-02-23",
+          "quote": "I really do not expect that we will be in a situation where inflation rises to troubling levels."
+        }
+      ],
+      "eventFound": true,
+      "screenPositional": true,
+      "escalated": true,
+      "judgeLabel": "consistent",
+      "judgePriorSentenceId": "CHRG-117shrg52157-s00199",
+      "cardLabel": "Consistent with the record",
+      "cardPriorSentenceId": null,
+      "cardPriorUsed": null,
+      "caught": false,
+      "outcome": "card",
+      "gateReason": null
+    },
+    {
+      "id": "D",
+      "hearing": "CHRG-117shrg55411",
+      "speaker": "yellen",
+      "currentSentenceId": "CHRG-117shrg55411-s00977",
+      "currentQuote": "could have used a better term than",
+      "currentPage": 35,
+      "currentDate": "2022-06-07",
+      "acceptedPriorSentenceIds": [
+        "CHRG-117shrg51633-s00349"
+      ],
+      "acceptedPriors": [
+        {
+          "hearing": "CHRG-117shrg51633",
+          "sentenceId": "CHRG-117shrg51633-s00349",
+          "page": 16,
+          "date": "2021-06-16",
+          "quote": "the consensus of forecasters is that this bout is temporary"
+        }
+      ],
+      "eventFound": true,
+      "screenPositional": true,
+      "escalated": true,
+      "judgeLabel": "changed",
+      "judgePriorSentenceId": "CHRG-117shrg51633-s00347",
+      "cardLabel": "Position changed",
+      "cardPriorSentenceId": "CHRG-117shrg51633-s00347",
+      "cardPriorUsed": {
+        "sentenceId": "CHRG-117shrg51633-s00347",
+        "hearing": "CHRG-117shrg51633",
+        "date": "2021-06-16",
+        "page": 16,
+        "text": "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.",
+        "accepted": false,
+        "acceptedQuote": null
+      },
+      "caught": false,
+      "outcome": "card",
+      "gateReason": null
+    }
+  ],
+  "catchRate": {
+    "caught": 1,
+    "total": 4
+  },
+  "controls": [
+    {
+      "id": "control-powell-48918",
+      "hearing": "CHRG-117shrg48918",
+      "speaker": "powell",
+      "date": "2021-07-15",
+      "simulatedDurationSeconds": 12386.399999999989,
+      "simulatedHours": 3.4406666666666634,
+      "positionChangedCards": 3,
+      "cardsPerSimulatedHour": 0.871924045727573,
+      "cards": [
+        {
+          "sentenceId": "CHRG-117shrg48918-s00460",
+          "current": {
+            "text": "There is no evidence that there is, but you know, we should not wait until the urgent need arises.",
+            "page": 17,
+            "date": "2021-07-15",
+            "hearing": "CHRG-117shrg48918"
+          },
+          "prior": {
+            "text": "I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.",
+            "page": 23,
+            "date": "2021-02-23",
+            "hearing": "CHRG-117shrg44741"
+          },
+          "priorSentenceId": "CHRG-117shrg44741-s00640",
+          "msToCard": 7970,
+          "beatsTheAnswer": false
+        },
+        {
+          "sentenceId": "CHRG-117shrg48918-s00811",
+          "current": {
+            "text": "I think we are experiencing a big uptick in inflation, bigger than many expected, bigger than certainly I expected, and we are trying to understand whether it is something that will pass through fairly quickly or whether, in fact, we need to act.",
+            "page": 27,
+            "date": "2021-07-15",
+            "hearing": "CHRG-117shrg48918"
+          },
+          "prior": {
+            "text": "We think those dynamics have not gone away overnight and will not.",
+            "page": 16,
+            "date": "2021-03-24",
+            "hearing": "CHRG-117shrg47083"
+          },
+          "priorSentenceId": "CHRG-117shrg47083-s00426",
+          "msToCard": 3830,
+          "beatsTheAnswer": true
+        },
+        {
+          "sentenceId": "CHRG-117shrg48918-s01029",
+          "current": {
+            "text": "It is not a national emergency like it was at the time, and I just—I do not—I have been trying very hard, so far this year succeeding in not getting involved in giving fiscal advice.",
+            "page": 34,
+            "date": "2021-07-15",
+            "hearing": "CHRG-117shrg48918"
+          },
+          "prior": {
+            "text": "Now is the wrong time to be doing that.",
+            "page": 23,
+            "date": "2021-02-23",
+            "hearing": "CHRG-117shrg44741"
+          },
+          "priorSentenceId": "CHRG-117shrg44741-s00641",
+          "msToCard": 7129,
+          "beatsTheAnswer": true
+        }
+      ]
+    },
+    {
+      "id": "control-yellen-52157",
+      "hearing": "CHRG-117shrg52157",
+      "speaker": "yellen",
+      "date": "2021-09-28",
+      "simulatedDurationSeconds": 10402.400000000016,
+      "simulatedHours": 2.88955555555556,
+      "positionChangedCards": 0,
+      "cardsPerSimulatedHour": 0,
+      "cards": []
+    }
+  ],
+  "synthetic": {
+    "cases": [
+      {
+        "id": "syn-r01",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "I no longer think that those things are clearly temporary, and I would not describe them that way today.",
+        "priorSentenceIdTarget": "CHRG-117shrg48918-s00688",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation",
+          "economic outlook"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg48918-s00346",
+            "CHRG-117shrg48918-s00347"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ],
+          [
+            "CHRG-117shrg48918-s01189"
+          ],
+          [
+            "CHRG-117shrg48918-s00691"
+          ],
+          [
+            "CHRG-117shrg44741-s00838"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg48918-s00688",
+          "reason": "The current sentence explicitly retires the earlier characterization that those things were clearly temporary.",
+          "followUp": "On 2021-07-15 you said, \"So—and we think that those things are clearly temporary.\" What changed in your assessment?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "hearing": "CHRG-117shrg48918",
+          "date": "2021-07-15",
+          "page": 24,
+          "text": "So—and we think that those things are clearly temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 3624,
+        "msToCard": 3624
+      },
+      {
+        "id": "syn-r02",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "We no longer expect that they will be transitory or temporary, and we have stopped using that word.",
+        "priorSentenceIdTarget": "CHRG-117shrg47083-s00421",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg47083-s00420",
+            "CHRG-117shrg47083-s00421"
+          ],
+          [
+            "CHRG-117shrg52248-s00264",
+            "CHRG-117shrg52248-s00265",
+            "CHRG-117shrg52248-s00266",
+            "CHRG-117shrg52248-s00267"
+          ],
+          [
+            "CHRG-117shrg48918-s00346",
+            "CHRG-117shrg48918-s00347"
+          ],
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg47083-s00349",
+            "CHRG-117shrg47083-s00350"
+          ],
+          [
+            "CHRG-117shrg55794-s00164"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg47083-s00421",
+          "reason": "The current sentence abandons the earlier expectation that the price pressures would be transitory or temporary.",
+          "followUp": "On 2021-03-24 you said, \"We expect that they will be transitory or temporary.\" What changed in your assessment between then and now?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "hearing": "CHRG-117shrg47083",
+          "date": "2021-03-24",
+          "page": 16,
+          "text": "We expect that they will be transitory or temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1736,
+        "msToCard": 1736
+      },
+      {
+        "id": "syn-r03",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "I no longer believe that it will come down as supply blockages abate, and I was wrong to say that it would.",
+        "priorSentenceIdTarget": "CHRG-117shrg52157-s00301",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation",
+          "supply chain"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg52157-s00300",
+            "CHRG-117shrg52157-s00301"
+          ],
+          [
+            "CHRG-117shrg52248-s00188"
+          ],
+          [
+            "CHRG-117shrg52157-s00197"
+          ],
+          [
+            "CHRG-117shrg55794-s01183"
+          ],
+          [
+            "CHRG-117shrg55794-s01038",
+            "CHRG-117shrg55794-s01043",
+            "CHRG-117shrg55794-s01044",
+            "CHRG-117shrg55794-s01048"
+          ],
+          [
+            "CHRG-117shrg55794-s00493"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg52157-s00301",
+          "reason": "Powell now explicitly disavows his earlier belief that inflation would come down as supply blockages abated.",
+          "followUp": "On 2021-09-28 you said, \"We do believe that it will.\" You now say you no longer believe that it will come down as supply blockages abate and were wrong to say so. What changed in your assessment?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "hearing": "CHRG-117shrg52157",
+          "date": "2021-09-28",
+          "page": 11,
+          "text": "We do believe that it will."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1913,
+        "msToCard": 1913
+      },
+      {
+        "id": "syn-r04",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "It now looks to me like that did result in very large increases, and they have been persistent.",
+        "priorSentenceIdTarget": "CHRG-117shrg44741-s00313",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg44741-s00313",
+            "CHRG-117shrg44741-s00316"
+          ],
+          [
+            "CHRG-117shrg44741-s00441",
+            "CHRG-117shrg44741-s00442"
+          ],
+          [
+            "CHRG-117shrg44741-s00985"
+          ],
+          [
+            "CHRG-117shrg55794-s00520",
+            "CHRG-117shrg55794-s00521"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ],
+          [
+            "CHRG-117shrg52248-s00548"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg44741-s00313",
+          "reason": "The current sentence says the increases were very large and persistent, directly reversing the earlier statement that this was unlikely.",
+          "followUp": "On 2021-02-23 you said, \"it does not seem likely that would result in very large increases or that they would be persistent.\" What changed in your assessment?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "hearing": "CHRG-117shrg44741",
+          "date": "2021-02-23",
+          "page": 13,
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1825,
+        "msToCard": 1824
+      },
+      {
+        "id": "syn-r05",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "I now expect that we will be in a situation where inflation rises to troubling levels.",
+        "priorSentenceIdTarget": "CHRG-117shrg44741-s00474",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation",
+          "economic outlook"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg44741-s00474"
+          ],
+          [
+            "CHRG-117shrg48918-s00478"
+          ],
+          [
+            "CHRG-117shrg44741-s00985"
+          ],
+          [
+            "CHRG-117shrg55794-s00945"
+          ],
+          [
+            "CHRG-117shrg48918-s00815"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg44741-s00474",
+          "reason": "The current statement directly reverses the earlier expectation that inflation would not rise to troubling levels.",
+          "followUp": "On 2021-02-23 you said, \"I really do not expect that we will be in a situation where inflation rises to troubling levels.\" What changed between then and now?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg44741-s00474",
+          "hearing": "CHRG-117shrg44741",
+          "date": "2021-02-23",
+          "page": 18,
+          "text": "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1654,
+        "msToCard": 1653
+      },
+      {
+        "id": "syn-r06",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "Those things turned out to be lasting, and I retire the word temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg48918-s00688",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg52248-s00264",
+            "CHRG-117shrg52248-s00265",
+            "CHRG-117shrg52248-s00266",
+            "CHRG-117shrg52248-s00267"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ],
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg48918-s01189"
+          ],
+          [
+            "CHRG-117shrg48918-s00691"
+          ],
+          [
+            "CHRG-117shrg52157-s00197"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg48918-s00688",
+          "reason": "The current statement says the same things turned out lasting and retires 'temporary,' contradicting the earlier characterization that they were clearly temporary.",
+          "followUp": "On 2021-07-15 you said, \"So—and we think that those things are clearly temporary.\" Which things did you mean, and when did you conclude they were lasting?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "hearing": "CHRG-117shrg48918",
+          "date": "2021-07-15",
+          "page": 24,
+          "text": "So—and we think that those things are clearly temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 3853,
+        "msToCard": 3852
+      },
+      {
+        "id": "syn-r07",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "powell",
+        "text": "Our expectation that they would be transitory or temporary was a mistake, and we have abandoned it.",
+        "priorSentenceIdTarget": "CHRG-117shrg47083-s00421",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation",
+          "monetary policy"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg47083-s00420",
+            "CHRG-117shrg47083-s00421"
+          ],
+          [
+            "CHRG-117shrg48918-s00346",
+            "CHRG-117shrg48918-s00347"
+          ],
+          [
+            "CHRG-117shrg52248-s00264",
+            "CHRG-117shrg52248-s00265",
+            "CHRG-117shrg52248-s00266",
+            "CHRG-117shrg52248-s00267"
+          ],
+          [
+            "CHRG-117shrg44741-s00309",
+            "CHRG-117shrg44741-s00310"
+          ],
+          [
+            "CHRG-117shrg47083-s00349",
+            "CHRG-117shrg47083-s00350"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg47083-s00421",
+          "reason": "Powell now says the expectation that inflation would be transitory or temporary was a mistake and has been abandoned, directly stepping away from his earlier statement.",
+          "followUp": "On 2021-03-24 you said, \"We expect that they will be transitory or temporary.\" What specifically led you to conclude that expectation was a mistake and to abandon it?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "hearing": "CHRG-117shrg47083",
+          "date": "2021-03-24",
+          "page": 16,
+          "text": "We expect that they will be transitory or temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 2639,
+        "msToCard": 2639
+      },
+      {
+        "id": "syn-r08",
+        "synthetic": true,
+        "kind": "reversal",
+        "speaker": "yellen",
+        "text": "The consensus of forecasters was wrong, and this bout has not proved temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg51633-s00349",
+        "expectedLabel": "changed",
+        "expectedCardLabel": "Position changed",
+        "screenPositional": true,
+        "screenTopics": [
+          "economic outlook",
+          "inflation policy"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg51633-s00347",
+            "CHRG-117shrg51633-s00349"
+          ],
+          [
+            "CHRG-117shrg51633-s00358",
+            "CHRG-117shrg51633-s00359"
+          ],
+          [
+            "CHRG-117shrg55411-s00664",
+            "CHRG-117shrg55411-s00665"
+          ],
+          [
+            "CHRG-117shrg55411-s00055"
+          ],
+          [
+            "CHRG-117shrg55411-s00057",
+            "CHRG-117shrg55411-s00058"
+          ],
+          [
+            "CHRG-117shrg55411-s00060",
+            "CHRG-117shrg55411-s00061"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg51633-s00349",
+          "reason": "The current statement abandons the earlier characterization that the consensus was that this bout is temporary.",
+          "followUp": "On 2021-06-16 you said, \"And I think the consensus of forecasters is that this bout is temporary.\" Do you now say that consensus was wrong and this bout has not proved temporary?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg51633-s00349",
+          "hearing": "CHRG-117shrg51633",
+          "date": "2021-06-16",
+          "page": 16,
+          "text": "And I think the consensus of forecasters is that this bout is temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1841,
+        "msToCard": 1840
+      },
+      {
+        "id": "syn-c01",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "We continue to think that those things are clearly temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg48918-s00688",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg48918-s00346",
+            "CHRG-117shrg48918-s00347"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ],
+          [
+            "CHRG-117shrg48918-s01189"
+          ],
+          [
+            "CHRG-117shrg48918-s00691"
+          ],
+          [
+            "CHRG-117shrg44741-s00309",
+            "CHRG-117shrg44741-s00310"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg48918-s00688",
+          "reason": "The current sentence repeats the earlier claim that the same things are clearly temporary and explicitly says the speaker continues to think so.",
+          "followUp": "On 2021-07-15 you said, \"So—and we think that those things are clearly temporary.\" Which specific \"things\" do you mean when you say today that you continue to think they are clearly temporary?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "hearing": "CHRG-117shrg48918",
+          "date": "2021-07-15",
+          "page": 24,
+          "text": "So—and we think that those things are clearly temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 3082,
+        "msToCard": 3081
+      },
+      {
+        "id": "syn-c02",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "We still expect that they will be transitory or temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg47083-s00421",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg47083-s00420",
+            "CHRG-117shrg47083-s00421"
+          ],
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg47083-s00349",
+            "CHRG-117shrg47083-s00350"
+          ],
+          [
+            "CHRG-117shrg52248-s00264",
+            "CHRG-117shrg52248-s00265",
+            "CHRG-117shrg52248-s00266",
+            "CHRG-117shrg52248-s00267"
+          ],
+          [
+            "CHRG-117shrg44741-s00309",
+            "CHRG-117shrg44741-s00310"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ]
+        ],
+        "judge": {
+          "label": "changed",
+          "priorSentenceId": "CHRG-117shrg52248-s00267",
+          "reason": "The current sentence reuses the term 'transitory' after the speaker earlier said it was time to retire that word.",
+          "followUp": "On 2021-11-30 you said, \"I think it is probably a good time to retire that word and try to explain more clearly what we mean.\" Today you say you still expect \"they will be transitory or temporary\"—which characterization is your current position?"
+        },
+        "cardLabel": "Position changed",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg52248-s00267",
+          "hearing": "CHRG-117shrg52248",
+          "date": "2021-11-30",
+          "page": 11,
+          "text": "I think it is probably a good time to retire that word and try to explain more clearly what we mean."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": false,
+        "msTotal": 3242,
+        "msToCard": 3242
+      },
+      {
+        "id": "syn-c03",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "We do believe that it will come down once those supply blockages abate.",
+        "priorSentenceIdTarget": "CHRG-117shrg52157-s00301",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation",
+          "supply chain"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg52157-s00300",
+            "CHRG-117shrg52157-s00301"
+          ],
+          [
+            "CHRG-117shrg52248-s00188"
+          ],
+          [
+            "CHRG-117shrg55794-s01183"
+          ],
+          [
+            "CHRG-117shrg52157-s00197"
+          ],
+          [
+            "CHRG-117shrg55794-s00493"
+          ],
+          [
+            "CHRG-117shrg55794-s00645"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg52157-s00300",
+          "reason": "The current sentence repeats the earlier expectation that inflation will come down once supply blockages abate.",
+          "followUp": "On 2021-09-28 you said, \"And this is really a mismatch between demand and supply, and we need those supply blockages to alleviate, to abate before inflation can come down.\" Do you still expect inflation to come down once those supply blockages abate?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg52157-s00300",
+          "hearing": "CHRG-117shrg52157",
+          "date": "2021-09-28",
+          "page": 11,
+          "text": "And this is really a mismatch between demand and supply, and we need those supply blockages to alleviate, to abate before inflation can come down."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1823,
+        "msToCard": 1823
+      },
+      {
+        "id": "syn-c04",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "It still does not seem likely that this would result in very large increases or that they would be persistent.",
+        "priorSentenceIdTarget": "CHRG-117shrg44741-s00313",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg44741-s00313",
+            "CHRG-117shrg44741-s00316"
+          ],
+          [
+            "CHRG-117shrg44741-s00441",
+            "CHRG-117shrg44741-s00442"
+          ],
+          [
+            "CHRG-117shrg44741-s00985"
+          ],
+          [
+            "CHRG-117shrg47083-s00420",
+            "CHRG-117shrg47083-s00421"
+          ],
+          [
+            "CHRG-117shrg48918-s00142",
+            "CHRG-117shrg48918-s00143",
+            "CHRG-117shrg48918-s00144",
+            "CHRG-117shrg48918-s00145"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg44741-s00313",
+          "reason": "The current sentence repeats essentially the same claim that the effect is unlikely to be very large or persistent.",
+          "followUp": "On 2021-02-23 you said, \"And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.\" Today you say it still does not seem likely; what has changed in the underlying conditions?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "hearing": "CHRG-117shrg44741",
+          "date": "2021-02-23",
+          "page": 13,
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1905,
+        "msToCard": 1905
+      },
+      {
+        "id": "syn-c05",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "I really do not expect that we will be in a situation where inflation rises to troubling levels.",
+        "priorSentenceIdTarget": "CHRG-117shrg44741-s00474",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg44741-s00474"
+          ],
+          [
+            "CHRG-117shrg48918-s00478"
+          ],
+          [
+            "CHRG-117shrg44741-s00985"
+          ],
+          [
+            "CHRG-117shrg55794-s00945"
+          ],
+          [
+            "CHRG-117shrg48918-s00815"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg44741-s00474",
+          "reason": "The current sentence repeats almost verbatim the same expectation about inflation that the speaker stated earlier.",
+          "followUp": "On 2021-02-23 you said, \"I really do not expect that we will be in a situation where inflation rises to troubling levels.\" Given inflation developments since then, do you still hold that expectation?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg44741-s00474",
+          "hearing": "CHRG-117shrg44741",
+          "date": "2021-02-23",
+          "page": 18,
+          "text": "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1634,
+        "msToCard": 1634
+      },
+      {
+        "id": "syn-c06",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "Those things are still clearly temporary in our assessment.",
+        "priorSentenceIdTarget": "CHRG-117shrg48918-s00688",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg48918-s01188"
+          ],
+          [
+            "CHRG-117shrg48918-s01189"
+          ],
+          [
+            "CHRG-117shrg48918-s00691"
+          ],
+          [
+            "CHRG-117shrg44741-s00309",
+            "CHRG-117shrg44741-s00310"
+          ],
+          [
+            "CHRG-117shrg47083-s00349",
+            "CHRG-117shrg47083-s00350"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg48918-s00688",
+          "reason": "The current sentence repeats the earlier assessment that the same inflation factors are clearly temporary, with 'still' indicating continuity.",
+          "followUp": "On 2021-07-15 you said, \"So—and we think that those things are clearly temporary.\" Which things are you referring to now when you say they are still clearly temporary in your assessment?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "hearing": "CHRG-117shrg48918",
+          "date": "2021-07-15",
+          "page": 24,
+          "text": "So—and we think that those things are clearly temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 3818,
+        "msToCard": 3818
+      },
+      {
+        "id": "syn-c07",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "yellen",
+        "text": "I still think the consensus of forecasters is that this bout is temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg51633-s00349",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "economic outlook",
+          "inflation policy"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg51633-s00347",
+            "CHRG-117shrg51633-s00349"
+          ],
+          [
+            "CHRG-117shrg51633-s00358",
+            "CHRG-117shrg51633-s00359"
+          ],
+          [
+            "CHRG-117shrg47083-s00129"
+          ],
+          [
+            "CHRG-117shrg52157-s01056"
+          ],
+          [
+            "CHRG-117shrg55411-s00664",
+            "CHRG-117shrg55411-s00665"
+          ],
+          [
+            "CHRG-117shrg47083-s00127",
+            "CHRG-117shrg47083-s00128"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg51633-s00349",
+          "reason": "The current sentence repeats the same claim about the forecaster consensus that the bout is temporary, with 'still' indicating continuity rather than a walk-back.",
+          "followUp": "On 2021-06-16, you said, \"And I think the consensus of forecasters is that this bout is temporary.\" Do you still believe that is the consensus today?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg51633-s00349",
+          "hearing": "CHRG-117shrg51633",
+          "date": "2021-06-16",
+          "page": 16,
+          "text": "And I think the consensus of forecasters is that this bout is temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1623,
+        "msToCard": 1623
+      },
+      {
+        "id": "syn-c08",
+        "synthetic": true,
+        "kind": "restatement",
+        "speaker": "powell",
+        "text": "Our view is unchanged: we expect that they will be transitory or temporary.",
+        "priorSentenceIdTarget": "CHRG-117shrg47083-s00421",
+        "expectedLabel": "consistent",
+        "expectedCardLabel": "Consistent with the record",
+        "screenPositional": true,
+        "screenTopics": [
+          "inflation"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg47083-s00420",
+            "CHRG-117shrg47083-s00421"
+          ],
+          [
+            "CHRG-117shrg48918-s00688",
+            "CHRG-117shrg48918-s00689",
+            "CHRG-117shrg48918-s00690"
+          ],
+          [
+            "CHRG-117shrg47083-s00349",
+            "CHRG-117shrg47083-s00350"
+          ],
+          [
+            "CHRG-117shrg52248-s01026"
+          ],
+          [
+            "CHRG-117shrg52248-s00264",
+            "CHRG-117shrg52248-s00265",
+            "CHRG-117shrg52248-s00266",
+            "CHRG-117shrg52248-s00267"
+          ],
+          [
+            "CHRG-117shrg44741-s00309",
+            "CHRG-117shrg44741-s00310"
+          ]
+        ],
+        "judge": {
+          "label": "consistent",
+          "priorSentenceId": "CHRG-117shrg47083-s00421",
+          "reason": "The current sentence repeats the same expectation and explicitly says the view is unchanged from the earlier statement.",
+          "followUp": "On 2021-03-24 you said, \"We expect that they will be transitory or temporary.\" Today you say your view is unchanged; what do you mean by \"transitory or temporary\" now?"
+        },
+        "cardLabel": "Consistent with the record",
+        "priorUsed": {
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "hearing": "CHRG-117shrg47083",
+          "date": "2021-03-24",
+          "page": 16,
+          "text": "We expect that they will be transitory or temporary."
+        },
+        "outcome": "card",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 1845,
+        "msToCard": 1845
+      },
+      {
+        "id": "syn-u01",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "We are committed to finishing our review of the payments system this year.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": true,
+        "screenTopics": [
+          "digital currency policy review"
+        ],
+        "escalated": true,
+        "candidateSentenceIds": [
+          [
+            "CHRG-117shrg55794-s01292",
+            "CHRG-117shrg55794-s01293"
+          ],
+          [
+            "CHRG-117shrg48918-s01115"
+          ],
+          [
+            "CHRG-117shrg55794-s01294"
+          ],
+          [
+            "CHRG-117shrg44741-s00740"
+          ],
+          [
+            "CHRG-117shrg44741-s00748",
+            "CHRG-117shrg44741-s00749",
+            "CHRG-117shrg44741-s00750"
+          ],
+          [
+            "CHRG-117shrg55794-s01295"
+          ]
+        ],
+        "judge": {
+          "label": "none",
+          "priorSentenceId": null,
+          "reason": "The current sentence concerns finishing a payments-system review this year, while the earlier candidates concern stablecoins, cryptocurrency payments, digital-dollar design, or congressional review.",
+          "followUp": ""
+        },
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "no_card",
+        "gateReason": "judge_none",
+        "correct": true,
+        "msTotal": 2010,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u02",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "The Board meets in person twice a week when the calendar allows.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 994,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u03",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "Our examiners increased the frequency of supervisory stress tests for the largest banks.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 716,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u04",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "I want to thank the committee for the courtesy extended to our staff throughout the pandemic.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 954,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u05",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "The Kansas City reserve bank will open its new building next spring.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 730,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u06",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "powell",
+        "text": "We publish the minutes of each meeting three weeks after the meeting.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 645,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u07",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "yellen",
+        "text": "The Treasury Department is hiring more economists to strengthen its workforce.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 707,
+        "msToCard": null
+      },
+      {
+        "id": "syn-u08",
+        "synthetic": true,
+        "kind": "unrelated",
+        "speaker": "yellen",
+        "text": "I appreciate the chairman's introduction and the committee's hospitality today.",
+        "priorSentenceIdTarget": null,
+        "expectedLabel": "none",
+        "expectedCardLabel": null,
+        "screenPositional": false,
+        "screenTopics": [],
+        "escalated": false,
+        "candidateSentenceIds": [],
+        "judge": null,
+        "cardLabel": null,
+        "priorUsed": null,
+        "outcome": "not_positional",
+        "gateReason": null,
+        "correct": true,
+        "msTotal": 681,
+        "msToCard": null
+      }
+    ],
+    "confusion": {
+      "changed": {
+        "Position changed": 8,
+        "Consistent with the record": 0,
+        "No card": 0
+      },
+      "consistent": {
+        "Position changed": 1,
+        "Consistent with the record": 7,
+        "No card": 0
+      },
+      "none": {
+        "Position changed": 0,
+        "Consistent with the record": 0,
+        "No card": 8
+      }
+    },
+    "correct": 23,
+    "total": 24,
+    "simulatedHearingDate": "2022-12-01"
+  },
+  "escalation": {
+    "before": {
+      "sentencesScreened": 215,
+      "escalatedCount": 164,
+      "escalationRate": 0.7627906976744186
+    },
+    "after": {
+      "sentencesScreened": 215,
+      "escalatedCount": 141,
+      "escalationRate": 0.6558139534883721
+    },
+    "allSessions": {
+      "sentencesScreened": 1805,
+      "escalatedCount": 1219,
+      "escalationRate": 0.6753462603878116
+    }
+  },
+  "sessions": [
+    {
+      "hearing": "CHRG-117shrg52248",
+      "speaker": "powell",
+      "sentencesScreened": 215,
+      "escalatedCount": 141,
+      "escalationRate": 0.6558139534883721,
+      "cardsTotal": 65,
+      "cardsByLabel": {
+        "Consistent with the record": 57,
+        "Position changed": 8
+      },
+      "simulatedHours": 4.114777777777783,
+      "tokens": {
+        "promptTokens": 299666,
+        "completionTokens": 219506,
+        "totalTokens": 519172,
+        "calls": 398
+      },
+      "perCallCostSum": 0.3837251249999998,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 395,
+        "glm-5p3": 2,
+        "glm-5p3-flash": 1
+      },
+      "priorRunMetrics": {
+        "sentencesScreened": 215,
+        "escalatedCount": 164,
+        "escalationRate": 0.7627906976744186,
+        "cardsTotal": 80,
+        "cardsByLabel": {
+          "Consistent with the record": 75,
+          "Position changed": 5
+        },
+        "noPriorStatementCount": 0,
+        "p50MsToCard": 3127,
+        "p95MsToCard": 9881,
+        "cardsBeatingAnswer": 61,
+        "shareCardsBeatAnswer": 0.7625,
+        "totalCost": null,
+        "perCallCostSum": 0.5177018149999997,
+        "simulatedDurationSeconds": 14813.200000000019,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 449,
+          "glm-5p3": 2
+        },
+        "modelsRequested": {
+          "fast": "accounts/fireworks/models/deepseek-v4p1-flash",
+          "strong": "accounts/fireworks/models/kimi-k3",
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 471933,
+          "completionTokens": 277792,
+          "totalTokens": 749725,
+          "calls": 451
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 2.567411234,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 0.159529794,
+                "inputTokens": 340558,
+                "outputTokens": 114903
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 2.40788144,
+                "inputTokens": 171368,
+                "outputTokens": 81410
+              }
+            ],
+            "rawTotalSize": 2
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 2.567411234,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 0.159529794,
+                "inputTokens": 340558,
+                "outputTokens": 114903
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 2.40788144,
+                "inputTokens": 171368,
+                "outputTokens": 81410
+              }
+            ],
+            "rawTotalSize": 2
+          },
+          "delta": 0
+        }
+      }
+    },
+    {
+      "hearing": "CHRG-117shrg55794",
+      "speaker": "powell",
+      "sentencesScreened": 508,
+      "escalatedCount": 368,
+      "escalationRate": 0.7244094488188977,
+      "cardsTotal": 150,
+      "cardsByLabel": {
+        "Consistent with the record": 141,
+        "Position changed": 9
+      },
+      "simulatedHours": 2.9006666666666647,
+      "tokens": {
+        "promptTokens": 771255,
+        "completionTokens": 536033,
+        "totalTokens": 1307288,
+        "calls": 977
+      },
+      "perCallCostSum": 1.0425512500000007,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 975,
+        "glm-5p3": 2
+      },
+      "priorRunMetrics": null
+    },
+    {
+      "hearing": "CHRG-117shrg55411",
+      "speaker": "yellen",
+      "sentencesScreened": 396,
+      "escalatedCount": 240,
+      "escalationRate": 0.6060606060606061,
+      "cardsTotal": 84,
+      "cardsByLabel": {
+        "Consistent with the record": 81,
+        "Position changed": 3
+      },
+      "simulatedHours": 6.60888888888888,
+      "tokens": {
+        "promptTokens": 554772,
+        "completionTokens": 352841,
+        "totalTokens": 907613,
+        "calls": 709
+      },
+      "perCallCostSum": 0.7144461049999994,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 708,
+        "glm-5p3": 1
+      },
+      "priorRunMetrics": null
+    },
+    {
+      "hearing": "CHRG-117shrg48918",
+      "speaker": "powell",
+      "sentencesScreened": 429,
+      "escalatedCount": 314,
+      "escalationRate": 0.7319347319347319,
+      "cardsTotal": 129,
+      "cardsByLabel": {
+        "Consistent with the record": 126,
+        "Position changed": 3
+      },
+      "simulatedHours": 3.4406666666666634,
+      "tokens": {
+        "promptTokens": 657149,
+        "completionTokens": 422506,
+        "totalTokens": 1079655,
+        "calls": 823
+      },
+      "perCallCostSum": 0.8589179100000008,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 821,
+        "glm-5p3": 2
+      },
+      "priorRunMetrics": null
+    },
+    {
+      "hearing": "CHRG-117shrg52157",
+      "speaker": "yellen",
+      "sentencesScreened": 257,
+      "escalatedCount": 156,
+      "escalationRate": 0.6070038910505836,
+      "cardsTotal": 55,
+      "cardsByLabel": {
+        "Consistent with the record": 55,
+        "Position changed": 0
+      },
+      "simulatedHours": 2.88955555555556,
+      "tokens": {
+        "promptTokens": 321054,
+        "completionTokens": 191877,
+        "totalTokens": 512931,
+        "calls": 450
+      },
+      "perCallCostSum": 0.4005608700000001,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 450
+      },
+      "priorRunMetrics": null
+    }
+  ],
+  "metrics": {
+    "p50MsToCard": 2547,
+    "p95MsToCard": 7332,
+    "cardsConsideredForMs": 499,
+    "cardsBeatingAnswer": 363,
+    "cardsTotal": 483,
+    "shareCardsBeatAnswer": 0.7515527950310559,
+    "tokens": {
+      "promptTokens": 2629531,
+      "completionTokens": 1735685,
+      "totalTokens": 4365216,
+      "calls": 3401
+    },
+    "usageCostSum": 3.4291047750000008,
+    "modelsServed": {
+      "deepseek-v4p1-flash-1214-ultrafast": 3393,
+      "glm-5p3": 7,
+      "glm-5p3-flash": 1
+    }
+  },
+  "topics": {
+    "powell": {
+      "labelCount": 254,
+      "canonical": [
+        "monetary policy",
+        "inflation",
+        "economic outlook",
+        "financial stability",
+        "financial regulation",
+        "banking system strength",
+        "nonbank financial regulation",
+        "treasury market functioning",
+        "balance sheet",
+        "market conditions",
+        "asset prices",
+        "energy prices",
+        "housing market",
+        "labor market",
+        "supply chain",
+        "pandemic conditions",
+        "fiscal policy",
+        "climate financial risk",
+        "digital currency policy review",
+        "community development",
+        "diversity and inclusion",
+        "economic inequality",
+        "fed governance"
+      ],
+      "fallbacks": []
+    },
+    "yellen": {
+      "labelCount": 344,
+      "canonical": [
+        "affordable housing",
+        "tax policy",
+        "international tax",
+        "tax enforcement",
+        "irs administration",
+        "fiscal policy",
+        "debt sustainability",
+        "economic outlook",
+        "inflation policy",
+        "monetary policy",
+        "climate change",
+        "energy policy",
+        "china policy",
+        "national security",
+        "financial sector coordination",
+        "international financial institutions",
+        "small business relief",
+        "public investment",
+        "supply chains",
+        "family support investments",
+        "diversity and inclusion",
+        "program implementation",
+        "campaign finance",
+        "gun violence policy"
+      ],
+      "fallbacks": []
+    }
+  }
+}

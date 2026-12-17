@@ -1,14 +1,8 @@
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
-import { resolve, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
-
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const MODELS_PATH = resolve(root, "data/nexus-models.json");
-
 const INFERENCE_BASE = "https://api.fireworks.ai/inference/v1";
 const API_BASE = "https://api.fireworks.ai/v1";
 
-export type ModelKind = "fast" | "strong" | "auto";
+// Nexus Auto is the only model id this account's plan allows.
+export const NEXUS_AUTO_MODEL = "auto";
 
 export interface CallRecord {
   tag: string;
@@ -21,7 +15,6 @@ export interface CallRecord {
   ttftMs: number | null;
   cost: number | null;
   finishReason: string | null;
-  fallbackFrom: string | null;
 }
 
 export const callLog: CallRecord[] = [];
@@ -37,7 +30,7 @@ function apiKey(): string {
 }
 
 // ---------------------------------------------------------------------------
-// Concurrency limit (4 in-flight requests)
+// Concurrency limit (8 in-flight requests)
 // ---------------------------------------------------------------------------
 class Semaphore {
   private active = 0;
@@ -66,95 +59,7 @@ class Semaphore {
   }
 }
 
-const limiter = new Semaphore(4);
-
-// ---------------------------------------------------------------------------
-// Model list and selection
-// ---------------------------------------------------------------------------
-let cachedModelIds: string[] | null = null;
-
-export function refreshModels(): string[] {
-  return cachedModelIds ?? loadModelsFromFile();
-}
-
-function loadModelsFromFile(): string[] {
-  if (!existsSync(MODELS_PATH)) {
-    throw new Error(
-      `Model list missing at ${MODELS_PATH}; run positions or refreshModelsFromApi first`,
-    );
-  }
-  const ids = JSON.parse(readFileSync(MODELS_PATH, "utf8")) as string[];
-  cachedModelIds = ids;
-  return ids;
-}
-
-export async function fetchAndSaveModels(): Promise<string[]> {
-  const res = await fetch(`${INFERENCE_BASE}/models`, {
-    headers: { Authorization: `Bearer ${apiKey()}` },
-  });
-  if (!res.ok) {
-    throw new Error(`GET /models failed with status ${res.status}`);
-  }
-  const json = (await res.json()) as { data?: { id?: string }[] };
-  const ids = (json.data ?? [])
-    .map((m) => m.id)
-    .filter((id): id is string => typeof id === "string" && id.length > 0);
-  mkdirSync(dirname(MODELS_PATH), { recursive: true });
-  writeFileSync(MODELS_PATH, JSON.stringify(ids, null, 2) + "\n");
-  cachedModelIds = ids;
-  return ids;
-}
-
-export interface ModelSelection {
-  fast: string;
-  strong: string;
-  availableIds: string[];
-}
-
-export function selectModels(ids: string[]): ModelSelection {
-  const pick = (preferred: string[], fallbackIncludes: string[]): string => {
-    for (const id of preferred) {
-      if (ids.includes(id)) return id;
-    }
-    for (const needle of fallbackIncludes) {
-      const found = ids.find((id) => id.includes(needle));
-      if (found) return found;
-    }
-    throw new Error(`No suitable model found for ${preferred.join(", ")}`);
-  };
-  const fast = pick(
-    [
-      "accounts/fireworks/models/deepseek-v4p1-flash",
-      "accounts/fireworks/models/glm-5p3-flash",
-    ],
-    ["deepseek-v4p1-flash", "glm-5p3-flash", "flash"],
-  );
-  const strong = pick(
-    ["accounts/fireworks/models/kimi-k3", "accounts/fireworks/models/glm-5p3"],
-    ["kimi-k3", "glm-5p3"],
-  );
-  return { fast, strong, availableIds: ids };
-}
-
-export function getModelSelection(): ModelSelection {
-  const ids = cachedModelIds ?? loadModelsFromFile();
-  return selectModels(ids);
-}
-
-// Some Nexus plans only allow the router aliases. When a direct model id is
-// refused with 403, fall back to an allowed alias and record both.
-const FALLBACK_ALIAS: Record<Exclude<ModelKind, "auto">, string> = {
-  fast: "nexus",
-  strong: "firerouter",
-};
-
-const resolvedModel: Partial<Record<ModelKind, { requested: string; actual: string }>> = {};
-
-function requestedModelFor(kind: ModelKind): string {
-  if (kind === "auto") return "auto";
-  const sel = getModelSelection();
-  return kind === "fast" ? sel.fast : sel.strong;
-}
+const limiter = new Semaphore(8);
 
 // ---------------------------------------------------------------------------
 // Chat completions
@@ -165,7 +70,6 @@ export interface ChatMessage {
 }
 
 export interface ChatOptions {
-  kind: ModelKind;
   messages: ChatMessage[];
   maxTokens?: number;
   temperature?: number;
@@ -194,16 +98,9 @@ class HttpStatusError extends Error {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-function isModelNotIncluded(err: HttpStatusError): boolean {
-  return err.status === 403 && /not included|Nexus plan/i.test(err.bodyText);
-}
-
-async function rawChat(
-  model: string,
-  opts: ChatOptions,
-): Promise<RawChatResult> {
+async function rawChat(opts: ChatOptions): Promise<RawChatResult> {
   const body: Record<string, unknown> = {
-    model,
+    model: NEXUS_AUTO_MODEL,
     messages: opts.messages,
     temperature: opts.temperature ?? 0,
   };
@@ -214,7 +111,6 @@ async function rawChat(
   let lastErr: unknown;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
-      const started = Date.now();
       const res = await fetch(`${INFERENCE_BASE}/chat/completions`, {
         method: "POST",
         headers: {
@@ -250,12 +146,11 @@ async function rawChat(
           cost?: number;
         };
       };
-      const ms = Date.now() - started;
       const choice = json.choices?.[0];
       const content = choice?.message?.content ?? "";
       return {
         content,
-        modelServed: json.model ?? model,
+        modelServed: json.model ?? NEXUS_AUTO_MODEL,
         promptTokens: json.usage?.prompt_tokens ?? 0,
         completionTokens: json.usage?.completion_tokens ?? 0,
         totalTokens:
@@ -279,37 +174,13 @@ async function rawChat(
 
 export async function chat(opts: ChatOptions): Promise<CallRecord & { content: string }> {
   const tag = opts.tag ?? "call";
-  const requested = resolvedModel[opts.kind]?.requested ?? requestedModelFor(opts.kind);
   const started = Date.now();
   return limiter.run(async () => {
-    let actual = resolvedModel[opts.kind]?.actual ?? requested;
-    let fallbackFrom: string | null = null;
-    let result: RawChatResult;
-    try {
-      result = await rawChat(actual, opts);
-    } catch (err) {
-      if (
-        opts.kind !== "auto" &&
-        err instanceof HttpStatusError &&
-        isModelNotIncluded(err) &&
-        actual === requested
-      ) {
-        const alias = FALLBACK_ALIAS[opts.kind];
-        resolvedModel[opts.kind] = { requested, actual: alias };
-        fallbackFrom = requested;
-        actual = alias;
-        result = await rawChat(actual, opts);
-      } else {
-        throw err;
-      }
-    }
-    if (opts.kind !== "auto" && !resolvedModel[opts.kind]) {
-      resolvedModel[opts.kind] = { requested, actual };
-    }
+    const result = await rawChat(opts);
     const ms = Date.now() - started;
     const record: CallRecord = {
       tag,
-      modelRequested: requested,
+      modelRequested: NEXUS_AUTO_MODEL,
       modelServed: result.modelServed,
       promptTokens: result.promptTokens,
       completionTokens: result.completionTokens,
@@ -318,7 +189,6 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
       ttftMs: null,
       cost: result.cost,
       finishReason: result.finishReason,
-      fallbackFrom,
     };
     callLog.push(record);
     return { ...record, content: result.content };
@@ -372,7 +242,7 @@ export async function chatJson<T = unknown>(
     }
   }
   throw new Error(
-    `Could not parse JSON from ${opts.kind} response (tag=${opts.tag}, model=${lastRes?.modelServed}, finish=${lastRes?.finishReason}, contentLen=${lastRes?.content.length}): ${lastRes?.content.slice(0, 200)} (${lastErr instanceof Error ? lastErr.message : String(lastErr)})`,
+    `Could not parse JSON from response (tag=${opts.tag}, model=${lastRes?.modelServed}, finish=${lastRes?.finishReason}, contentLen=${lastRes?.content.length}): ${lastRes?.content.slice(0, 200)} (${lastErr instanceof Error ? lastErr.message : String(lastErr)})`,
   );
 }
 
@@ -561,16 +431,4 @@ export function sumCallTokens(records: CallRecord[]): {
     costSum: anyCost ? costSum : null,
     servedCounts,
   };
-}
-
-export function resolveModelInfo(): Record<string, { requested: string; actual: string | null }> {
-  const out: Record<string, { requested: string; actual: string | null }> = {};
-  for (const kind of ["fast", "strong", "auto"] as ModelKind[]) {
-    const resolved = resolvedModel[kind];
-    out[kind] = {
-      requested: resolved?.requested ?? requestedModelFor(kind),
-      actual: kind === "auto" ? "auto" : (resolved?.actual ?? null),
-    };
-  }
-  return out;
 }

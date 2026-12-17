@@ -1,5 +1,6 @@
 import type { Corpus, Sentence } from "./verify";
 import { loadPositionsFile } from "./positions";
+import { canonicalTopic, ensureTopicMap } from "./topics";
 import {
   chatJson,
   type CallRecord,
@@ -27,19 +28,20 @@ export interface FlatPosition {
   turnId: string;
 }
 
-export function loadFlatPositions(
+export async function loadFlatPositions(
   speaker: string,
   corporaByPackage: Map<string, Corpus>,
-): FlatPosition[] {
+): Promise<FlatPosition[]> {
   const file = loadPositionsFile(speaker);
   if (!file) return [];
+  const topicMap = await ensureTopicMap(speaker);
   const out: FlatPosition[] = [];
   for (const entry of Object.values(file.entries)) {
     const corpus = corporaByPackage.get(entry.packageId);
     for (const p of entry.positions) {
       out.push({
         speaker,
-        topic: p.topic.toLowerCase(),
+        topic: canonicalTopic(p.topic, topicMap),
         claim: p.claim,
         sentenceIds: p.sentenceIds,
         sentences: p.sentences,
@@ -215,12 +217,14 @@ Sentence: ${args.sentenceText}
 
 Topics: ${args.topics.join("; ")}
 
-Set positional to true if the Sentence states a substantive position, assessment, forecast, or characterization about policy, the economy, markets, or an institution. Include statements that characterize a policy or economic term or signal a change in how the speaker describes it, using the question and preceding sentences for meaning. Use false only for greetings, thanks, procedure, or remarks with no substantive content.
-If positional is true, list applicable topic labels chosen only from Topics. Use "inflation persistence" for statements about whether inflation is transitory, temporary, or persistent.
+Set positional to true only if the Sentence does one of these:
+- states the speaker's own assessment, forecast, expectation, intention or commitment;
+- describes the speaker's own earlier words, positions or commitments.
+Set positional to false for pleasantries, procedure, thanks, restating the question, plain descriptions of facts, and announcements of data releases.
+If positional is true, list applicable topic labels chosen only from Topics.
 Return JSON only: {"positional": boolean, "topics": string[]}`;
 
   const res = await chatJson<{ positional?: unknown; topics?: unknown }>({
-    kind: "fast",
     tag: args.tag,
     maxTokens: 400,
     temperature: 0,
@@ -254,7 +258,6 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
-    fallbackFrom: res.fallbackFrom,
   };
   return { positional, topics, record };
 }
@@ -268,7 +271,6 @@ export async function judgeCandidates(args: {
   contextSentences: string[];
   question: string;
   candidates: PriorCandidate[];
-  mode: "auto" | "baseline";
   tag: string;
 }): Promise<{ judge: JudgeResult; record: CallRecord }> {
   const contextBlock =
@@ -307,9 +309,7 @@ Return JSON only: {"label": "consistent" | "changed" | "none" | "decline", "prio
 - reason: one short sentence.
 - followUp: one question a senator could ask now. Quote the earlier sentence words exactly and name the earlier hearing date in YYYY-MM-DD form. Empty string if label is none or decline.`;
 
-  const kind = args.mode === "baseline" ? "strong" : "auto";
   const res = await chatJson<Record<string, unknown>>({
-    kind,
     tag: args.tag,
     maxTokens: 1800,
     temperature: 0,
@@ -345,7 +345,6 @@ Return JSON only: {"label": "consistent" | "changed" | "none" | "decline", "prio
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
-    fallbackFrom: res.fallbackFrom,
   };
   return {
     judge: { label, priorSentenceId, reason, followUp },
@@ -369,7 +368,6 @@ export interface ProcessedSentence {
 
 export async function processSentence(args: {
   speaker: string;
-  mode: "auto" | "baseline";
   currentCorpus: Corpus;
   corporaByPackage: Map<string, Corpus>;
   sentence: Sentence;
@@ -380,14 +378,29 @@ export async function processSentence(args: {
   replayDate: string;
 }): Promise<ProcessedSentence> {
   const started = Date.now();
-  const screen = await screenSentence({
-    speaker: args.speaker,
-    sentenceText: args.sentence.text,
-    contextSentences: args.contextSentences,
-    question: args.question,
-    topics: args.topics,
-    tag: `screen:${args.sentence.id}`,
-  });
+  let screen: ScreenResult | null = null;
+  let lastScreenErr: unknown = null;
+  for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
+    try {
+      screen = await screenSentence({
+        speaker: args.speaker,
+        sentenceText: args.sentence.text,
+        contextSentences: args.contextSentences,
+        question: args.question,
+        topics: args.topics,
+        tag:
+          attempt === 0
+            ? `screen:${args.sentence.id}`
+            : `screen:${args.sentence.id}:retry-${attempt}`,
+      });
+    } catch (err) {
+      lastScreenErr = err;
+      if (attempt < 2) await new Promise((r) => setTimeout(r, 1500));
+    }
+  }
+  if (screen === null) {
+    throw lastScreenErr instanceof Error ? lastScreenErr : new Error(String(lastScreenErr));
+  }
 
   let candidates: PriorCandidate[] = [];
   let scoredCandidates: ProcessedSentence["scoredCandidates"] = [];
@@ -415,57 +428,63 @@ export async function processSentence(args: {
       outcome = "no_prior_statement";
     } else {
       escalated = true;
-      const judged = await judgeCandidates({
-        speaker: args.speaker,
-        replayDate: args.replayDate,
-        sentenceText: args.sentence.text,
-        contextSentences: args.contextSentences,
-        question: args.question,
-        candidates,
-        mode: args.mode,
-        tag: `judge:${args.sentence.id}`,
-      });
-      judge = judged.judge;
-      judgeRecord = judged.record;
-
-      const priorCandidate = candidates.find((c) =>
-        c.sentenceIds.includes(judge!.priorSentenceId ?? ""),
-      );
-      const priorCorpus = priorCandidate
-        ? args.corporaByPackage.get(priorCandidate.hearing)
-        : undefined;
-      const currentSentence: CurrentSentence = {
-        id: args.sentence.id,
-        speaker: args.sentence.speaker,
-        text: args.sentence.text,
-        page: args.sentence.page,
-      };
-      if (judge.label !== "consistent" && judge.label !== "changed") {
-        outcome = "no_card";
-        reason = `judge_${judge.label}`;
-      } else if (priorCorpus) {
-        const msToCard = Date.now() - started;
-        gate = gateCard({
-          currentCorpus: args.currentCorpus,
-          priorCorpus,
-          currentSentence,
-          candidates,
-          judge,
+      try {
+        const judged = await judgeCandidates({
           speaker: args.speaker,
-          replayedDate: args.replayDate,
-          servedBy: judgeRecord.modelServed,
-          msToCard,
+          replayDate: args.replayDate,
+          sentenceText: args.sentence.text,
+          contextSentences: args.contextSentences,
+          question: args.question,
+          candidates,
+          tag: `judge:${args.sentence.id}`,
         });
-        if (gate.ok) {
-          card = gate.card;
-          outcome = "card";
+        judge = judged.judge;
+        judgeRecord = judged.record;
+
+        const priorCandidate = candidates.find((c) =>
+          c.sentenceIds.includes(judge!.priorSentenceId ?? ""),
+        );
+        const priorCorpus = priorCandidate
+          ? args.corporaByPackage.get(priorCandidate.hearing)
+          : undefined;
+        const currentSentence: CurrentSentence = {
+          id: args.sentence.id,
+          speaker: args.sentence.speaker,
+          text: args.sentence.text,
+          page: args.sentence.page,
+        };
+        if (judge.label !== "consistent" && judge.label !== "changed") {
+          outcome = "no_card";
+          reason = `judge_${judge.label}`;
+        } else if (priorCorpus) {
+          const msToCard = Date.now() - started;
+          gate = gateCard({
+            currentCorpus: args.currentCorpus,
+            priorCorpus,
+            currentSentence,
+            candidates,
+            judge,
+            speaker: args.speaker,
+            replayedDate: args.replayDate,
+            servedBy: judgeRecord.modelServed,
+            msToCard,
+          });
+          if (gate.ok) {
+            card = gate.card;
+            outcome = "card";
+          } else {
+            outcome = "rejected";
+            reason = gate.reason;
+          }
         } else {
           outcome = "rejected";
-          reason = gate.reason;
+          reason = "prior_corpus_missing";
         }
-      } else {
-        outcome = "rejected";
-        reason = "prior_corpus_missing";
+      } catch (err) {
+        judge = null;
+        judgeRecord = null;
+        outcome = "no_card";
+        reason = `judge_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`;
       }
     }
   }
