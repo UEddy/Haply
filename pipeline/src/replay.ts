@@ -1,0 +1,443 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import type { Corpus, Sentence, Turn } from "./verify";
+import {
+  callLog,
+  getModelSelection,
+  queryUsageSavings,
+  resetCallLog,
+  resolveModelInfo,
+  sumCallTokens,
+  usageRangeAround,
+  type CallRecord,
+  type UsageSavingsSnapshot,
+} from "./nexus";
+import {
+  buildTopicList,
+  loadFlatPositions,
+  processSentence,
+  type ProcessedSentence,
+} from "./match";
+import type { Card, JudgeResult, PriorCandidate } from "./gate";
+import { loadCorpora } from "./positions";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+const corpusDir = resolve(root, "data/corpus");
+const replaysDir = resolve(root, "data/replays");
+
+interface Args {
+  hearing: string;
+  speaker: string;
+  mode: "auto" | "baseline";
+}
+
+function parseArgs(argv: string[]): Args {
+  let hearing = "";
+  let speaker = "";
+  let mode = "auto";
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === "--hearing") hearing = argv[++i] ?? "";
+    else if (a === "--speaker") speaker = argv[++i] ?? "";
+    else if (a === "--mode") mode = argv[++i] ?? "auto";
+  }
+  if (!hearing) throw new Error("Missing --hearing");
+  if (!speaker) throw new Error("Missing --speaker");
+  if (mode !== "auto" && mode !== "baseline") {
+    throw new Error(`Invalid --mode ${mode}; expected auto or baseline`);
+  }
+  return { hearing, speaker: speaker.toLowerCase(), mode };
+}
+
+function wordCount(text: string): number {
+  return text.trim().split(/\s+/).filter(Boolean).length;
+}
+
+function simulateTimeline(corpus: Corpus): {
+  timing: Map<string, { tStart: number; tEnd: number }>;
+  turnEnd: Map<string, number>;
+  durationSeconds: number;
+} {
+  const timing = new Map<string, { tStart: number; tEnd: number }>();
+  const turnEnd = new Map<string, number>();
+  let cursor = 0;
+  for (const s of corpus.sentences) {
+    const duration = (wordCount(s.text) / 150) * 60;
+    const tStart = cursor;
+    const tEnd = cursor + duration;
+    timing.set(s.id, { tStart, tEnd });
+    turnEnd.set(s.turnId, Math.max(turnEnd.get(s.turnId) ?? 0, tEnd));
+    cursor = tEnd;
+  }
+  return { timing, turnEnd, durationSeconds: cursor };
+}
+
+function percentile(sorted: number[], p: number): number | null {
+  if (sorted.length === 0) return null;
+  const idx = Math.min(sorted.length - 1, Math.max(0, Math.ceil(p * sorted.length) - 1));
+  return sorted[idx];
+}
+
+function sumCosts(records: (CallRecord | null)[]): number | null {
+  let sum = 0;
+  for (const r of records) {
+    if (!r) continue;
+    if (r.cost === null) return null;
+    sum += r.cost;
+  }
+  return sum;
+}
+
+interface SentenceEvent {
+  sentenceId: string;
+  turnId: string;
+  speaker: string;
+  page: number;
+  text: string;
+  tStart: number;
+  tEnd: number;
+  turnEnd: number;
+  remainingTurnSeconds: number;
+  screen: {
+    positional: boolean;
+    topics: string[];
+    modelRequested: string;
+    modelServed: string;
+    promptTokens: number;
+    completionTokens: number;
+    totalTokens: number;
+    ms: number;
+    cost: number | null;
+  };
+  candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
+  escalated: boolean;
+  judge: null | {
+    label: string;
+    priorSentenceId: string | null;
+    reason: string;
+    followUp: string;
+    modelRequested: string;
+    modelServed: string;
+    promptTokens: number;
+    completionTokens: number;
+    totalTokens: number;
+    ms: number;
+    cost: number | null;
+  };
+  outcome: string;
+  outcomeLabel: string | null;
+  gateReason: string | null;
+  card: Card | null;
+  cardIndex: number | null;
+  beatsTheAnswer: boolean | null;
+  msTotal: number;
+  msToCard: number | null;
+  promptTokens: number;
+  completionTokens: number;
+  totalTokens: number;
+  cost: number | null;
+}
+
+async function runReplay(args: Args): Promise<void> {
+  mkdirSync(replaysDir, { recursive: true });
+  const corpusPath = resolve(corpusDir, `${args.hearing}.json`);
+  const corpus = JSON.parse(readFileSync(corpusPath, "utf8")) as Corpus;
+  if (!corpus.turns.some((t) => t.speaker === args.speaker)) {
+    throw new Error(`Speaker ${args.speaker} not found in ${args.hearing}`);
+  }
+
+  const corpora = loadCorpora();
+  const corporaByPackage = new Map(corpora.map((c) => [c.packageId, c]));
+  corporaByPackage.set(corpus.packageId, corpus);
+
+  const positions = loadFlatPositions(args.speaker, corporaByPackage);
+  const topics = buildTopicList(positions.filter((p) => p.date < corpus.date));
+  const selection = getModelSelection();
+
+  const runStart = Date.now();
+  const preRange = usageRangeAround(runStart, runStart);
+  const usageBefore = await queryUsageSavings(preRange.start, preRange.end);
+
+  resetCallLog();
+
+  const { timing, turnEnd, durationSeconds } = simulateTimeline(corpus);
+  const turnsById = new Map(corpus.turns.map((t) => [t.id, t]));
+  const sentencesByTurn = new Map<string, Sentence[]>();
+  for (const s of corpus.sentences) {
+    const list = sentencesByTurn.get(s.turnId) ?? [];
+    list.push(s);
+    sentencesByTurn.set(s.turnId, list);
+  }
+
+  const turnIndexById = new Map<string, number>();
+  corpus.turns.forEach((t, i) => turnIndexById.set(t.id, i));
+
+  function questionForTurn(turn: Turn): string {
+    const idx = turnIndexById.get(turn.id) ?? -1;
+    for (let i = idx - 1; i >= 0; i--) {
+      const prev = corpus.turns[i];
+      if (prev.kind === "spoken" && prev.speaker !== args.speaker) {
+        return prev.text;
+      }
+    }
+    return "";
+  }
+
+  const witnessSentences = corpus.sentences.filter((s) => {
+    if (s.speaker !== args.speaker) return false;
+    const turn = turnsById.get(s.turnId);
+    return turn?.kind === "spoken";
+  });
+
+  console.log(
+    `[replay] hearing ${corpus.packageId} (${corpus.date}), speaker ${args.speaker}, mode ${args.mode}`,
+  );
+  console.log(
+    `[replay] witness sentences: ${witnessSentences.length}; prior positions: ${positions.length}; topics: ${topics.length}`,
+  );
+  console.log(`[replay] simulated duration: ${(durationSeconds / 60).toFixed(1)} minutes`);
+
+  const results: (SentenceEvent | null)[] = new Array(witnessSentences.length).fill(null);
+  const cards: Card[] = [];
+  let nextIdx = 0;
+  let completed = 0;
+
+  const processOne = async (index: number, s: Sentence): Promise<void> => {
+    const turn = turnsById.get(s.turnId)!;
+    const turnSentences = sentencesByTurn.get(turn.id) ?? [];
+    const posInTurn = turnSentences.findIndex((x) => x.id === s.id);
+    const contextSentences = turnSentences
+      .slice(Math.max(0, posInTurn - 2), posInTurn)
+      .map((x) => x.text);
+    const question = questionForTurn(turn);
+    const t = timing.get(s.id)!;
+    const tEndTurn = turnEnd.get(turn.id) ?? t.tEnd;
+    const remainingTurnSeconds = Math.max(0, tEndTurn - t.tEnd);
+
+    const processed: ProcessedSentence = await processSentence({
+      speaker: args.speaker,
+      mode: args.mode,
+      currentCorpus: corpus,
+      corporaByPackage,
+      sentence: s,
+      contextSentences,
+      question,
+      positions,
+      topics,
+      replayDate: corpus.date,
+    });
+
+    const screen = processed.screen;
+    const judgeRecord = processed.judgeRecord;
+    let beatsTheAnswer: boolean | null = null;
+    let cardIndex: number | null = null;
+    let outcomeLabel: string | null = null;
+    if (processed.card) {
+      cardIndex = cards.length;
+      cards.push(processed.card);
+      beatsTheAnswer = processed.card.msToCard / 1000 < remainingTurnSeconds;
+      outcomeLabel = processed.card.label;
+    } else if (processed.outcome === "no_prior_statement") {
+      outcomeLabel = "No prior statement";
+    }
+
+    const event: SentenceEvent = {
+      sentenceId: s.id,
+      turnId: s.turnId,
+      speaker: s.speaker,
+      page: s.page,
+      text: s.text,
+      tStart: t.tStart,
+      tEnd: t.tEnd,
+      turnEnd: tEndTurn,
+      remainingTurnSeconds,
+      screen: {
+        positional: screen.positional,
+        topics: screen.topics,
+        modelRequested: screen.record.modelRequested,
+        modelServed: screen.record.modelServed,
+        promptTokens: screen.record.promptTokens,
+        completionTokens: screen.record.completionTokens,
+        totalTokens: screen.record.totalTokens,
+        ms: screen.record.ms,
+        cost: screen.record.cost,
+      },
+      candidates: processed.scoredCandidates,
+      escalated: processed.escalated,
+      judge: processed.judge && judgeRecord
+        ? {
+            label: processed.judge.label,
+            priorSentenceId: processed.judge.priorSentenceId,
+            reason: processed.judge.reason,
+            followUp: processed.judge.followUp,
+            modelRequested: judgeRecord.modelRequested,
+            modelServed: judgeRecord.modelServed,
+            promptTokens: judgeRecord.promptTokens,
+            completionTokens: judgeRecord.completionTokens,
+            totalTokens: judgeRecord.totalTokens,
+            ms: judgeRecord.ms,
+            cost: judgeRecord.cost,
+          }
+        : null,
+      outcome: processed.outcome,
+      outcomeLabel,
+      gateReason: processed.reason ?? null,
+      card: processed.card,
+      cardIndex,
+      beatsTheAnswer,
+      msTotal: processed.msTotal,
+      msToCard: processed.card?.msToCard ?? null,
+      promptTokens: screen.record.promptTokens + (judgeRecord?.promptTokens ?? 0),
+      completionTokens: screen.record.completionTokens + (judgeRecord?.completionTokens ?? 0),
+      totalTokens: screen.record.totalTokens + (judgeRecord?.totalTokens ?? 0),
+      cost: sumCosts([screen.record, judgeRecord]),
+    };
+    results[index] = event;
+  };
+
+  const workers = Array.from({ length: 4 }, async () => {
+    while (true) {
+      const idx = nextIdx++;
+      if (idx >= witnessSentences.length) return;
+      await processOne(idx, witnessSentences[idx]);
+      completed++;
+      if (completed % 25 === 0) {
+        console.log(`[replay] processed ${completed}/${witnessSentences.length}`);
+      }
+    }
+  });
+  await Promise.all(workers);
+
+  const events = results.filter((e): e is SentenceEvent => e !== null);
+  const stats = sumCallTokens(callLog);
+
+  const cardsByLabel: Record<string, number> = {
+    "Consistent with the record": 0,
+    "Position changed": 0,
+  };
+  for (const c of cards) {
+    cardsByLabel[c.label] = (cardsByLabel[c.label] ?? 0) + 1;
+  }
+  const msSorted = cards.map((c) => c.msToCard).sort((a, b) => a - b);
+  const escalatedCount = events.filter((e) => e.escalated).length;
+  const beatsCount = events.filter((e) => e.beatsTheAnswer === true).length;
+
+  const runEnd = Date.now();
+  const afterRange = usageRangeAround(runStart, runEnd);
+  const usageAfter = await queryUsageSavings(afterRange.start, afterRange.end);
+  const usageDelta =
+    usageBefore.ok &&
+    usageAfter.ok &&
+    usageBefore.totalCostUsd !== null &&
+    usageAfter.totalCostUsd !== null
+      ? usageAfter.totalCostUsd - usageBefore.totalCostUsd
+      : null;
+
+  const simulatedHours = durationSeconds / 3600;
+  // Only treat the Usage Savings delta as the run's cost when it actually moved;
+  // otherwise the API has not settled the run's usage yet.
+  const totalCost =
+    usageDelta !== null && (usageDelta > 0 || stats.calls === 0) ? usageDelta : null;
+  const metrics = {
+    sentencesScreened: events.length,
+    escalatedCount,
+    escalationRate: events.length > 0 ? escalatedCount / events.length : null,
+    cardsTotal: cards.length,
+    cardsByLabel,
+    noPriorStatementCount: events.filter((e) => e.outcome === "no_prior_statement").length,
+    p50MsToCard: percentile(msSorted, 0.5),
+    p95MsToCard: percentile(msSorted, 0.95),
+    cardsBeatingAnswer: beatsCount,
+    shareCardsBeatAnswer: cards.length > 0 ? beatsCount / cards.length : null,
+    totalCost,
+    perCallCostSum: stats.costSum,
+    simulatedDurationSeconds: durationSeconds,
+    costPerHearingHour:
+      totalCost !== null && simulatedHours > 0 ? totalCost / simulatedHours : null,
+    modelsServed: stats.servedCounts,
+    modelsRequested: {
+      fast: selection.fast,
+      strong: selection.strong,
+      auto: "auto",
+    },
+    tokens: {
+      promptTokens: stats.promptTokens,
+      completionTokens: stats.completionTokens,
+      totalTokens: stats.totalTokens,
+      calls: stats.calls,
+    },
+    usageSavings: {
+      before: usageBefore,
+      after: usageAfter,
+      delta: usageDelta,
+    },
+  };
+
+  const timelineSentences = corpus.sentences.map((s) => {
+    const t = timing.get(s.id)!;
+    const turn = turnsById.get(s.turnId);
+    return {
+      id: s.id,
+      turnId: s.turnId,
+      speaker: s.speaker,
+      speakerLabel: turn?.speakerLabel ?? s.speaker,
+      kind: turn?.kind ?? "spoken",
+      page: s.page,
+      text: s.text,
+      tStart: t.tStart,
+      tEnd: t.tEnd,
+    };
+  });
+
+  const output = {
+    hearing: {
+      packageId: corpus.packageId,
+      shrg: corpus.shrg,
+      committee: corpus.committee,
+      title: corpus.title,
+      date: corpus.date,
+      pdfUrl: corpus.pdfUrl,
+      govinfoUrl: corpus.pdfUrl,
+    },
+    speaker: args.speaker,
+    mode: args.mode,
+    generatedAt: new Date().toISOString(),
+    models: {
+      selected: { fast: selection.fast, strong: selection.strong, auto: "auto" },
+      resolved: resolveModelInfo(),
+    },
+    timeline: {
+      simulatedWpm: 150,
+      durationSeconds,
+      sentences: timelineSentences,
+    },
+    events,
+    cards,
+    metrics,
+  };
+
+  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-${args.mode}.json`);
+  writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
+
+  console.log(`[replay] wrote ${outPath}`);
+  console.log(
+    `[replay] calls=${stats.calls} prompt=${stats.promptTokens} completion=${stats.completionTokens} total=${stats.totalTokens} perCallCostSum=${stats.costSum ?? "null"}`,
+  );
+  console.log(
+    `[replay] usageSavings delta=${usageDelta ?? "null"} before=${usageBefore.totalCostUsd ?? "null"} after=${usageAfter.totalCostUsd ?? "null"}`,
+  );
+  console.log(
+    `[replay] screened=${metrics.sentencesScreened} escalated=${metrics.escalatedCount} (${(metrics.escalationRate ?? 0).toFixed(3)}) cards=${JSON.stringify(cardsByLabel)} p50=${metrics.p50MsToCard} p95=${metrics.p95MsToCard} beatAnswer=${metrics.shareCardsBeatAnswer}`,
+  );
+}
+
+const isMain =
+  process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));
+if (isMain) {
+  const args = parseArgs(process.argv.slice(2));
+  runReplay(args).catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

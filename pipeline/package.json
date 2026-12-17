@@ -8,7 +8,9 @@
     "parse": "tsx src/parse.ts",
     "summary": "tsx src/summary.ts",
     "test": "vitest run",
-    "audit": "tsx src/audit.ts"
+    "audit": "tsx src/audit.ts",
+    "positions": "tsx src/positions.ts",
+    "replay": "tsx src/replay.ts"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
