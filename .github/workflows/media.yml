@@ -1,7 +1,8 @@
 name: media
 
 # Fetches public U.S. Senate committee video (a U.S. government work) for the demo video.
-# Output is a workflow artifact, never committed.
+# Mode 1 (no clips input): transcribe the audio to find timestamps. Mode 2: cut the given clips.
+# Output is a workflow artifact, never committed. The full video is never uploaded.
 
 on:
   workflow_dispatch:
@@ -12,6 +13,10 @@ on:
       name:
         description: "output base name"
         required: true
+      clips:
+        description: "optional HH:MM:SS-HH:MM:SS ranges, comma separated"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -19,32 +24,58 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - name: Validate inputs
         env:
           URL: ${{ inputs.url }}
           NAME: ${{ inputs.name }}
+          CLIPS: ${{ inputs.clips }}
         run: |
           [[ "$URL" =~ ^https://www\.senate\.gov/isvp/\?[A-Za-z0-9=\&_.-]+$ ]] || { echo "bad url"; exit 1; }
           [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "bad name"; exit 1; }
+          [[ -z "$CLIPS" || "$CLIPS" =~ ^([0-9]{2}:[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}:[0-9]{2},?)+$ ]] || { echo "bad clips"; exit 1; }
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - name: Install tools
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install --quiet "yt-dlp==2026.12.12"
+          [[ -n "${{ inputs.clips }}" ]] || pip install --quiet "faster-whisper==1.2.1"
       - name: Fetch
         env:
           URL: ${{ inputs.url }}
           NAME: ${{ inputs.name }}
         run: |
-          mkdir -p out
-          yt-dlp --list-subs "$URL" | tee out/subs-list.txt || true
-          yt-dlp --write-subs --write-auto-subs --sub-langs all --sub-format vtt/srt/best \
-            -f "best[height<=720]/best" -o "out/$NAME.%(ext)s" "$URL"
+          mkdir -p src out
+          yt-dlp -f "best[height<=720]/best" -o "src/$NAME.%(ext)s" "$URL"
+          ffprobe -hide_banner "src/$NAME.mp4" 2>&1 | tail -6 | tee out/probe.txt
+      - name: Transcribe
+        if: ${{ inputs.clips == '' }}
+        env:
+          NAME: ${{ inputs.name }}
+        run: |
+          ffmpeg -hide_banner -loglevel error -i "src/$NAME.mp4" -vn -ac 1 -ar 16000 "src/$NAME.wav"
+          python3 -I scripts/media/transcribe.py "src/$NAME.wav" "out/$NAME.words.json" "out/$NAME.txt"
+      - name: Cut clips
+        if: ${{ inputs.clips != '' }}
+        env:
+          NAME: ${{ inputs.name }}
+          CLIPS: ${{ inputs.clips }}
+        run: |
+          IFS=',' read -ra R <<< "$CLIPS"
+          for r in "${R[@]}"; do
+            a="${r%-*}"; b="${r#*-}"
+            sa=$(echo "$a" | awk -F: '{print $1*3600+$2*60+$3}')
+            sb=$(echo "$b" | awk -F: '{print $1*3600+$2*60+$3}')
+            (( sb > sa )) || { echo "bad range $r"; exit 1; }
+            ffmpeg -hide_banner -loglevel error -ss "$sa" -i "src/$NAME.mp4" -t "$((sb - sa))" \
+              -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 128k "out/$NAME-${a//:/}-${b//:/}.mp4"
+          done
           ls -la out
-          for f in out/*.mp4 out/*.mkv out/*.ts; do [[ -f "$f" ]] && ffprobe -hide_banner "$f" 2>&1 | tail -5; done
       - uses: actions/upload-artifact@v7
         with:
-          name: ${{ inputs.name }}
+          name: ${{ inputs.name }}${{ inputs.clips != '' && '-clips' || '-transcript' }}
           path: out/
-          retention-days: 7
+          retention-days: 14
