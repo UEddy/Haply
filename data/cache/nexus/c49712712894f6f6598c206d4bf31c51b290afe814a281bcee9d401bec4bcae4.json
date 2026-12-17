@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"same\",\"earlierPhrase\":\"not going to be going into a period of high inflation for a long period of time\",\"currentPhrase\":\"if we allow this high inflation to just continue\",\"reason\":\"Both last lines treat prolonged high inflation as something that should not be allowed to persist; the current warning about the pain of allowing it to continue is consistent with the earlier expectation that high inflation would not last long.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 584,
+    "completionTokens": 1428,
+    "totalTokens": 2012,
+    "cost": 0.002361,
+    "finishReason": "stop"
+  }
+}

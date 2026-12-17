@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"should help as well\",\"currentPhrase\":\"it has not happened\",\"reason\":\"The earlier statement expected schools reopening to help labor supply, while the current statement says the expected significant increase did not happen.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 402,
+    "completionTokens": 321,
+    "totalTokens": 723,
+    "cost": 0.00063225,
+    "finishReason": "stop"
+  }
+}

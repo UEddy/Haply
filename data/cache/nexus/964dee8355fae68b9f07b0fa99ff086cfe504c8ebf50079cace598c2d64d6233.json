@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\": \"revised\", \"earlierPhrase\": \"this bout is temporary\", \"currentPhrase\": \"has not proved temporary\", \"reason\": \"The current statement says the earlier expectation that inflation was temporary did not hold, directly departing from the earlier view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 367,
+    "completionTokens": 57,
+    "totalTokens": 424,
+    "cost": 0.0007645999999999999,
+    "finishReason": "stop"
+  }
+}

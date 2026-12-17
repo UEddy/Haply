@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier statement expected inflationary pressure to be transitory or temporary, while the current statement says inflationary pressures are now sustained well into next year.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 523,
+    "completionTokens": 192,
+    "totalTokens": 715,
+    "cost": 0.00048412499999999996,
+    "finishReason": "stop"
+  }
+}

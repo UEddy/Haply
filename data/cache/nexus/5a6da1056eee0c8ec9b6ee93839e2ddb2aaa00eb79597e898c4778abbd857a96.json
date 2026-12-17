@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"clearly temporary\",\"currentPhrase\":\"no longer think that those things are clearly temporary\",\"reason\":\"The speaker explicitly withdraws the earlier characterization that those things are clearly temporary.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 343,
+    "completionTokens": 269,
+    "totalTokens": 612,
+    "cost": 0.000532125,
+    "finishReason": "stop"
+  }
+}

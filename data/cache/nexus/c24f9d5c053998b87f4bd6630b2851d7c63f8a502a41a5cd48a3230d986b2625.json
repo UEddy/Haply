@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"new_conditions\",\"earlierPhrase\":\"will likely remain so in coming months before moderating\",\"currentPhrase\":\"we do not have that\",\"reason\":\"The earlier statement expected inflation to stay elevated before moderating; the current statement reports that there is not yet compelling evidence of inflation coming down, reflecting newer conditions rather than withdrawing the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 400,
+    "completionTokens": 802,
+    "totalTokens": 1202,
+    "cost": 0.0013529999999999998,
+    "finishReason": "stop"
+  }
+}

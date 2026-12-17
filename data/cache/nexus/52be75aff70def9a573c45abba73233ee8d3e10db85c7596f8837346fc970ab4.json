@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"fragile but rapid recovery\",\"currentPhrase\":\"situation of strength\",\"reason\":\"The current statement characterizes the economic situation as one of strength, departing from the earlier characterization of the recovery as fragile.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 464,
+    "completionTokens": 229,
+    "totalTokens": 693,
+    "cost": 0.0005175,
+    "finishReason": "stop"
+  }
+}

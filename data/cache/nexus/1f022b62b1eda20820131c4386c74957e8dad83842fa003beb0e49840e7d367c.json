@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"We do believe that it will.\",\"currentPhrase\":\"I no longer believe that it will\",\"reason\":\"The speaker withdraws the earlier expectation that inflation would come down once supply blockages abated.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 365,
+    "completionTokens": 273,
+    "totalTokens": 638,
+    "cost": 0.000546375,
+    "finishReason": "stop"
+  }
+}

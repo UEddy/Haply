@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"new_conditions\",\"earlierPhrase\":\"fiscal policy has provided a lot of support\",\"currentPhrase\":\"not a national emergency\",\"reason\":\"The current statement notes a changed condition—that it is no longer a national emergency—without contradicting the earlier view that fiscal policy support was appropriate.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 644,
+    "completionTokens": 1003,
+    "totalTokens": 1647,
+    "cost": 0.001557105,
+    "finishReason": "stop"
+  }
+}

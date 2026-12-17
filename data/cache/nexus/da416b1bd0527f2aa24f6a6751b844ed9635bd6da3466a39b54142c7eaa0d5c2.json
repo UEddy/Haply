@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"transitory influences\",\"currentPhrase\":\"better term than ‘‘transitory.’’\",\"reason\":\"The current statement withdraws the earlier characterization by saying “transitory” was not a good term to use.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 534,
+    "completionTokens": 389,
+    "totalTokens": 923,
+    "cost": 0.0007837499999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"6 to 7 percent\",\"currentPhrase\":\"about 5 percent in 2021\",\"reason\":\"The earlier statement projected GDP growth in the range of 6 to 7 percent, while the current statement projects about 5 percent in 2021, a downward revision.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 432,
+    "completionTokens": 249,
+    "totalTokens": 681,
+    "cost": 0.0005355,
+    "finishReason": "stop"
+  }
+}

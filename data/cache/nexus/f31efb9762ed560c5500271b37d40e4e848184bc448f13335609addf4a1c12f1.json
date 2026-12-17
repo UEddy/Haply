@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"inflation will move back down over the course of next year, closer to our target\",\"currentPhrase\":\"Inflation has obviously surprised to the upside over the past year, and further surprises could be in store.\",\"reason\":\"The earlier statement expected inflation to move back down toward target, while the current statement emphasizes upside surprises and possible further surprises, departing from that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 455,
+    "completionTokens": 390,
+    "totalTokens": 845,
+    "cost": 0.00063582,
+    "finishReason": "stop"
+  }
+}

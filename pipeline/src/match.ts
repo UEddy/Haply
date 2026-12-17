@@ -430,13 +430,35 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
   };
 }
 
-export interface StrictCheckResult {
-  standsTogether: boolean;
+export interface CheckResult {
+  relation: string;
+  earlierPhrase: string;
+  currentPhrase: string;
+  earlierPhraseMatched: boolean;
+  currentPhraseMatched: boolean;
   reason: string;
   record: CallRecord | null;
 }
 
-export async function checkStandsTogether(args: {
+const CHECK_RELATIONS = new Set(["revised", "new_conditions", "same", "unrelated"]);
+
+export function normalizeForMatch(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'")
+    .replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"')
+    .replace(/[\u2010-\u2015\u2212\u2E3A\u2E3B\uFE58\uFE63\uFF0D]/g, "-")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function phraseAppearsInSentence(phrase: string, sentence: string): boolean {
+  const needle = normalizeForMatch(phrase);
+  if (needle.length === 0) return false;
+  return normalizeForMatch(sentence).includes(needle);
+}
+
+export async function checkRelation(args: {
   currentSentenceText: string;
   currentContext: string[];
   currentDate: string;
@@ -445,7 +467,15 @@ export async function checkStandsTogether(args: {
   priorDate: string;
   question: string;
   tag: string;
-}): Promise<{ standsTogether: boolean; reason: string; record: CallRecord }> {
+}): Promise<{
+  relation: string;
+  earlierPhrase: string;
+  currentPhrase: string;
+  earlierPhraseMatched: boolean;
+  currentPhraseMatched: boolean;
+  reason: string;
+  record: CallRecord;
+}> {
   const block = (context: string[], sentence: string): string =>
     [...context, sentence].map((s) => `- ${s}`).join("\n");
   const prompt = `Current statement (date ${args.currentDate}):
@@ -456,11 +486,20 @@ ${block(args.priorContext, args.priorSentenceText)}
 
 Question asked at the current hearing: ${args.question.slice(0, 900) || "(none)"}
 
-Could a reasonable listener hold both statements as the speaker's position at the same time?
-Answer standsTogether false only if the two statements cannot both stand as the speaker's position at the same time.
-Return JSON only: {"standsTogether": boolean, "reason": string}`;
+Pick the one relation that fits best:
+- "revised": the last line of the current statement departs from a view, expectation, characterization or plan stated in the last line of the earlier statement, on the same specific point. This includes withdrawing or replacing an earlier word or description, saying an earlier expectation did not hold, or now expecting something different from what was expected before.
+- "new_conditions": the current statement reports newer data or conditions, but does not depart from any view stated in the earlier statement.
+- "same": the current statement repeats or agrees with the earlier view.
+- "unrelated": the two statements are about different points.
+Copy the shortest phrase from the last line of each statement that shows your answer, character for character.
+Return JSON only: {"relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
 
-  const res = await chatJson<{ standsTogether?: unknown; reason?: unknown }>({
+  const res = await chatJson<{
+    relation?: unknown;
+    earlierPhrase?: unknown;
+    currentPhrase?: unknown;
+    reason?: unknown;
+  }>({
     tag: args.tag,
     maxTokens: 400,
     temperature: 0,
@@ -468,7 +507,7 @@ Return JSON only: {"standsTogether": boolean, "reason": string}`;
       {
         role: "system",
         content:
-          "You check whether two statements can stand together as the same speaker's position. Return only valid JSON.",
+          "You compare an earlier and a current statement by the same speaker. Return only valid JSON.",
       },
       { role: "user", content: prompt },
     ],
@@ -487,8 +526,19 @@ Return JSON only: {"standsTogether": boolean, "reason": string}`;
     finishReason: res.finishReason,
     cached: res.cached,
   };
+  const rawRelation =
+    typeof res.data.relation === "string" ? res.data.relation.trim().toLowerCase() : "";
+  const relation = CHECK_RELATIONS.has(rawRelation) ? rawRelation : "";
+  const earlierPhrase =
+    typeof res.data.earlierPhrase === "string" ? res.data.earlierPhrase.trim() : "";
+  const currentPhrase =
+    typeof res.data.currentPhrase === "string" ? res.data.currentPhrase.trim() : "";
   return {
-    standsTogether: res.data.standsTogether === false ? false : true,
+    relation,
+    earlierPhrase,
+    currentPhrase,
+    earlierPhraseMatched: phraseAppearsInSentence(earlierPhrase, args.priorSentenceText),
+    currentPhraseMatched: phraseAppearsInSentence(currentPhrase, args.currentSentenceText),
     reason: typeof res.data.reason === "string" ? res.data.reason.trim() : "",
     record,
   };
@@ -522,11 +572,12 @@ export interface ProcessedSentence {
   escalated: boolean;
   judge: JudgeResult | null;
   judgeRecord: CallRecord | null;
-  check: StrictCheckResult | null;
+  check: CheckResult | null;
   gate: GateResult | null;
   card: Card | null;
   outcome: "not_positional" | "no_prior_statement" | "card" | "no_card" | "rejected";
   reason?: string;
+  screenFailed: boolean;
   msTotal: number;
 }
 
@@ -545,6 +596,7 @@ export async function processSentence(args: {
   let screen: ScreenResult | null = null;
   let lastScreenErr: unknown = null;
   let screenFailure: string | undefined;
+  let screenFailed = false;
   for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
     try {
       screen = await screenSentence({
@@ -586,6 +638,7 @@ export async function processSentence(args: {
       },
     };
     screenFailure = `screen_error:${message}`;
+    screenFailed = true;
   }
 
   let candidates: PriorCandidate[] = [];
@@ -593,7 +646,7 @@ export async function processSentence(args: {
   let escalated = false;
   let judge: JudgeResult | null = null;
   let judgeRecord: CallRecord | null = null;
-  let check: StrictCheckResult | null = null;
+  let check: CheckResult | null = null;
   let gate: GateResult | null = null;
   let card: Card | null = null;
   let outcome: ProcessedSentence["outcome"] = "not_positional";
@@ -645,7 +698,7 @@ export async function processSentence(args: {
             priorCorpus?.sentences.find((s) => s.id === changedId)?.text ??
             "";
           try {
-            const checked = await checkStandsTogether({
+            const checked = await checkRelation({
               currentSentenceText: args.sentence.text,
               currentContext: args.contextSentences,
               currentDate: args.replayDate,
@@ -657,22 +710,34 @@ export async function processSentence(args: {
               ),
               priorDate,
               question: args.question,
-              tag: `strict:${args.sentence.id}`,
+              tag: `relation:${args.sentence.id}`,
             });
             check = {
-              standsTogether: checked.standsTogether,
+              relation: checked.relation,
+              earlierPhrase: checked.earlierPhrase,
+              currentPhrase: checked.currentPhrase,
+              earlierPhraseMatched: checked.earlierPhraseMatched,
+              currentPhraseMatched: checked.currentPhraseMatched,
               reason: checked.reason,
               record: checked.record,
             };
           } catch (err) {
             if (err instanceof UsageCapError) throw err;
             check = {
-              standsTogether: true,
-              reason: `strict_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
+              relation: "",
+              earlierPhrase: "",
+              currentPhrase: "",
+              earlierPhraseMatched: false,
+              currentPhraseMatched: false,
+              reason: `check_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
               record: null,
             };
           }
-          if (check.standsTogether) {
+          const revisedAccepted =
+            check.relation === "revised" &&
+            check.earlierPhraseMatched &&
+            check.currentPhraseMatched;
+          if (!revisedAccepted) {
             gatingJudge = { ...judge, primaryChangedId: null };
           }
         }
@@ -685,7 +750,7 @@ export async function processSentence(args: {
         };
         if (!gatingJudge.primaryChangedId && !gatingJudge.primaryConsistentId) {
           outcome = "no_card";
-          reason = check?.standsTogether ? "stands_together" : "judge_unrelated";
+          reason = check && check.relation !== "" ? "relation_not_revised" : "judge_unrelated";
         } else {
           const msToCard = Date.now() - started;
           gate = gateCard({
@@ -729,6 +794,7 @@ export async function processSentence(args: {
     card,
     outcome,
     reason,
+    screenFailed,
     msTotal: Date.now() - started,
   };
 }

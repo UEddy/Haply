@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"retire that word\",\"currentPhrase\":\"transitory or temporary\",\"reason\":\"The earlier",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 355,
+    "completionTokens": 400,
+    "totalTokens": 755,
+    "cost": 0.0007331249999999999,
+    "finishReason": "length"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"Protecting taxpayer information is the highest priority\",\"currentPhrase\":\"our number one priority is dealing with the backlog\",\"reason\":\"The speaker replaces the earlier stated highest priority with a different number one priority.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 388,
+    "completionTokens": 398,
+    "totalTokens": 786,
+    "cost": 0.0007425,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"We expect that they will be transitory or temporary.\",\"currentPhrase\":\"We no longer expect that they will be transitory or temporary\",\"reason\":\"The current statement explicitly withdraws the earlier expectation that the price effects would be transitory or temporary.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 396,
+    "completionTokens": 284,
+    "totalTokens": 680,
+    "cost": 0.0005745,
+    "finishReason": "stop"
+  }
+}

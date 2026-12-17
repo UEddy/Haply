@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"retire that word\",\"currentPhrase\":\"transitory or temporary\",\"reason\":\"The earlier statement called for retiring the word, while the current statement again uses it to describe the expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 355,
+    "completionTokens": 650,
+    "totalTokens": 1005,
+    "cost": 0.001108125,
+    "finishReason": "stop"
+  }
+}

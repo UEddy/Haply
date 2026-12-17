@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"move carefully and patiently and with a lot of advanced warning\",\"currentPhrase\":\"make this move now and not wait and telegraph it\",\"reason\":\"The current statement replaces the earlier emphasis on moving carefully and patiently with advance warning by stressing the need to move now without waiting or telegraphing it.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 490,
+    "completionTokens": 291,
+    "totalTokens": 781,
+    "cost": 0.0006202499999999999,
+    "finishReason": "stop"
+  }
+}

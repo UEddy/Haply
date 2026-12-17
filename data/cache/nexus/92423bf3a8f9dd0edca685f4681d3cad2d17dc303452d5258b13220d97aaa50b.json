@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"needs to continue to be accommodative\",\"currentPhrase\":\"continue to adapt\",\"reason\":\"The earlier statement called for policy to remain accommodative, while the current statement says policy will continue to adapt, replacing the earlier characterization/plan.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 576,
+    "completionTokens": 256,
+    "totalTokens": 832,
+    "cost": 0.0006000000000000001,
+    "finishReason": "stop"
+  }
+}

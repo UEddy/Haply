@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"new_conditions\",\"earlierPhrase\":\"slower growth\",\"currentPhrase\":\"growth seems to be picking up\",\"reason\":\"The current statement reports a newer condition in China—reopening after lockdown and a growth pickup—rather than withdrawing the earlier expectation about slower growth and temporary price pressure.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 637,
+    "completionTokens": 2786,
+    "totalTokens": 3423,
+    "cost": 0.004231184999999999,
+    "finishReason": "stop"
+  }
+}

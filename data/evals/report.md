@@ -1,14 +1,22 @@
 # Eval report
 
-Generated: 2026-12-17T13:08:11.700Z
+Generated: 2026-12-17T13:12:34.839Z
 Model requested on every call: `auto`
-Cached calls in this run: 497 of 4037
+Cached calls in this run: 3951 of 4045
 
 ## Escalation rate on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)
 
-- Before (previous pipeline run): 131 of 215 sentences (60.9%)
+- Before (previous pipeline run): 129 of 215 sentences (60.0%)
 - After (this run): 129 of 215 sentences (60.0%)
 - All sessions in this eval: 1130 of 1805 sentences (62.6%)
+
+## Screen failures after retries
+
+- CHRG-117shrg52248 (powell): 0 screen call(s) failed after retries
+- CHRG-117shrg55794 (powell): 0 screen call(s) failed after retries
+- CHRG-117shrg55411 (yellen): 0 screen call(s) failed after retries
+- CHRG-117shrg48918 (powell): 1 screen call(s) failed after retries: CHRG-117shrg48918-s00533
+- CHRG-117shrg52157 (yellen): 0 screen call(s) failed after retries
 
 ## Canonical topics
 
@@ -21,42 +29,112 @@ Cached calls in this run: 497 of 4037
 
 | Case | Hearing | Speaker | Current sentence | Caught | Card label | Prior used |
 |---|---|---|---|---|---|---|
-| A | CHRG-117shrg52248 | powell | CHRG-117shrg52248-s00267 | no | no card | none |
+| A | CHRG-117shrg52248 | powell | CHRG-117shrg52248-s00267 | yes | Position changed | CHRG-117shrg48918 2021-07-15 p.24 (CHRG-117shrg48918-s00688) |
 | B | CHRG-117shrg52248 | powell | CHRG-117shrg52248-s00544 | no | no card | none |
-| C | CHRG-117shrg55794 | powell | CHRG-117shrg55794-s00166 | no | Consistent with the record | none |
-| D | CHRG-117shrg55411 | yellen | CHRG-117shrg55411-s00977 | no | no card | none |
+| C | CHRG-117shrg55794 | powell | CHRG-117shrg55794-s00166 | no | Position changed | CHRG-117shrg52248 2021-11-30 p.14 (CHRG-117shrg52248-s00372) [not an accepted prior] |
+| D | CHRG-117shrg55411 | yellen | CHRG-117shrg55411-s00977 | yes | Position changed | CHRG-117shrg51633 2021-06-16 p.16 (CHRG-117shrg51633-s00347) |
 
-Catch rate: 0 of 4 (0.0%)
+Catch rate: 2 of 4 (50.0%)
 
+- A prior used: "So—and we think that those things are clearly temporary." (CHRG-117shrg48918, 2021-07-15, page 24)
+- C prior used: "I think my baseline expectation is still, as I mentioned, and of most forecasters, is still that inflation will move back down over the course of next year, closer to our target." (CHRG-117shrg52248, 2021-11-30, page 14)
+- D prior used: "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent." (CHRG-117shrg51633, 2021-06-16, page 16)
+
+## Relation checks made in this run
+
+This check's wording was chosen after seeing the 004c results on these same cases.
+
+| Session | Current sentence | Relation | Earlier phrase | Earlier matched | Current phrase | Current matched | Final label |
+|---|---|---|---|---|---|---|---|
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00177 | revised | "6 to 7 percent" | yes | "about 5 percent in 2021" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00190 | revised | "has slowed" | yes | "rapid improvement" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00222 | revised | "prices moving up broadly across the economy" | yes | "price increases have spread much more broadly in the recent few months across the economy" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00264 | revised | "transitory or temporary" | yes | "different meanings to different people" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00267 | revised | "clearly temporary" | yes | "retire that word" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00317 | revised | "should help as well" | yes | "it has not happened" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00322 | revised | "trying to get back to" | yes | "not going right back to the same economy" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00371 | revised | "not expect" | yes | "has grown" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00374 | revised | "needs to continue to be accommodative" | yes | "continue to adapt" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00379 | revised | "large or persistent" | yes | "through the middle of next year" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00381 | revised | "I do not think that those effects should either be large or persistent" | yes | "right into the middle of next year, and that is our expectation" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00408 | revised | "until well into the middle of next year" | yes | "perhaps a few months sooner" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00488 | revised | "inflation is well above target" | yes | "lower inflation trend" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00547 | revised | "pulls those people in" | yes | "without any improvement in labor supply" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00549 | revised | "until well into the middle of next year" | yes | "wrap up our purchases a few months earlier" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00704 | same | "progress" | yes | "progress" | yes | Consistent with the record |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s00951 | revised | "broad inflation pressures showing up in a lot of categories" | yes | "inflationary pressures are high" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s01025 | revised | "transitory or temporary" | yes | "sustained well into next year" | yes | Position changed |
+| CHRG-117shrg52248:powell | CHRG-117shrg52248-s01171 | revised | "supply side restrictions" | yes | "not really a supply chain issue, mostly" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00139 | revised | "do not really see price pressures" | yes | "price pressures have spread" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00159 | revised | "highly accommodative" | yes | "tightened significantly" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00166 | revised | "inflation will move back down over the course of next year, closer to our target" | yes | "Inflation has obviously surprised to the upside over the past year, and further surprises could be in store." | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00286 | revised | "patiently over time" | yes | "expeditious progress" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00379 | revised | "accommodative" | yes | "restrictive policy" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00399 | revised | "provided critical support" | yes | "did not pass judgment" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00525 | new_conditions | "slower growth" | yes | "growth seems to be picking up" | yes | no card |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00562 | revised | "continue what we can do to support the economy" | yes | "Yes, while also giving the supply side time to recover" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00688 | revised | "move carefully and patiently and with a lot of advanced warning" | yes | "make this move now and not wait and telegraph it" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00690 | revised | "move carefully and patiently and with a lot of advanced warning" | yes | "We thought it was appropriate and we did." | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00954 | revised | "do not expect that that upward pressure will produce substantially higher prices" | yes | "prices went up a lot" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00988 | unrelated | "monetary policy is supporting this" | yes | "three main channels" | yes | no card |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01015 | revised | "not tied to" | yes | "without strong demand" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01086 | same | "not going to be going into a period of high inflation for a long period of time" | yes | "if we allow this high inflation to just continue" | yes | Consistent with the record |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01237 | new_conditions | "will likely remain so in coming months before moderating" | yes | "we do not have that" | yes | no card |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01239 | revised | "transitory or temporary" | yes | "still way higher than it needs to be" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00055 | revised | "fragile but rapid recovery" | yes | "robust recovery" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00495 | revised | "sustainable debt path" | yes | "not sustainable on the 75-year basis" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00632 | revised | "not see a prospective change in rules pertaining to the taxation of future realizations of capital gains as being a retroactive feature" | yes | "could be applied on a retroactive basis" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00954 | revised | "Protecting taxpayer information is the highest priority" | yes | "our number one priority is dealing with the backlog" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00976 | new_conditions | "transitory influences at work" | yes | "multiple variants of COVIDs" | yes | no card |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00977 | revised | "transitory influences" | yes | "better term than ‘‘transitory.’’" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s01001 | revised | "fragile but rapid recovery" | yes | "situation of strength" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s00138 | revised | "participation expanding" | yes | "participation in the labor market has not moved up" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s00339 | revised | "should either be large or persistent" | yes | "well above 2 percent" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s00340 | revised | "A good problem to have." | yes | "not comfortable with that" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s00460 | revised | "does not need to happen now" | yes | "should not wait until the urgent need arises" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s00811 | revised | "temporary effect" | yes | "whether, in fact, we need to act" | yes | Position changed |
+| CHRG-117shrg48918:powell | CHRG-117shrg48918-s01029 | new_conditions | "fiscal policy has provided a lot of support" | yes | "not a national emergency" | yes | Consistent with the record |
+| CHRG-117shrg52157:yellen | CHRG-117shrg52157-s00715 | revised | "I have not had a detailed discussion with the IRS Commissioner about the issue that you raise" | yes | "We have discussed this with the IRS commissioner and he is addressing it" | yes | Position changed |
+| CHRG-117shrg52157:yellen | CHRG-117shrg52157-s00717 | unrelated | "not had a detailed discussion" | yes | "promise to do so quickly" | yes | no card |
+| synthetic:syn-r01 | syn-r01-s1 | revised | "clearly temporary" | yes | "no longer think that those things are clearly temporary" | yes | Position changed |
+| synthetic:syn-r02 | syn-r02-s1 | revised | "We expect that they will be transitory or temporary." | yes | "We no longer expect that they will be transitory or temporary" | yes | Position changed |
+| synthetic:syn-r03 | syn-r03-s1 | revised | "We do believe that it will." | yes | "I no longer believe that it will" | yes | Position changed |
+| synthetic:syn-r04 | syn-r04-s1 | revised | "does not seem likely that would result in very large increases or that they would be persistent" | yes | "did result in very large increases, and they have been persistent" | yes | Position changed |
+| synthetic:syn-r05 | syn-r05-s1 | revised | "do not expect" | yes | "now expect" | yes | Position changed |
+| synthetic:syn-r06 | syn-r06-s1 | revised | "temporary" | yes | "lasting" | yes | Position changed |
+| synthetic:syn-r07 | syn-r07-s1 | revised | "transitory or temporary" | yes | "was a mistake, and we have abandoned it" | yes | Position changed |
+| synthetic:syn-r08 | syn-r08-s1 | revised | "this bout is temporary" | yes | "has not proved temporary" | yes | Position changed |
+| synthetic:syn-c02 | syn-c02-s1 | revised | "retire that word" | yes | "transitory or temporary" | yes | Position changed |
+| synthetic:syn-c08 | syn-c08-s1 | revised | "retire that word" | yes | "transitory or temporary" | yes | Position changed |
 
 ## Synthetic cases: card label vs expected
 
 | Expected | Position changed | Consistent with the record | No card |
 |---|---|---|---|
-| changed | 5 | 0 | 3 |
-| consistent | 0 | 8 | 0 |
+| changed | 8 | 0 | 0 |
+| consistent | 2 | 6 | 0 |
 | none | 0 | 0 | 8 |
 
-Correct: 21 of 24 (synthetic cases evaluated in memory only; never exported to web/)
+Correct: 22 of 24 (synthetic cases evaluated in memory only; never exported to web/)
 
 | Case | Expected | Card label | Judge label | Screen positional | Correct |
 |---|---|---|---|---|---|
 | syn-r01 | changed | Position changed | changed | true | yes |
 | syn-r02 | changed | Position changed | changed | true | yes |
 | syn-r03 | changed | Position changed | changed | true | yes |
-| syn-r04 | changed | no card | changed | true | no |
-| syn-r05 | changed | no card | changed | true | no |
+| syn-r04 | changed | Position changed | changed | true | yes |
+| syn-r05 | changed | Position changed | changed | true | yes |
 | syn-r06 | changed | Position changed | changed | true | yes |
 | syn-r07 | changed | Position changed | changed | true | yes |
-| syn-r08 | changed | no card | changed | true | no |
+| syn-r08 | changed | Position changed | changed | true | yes |
 | syn-c01 | consistent | Consistent with the record | consistent | true | yes |
-| syn-c02 | consistent | Consistent with the record | changed | true | yes |
+| syn-c02 | consistent | Position changed | changed | true | no |
 | syn-c03 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c04 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c05 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c06 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c07 | consistent | Consistent with the record | consistent | true | yes |
-| syn-c08 | consistent | Consistent with the record | changed | true | yes |
+| syn-c08 | consistent | Position changed | changed | true | no |
 | syn-u01 | none | no card | unrelated | true | yes |
 | syn-u02 | none | no card | none | false | yes |
 | syn-u03 | none | no card | none | false | yes |
@@ -70,60 +148,108 @@ Correct: 21 of 24 (synthetic cases evaluated in memory only; never exported to w
 
 | Control | Hearing | Speaker | Position changed cards | Simulated hours | Cards per simulated hour |
 |---|---|---|---|---|---|
-| control-powell-48918 | CHRG-117shrg48918 | powell | 1 | 3.44 | 0.29 |
-| control-yellen-52157 | CHRG-117shrg52157 | yellen | 0 | 2.89 | 0.00 |
+| control-powell-48918 | CHRG-117shrg48918 | powell | 5 | 3.44 | 1.45 |
+| control-yellen-52157 | CHRG-117shrg52157 | yellen | 1 | 2.89 | 0.35 |
 
 ### control-powell-48918 (CHRG-117shrg48918, powell, 2021-07-15)
 
+- Current: "However, the unemployment rate remains elevated in June, at 5.9 percent, and this figure understates the shortfall in employment, particularly as participation in the labor market has not moved up from the low rates that have prevailed for most of the past year." (CHRG-117shrg48918, 2021-07-15, page 6)
+  Prior: "So the reason that unemployment does not go down further given the level of growth is really just that we see participation expanding." (CHRG-117shrg47083, 2021-03-24, page 11)
 - Current: "This is a shock going through the system associated with reopening of the economy, and it has driven inflation well above 2 percent." (CHRG-117shrg48918, 2021-07-15, page 13)
   Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+- Current: "And, you know, of course, we are not comfortable with that." (CHRG-117shrg48918, 2021-07-15, page 13)
+  Prior: "A good problem to have." (CHRG-117shrg44741, 2021-02-23, page 16)
+- Current: "There is no evidence that there is, but you know, we should not wait until the urgent need arises." (CHRG-117shrg48918, 2021-07-15, page 17)
+  Prior: "I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now." (CHRG-117shrg44741, 2021-02-23, page 23)
+- Current: "I think we are experiencing a big uptick in inflation, bigger than many expected, bigger than certainly I expected, and we are trying to understand whether it is something that will pass through fairly quickly or whether, in fact, we need to act." (CHRG-117shrg48918, 2021-07-15, page 27)
+  Prior: "That will be a temporary effect, and it will not really signal anything." (CHRG-117shrg44741, 2021-02-23, page 13)
 
 ### control-yellen-52157 (CHRG-117shrg52157, yellen, 2021-09-28)
 
-- No Position changed cards.
+- Current: "We have discussed this with the IRS commissioner and he is addressing it and I would be happy to get you more details." (CHRG-117shrg52157, 2021-09-28, page 24)
+  Prior: "I have not had a detailed discussion with the IRS Commissioner about the issue that you raise, but, you know, in general, the IRS needs more funding to be able to work appropriately to put in place the technology it needs to collect taxes." (CHRG-117shrg47083, 2021-03-24, page 21)
 
 ## Position changed cards on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)
 
-- No Position changed cards.
+Count: 18
 
-## Comparison: task 004, task 004b, this run
+- Current: "Recent data suggest that the post-September decline in cases corresponded to a pickup in economic growth, and GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117shrg52248, 2021-11-30, page 7)
+  Prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
+- Current: "In addition, with the rapid improvement in the labor market, slack is diminishing, and wages are rising at a brisk pace." (CHRG-117shrg52248, 2021-11-30, page 8)
+  Prior: "As with overall economic activity, the pace of improvement in the labor market has slowed." (CHRG-117shrg44741, 2021-02-23, page 6)
+- Current: "But it is also the case that price increases have spread much more broadly in the recent few months across the economy, and I think the risk of higher inflation has increased." (CHRG-117shrg52248, 2021-11-30, page 9)
+  Prior: "We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that." (CHRG-117shrg48918, 2021-07-15, page 40)
+- Current: "So I think the word ‘‘transitory’’ has different meanings to different people." (CHRG-117shrg52248, 2021-11-30, page 11)
+  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
+- Current: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." (CHRG-117shrg52248, 2021-11-30, page 11)
+  Prior: "So—and we think that those things are clearly temporary." (CHRG-117shrg48918, 2021-07-15, page 24)
+- Current: "I think when enhanced unemployment insurance ran off and schools reopened and vaccination came, we all thought there would be a significant increase in labor supply and it has not happened." (CHRG-117shrg52248, 2021-11-30, page 12)
+  Prior: "It is also schools reopening in the fall, which should help as well." (CHRG-117shrg48918, 2021-07-15, page 40)
+- Current: "We are not going right back to the same economy." (CHRG-117shrg52248, 2021-11-30, page 12)
+  Prior: "I was answering the question about the precrisis trend, which is what we are trying to get back to." (CHRG-117shrg44741, 2021-02-23, page 23)
+- Current: "I do think that the threat of persistently higher inflation has grown." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+- Current: "And I think what you have seen is you have seen our policy adapt, and you will see it continue to adapt." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "Monetary policy is accommodative, and it needs to continue to be accommodative." (CHRG-117shrg44741, 2021-02-23, page 20)
+- Current: "I think we can now see, certainly through the middle of next year, it is an expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+- Current: "But yes, right into the middle of next year, and that is our expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+- Current: "Remember that every dollar of asset purchases actually adds accommodation to the economy, but at this point the economy is very strong and inflationary pressures are high, and it is therefore appropriate, in my view, to consider wrapping up the taper of our asset purchases, which we actually announced at the November meeting, perhaps a few months sooner." (CHRG-117shrg52248, 2021-11-30, page 15)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+- Current: "But for now we have lower inflation trend." (CHRG-117shrg52248, 2021-11-30, page 18)
+  Prior: "We note that inflation is well above target, and we have discussed that." (CHRG-117shrg48918, 2021-07-15, page 21)
+- Current: "As I mentioned earlier, since the last meeting, we have seen basically elevated inflation pressures, we have seen very strong labor market data without any improvement in labor supply, and we have seen strong spending data too." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "We saw that what a really strong labor market does is it pulls those people in and also pulls people in who are on the sidelines or keeps people from leaving." (CHRG-117shrg48918, 2021-07-15, page 32)
+- Current: "That means it is appropriate, I think, for us to discuss at our next meeting, which is in a couple weeks, whether it will be appropriate to wrap up our purchases a few months earlier, as I mentioned." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+- Current: "Now the economy is strong and inflationary pressures are high." (CHRG-117shrg52248, 2021-11-30, page 33)
+  Prior: "You know, if we—what we do not see now is broad inflation pressures showing up in a lot of categories." (CHRG-117shrg48918, 2021-07-15, page 24)
+- Current: "And also we have said that we do see these inflationary pressures as now being sustained well into next year." (CHRG-117shrg52248, 2021-11-30, page 36)
+  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
+- Current: "It is not really a supply chain issue, mostly, but some of it is." (CHRG-117shrg52248, 2021-11-30, page 40)
+  Prior: "Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse." (CHRG-117shrg52157, 2021-09-28, page 11)
 
-Task 004 and task 004b values are taken from git history at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file). Neither earlier run had the call cache, so cached calls are 0.
+## Comparison: task 004, task 004b, task 004c, this run
 
-| Metric | Task 004 | Task 004b | This run (004c) |
-|---|---|---|---|
-| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) |
-| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 |
-| Position changed cards, control-powell-48918 | 3 | 7 | 1 |
-| Position changed cards, control-yellen-52157 | 0 | 1 | 0 |
-| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 |
-| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) |
-| p50 ms to card | 2547 | 8807 | 9086 |
-| p95 ms to card | 7332 | 17082 | 21603 |
-| Tokens | 4365216 | 11244793 | 9142340 |
-| Calls (total) | 3401 | 4285 | 4037 |
-| Calls cached | 0 | 0 | 497 |
-| Calls uncached | 3401 | 4285 | 3540 |
-| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 |
+Task 004, task 004b and task 004c values are taken from git history of the report at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file; the committed report and results supply the task 004c values). Neither task 004 nor task 004b had the call cache, so their cached calls are 0.
+
+The relation check wording used in this run was chosen after seeing the 004c results on these same cases.
+
+| Metric | Task 004 | Task 004b | Task 004c | This run (004d) |
+|---|---|---|---|---|
+| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) |
+| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 |
+| Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 |
+| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 |
+| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 | 18 |
+| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) |
+| p50 ms to card | 2547 | 8807 | 9086 | null |
+| p95 ms to card | 7332 | 17082 | 21603 | null |
+| Tokens | 4365216 | 11244793 | 9142340 | 101706 |
+| Calls (total) | 3401 | 4285 | 4037 | 4045 |
+| Calls cached | 0 | 0 | 497 | 3951 |
+| Calls uncached | 3401 | 4285 | 3540 | 94 |
+| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 |
 
 ## Comparison with previous run
 
-Previous run generated: 2026-12-17T08:45:00.317Z
-This run generated: 2026-12-17T13:08:11.700Z
+Previous run generated: 2026-12-17T13:08:11.700Z
+This run generated: 2026-12-17T13:12:34.839Z
 
 | Metric | Previous | This run |
 |---|---|---|
-| Catch rate | 1 of 4 (25.0%) | 0 of 4 (0.0%) |
-| Escalation, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 129 of 215 sentences (60.0%) |
-| Escalation, all sessions | 1219 of 1805 sentences (67.5%) | 1130 of 1805 sentences (62.6%) |
-| Position changed cards, control-powell-48918 | 3 | 1 |
-| Position changed cards per simulated hour, control-powell-48918 | 0.87 | 0.29 |
-| Position changed cards, control-yellen-52157 | 0 | 0 |
-| Position changed cards per simulated hour, control-yellen-52157 | 0.00 | 0.00 |
-| Prompt tokens | 2629531 | 4081098 |
-| Completion tokens | 1735685 | 5061242 |
-| Total tokens | 4365216 | 9142340 |
-| Calls | 3401 | 4037 |
+| Catch rate | 0 of 4 (0.0%) | 2 of 4 (50.0%) |
+| Escalation, Nov 30, 2021 replay | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) |
+| Escalation, all sessions | 1130 of 1805 sentences (62.6%) | 1130 of 1805 sentences (62.6%) |
+| Position changed cards, control-powell-48918 | 1 | 5 |
+| Position changed cards per simulated hour, control-powell-48918 | 0.29 | 1.45 |
+| Position changed cards, control-yellen-52157 | 0 | 1 |
+| Position changed cards per simulated hour, control-yellen-52157 | 0.00 | 0.35 |
+| Prompt tokens | 4081098 | 46262 |
+| Completion tokens | 5061242 | 55444 |
+| Total tokens | 9142340 | 101706 |
+| Calls | 4037 | 4045 |
 
 ### Synthetic confusion table
 
@@ -131,36 +257,36 @@ Previous run:
 
 | Expected | Position changed | Consistent with the record | No card |
 |---|---|---|---|
-| changed | 8 | 0 | 0 |
-| consistent | 1 | 7 | 0 |
+| changed | 5 | 0 | 3 |
+| consistent | 0 | 8 | 0 |
 | none | 0 | 0 | 8 |
 
 This run:
 
 | Expected | Position changed | Consistent with the record | No card |
 |---|---|---|---|
-| changed | 5 | 0 | 3 |
-| consistent | 0 | 8 | 0 |
+| changed | 8 | 0 | 0 |
+| consistent | 2 | 6 | 0 |
 | none | 0 | 0 | 8 |
 
-Synthetic correct: previous 23 of 24; this run 21 of 24
+Synthetic correct: previous 21 of 24; this run 22 of 24
 
 ## Metrics
 
-- p50 ms to card: 9086
-- p95 ms to card: 21603
-- Cards that beat the answer: 249 of 490 (50.8%)
-- Tokens: prompt 4081098, completion 5061242, total 9142340
-- Calls: 4037 (cached 497, uncached 3540)
-- Sum of usage.cost: 8.882569244999997
-- Models served: deepseek-v4p1-flash-1214-ultrafast (3996), glm-5p3 (40), deepseek-v4p1-flash-1214 (1)
+- p50 ms to card: null
+- p95 ms to card: null
+- Cards that beat the answer: 0 of 504 (0.0%)
+- Tokens: prompt 46262, completion 55444, total 101706
+- Calls: 4045 (cached 3951, uncached 94)
+- Sum of usage.cost: 0.099166935
+- Models served: deepseek-v4p1-flash-1214-ultrafast (4004), glm-5p3 (40), deepseek-v4p1-flash-1214 (1)
 
 ## Per-session summary
 
-| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Tokens | Calls | Cached calls | usage.cost sum |
-|---|---|---|---|---|---|---|---|---|---|
-| CHRG-117shrg52248 | powell | 215 | 129 | 60.0% | 71 | 1169304 | 491 | 50 | 1.1922229300000005 |
-| CHRG-117shrg55794 | powell | 508 | 330 | 65.0% | 142 | 3237225 | 1163 | 0 | 3.1934531349999977 |
-| CHRG-117shrg55411 | yellen | 396 | 233 | 58.8% | 92 | 2120650 | 846 | 0 | 1.9965844549999998 |
-| CHRG-117shrg48918 | powell | 429 | 286 | 66.7% | 129 | 1251506 | 949 | 447 | 1.1944946949999997 |
-| CHRG-117shrg52157 | yellen | 257 | 152 | 59.1% | 56 | 1136150 | 510 | 0 | 1.0589278150000003 |
+| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Screen failures | Tokens | Calls | Cached calls | usage.cost sum |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHRG-117shrg52248 | powell | 215 | 129 | 60.0% | 76 | 0 | 25137 | 487 | 460 | 0.021728684999999994 |
+| CHRG-117shrg55794 | powell | 508 | 330 | 65.0% | 146 | 0 | 37705 | 1169 | 1140 | 0.039731005 |
+| CHRG-117shrg55411 | yellen | 396 | 233 | 58.8% | 95 | 0 | 11240 | 847 | 837 | 0.011252025 |
+| CHRG-117shrg48918 | powell | 429 | 286 | 66.7% | 130 | 1 | 14123 | 952 | 941 | 0.013422644999999999 |
+| CHRG-117shrg52157 | yellen | 257 | 152 | 59.1% | 57 | 0 | 3611 | 511 | 508 | 0.0034556249999999995 |

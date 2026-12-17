@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"A good problem to have.\",\"currentPhrase\":\"not comfortable with that\",\"reason\":\"Earlier characterized reopening-related price pressure as a good problem to have; current says they are not comfortable with inflation driven above 2 percent by the reopening shock.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 613,
+    "completionTokens": 323,
+    "totalTokens": 936,
+    "cost": 0.000714375,
+    "finishReason": "stop"
+  }
+}

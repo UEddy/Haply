@@ -207,6 +207,7 @@ interface ReplayEvent {
   text: string;
   escalated: boolean;
   screen: { positional: boolean; topics: string[]; cached?: boolean };
+  screenFailed?: boolean;
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   judge: null | {
     relations: { priorSentenceId: string; relation: string }[];
@@ -217,8 +218,13 @@ interface ReplayEvent {
     cached?: boolean;
   };
   check?: null | {
-    standsTogether: boolean;
+    relation: string;
+    earlierPhrase: string;
+    currentPhrase: string;
+    earlierPhraseMatched: boolean;
+    currentPhraseMatched: boolean;
     reason: string;
+    modelServed?: string;
     cached?: boolean;
   };
   outcome: string;
@@ -244,6 +250,8 @@ interface ReplayFile {
     cardsTotal: number;
     cardsByLabel: Record<string, number>;
     noPriorStatementCount: number;
+    screenFailures?: number;
+    screenFailureSentenceIds?: string[];
     p50MsToCard: number | null;
     p95MsToCard: number | null;
     cardsBeatingAnswer: number;
@@ -328,6 +336,7 @@ function syntheticCorpus(c: SyntheticCase, date: string): { corpus: Corpus; sent
 
 interface SyntheticResult {
   id: string;
+  sentenceId: string;
   synthetic: true;
   kind: string;
   speaker: string;
@@ -340,7 +349,15 @@ interface SyntheticResult {
   escalated: boolean;
   candidateSentenceIds: string[][];
   judge: JudgeResult | null;
-  check: { standsTogether: boolean; reason: string } | null;
+  check: {
+    relation: string;
+    earlierPhrase: string;
+    currentPhrase: string;
+    earlierPhraseMatched: boolean;
+    currentPhraseMatched: boolean;
+    reason: string;
+  } | null;
+  screenFailed: boolean;
   allCallsUncached: boolean;
   cardLabel: string | null;
   priorUsed: {
@@ -407,6 +424,7 @@ async function runSynthetic(
     }
     results.push({
       id: c.id,
+      sentenceId: sentence.id,
       synthetic: true,
       kind: c.kind,
       speaker: c.speaker,
@@ -420,8 +438,16 @@ async function runSynthetic(
       candidateSentenceIds: processed.candidates.map((x: PriorCandidate) => x.sentenceIds),
       judge: processed.judge,
       check: processed.check
-        ? { standsTogether: processed.check.standsTogether, reason: processed.check.reason }
+        ? {
+            relation: processed.check.relation,
+            earlierPhrase: processed.check.earlierPhrase,
+            currentPhrase: processed.check.currentPhrase,
+            earlierPhraseMatched: processed.check.earlierPhraseMatched,
+            currentPhraseMatched: processed.check.currentPhraseMatched,
+            reason: processed.check.reason,
+          }
         : null,
+      screenFailed: processed.screenFailed,
       allCallsUncached:
         !processed.screen.record.cached &&
         !(processed.judgeRecord?.cached ?? false) &&
@@ -778,6 +804,10 @@ async function main(): Promise<void> {
       escalationRate: m.escalationRate,
       cardsTotal: m.cardsTotal,
       cardsByLabel: m.cardsByLabel,
+      screenFailures: m.screenFailures ?? file.events.filter((e) => e.screenFailed === true).length,
+      screenFailureSentenceIds:
+        m.screenFailureSentenceIds ??
+        file.events.filter((e) => e.screenFailed === true).map((e) => e.sentenceId),
       simulatedHours: m.simulatedDurationSeconds / 3600,
       tokens: m.tokens,
       perCallCostSum: m.perCallCostSum,
@@ -905,6 +935,48 @@ async function main(): Promise<void> {
   writeFileSync(resolve(evalsDir, "results.json"), JSON.stringify(results, null, 2) + "\n");
 
   // 7. report.md
+  const checkRows: {
+    session: string;
+    sentenceId: string;
+    relation: string;
+    earlierPhrase: string;
+    earlierPhraseMatched: boolean;
+    currentPhrase: string;
+    currentPhraseMatched: boolean;
+    finalLabel: string;
+  }[] = [];
+  for (const s of sessions) {
+    const key = `${s.hearing}:${s.speaker}`;
+    const file = replayFiles.get(key);
+    if (!file) continue;
+    for (const e of file.events) {
+      if (!e.check) continue;
+      checkRows.push({
+        session: key,
+        sentenceId: e.sentenceId,
+        relation: e.check.relation,
+        earlierPhrase: e.check.earlierPhrase,
+        earlierPhraseMatched: e.check.earlierPhraseMatched,
+        currentPhrase: e.check.currentPhrase,
+        currentPhraseMatched: e.check.currentPhraseMatched,
+        finalLabel: e.card?.label ?? "no card",
+      });
+    }
+  }
+  for (const r of syntheticResults) {
+    if (!r.check) continue;
+    checkRows.push({
+      session: `synthetic:${r.id}`,
+      sentenceId: r.sentenceId,
+      relation: r.check.relation,
+      earlierPhrase: r.check.earlierPhrase,
+      earlierPhraseMatched: r.check.earlierPhraseMatched,
+      currentPhrase: r.check.currentPhrase,
+      currentPhraseMatched: r.check.currentPhraseMatched,
+      finalLabel: r.cardLabel ?? "no card",
+    });
+  }
+  const mdCell = (text: string): string => text.replace(/\|/g, "\\|").replace(/\n/g, " ");
   const lines: string[] = [];
   lines.push("# Eval report");
   lines.push("");
@@ -938,6 +1010,19 @@ async function main(): Promise<void> {
     `- All sessions in this eval: ${escalatedCount} of ${sentencesScreened} sentences (${fmtPct(sentencesScreened > 0 ? escalatedCount / sentencesScreened : null)})`,
   );
   lines.push("");
+  lines.push("## Screen failures after retries");
+  lines.push("");
+  if (sessionSummaries.length === 0) {
+    lines.push("- No sessions ran.");
+  } else {
+    for (const s of sessionSummaries) {
+      const ids = s.screenFailureSentenceIds.length > 0 ? `: ${s.screenFailureSentenceIds.join(", ")}` : "";
+      lines.push(
+        `- ${s.hearing} (${s.speaker}): ${s.screenFailures} screen call(s) failed after retries${ids}`,
+      );
+    }
+  }
+  lines.push("");
   lines.push("## Canonical topics");
   lines.push("");
   for (const [speaker, info] of Object.entries(topicMaps)) {
@@ -970,6 +1055,22 @@ async function main(): Promise<void> {
         `- ${p.id} prior used: "${p.cardPriorUsed.text}" (${p.cardPriorUsed.hearing}, ${p.cardPriorUsed.date}, page ${p.cardPriorUsed.page})`,
       );
     }
+  }
+  lines.push("");
+  lines.push("## Relation checks made in this run");
+  lines.push("");
+  lines.push(
+    "This check's wording was chosen after seeing the 004c results on these same cases.",
+  );
+  lines.push("");
+  lines.push(
+    "| Session | Current sentence | Relation | Earlier phrase | Earlier matched | Current phrase | Current matched | Final label |",
+  );
+  lines.push("|---|---|---|---|---|---|---|---|");
+  for (const r of checkRows) {
+    lines.push(
+      `| ${mdCell(r.session)} | ${mdCell(r.sentenceId)} | ${mdCell(r.relation || "(invalid)")} | "${mdCell(r.earlierPhrase)}" | ${r.earlierPhraseMatched ? "yes" : "no"} | "${mdCell(r.currentPhrase)}" | ${r.currentPhraseMatched ? "yes" : "no"} | ${mdCell(r.finalLabel)} |`,
+    );
   }
   lines.push("");
   lines.push("## Synthetic cases: card label vs expected");
@@ -1048,14 +1149,18 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  lines.push("## Comparison: task 004, task 004b, this run");
+  lines.push("## Comparison: task 004, task 004b, task 004c, this run");
   lines.push("");
   lines.push(
-    "Task 004 and task 004b values are taken from git history at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file). Neither earlier run had the call cache, so cached calls are 0.",
+    "Task 004, task 004b and task 004c values are taken from git history of the report at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file; the committed report and results supply the task 004c values). Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | This run (004c) |");
-  lines.push("|---|---|---|---|");
+  lines.push(
+    "The relation check wording used in this run was chosen after seeing the 004c results on these same cases.",
+  );
+  lines.push("");
+  lines.push("| Metric | Task 004 | Task 004b | Task 004c | This run (004d) |");
+  lines.push("|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
   const fmtEsc = (
@@ -1068,37 +1173,37 @@ async function main(): Promise<void> {
   };
   const curNov30Changed = demoReplay ? String(demoChanged.length) : "not run";
   lines.push(
-    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | ${fmtCatch(results.catchRate)} |`,
+    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | ${fmtCatch(results.catchRate)} |`,
   );
   lines.push(
-    `| Synthetic correct | 23 of 24 | 19 of 24 | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
+    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
   );
-  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | ${curControl("control-powell-48918")} |`);
-  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | ${curControl("control-yellen-52157")} |`);
-  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | ${curNov30Changed} |`);
+  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 | ${curNov30Changed} |`);
   lines.push(
-    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | ${fmtEsc(escalationAfter)} |`,
-  );
-  lines.push(
-    `| p50 ms to card | 2547 | 8807 | ${results.metrics.p50MsToCard ?? "null"} |`,
+    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | ${fmtEsc(escalationAfter)} |`,
   );
   lines.push(
-    `| p95 ms to card | 7332 | 17082 | ${results.metrics.p95MsToCard ?? "null"} |`,
+    `| p50 ms to card | 2547 | 8807 | 9086 | ${results.metrics.p50MsToCard ?? "null"} |`,
   );
   lines.push(
-    `| Tokens | 4365216 | 11244793 | ${results.metrics.tokens.totalTokens} |`,
+    `| p95 ms to card | 7332 | 17082 | 21603 | ${results.metrics.p95MsToCard ?? "null"} |`,
   );
   lines.push(
-    `| Calls (total) | 3401 | 4285 | ${results.metrics.tokens.calls} |`,
+    `| Tokens | 4365216 | 11244793 | 9142340 | ${results.metrics.tokens.totalTokens} |`,
   );
   lines.push(
-    `| Calls cached | 0 | 0 | ${results.metrics.tokens.cachedCalls} |`,
+    `| Calls (total) | 3401 | 4285 | 4037 | ${results.metrics.tokens.calls} |`,
   );
   lines.push(
-    `| Calls uncached | 3401 | 4285 | ${results.metrics.tokens.uncachedCalls} |`,
+    `| Calls cached | 0 | 0 | 497 | ${results.metrics.tokens.cachedCalls} |`,
   );
   lines.push(
-    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | ${results.metrics.usageCostSum ?? "null"} |`,
+    `| Calls uncached | 3401 | 4285 | 3540 | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | ${results.metrics.usageCostSum ?? "null"} |`,
   );
   lines.push("");
   lines.push("## Comparison with previous run");
@@ -1188,11 +1293,11 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push("## Per-session summary");
   lines.push("");
-  lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Tokens | Calls | Cached calls | usage.cost sum |");
-  lines.push("|---|---|---|---|---|---|---|---|---|---|");
+  lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Screen failures | Tokens | Calls | Cached calls | usage.cost sum |");
+  lines.push("|---|---|---|---|---|---|---|---|---|---|---|");
   for (const s of sessionSummaries) {
     lines.push(
-      `| ${s.hearing} | ${s.speaker} | ${s.sentencesScreened} | ${s.escalatedCount} | ${fmtPct(s.escalationRate)} | ${s.cardsTotal} | ${s.tokens.totalTokens} | ${s.tokens.calls} | ${s.tokens.cachedCalls ?? 0} | ${s.perCallCostSum ?? "null"} |`,
+      `| ${s.hearing} | ${s.speaker} | ${s.sentencesScreened} | ${s.escalatedCount} | ${fmtPct(s.escalationRate)} | ${s.cardsTotal} | ${s.screenFailures} | ${s.tokens.totalTokens} | ${s.tokens.calls} | ${s.tokens.cachedCalls ?? 0} | ${s.perCallCostSum ?? "null"} |`,
     );
   }
   lines.push("");

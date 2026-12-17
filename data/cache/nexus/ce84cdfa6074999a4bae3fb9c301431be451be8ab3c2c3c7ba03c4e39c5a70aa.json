@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"supply side restrictions\",\"currentPhrase\":\"not really a supply chain issue, mostly\",\"reason\":\"The earlier statement characterized supply-side restrictions as central to inflation, while the current statement downplays supply-chain issues as mostly not the cause.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 427,
+    "completionTokens": 307,
+    "totalTokens": 734,
+    "cost": 0.00051111,
+    "finishReason": "stop"
+  }
+}

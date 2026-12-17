@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"new_conditions\",\"earlierPhrase\":\"transitory influences at work\",\"currentPhrase\":\"multiple variants of COVIDs\",\"reason\":\"The current statement cites unforeseen COVID variants and supply-chain and war-related price shocks as new conditions, without explicitly withdrawing the earlier transitory view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 510,
+    "completionTokens": 1333,
+    "totalTokens": 1843,
+    "cost": 0.0020511,
+    "finishReason": "stop"
+  }
+}

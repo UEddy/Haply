@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"prices moving up broadly across the economy\",\"currentPhrase\":\"price increases have spread much more broadly in the recent few months across the economy\",\"reason\":\"Earlier he said broad price pressures were not really visible; now he says price increases have spread much more broadly and inflation risk has increased.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 463,
+    "completionTokens": 397,
+    "totalTokens": 860,
+    "cost": 0.0007691250000000001,
+    "finishReason": "stop"
+  }
+}

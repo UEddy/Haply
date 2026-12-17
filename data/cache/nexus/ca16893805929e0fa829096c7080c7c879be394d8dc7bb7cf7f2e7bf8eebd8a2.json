@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"accommodative\",\"currentPhrase\":\"restrictive policy\",\"reason\":\"The earlier statement said monetary policy is accommodative and should remain so, while the current statement says policy needs to be restrictive and that is where they are headed.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 465,
+    "completionTokens": 303,
+    "totalTokens": 768,
+    "cost": 0.000628875,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"temporary\",\"currentPhrase\":\"lasting\",\"reason\":\"The speaker now says the things turned out to be lasting and explicitly retires the earlier description of them as temporary.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 337,
+    "completionTokens": 415,
+    "totalTokens": 752,
+    "cost": 0.000748875,
+    "finishReason": "stop"
+  }
+}

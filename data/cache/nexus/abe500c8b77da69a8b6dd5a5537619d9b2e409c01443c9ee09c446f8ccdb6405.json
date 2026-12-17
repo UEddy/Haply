@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"inflation is well above target\",\"currentPhrase\":\"lower inflation trend\",\"reason\":\"The current statement replaces the earlier characterization of inflation being well above target with a lower inflation trend.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 369,
+    "completionTokens": 594,
+    "totalTokens": 963,
+    "cost": 0.0009411749999999999,
+    "finishReason": "stop"
+  }
+}

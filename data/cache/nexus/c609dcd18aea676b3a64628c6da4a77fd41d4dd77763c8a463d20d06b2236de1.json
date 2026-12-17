@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"not see a prospective change in rules pertaining to the taxation of future realizations of capital gains as being a retroactive feature\",\"currentPhrase\":\"could be applied on a retroactive basis\",\"reason\":\"The current statement allows changes to be applied retroactively, departing from the earlier characterization that a prospective change would not be a retroactive feature.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 419,
+    "completionTokens": 416,
+    "totalTokens": 835,
+    "cost": 0.00067455,
+    "finishReason": "stop"
+  }
+}

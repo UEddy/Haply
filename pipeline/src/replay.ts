@@ -104,6 +104,7 @@ interface SentenceEvent {
     cost: number | null;
     cached: boolean;
   };
+  screenFailed: boolean;
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   escalated: boolean;
   judge: null | {
@@ -122,7 +123,11 @@ interface SentenceEvent {
     cached: boolean;
   };
   check: null | {
-    standsTogether: boolean;
+    relation: string;
+    earlierPhrase: string;
+    currentPhrase: string;
+    earlierPhraseMatched: boolean;
+    currentPhraseMatched: boolean;
     reason: string;
     modelRequested: string;
     modelServed: string;
@@ -272,6 +277,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         cost: screen.record.cost,
         cached: screen.record.cached,
       },
+      screenFailed: processed.screenFailed,
       candidates: processed.scoredCandidates,
       escalated: processed.escalated,
       judge: processed.judge && judgeRecord
@@ -293,7 +299,11 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         : null,
       check: processed.check
         ? {
-            standsTogether: processed.check.standsTogether,
+            relation: processed.check.relation,
+            earlierPhrase: processed.check.earlierPhrase,
+            currentPhrase: processed.check.currentPhrase,
+            earlierPhraseMatched: processed.check.earlierPhraseMatched,
+            currentPhraseMatched: processed.check.currentPhraseMatched,
             reason: processed.check.reason,
             modelRequested: checkRecord?.modelRequested ?? "",
             modelServed: checkRecord?.modelServed ?? "",
@@ -364,6 +374,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     .sort((a, b) => a - b);
   const escalatedCount = events.filter((e) => e.escalated).length;
   const beatsCount = uncachedCardEvents.filter((e) => e.beatsTheAnswer === true).length;
+  const screenFailureSentenceIds = events.filter((e) => e.screenFailed).map((e) => e.sentenceId);
 
   const runEnd = Date.now();
   const afterRange = usageRangeAround(runStart, runEnd);
@@ -388,6 +399,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     cardsTotal: cards.length,
     cardsByLabel,
     noPriorStatementCount: events.filter((e) => e.outcome === "no_prior_statement").length,
+    screenFailures: screenFailureSentenceIds.length,
+    screenFailureSentenceIds,
     p50MsToCard: percentile(msSorted, 0.5),
     p95MsToCard: percentile(msSorted, 0.95),
     cardsBeatingAnswer: beatsCount,

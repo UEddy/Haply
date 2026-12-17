@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"temporary effect\",\"currentPhrase\":\"whether, in fact, we need to act\",\"reason\":\"Earlier characterized the inflation rise as temporary and not signaling anything; current says the uptick is bigger than expected and leaves open whether action is needed.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 601,
+    "completionTokens": 418,
+    "totalTokens": 1019,
+    "cost": 0.0008523749999999999,
+    "finishReason": "stop"
+  }
+}

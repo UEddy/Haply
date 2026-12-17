@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"do not expect that that upward pressure will produce substantially higher prices\",\"currentPhrase\":\"prices went up a lot\",\"reason\":\"The earlier statement expected upward price pressure not to produce substantially higher prices, while the current statement says prices did rise a lot.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 501,
+    "completionTokens": 601,
+    "totalTokens": 1102,
+    "cost": 0.000952665,
+    "finishReason": "stop"
+  }
+}

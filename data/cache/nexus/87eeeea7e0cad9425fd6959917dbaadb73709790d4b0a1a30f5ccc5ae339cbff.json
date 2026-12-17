@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"do not expect that that upward pressure will produce substantially higher prices\",\"currentPhrase",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 501,
+    "completionTokens": 400,
+    "totalTokens": 901,
+    "cost": 0.000787875,
+    "finishReason": "length"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\": \"revised\", \"earlierPhrase\": \"transitory or temporary\", \"currentPhrase\": \"still way higher than it needs to be\", \"reason\": \"Powell earlier characterized price pressures as transitory; now he says inflation is still far too high and lacks evidence of coming down, departing from the earlier transitory characterization.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 460,
+    "completionTokens": 97,
+    "totalTokens": 557,
+    "cost": 0.0010707999999999998,
+    "finishReason": "stop"
+  }
+}

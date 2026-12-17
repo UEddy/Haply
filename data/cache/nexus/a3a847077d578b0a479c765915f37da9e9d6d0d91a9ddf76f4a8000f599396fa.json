@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"unrelated\",\"earlierPhrase\":\"not had a detailed discussion\",\"currentPhrase\":\"promise to do so quickly\",\"reason\":\"The current last line promises a quick response, while the earlier last line addresses whether there had been a detailed discussion with the IRS Commissioner and IRS funding; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 588,
+    "completionTokens": 1157,
+    "totalTokens": 1745,
+    "cost": 0.001956,
+    "finishReason": "stop"
+  }
+}

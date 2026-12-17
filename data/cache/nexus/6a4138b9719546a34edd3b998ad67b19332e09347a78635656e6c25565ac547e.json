@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"different meanings to different people\",\"reason\":\"The current statement qualifies the earlier use of “transitory” by saying it has different meanings to different people, rather than reaffirming the earlier expectation that the effects will be transitory or temporary.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 599,
+    "completionTokens": 531,
+    "totalTokens": 1130,
+    "cost": 0.0008484,
+    "finishReason": "stop"
+  }
+}

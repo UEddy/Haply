@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"do not really see price pressures\",\"currentPhrase\":\"price pressures have spread\",\"reason\":\"The earlier statement said broad price pressures were not yet visible, while the current statement says price pressures have spread broadly across goods and services.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 460,
+    "completionTokens": 383,
+    "totalTokens": 843,
+    "cost": 0.0007469999999999999,
+    "finishReason": "stop"
+  }
+}

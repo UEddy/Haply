@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"I do not think that those effects should either be large or persistent\",\"currentPhrase\":\"right into the middle of next year, and that is our expectation\",\"reason\":\"Earlier the speaker did not expect the price effects to be persistent, while now the speaker expects inflation pressures to continue into the middle of next year.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 459,
+    "completionTokens": 366,
+    "totalTokens": 825,
+    "cost": 0.000721125,
+    "finishReason": "stop"
+  }
+}

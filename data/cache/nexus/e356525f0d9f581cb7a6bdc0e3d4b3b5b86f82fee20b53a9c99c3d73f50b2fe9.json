@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"continue what we can do to support the economy\",\"currentPhrase\":\"Yes, while also giving the supply side time to recover\",\"reason\":\"Earlier the speaker emphasized continuing support for the economy with patience; now the speaker endorses lowering demand while giving supply time to recover, a changed policy emphasis on the same demand-supply issue.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 433,
+    "completionTokens": 1216,
+    "totalTokens": 1649,
+    "cost": 0.0018746549999999998,
+    "finishReason": "stop"
+  }
+}

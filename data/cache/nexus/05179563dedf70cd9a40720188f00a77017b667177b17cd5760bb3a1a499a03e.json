@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relation\":\"revised\",\"earlierPhrase\":\"provided critical support\",\"currentPhrase\":\"did not pass judgment\",\"reason\":\"The earlier statement positively characterized the CARES Act as providing critical support, while the current statement says the speaker did not pass judgment on the CARES Act, withdrawing that characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 435,
+    "completionTokens": 533,
+    "totalTokens": 968,
+    "cost": 0.0009626249999999999,
+    "finishReason": "stop"
+  }
+}
