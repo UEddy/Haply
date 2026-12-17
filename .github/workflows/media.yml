@@ -42,7 +42,7 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install --quiet "yt-dlp==2026.12.12"
-          [[ -n "${{ inputs.clips }}" ]] || pip install --quiet "faster-whisper==1.2.1"
+          [[ -n "${{ inputs.clips }}" ]] || pip install --quiet "faster-whisper==1.2.1" && python3 -c "import faster_whisper"
       - name: Fetch
         env:
           URL: ${{ inputs.url }}
@@ -57,7 +57,7 @@ jobs:
           NAME: ${{ inputs.name }}
         run: |
           ffmpeg -hide_banner -loglevel error -i "src/$NAME.mp4" -vn -ac 1 -ar 16000 "src/$NAME.wav"
-          python3 -I scripts/media/transcribe.py "src/$NAME.wav" "out/$NAME.words.json" "out/$NAME.txt"
+          python3 -P scripts/media/transcribe.py "src/$NAME.wav" "out/$NAME.words.json" "out/$NAME.txt"
       - name: Cut clips
         if: ${{ inputs.clips != '' }}
         env:
