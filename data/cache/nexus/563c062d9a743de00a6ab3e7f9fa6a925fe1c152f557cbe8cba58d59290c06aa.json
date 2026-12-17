@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00892\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00274\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00788\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01202\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00273\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00142\",\"reason\":\"The current sentence echoes Powell's earlier statement that millions remain out of work; the other candidates address different labor-market points.\",\"followUp\":\"On 2021-02-23 you said, \\\"Although there has been much progress in the labor markets since the spring, millions of Americans remain out of work.\\\" Today you say many people are not back to work yet—what specific measures are you taking to help them return?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2236,
+    "completionTokens": 2113,
+    "totalTokens": 4349,
+    "cost": 0.004008,
+    "finishReason": "stop"
+  }
+}

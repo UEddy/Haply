@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00394\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence is a general confidence statement about inflation-control timing and does not make essentially the same substantive claim as any candidate.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1874,
+    "completionTokens": 7118,
+    "totalTokens": 8992,
+    "cost": 0.01073883,
+    "finishReason": "stop"
+  }
+}

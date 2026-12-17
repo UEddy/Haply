@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01115\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00729\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00637\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00961\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns ensuring crypto-related bank activity preserves safety and soundness, while each earlier statement addresses a different subject or only shares a broad theme.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1640,
+    "completionTokens": 1789,
+    "totalTokens": 3429,
+    "cost": 0.0032984999999999998,
+    "finishReason": "stop"
+  }
+}

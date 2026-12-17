@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00336\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00214\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00356\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s01018\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01033\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00645\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00392\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00947\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00628\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01211\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg44741-s00628\",\n  \"reason\": \"The current statement reiterates Powell's earlier position that the Fed should not pass judgment on specific fiscal legislation, while the other candidates concern different fiscal topics.\",\n  \"followUp\": \"On 2021-02-23 you said, 'As I have said since the December press conference, I think, on every public occasion when I have been asked about it, I have said that it is not appropriate for the Fed to be playing a role in these fiscal discussions about particular provisions in particular laws.' Does that same view explain why you now say judging the ARP's effect on inflation is a job for CBO?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1926,
+    "completionTokens": 3110,
+    "totalTokens": 5036,
+    "cost": 0.00472722,
+    "finishReason": "stop"
+  }
+}

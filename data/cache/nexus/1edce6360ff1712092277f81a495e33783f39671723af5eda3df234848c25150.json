@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00572\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01225\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00193\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00514\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00573\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00574\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00559\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00467\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00277\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00291\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00573\", \"reason\": \"Powell's current dismissal of the claim that QE worsens inequality aligns with his earlier position that the Fed cannot affect wealth inequality and that its tools only address certain kinds of inequality.\", \"followUp\": \"On 2021-02-23 you stated, \\\"We cannot affect wealth inequality, certainly in the short term.\\\" If the Fed cannot affect wealth inequality, how can you be confident that large-scale asset purchases do not worsen it through elevated asset valuations?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1642,
+    "completionTokens": 505,
+    "totalTokens": 2147,
+    "cost": 0.00443188,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01030\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00947\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00655\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01030\",\"reason\":\"The current reluctance to score fiscal policy matches Powell's earlier statement that the Fed does not comment on whether fiscal actions are good or bad ideas; the other candidates concern different fiscal-policy claims.\",\"followUp\":\"On 2021-07-15 you said, 'So I am just going to have to—whatever you do, we take it into account in our policies, but we do not—we do not come out and then comment on whether we think this is a good idea or bad idea.' Are you now declining to score fiscal policy for that same reason?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1637,
+    "completionTokens": 2856,
+    "totalTokens": 4493,
+    "cost": 0.0048978749999999995,
+    "finishReason": "stop"
+  }
+}

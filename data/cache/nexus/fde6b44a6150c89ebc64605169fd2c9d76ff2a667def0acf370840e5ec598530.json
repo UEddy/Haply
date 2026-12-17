@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00427\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00297\",\"reason\":\"The current remark continues Powell's earlier characterization that supply-side constraints still need improvement; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28 you said: Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse. How much ground remains to be covered on the supply side now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1921,
+    "completionTokens": 1715,
+    "totalTokens": 3636,
+    "cost": 0.003292875,
+    "finishReason": "stop"
+  }
+}

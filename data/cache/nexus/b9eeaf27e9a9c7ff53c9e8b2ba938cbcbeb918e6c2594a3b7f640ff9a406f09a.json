@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00256\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00322\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00536\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00256\",\"reason\":\"The current sentence restates the same substantial-further-progress standard for tapering asset purchases that Powell described earlier; the other candidates concern different aspects of policy or communication.\",\"followUp\":\"On 2021-02-23 you said, \\\"And so what it will take for us to begin to moderate the level of purchases, is substantial further progress toward our goals, which we have not really been making for the last 3 months, but expectations are that will pick up as the pandemic subsides.\\\" How does that standard apply to the retirement trend you discussed today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1693,
+    "completionTokens": 2238,
+    "totalTokens": 3931,
+    "cost": 0.003991875,
+    "finishReason": "stop"
+  }
+}

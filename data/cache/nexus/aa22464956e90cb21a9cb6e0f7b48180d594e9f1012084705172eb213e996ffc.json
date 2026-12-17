@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"banking system strength\", \"financial regulation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 492,
+    "completionTokens": 349,
+    "totalTokens": 841,
+    "cost": 0.000574965,
+    "finishReason": "stop"
+  }
+}

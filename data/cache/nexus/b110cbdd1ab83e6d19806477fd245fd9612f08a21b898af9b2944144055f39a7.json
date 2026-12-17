@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01024\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00384\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00155\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00145\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00201\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00278\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00663\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00133\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00541\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00150\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg48918-s00155\",\n  \"reason\": \"The current call to be nimble in responding to incoming data is consistent with Powell's earlier readiness to adjust policy based on incoming information, while the other candidates concern different subjects or only share the theme of uncertainty.\",\n  \"followUp\": \"On 2021-07-15, you said: \\\"As always, in assessing the appropriate stance of monetary policy, we will continue to monitor the implications of incoming information for the economic outlook and would be prepared to adjust the stance of monetary policy as appropriate if we saw signs that the path of inflation or longer-term inflation expectations were moving materially and persistently beyond levels consistent with our goal.\\\" How does that readiness to adjust compare with your call today to be nimble in responding to incoming data?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1848,
+    "completionTokens": 5830,
+    "totalTokens": 7678,
+    "cost": 0.008806635,
+    "finishReason": "stop"
+  }
+}

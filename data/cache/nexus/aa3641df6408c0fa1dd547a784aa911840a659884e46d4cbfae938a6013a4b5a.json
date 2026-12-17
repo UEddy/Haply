@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s00302\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00236\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00951\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00880\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00551\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00554\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00142\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00478\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00223\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00458\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg51633-s00302\", \"reason\": \"Yellen repeats her earlier position that the 2017 tax cuts did not produce a boom in investment spending.\", \"followUp\": \"On 2021-06-16 you said \\\"And really, I did not see any—and I believe most economists saw very little evidence of a boom in investment spending or productivity that resulted from it.\\\"—so why should we expect tax increases to have any more effect on investment than the cuts did?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2102,
+    "completionTokens": 428,
+    "totalTokens": 2530,
+    "cost": 0.0048259999999999996,
+    "finishReason": "stop"
+  }
+}

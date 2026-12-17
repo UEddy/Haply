@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00537\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00332\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00679\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00685\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00866\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00332\",\"reason\":\"The current statement reiterates that diversity in hiring is a high priority, consistent with earlier sworn statements; the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"I have met with our OMWI officer, and diversity and inclusion in our contracting and in hiring is a very high priority.\\\" How is Treasury tracking the demographic composition of its hiring workforce now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1620,
+    "completionTokens": 1868,
+    "totalTokens": 3488,
+    "cost": 0.002861925,
+    "finishReason": "stop"
+  }
+}

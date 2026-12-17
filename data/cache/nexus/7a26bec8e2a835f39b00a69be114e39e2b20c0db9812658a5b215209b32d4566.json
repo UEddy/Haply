@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01094\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00622\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00509\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01179\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current statement concerns the tax team's priority to ensure Low-Income Housing Tax Credit average-income regulations capture congressional flexibility, while the candidates address general tax fairness, revenue, corporate taxation, or the Child Tax Credit.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2097,
+    "completionTokens": 826,
+    "totalTokens": 2923,
+    "cost": 0.0019717199999999997,
+    "finishReason": "stop"
+  }
+}

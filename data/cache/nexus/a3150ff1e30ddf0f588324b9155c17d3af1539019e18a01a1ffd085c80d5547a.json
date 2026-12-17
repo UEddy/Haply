@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00561\",\"primaryConsistentId\":null,\"reason\":\"Current says she has discussed the issue with the IRS commissioner, while the earlier statement said she had not had a detailed discussion about it.\",\"followUp\":\"On 2021-03-24 you said, 'I have not had a detailed discussion with the IRS Commissioner about the issue that you raise, but, you know, in general, the IRS needs more funding to be able to work appropriately to put in place the technology it needs to collect taxes.' Now you say you have discussed this with the commissioner; when did that discussion occur and what is he doing to address the backlog?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1953,
+    "completionTokens": 3701,
+    "totalTokens": 5654,
+    "cost": 0.005613555,
+    "finishReason": "stop"
+  }
+}

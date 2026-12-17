@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01062\",\"reason\":\"The current sentence matches earlier statements that the Fed takes fiscal policy into account and does not comment on it; no candidate is changed.\",\"followUp\":\"On 2021-02-23 you said, \\\"So we take fiscal policy into account.\\\" Today you said you take whatever Congress does into your policy considerations but do not comment on it. How does fiscal policy enter your policy considerations if you do not comment on it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2012,
+    "completionTokens": 4643,
+    "totalTokens": 6655,
+    "cost": 0.007027364999999999,
+    "finishReason": "stop"
+  }
+}

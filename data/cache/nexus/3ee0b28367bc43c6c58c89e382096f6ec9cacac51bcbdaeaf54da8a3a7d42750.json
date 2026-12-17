@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00135\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00969\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00311\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00532\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00718\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00720\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00135\",\"reason\":\"The current sentence describes the infrastructure law’s projects consistently with Yellen’s earlier statement that the package addressed long-needed roads, ports, and broadband.\",\"followUp\":\"On 2021-11-30 you said, \\\"Our economy has needed updated roads, ports, and broadband networks for many years now, and I am very grateful that on the night of November 5, members of both parties came together to pass the largest infrastructure package in American history.\\\" How will implementation of this law deliver on those roads, ports, and broadband needs?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1905,
+    "completionTokens": 2147,
+    "totalTokens": 4052,
+    "cost": 0.0038775449999999996,
+    "finishReason": "stop"
+  }
+}

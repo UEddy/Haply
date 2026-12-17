@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01005\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00199\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01008\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01189\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01136\",\"reason\":\"The current comparative demand-vs-energy characterization aligns with Powell's earlier demand-and-cash account of U.S. inflation, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"So this—I think the main factors driving this up are really that people have been sitting at home for a year-and-a-half not able to travel and go on vacation and spend money in restaurants and things like that, and also, combine that with the major fiscal transfers that Congress made.\\\" How does that demand-and-cash account square with your current comparison that U.S. inflation is more demand-driven than most other advanced economies?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2193,
+    "completionTokens": 3218,
+    "totalTokens": 5411,
+    "cost": 0.0048908549999999995,
+    "finishReason": "stop"
+  }
+}

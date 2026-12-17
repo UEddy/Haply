@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01117\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00363\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00595\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00342\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00729\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00235\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00367\",\"reason\":\"The current sentence echoes Yellen's earlier call to raise revenue over the longer run, and no candidate contradicts it.\",\"followUp\":\"On 2021-03-24 you said, \\\"I believe in responding to a crisis with a needed surge of spending that is temporary, that it was fully appropriate not to pay for it under the circumstances, but longer run, we do have to raise revenue to support permanent spending that we want to do.\\\" How does that apply to the revenues you now say are needed from the international tax framework?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1887,
+    "completionTokens": 2281,
+    "totalTokens": 4168,
+    "cost": 0.004129124999999999,
+    "finishReason": "stop"
+  }
+}

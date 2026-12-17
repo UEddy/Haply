@@ -3,6 +3,8 @@ import { loadPositionsFile } from "./positions";
 import { canonicalTopic, ensureTopicMap } from "./topics";
 import {
   chatJson,
+  NEXUS_AUTO_MODEL,
+  UsageCapError,
   type CallRecord,
 } from "./nexus";
 import {
@@ -279,6 +281,7 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
+    cached: res.cached,
   };
   return { positional, topics, record };
 }
@@ -413,6 +416,7 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
+    cached: res.cached,
   };
   return {
     judge: {
@@ -426,6 +430,91 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
   };
 }
 
+export interface StrictCheckResult {
+  standsTogether: boolean;
+  reason: string;
+  record: CallRecord | null;
+}
+
+export async function checkStandsTogether(args: {
+  currentSentenceText: string;
+  currentContext: string[];
+  currentDate: string;
+  priorSentenceText: string;
+  priorContext: string[];
+  priorDate: string;
+  question: string;
+  tag: string;
+}): Promise<{ standsTogether: boolean; reason: string; record: CallRecord }> {
+  const block = (context: string[], sentence: string): string =>
+    [...context, sentence].map((s) => `- ${s}`).join("\n");
+  const prompt = `Current statement (date ${args.currentDate}):
+${block(args.currentContext, args.currentSentenceText)}
+
+Earlier statement (date ${args.priorDate}):
+${block(args.priorContext, args.priorSentenceText)}
+
+Question asked at the current hearing: ${args.question.slice(0, 900) || "(none)"}
+
+Could a reasonable listener hold both statements as the speaker's position at the same time?
+Answer standsTogether false only if the two statements cannot both stand as the speaker's position at the same time.
+Return JSON only: {"standsTogether": boolean, "reason": string}`;
+
+  const res = await chatJson<{ standsTogether?: unknown; reason?: unknown }>({
+    tag: args.tag,
+    maxTokens: 400,
+    temperature: 0,
+    messages: [
+      {
+        role: "system",
+        content:
+          "You check whether two statements can stand together as the same speaker's position. Return only valid JSON.",
+      },
+      { role: "user", content: prompt },
+    ],
+  });
+
+  const record: CallRecord = {
+    tag: res.tag,
+    modelRequested: res.modelRequested,
+    modelServed: res.modelServed,
+    promptTokens: res.promptTokens,
+    completionTokens: res.completionTokens,
+    totalTokens: res.totalTokens,
+    ms: res.ms,
+    ttftMs: res.ttftMs,
+    cost: res.cost,
+    finishReason: res.finishReason,
+    cached: res.cached,
+  };
+  return {
+    standsTogether: res.data.standsTogether === false ? false : true,
+    reason: typeof res.data.reason === "string" ? res.data.reason.trim() : "",
+    record,
+  };
+}
+
+function priorContextSentences(
+  corporaByPackage: Map<string, Corpus>,
+  candidate: PriorCandidate | undefined,
+  sentenceId: string,
+): string[] {
+  if (!candidate) return [];
+  const corpus = corporaByPackage.get(candidate.hearing);
+  if (!corpus) return [];
+  const idx = corpus.sentences.findIndex((s) => s.id === sentenceId);
+  if (idx < 0) return [];
+  const sentence = corpus.sentences[idx];
+  const out: string[] = [];
+  for (let i = idx - 1; i >= 0 && out.length < 2; i--) {
+    const prev = corpus.sentences[i];
+    if (prev.turnId !== sentence.turnId) break;
+    if (prev.speaker !== sentence.speaker) continue;
+    out.unshift(prev.text);
+  }
+  return out;
+}
+
 export interface ProcessedSentence {
   screen: ScreenResult;
   candidates: PriorCandidate[];
@@ -433,6 +522,7 @@ export interface ProcessedSentence {
   escalated: boolean;
   judge: JudgeResult | null;
   judgeRecord: CallRecord | null;
+  check: StrictCheckResult | null;
   gate: GateResult | null;
   card: Card | null;
   outcome: "not_positional" | "no_prior_statement" | "card" | "no_card" | "rejected";
@@ -454,6 +544,7 @@ export async function processSentence(args: {
   const started = Date.now();
   let screen: ScreenResult | null = null;
   let lastScreenErr: unknown = null;
+  let screenFailure: string | undefined;
   for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
     try {
       screen = await screenSentence({
@@ -468,12 +559,33 @@ export async function processSentence(args: {
             : `screen:${args.sentence.id}:retry-${attempt}`,
       });
     } catch (err) {
+      if (err instanceof UsageCapError) throw err;
       lastScreenErr = err;
       if (attempt < 2) await new Promise((r) => setTimeout(r, 1500));
     }
   }
   if (screen === null) {
-    throw lastScreenErr instanceof Error ? lastScreenErr : new Error(String(lastScreenErr));
+    if (lastScreenErr instanceof UsageCapError) throw lastScreenErr;
+    const message =
+      lastScreenErr instanceof Error ? lastScreenErr.message.slice(0, 160) : String(lastScreenErr);
+    screen = {
+      positional: false,
+      topics: [],
+      record: {
+        tag: `screen:${args.sentence.id}`,
+        modelRequested: NEXUS_AUTO_MODEL,
+        modelServed: "",
+        promptTokens: 0,
+        completionTokens: 0,
+        totalTokens: 0,
+        ms: 0,
+        ttftMs: null,
+        cost: null,
+        finishReason: null,
+        cached: false,
+      },
+    };
+    screenFailure = `screen_error:${message}`;
   }
 
   let candidates: PriorCandidate[] = [];
@@ -481,10 +593,11 @@ export async function processSentence(args: {
   let escalated = false;
   let judge: JudgeResult | null = null;
   let judgeRecord: CallRecord | null = null;
+  let check: StrictCheckResult | null = null;
   let gate: GateResult | null = null;
   let card: Card | null = null;
   let outcome: ProcessedSentence["outcome"] = "not_positional";
-  let reason: string | undefined;
+  let reason: string | undefined = screenFailure;
 
   if (screen.positional) {
     const queryText = args.sentence.text;
@@ -515,15 +628,64 @@ export async function processSentence(args: {
         judge = judged.judge;
         judgeRecord = judged.record;
 
+        let gatingJudge: JudgeResult = judge;
+        if (judge.primaryChangedId) {
+          const changedId = judge.primaryChangedId;
+          const priorCandidate = candidates.find((c) => c.sentenceIds.includes(changedId));
+          const priorSentence = priorCandidate?.sentences.find((s) => s.id === changedId);
+          const priorCorpus = priorCandidate
+            ? args.corporaByPackage.get(priorCandidate.hearing)
+            : undefined;
+          const priorDate =
+            priorCandidate?.date ??
+            priorCorpus?.date ??
+            "";
+          const priorText =
+            priorSentence?.text ??
+            priorCorpus?.sentences.find((s) => s.id === changedId)?.text ??
+            "";
+          try {
+            const checked = await checkStandsTogether({
+              currentSentenceText: args.sentence.text,
+              currentContext: args.contextSentences,
+              currentDate: args.replayDate,
+              priorSentenceText: priorText,
+              priorContext: priorContextSentences(
+                args.corporaByPackage,
+                priorCandidate,
+                changedId,
+              ),
+              priorDate,
+              question: args.question,
+              tag: `strict:${args.sentence.id}`,
+            });
+            check = {
+              standsTogether: checked.standsTogether,
+              reason: checked.reason,
+              record: checked.record,
+            };
+          } catch (err) {
+            if (err instanceof UsageCapError) throw err;
+            check = {
+              standsTogether: true,
+              reason: `strict_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
+              record: null,
+            };
+          }
+          if (check.standsTogether) {
+            gatingJudge = { ...judge, primaryChangedId: null };
+          }
+        }
+
         const currentSentence: CurrentSentence = {
           id: args.sentence.id,
           speaker: args.sentence.speaker,
           text: args.sentence.text,
           page: args.sentence.page,
         };
-        if (!judge.primaryChangedId && !judge.primaryConsistentId) {
+        if (!gatingJudge.primaryChangedId && !gatingJudge.primaryConsistentId) {
           outcome = "no_card";
-          reason = "judge_unrelated";
+          reason = check?.standsTogether ? "stands_together" : "judge_unrelated";
         } else {
           const msToCard = Date.now() - started;
           gate = gateCard({
@@ -531,7 +693,7 @@ export async function processSentence(args: {
             corporaByPackage: args.corporaByPackage,
             currentSentence,
             candidates,
-            judge,
+            judge: gatingJudge,
             speaker: args.speaker,
             replayedDate: args.replayDate,
             servedBy: judgeRecord.modelServed,
@@ -546,6 +708,7 @@ export async function processSentence(args: {
           }
         }
       } catch (err) {
+        if (err instanceof UsageCapError) throw err;
         judge = null;
         judgeRecord = null;
         outcome = "no_card";
@@ -561,6 +724,7 @@ export async function processSentence(args: {
     escalated,
     judge,
     judgeRecord,
+    check,
     gate,
     card,
     outcome,

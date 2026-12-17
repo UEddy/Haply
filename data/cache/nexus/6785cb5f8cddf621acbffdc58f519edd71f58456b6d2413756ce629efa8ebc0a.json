@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00938\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns the effect of the Strategic Petroleum Reserve release on gas prices, while the earlier statements concern fossil fuel subsidies, clean energy proposals, or renewable electricity, so none makes the same substantive claim.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1707,
+    "completionTokens": 1122,
+    "totalTokens": 2829,
+    "cost": 0.0023231249999999997,
+    "finishReason": "stop"
+  }
+}

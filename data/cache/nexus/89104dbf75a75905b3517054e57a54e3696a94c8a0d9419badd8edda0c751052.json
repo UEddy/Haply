@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01030\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01069\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00575\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01063\",\"reason\":\"The current sentence matches Powell's earlier statement that fiscal policy is taken as a given; the other candidates concern different fiscal or monetary points.\",\"followUp\":\"On 2021-02-23 you said, \\\"It is completely—we take it as a given, whatever fiscal policy is.\\\" Today you said the Fed takes fiscal policy as given and reacts appropriately; how would the Fed incorporate a hypothetical reconciliation bill into its forecasts without commenting on its merits?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1669,
+    "completionTokens": 7294,
+    "totalTokens": 8963,
+    "cost": 0.011000925,
+    "finishReason": "stop"
+  }
+}

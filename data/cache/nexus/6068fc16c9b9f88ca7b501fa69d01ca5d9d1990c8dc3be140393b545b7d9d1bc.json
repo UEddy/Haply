@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00288\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00158\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00182\",\"reason\":\"The current sentence echoes earlier assessments of a strong or strengthening economy, while the other candidates concern different subjects such as policy tools, fiscal support, inequality, or Fed strategy.\",\"followUp\":\"On 2021-09-28 you said, \\\"Since we last met, the economy has continued to strengthen.\\\" How does that assessment inform your current statement that the economy is very strong and well positioned to handle tighter monetary policy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1745,
+    "completionTokens": 3762,
+    "totalTokens": 5507,
+    "cost": 0.0062870849999999995,
+    "finishReason": "stop"
+  }
+}

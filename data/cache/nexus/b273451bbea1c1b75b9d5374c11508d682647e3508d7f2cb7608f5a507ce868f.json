@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00201\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00399\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00251\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00130\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00358\",\"reason\":\"No candidate conflicts; the current sentence is consistent with earlier statements that monetary policy slows demand and that housing reflects supply and demand.\",\"followUp\":\"On 2021-07-15 you said, 'Always, the tools we have are, you know, in monetary policy, is to raise interest rates, to tighten financial conditions more broadly, to slow demand down.' How does that framework apply to housing demand today, given the 14 percent fall in housing starts?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2226,
+    "completionTokens": 7128,
+    "totalTokens": 9354,
+    "cost": 0.01075647,
+    "finishReason": "stop"
+  }
+}

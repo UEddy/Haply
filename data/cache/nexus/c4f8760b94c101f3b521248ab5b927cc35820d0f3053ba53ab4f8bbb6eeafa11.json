@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00439\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00149\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that overall inflation remained below the 2 percent objective and does not conflict with his earlier expectations of temporary or sector-specific price pressures.\",\"followUp\":\"On 2021-02-23 you said, \\\"Overall, on a 12-month basis, inflation remains below our 2-percent longer-run objective.\\\" Given that you now say you do not really see price pressures broadly across the economy, what indicators are you watching to detect whether price pressures are becoming broad?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2268,
+    "completionTokens": 4077,
+    "totalTokens": 6345,
+    "cost": 0.006180285,
+    "finishReason": "stop"
+  }
+}

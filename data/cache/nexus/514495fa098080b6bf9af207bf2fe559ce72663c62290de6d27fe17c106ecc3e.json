@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00311\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00468\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00979\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00135\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00311\",\"reason\":\"The current sentence echoes the earlier general claim that public investments are critically important, while the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"And as you know, the Biden administration thinks those investments are critically important.\\\" Do you see the semiconductor investments in USICA as part of that same priority?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1991,
+    "completionTokens": 2679,
+    "totalTokens": 4670,
+    "cost": 0.00408084,
+    "finishReason": "stop"
+  }
+}

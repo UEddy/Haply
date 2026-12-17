@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01025\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00695\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00475\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00480\",\"primaryConsistentId\":null,\"reason\":\"The current call for more progress contrasts with Powell's earlier statement that inflation was not a problem at that time.\",\"followUp\":\"On 2021-02-23 you said, \\\"But I think",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1906,
+    "completionTokens": 4800,
+    "totalTokens": 6706,
+    "cost": 0.00726207,
+    "finishReason": "length"
+  }
+}

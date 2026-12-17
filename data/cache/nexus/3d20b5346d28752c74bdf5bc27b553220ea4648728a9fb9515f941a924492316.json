@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00135\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00532\",\"relation\":\"unrelated\"},",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2265,
+    "completionTokens": 2400,
+    "totalTokens": 4665,
+    "cost": 0.004392045,
+    "finishReason": "length"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"standsTogether\": true, \"reason\": \"Both statements reflect concern about inflation and a willingness to use policy tools to prevent prolonged high inflation; the later statement adds that higher mortgage rates and some exclusion from the mortgage market are painful but necessary tradeoffs for price stability, which does not contradict the earlier statement.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 441,
+    "completionTokens": 175,
+    "totalTokens": 616,
+    "cost": 0.000427875,
+    "finishReason": "stop"
+  }
+}

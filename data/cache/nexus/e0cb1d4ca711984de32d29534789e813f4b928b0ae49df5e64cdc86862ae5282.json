@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s00886\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00219\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01094\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00149\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00887\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00561\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00204\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00618\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00148\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00260\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00561\", \"reason\": \"The current statement about exploring options to reduce taxpayer filing burdens aligns with her earlier position that the IRS needs more funding to manage its burdens and support taxpayers, while the other candidates address different tax policy subjects.\", \"followUp\": \"You said on 2021-03-24 that \\\"the IRS needs more funding to be able to work appropriately to put in place the technology it needs to collect taxes\\\" — what specific options are you now exploring to reduce the 17-hour, $230 filing burden on families, and how would IRS funding support them?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2287,
+    "completionTokens": 439,
+    "totalTokens": 2726,
+    "cost": 0.005095779999999999,
+    "finishReason": "stop"
+  }
+}

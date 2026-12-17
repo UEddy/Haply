@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00370\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00765\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00370\",\"reason\":\"The current sentence continues the earlier account that the ProPublica leak is illegal and under investigation by Treasury/DOJ/TIGTA; the other candidates concern different IRS topics.\",\"followUp\":\"On 2021-06-16 you said, 'We have referred this matter to the Treasury Inspector General and to the Department of Justice.' Can you provide the committee an update on the status and findings of those investigations?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2238,
+    "completionTokens": 2960,
+    "totalTokens": 5198,
+    "cost": 0.0045045599999999995,
+    "finishReason": "stop"
+  }
+}

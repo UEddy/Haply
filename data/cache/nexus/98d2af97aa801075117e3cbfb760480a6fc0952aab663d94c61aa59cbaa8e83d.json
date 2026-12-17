@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"program implementation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 332,
+    "completionTokens": 795,
+    "totalTokens": 1127,
+    "cost": 0.001242765,
+    "finishReason": "stop"
+  }
+}

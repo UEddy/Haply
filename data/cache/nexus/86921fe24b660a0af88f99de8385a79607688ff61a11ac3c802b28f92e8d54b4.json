@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00361\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00462\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00436\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00522\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00434\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s00462\",\"primaryConsistentId\":\"CHRG-117shrg47083-s00361\",\"reason\":\"Current statement acknowledges 75-year unsustainability, consistent with earlier long-run sustainability requirement but changed from earlier 'sustainable debt path' characterization.\",\"followUp\":\"On 2021-11-30 you said, 'I think that we are in a sustainable debt path, but President Biden was very clear when he proposed the Build Back Better plan that it should be fully financed as the infrastructure bill was.' Today you say it is not sustainable on a 75-year basis—what changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1957,
+    "completionTokens": 4348,
+    "totalTokens": 6305,
+    "cost": 0.006584085,
+    "finishReason": "stop"
+  }
+}

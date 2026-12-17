@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00423\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00563\",\"reason\":\"The current sentence echoes Yellen’s earlier statement that the IRS needs more funding to manage its burdens, while the other candidates concern different subjects such as audit targeting, tax-gap reporting, or service quality generally.\",\"followUp\":\"On 2021-03-24 you said, 'It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?' What specific additional resources are you now trying to add to reduce the backlog and speed up IRS handling?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1975,
+    "completionTokens": 3256,
+    "totalTokens": 5231,
+    "cost": 0.005624624999999999,
+    "finishReason": "stop"
+  }
+}

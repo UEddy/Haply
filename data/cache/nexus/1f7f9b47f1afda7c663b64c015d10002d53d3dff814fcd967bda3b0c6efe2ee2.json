@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00197\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01065\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01074\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00204\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01158\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00156\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01153\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01005\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s01065\", \"reason\": \"The current statement that a return to a great labor market requires price stability reaffirms Powell's repeated earlier framing of price stability as part of the Fed's mandate, while the inflation-specific candidates address different subjects.\", \"followUp\": \"On 2021-02-23 you said \\\"We are focused entirely on the state of the economy and the path to maximum employment and price stability\\\" — given that you now say we need price stability to get back to the pre-pandemic labor market, what specific policy steps are you prepared to take if inflation continues to run well above your price stability goal?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1986,
+    "completionTokens": 610,
+    "totalTokens": 2596,
+    "cost": 0.0054643999999999995,
+    "finishReason": "stop"
+  }
+}

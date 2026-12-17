@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00423\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00624\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00621\",\"reason\":\"The current sentence is consistent with earlier descriptions of adding only aggregate boxes or a few bits of data rather than transaction-level reporting; no candidate is changed.\",\"followUp\":\"On 2021-06-16, you said, \\\"We are simply asking to add two boxes to that form, one that would be the aggregate inflows into the account over the course of the year, and the second would be the aggregate outflows from the account.\\\" Can you confirm the current proposal still reports only aggregate inflows and outflows rather than every transaction under $600?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2223,
+    "completionTokens": 3408,
+    "totalTokens": 5631,
+    "cost": 0.00517608,
+    "finishReason": "stop"
+  }
+}

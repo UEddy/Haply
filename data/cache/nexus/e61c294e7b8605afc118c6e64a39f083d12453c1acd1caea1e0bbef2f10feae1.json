@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00311\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00532\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00955\",\"reason\":\"The current sentence aligns with earlier statements that child care and related investments are critical for workforce participation, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, \\\"They are really critical to enabling women to successfully participate.\\\" How do the investments you describe today—including elder care and early childhood education—expand labor force participation beyond that earlier point?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2055,
+    "completionTokens": 4283,
+    "totalTokens": 6338,
+    "cost": 0.0064873199999999995,
+    "finishReason": "stop"
+  }
+}

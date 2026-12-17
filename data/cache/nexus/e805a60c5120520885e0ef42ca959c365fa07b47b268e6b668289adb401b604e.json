@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01064\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00180\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00209\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00162\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00686\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00253\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00154\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52157-s00200\",\n  \"reason\": \"The current sentence reiterates the Fed's commitment to price stability and using its tools against entrenched inflation, matching earlier statements; no candidate conflicts",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1815,
+    "completionTokens": 4800,
+    "totalTokens": 6615,
+    "cost": 0.007880625,
+    "finishReason": "length"
+  }
+}

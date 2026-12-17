@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00622\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01094\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00880\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00724\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00880\",\"reason\":\"The current sentence is consistent with Yellen's earlier statement that billionaires can avoid capital gains tax by selling assets; the other candidates concern different tax topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"Well, to the extent that they avoid capital gains by selling assets to support their spending needs, they avoid paying a capital gains tax.\\\" How does that bear on your current statement that billionaires should not be able to use current tax laws to pay little or no taxes for years on end?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2410,
+    "completionTokens": 3473,
+    "totalTokens": 5883,
+    "cost": 0.00527535,
+    "finishReason": "stop"
+  }
+}

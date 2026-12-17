@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00069\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg470",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2109,
+    "completionTokens": 2400,
+    "totalTokens": 4509,
+    "cost": 0.00436956,
+    "finishReason": "length"
+  }
+}

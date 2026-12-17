@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00133\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00218\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00313\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00136\",\"reason\":\"The current sentence echoes earlier warnings about severe immediate hardship and long-term scarring from high unemployment, and no candidate conflicts with it.\",\"followUp\":\"On 2021-03-24 you said, \\\"I looked at data like these, and I worried that the COVID economy was going to keep hurting millions of people now and haunt them long after the health emergency was over.\\\" Do you still stand by that assessment of the risks that justified the policy response?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2369,
+    "completionTokens": 5010,
+    "totalTokens": 7379,
+    "cost": 0.007580175,
+    "finishReason": "stop"
+  }
+}

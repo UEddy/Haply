@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00491\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00383\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01030\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The current sentence is about the timeline for processing regulatory comments, which is a different subject from all three earlier statements.\", \"followUp\": \"\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1084,
+    "completionTokens": 156,
+    "totalTokens": 1240,
+    "cost": 0.00212534,
+    "finishReason": "stop"
+  }
+}

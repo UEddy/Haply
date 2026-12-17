@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00955\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00184\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00188\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00189\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00191\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00197\", \"reason\": \"The current sentence reiterates Powell's earlier commitment to do everything within the Fed's power to address inflation and achieve price stability, matching his November 2021 pledge.\", \"followUp\": \"Chairman Powell, on 2021-11-30 you said \\\"At the Fed we will do everything we can to support a full recovery in employment and achieve our price-stability goal\\\" — given that inflation has continued to rise since then, what specifically is the Fed now doing that it was not doing then?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1874,
+    "completionTokens": 738,
+    "totalTokens": 2612,
+    "cost": 0.0057921399999999994,
+    "finishReason": "stop"
+  }
+}

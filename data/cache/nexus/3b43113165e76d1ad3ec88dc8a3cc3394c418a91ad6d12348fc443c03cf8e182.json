@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00234\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00244\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00537\",\"primaryConsistentId\":null,\"reason\":\"The current description of 'expeditious progress' toward higher rates contrasts with Powell's earlier statement that the Fed would move 'patiently over time'; the other candidates concern different subjects.\",\"followUp\":\"On 2021-02-23, you said, \\\"We think that forward guidance is appropriate, and you can expect us to move patiently over time as we see better data coming in.\\\" Today you describe \\\"expeditious progress\\\" toward higher rates; how do you reconcile that with your earlier commitment to move patiently?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1755,
+    "completionTokens": 4788,
+    "totalTokens": 6543,
+    "cost": 0.00724257,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00860\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117sh",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2080,
+    "completionTokens": 2400,
+    "totalTokens": 4480,
+    "cost": 0.00438,
+    "finishReason": "length"
+  }
+}

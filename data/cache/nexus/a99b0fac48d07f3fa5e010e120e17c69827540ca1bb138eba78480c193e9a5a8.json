@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"diversity and inclusion\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 479,
+    "completionTokens": 143,
+    "totalTokens": 622,
+    "cost": 0.00039412499999999994,
+    "finishReason": "stop"
+  }
+}

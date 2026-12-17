@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00437\",\"reason\":\"The current sentence attributes the inflation increase to multiple factors, consistent with the earlier statement that inflation would be volatile due to pandemic-related factors; no earlier statement is contradicted.\",\"followUp\":\"On 2021-02-23 you said, \\\"But, again, my expectation will be that inflation will probably be a bit volatile over the next year or so due in significant amount to particular things to do with the pandemic.\\\" How does that pandemic-related volatility fit with your current statement that the inflation increase is a combination of factors?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2072,
+    "completionTokens": 5193,
+    "totalTokens": 7265,
+    "cost": 0.00855915,
+    "finishReason": "stop"
+  }
+}

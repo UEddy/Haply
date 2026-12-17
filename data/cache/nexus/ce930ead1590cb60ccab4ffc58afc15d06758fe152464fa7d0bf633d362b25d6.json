@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00857\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00263\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00263\",\"reason\":\"The current sentence echoes earlier statements that Child Tax Credit payments help families afford food and clothing, with no conflicting earlier characterization.\",\"followUp\":\"On 2021-09-28 you said, \\\"We see that parents are using the CTC payments to pay for basic needs, including food and clothing.\\\" Could you update the committee on how the expanded Child Tax Credit is continuing to help families afford food and clothing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2188,
+    "completionTokens": 4766,
+    "totalTokens": 6954,
+    "cost": 0.0079695,
+    "finishReason": "stop"
+  }
+}

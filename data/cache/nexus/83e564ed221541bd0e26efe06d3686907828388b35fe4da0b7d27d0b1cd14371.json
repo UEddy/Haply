@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"community development\", \"pandemic conditions\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 485,
+    "completionTokens": 315,
+    "totalTokens": 800,
+    "cost": 0.000654375,
+    "finishReason": "stop"
+  }
+}

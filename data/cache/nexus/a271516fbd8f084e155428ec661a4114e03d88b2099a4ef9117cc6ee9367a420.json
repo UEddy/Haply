@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01093\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01119\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00760\",\"reason\":\"The current sentence echoes Yellen's earlier claim that properly resourcing the IRS would collect more revenue while making the tax system fairer.\",\"followUp\":\"On 2021-03-24 you said, \\\"The tax gap is huge, and I think we would have a fairer tax system and collect more tax revenue without the need to raise rates if we resourced the IRS properly to be able to address this issue.\\\" Can you explain how the current proposal would generate substantial revenue in an efficient and fair manner?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1815,
+    "completionTokens": 1442,
+    "totalTokens": 3257,
+    "cost": 0.002786295,
+    "finishReason": "stop"
+  }
+}

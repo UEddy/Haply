@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00127\",\"reason\":\"The current sentence updates conditions and acknowledges last year's elevated reopening-driven growth, which is consistent with the earlier strong-growth statement; no earlier statement is directly contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"Over the first half of 2021, ongoing vaccinations have led to a reopening of the economy and strong economic growth supported by accommodative monetary and fiscal policy.\\\" Do you still attribute last year's elevated growth to the reopening, and how does that relate to your statement today that growth is slowing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1812,
+    "completionTokens": 9237,
+    "totalTokens": 11049,
+    "cost": 0.01453206,
+    "finishReason": "stop"
+  }
+}

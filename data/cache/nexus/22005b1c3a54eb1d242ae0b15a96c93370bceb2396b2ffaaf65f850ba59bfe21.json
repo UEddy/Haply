@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00358\",\"reason\":\"The current sentence restates Powell's earlier view that raising interest rates is the monetary-policy tool used to slow demand and bring inflation down; no candidate conflicts.\",\"followUp\":\"On 2021-07-15 you said, 'Always, the tools we have are, you know, in monetary policy, is to raise interest rates, to tighten financial conditions more broadly, to slow demand down.' How does that tool's effect on demand and supply balance guide your current approach to bringing inflation down?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2147,
+    "completionTokens": 4434,
+    "totalTokens": 6581,
+    "cost": 0.00671451,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00514\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00467\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00277\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00291\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00559\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00572\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00573\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00574\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00573\", \"reason\": \"Saying the gap will close 'over time' aligns with his earlier statement that wealth inequality cannot be affected in the short term.\", \"followUp\": \"On 2021-02-23 you said \\\"We cannot affect wealth inequality, certainly in the short term.\\\" — what specifically leads you to believe it will be helped over time, and by what mechanism?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1300,
+    "completionTokens": 401,
+    "totalTokens": 1701,
+    "cost": 0.0035843999999999997,
+    "finishReason": "stop"
+  }
+}

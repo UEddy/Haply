@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": false, \"topics\": []}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 503,
+    "completionTokens": 140,
+    "totalTokens": 643,
+    "cost": 0.00036995999999999996,
+    "finishReason": "stop"
+  }
+}

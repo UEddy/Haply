@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00959\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00551\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00219\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00509\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00727\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00219\",\"reason\":\"The current sentence is consistent with the earlier statement that the increased child tax credit helps families with household burdens; the other candidates concern different outcomes or subjects.\",\"followUp\":\"On 2021-03-24 you said, 'So there is also child support, an increase in the child tax credit to help families with burdens, household burdens.' How does that earlier description of the CTC's purpose square with your statement",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1847,
+    "completionTokens": 4800,
+    "totalTokens": 6647,
+    "cost": 0.007261259999999999,
+    "finishReason": "length"
+  }
+}

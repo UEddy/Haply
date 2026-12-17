@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01120\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00277\",\"reason\":\"The current sentence echoes Powell's earlier call for broad congressional support and authorizing legislation for digital-currency policy; the other candidates concern different subjects or only loosely related regulatory topics.\",\"followUp\":\"On 2021-07-15 you said, \\\"I have said publicly, and I think this is right, that we would want very broad support in society and in Congress, and ideally, that would take the form of authorizing legislation as opposed to a very careful reading of ambiguous law to support this.\\\" Do you still think Congress should provide authorizing legislation for this area rather than rely on existing law?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2096,
+    "completionTokens": 4916,
+    "totalTokens": 7012,
+    "cost": 0.007437495,
+    "finishReason": "stop"
+  }
+}

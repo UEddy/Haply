@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52248-s00489\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00822\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00199\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00418\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00476\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00812\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00327\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00191\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00687\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00346\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00812\", \"primaryConsistentId\": \"CHRG-117shrg52248-s00191\", \"reason\": \"Powell now treats prolonged high inflation as the greatest pain, walking back his 2021 assurance that high inflation would not persist for a long period, while echoing his earlier point that high inflation burdens households.\", \"followUp\": \"On 2021-07-15 you said \\\"One way or the other, we are not going to be going into a period of high inflation for a long period of time because, of course, we have tools to address that.\\\" — why did that expectation not hold, and what does that failure mean for the credibility of the Fed's current inflation forecasts?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2068,
+    "completionTokens": 547,
+    "totalTokens": 2615,
+    "cost": 0.0052142199999999994,
+    "finishReason": "stop"
+  }
+}

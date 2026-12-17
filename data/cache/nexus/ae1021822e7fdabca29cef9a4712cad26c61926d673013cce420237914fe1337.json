@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00242\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00150\",\"reason\":\"The current statement aligns with Powell's July 2021 financial-stability assessment that core institutions remain resilient and vulnerabilities are contained; the other candidates are only loosely related or concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"While asset valuations have generally risen with improving fundamentals, as well as increased investor risk appetite, household balance sheets are, on average, quite strong, business leverage has been declining from high levels, and the institutions at the core of the financial system remain resilient.\\\" Today you say capital-market issues do not rise to grave systemic importance; do you still stand by that assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1844,
+    "completionTokens": 5835,
+    "totalTokens": 7679,
+    "cost": 0.008814105,
+    "finishReason": "stop"
+  }
+}

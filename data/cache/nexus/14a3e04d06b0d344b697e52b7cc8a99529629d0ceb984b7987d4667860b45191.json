@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00534\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00191\",\"reason\":\"The current sentence echoes Powell's earlier statements that labor market conditions improved and that a long way remains, with no contradiction.\",\"followUp\":\"On 2021-03-24 you said, \\\"As with overall economic activity, conditions in the labor market have recently improved.\\\" Today you say conditions have continued to improve but there is still a long way to go—which labor market indicators show how far remains?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2237,
+    "completionTokens": 3192,
+    "totalTokens": 5429,
+    "cost": 0.005584245,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01066\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01164\",\"reason\":\"The current sentence echoes Powell's earlier statement that new rules are needed, while the other candidates concern different regulatory topics.\",\"followUp\":\"On 2021-09-28, you said, \\\"I am 100 percent sure there is a need for those and there will be.\\\" Today you identify a need for a better regulatory framework in this innovative new space—what specific framework do you now expect, and when?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1879,
+    "completionTokens": 1708,
+    "totalTokens": 3587,
+    "cost": 0.003257805,
+    "finishReason": "stop"
+  }
+}

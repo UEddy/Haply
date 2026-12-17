@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"energy prices\", \"monetary policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 421,
+    "completionTokens": 241,
+    "totalTokens": 662,
+    "cost": 0.000519375,
+    "finishReason": "stop"
+  }
+}

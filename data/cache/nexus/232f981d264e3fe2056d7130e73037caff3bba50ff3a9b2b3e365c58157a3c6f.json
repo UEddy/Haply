@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00146\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00343\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00393\",\"reason\":\"The current sentence reiterates using Fed tools to return inflation to 2 percent and keep expectations anchored, matching earlier statements without contradicting any earlier position.\",\"followUp\":\"On 2021-03-24 you said, \\\"Let me just say we do not expect the kind of inflation that you talked about, but we have those tools, and if we were to face inflation that moved up and that threatened to de-anchor inflation expectations materially above 2 percent, then we would have those tools, and we would use them in a way to guide inflation back to 2 percent.\\\" Does your current overarching focus on using tools to bring inflation back down to 2 percent and keep expectations anchored reflect the same commitment you described then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2089,
+    "completionTokens": 8891,
+    "totalTokens": 10980,
+    "cost": 0.013399574999999999,
+    "finishReason": "stop"
+  }
+}

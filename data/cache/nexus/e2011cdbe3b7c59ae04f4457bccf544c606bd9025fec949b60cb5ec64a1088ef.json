@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00489\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00199\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00506\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00934\",\"reason\":\"The current statement aligns with earlier statements that banks and financial institutions are highly capitalized; no candidate conflicts with it.\",\"followUp\":\"On 2021-02-23, you said, \\\"I think we have highly capitalized banks, and we have done a lot to shore up the parts of the financial system that did not hold up during the prior crisis.\\\" Do you still believe our financial institutions are well capitalized today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2014,
+    "completionTokens": 1425,
+    "totalTokens": 3439,
+    "cost": 0.00283395,
+    "finishReason": "stop"
+  }
+}

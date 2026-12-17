@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"fiscal policy\", \"community development\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 469,
+    "completionTokens": 600,
+    "totalTokens": 1069,
+    "cost": 0.001075875,
+    "finishReason": "stop"
+  }
+}

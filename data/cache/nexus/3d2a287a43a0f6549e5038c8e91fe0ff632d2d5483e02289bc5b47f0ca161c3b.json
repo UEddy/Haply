@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01146\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00631\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00634\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00916\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00606\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00240\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00252\",\"reason\":\"The current statement aligns with the earlier emphasis on climate risk and regulator assessment; the other candidates concern different claims or only loosely overlap.\",\"followUp\":\"On 2021-03-24, you said, \\\"I think it is very important to make sure that financial institutions are resilient to the risks from climate change as well as other risks, and I think it is important for regulators to assess those risks both to understand them and to help the institutions themselves understand and manage their risks.\\\" How is FSOC ensuring regulators have the data and methodologies to assess climate risk to the financial sector?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1791,
+    "completionTokens": 3515,
+    "totalTokens": 5306,
+    "cost": 0.00533334,
+    "finishReason": "stop"
+  }
+}

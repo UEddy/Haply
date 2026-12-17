@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00397\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00840\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00250\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00405\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00763\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00399\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00875\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00402\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00403\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00397\", \"reason\": \"Powell again describes housing price increases as very strong and broad across the country, matching his July 2021 characterization.\", \"followUp\": \"In July 2021 you said \\\"Price increases are very strong in housing, and it is right across the country\\\" (2021-07-15); given you now call these increases unsustainably high, what tools does the Fed have to cool housing costs without choking off supply-building construction?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1776,
+    "completionTokens": 466,
+    "totalTokens": 2242,
+    "cost": 0.00444902,
+    "finishReason": "stop"
+  }
+}

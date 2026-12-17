@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00823\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00756\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01055\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00790\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00514\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00748\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01158\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00790\",\"reason\":\"The current statement echoes the earlier limited-mandate and role-boundary position, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, 'I also would agree that getting off of our home base and straying from our mandate is something that will put independence at risk over the long term, because we have this precious independence because we have a limited mandate and we stick to it.' Does that same limited-mandate principle mean the Fed should not comment on oil companies' role in fuel costs?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2072,
+    "completionTokens": 3027,
+    "totalTokens": 5099,
+    "cost": 0.004603815,
+    "finishReason": "stop"
+  }
+}

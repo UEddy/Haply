@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01073\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01124\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00216\",\"reason\":\"The current sentence repeats Yellen's earlier support for prescription drug cost reductions and affordable housing investment without contradiction.\",\"followUp\":\"On 2021-11-30, you said, \\\"There are subsidies, an increase in the Pell Grant and money for education and for workforce training that will make that more affordable, and reductions in the cost of prescription drugs.\\\" Do you still support including prescription drug cost reductions in the measures you described today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2070,
+    "completionTokens": 6768,
+    "totalTokens": 8838,
+    "cost": 0.0102153,
+    "finishReason": "stop"
+  }
+}

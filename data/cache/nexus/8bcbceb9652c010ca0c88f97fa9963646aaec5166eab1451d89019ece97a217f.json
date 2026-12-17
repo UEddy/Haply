@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00841\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00189\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00190\",\"reason\":\"The current sentence aligns with earlier positive assessments of housing and business investment and does not conflict with any other candidate.\",\"followUp\":\"On 2021-03-24, you said, 'The housing sector has more than fully recovered from the downturn, while business investment and manufacturing production have also picked up.' Today you describe housing demand as very strong and business investment as increasing at a solid pace—what is your current assessment of the housing and business-investment recovery?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1824,
+    "completionTokens": 1651,
+    "totalTokens": 3475,
+    "cost": 0.00311787,
+    "finishReason": "stop"
+  }
+}

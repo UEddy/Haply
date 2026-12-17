@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"standsTogether\": true, \"reason\": \"Both statements reflect a patient approach: supporting the economy while allowing time for supply-side recovery and for workers to return, rather than treating demand reduction and supply recovery as mutually exclusive.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 290,
+    "completionTokens": 214,
+    "totalTokens": 504,
+    "cost": 0.00042975,
+    "finishReason": "stop"
+  }
+}

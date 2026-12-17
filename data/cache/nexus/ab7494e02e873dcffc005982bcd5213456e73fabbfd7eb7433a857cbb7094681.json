@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00871\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00874\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01110\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00249\",\"reason\":\"The current sentence reiterates that climate-risk data and understanding are at a basic early stage, matching Candidate 1; the others concern disclosure, mandate, or operational resilience rather than data.\",\"followUp\":\"On 2021-03-24 you said, 'And as you know, we are in the early stages of trying to understand what the implications are both for financial stability and on a microprudential basis for individual financial institutions, how should they think about those risks and ultimately manage them over a longer period of time.' What specific data gaps is the Fed now trying to fill, and what timeline do you have for getting that data?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1775,
+    "completionTokens": 1678,
+    "totalTokens": 3453,
+    "cost": 0.0031826249999999997,
+    "finishReason": "stop"
+  }
+}

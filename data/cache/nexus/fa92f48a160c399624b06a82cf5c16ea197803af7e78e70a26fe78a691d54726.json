@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01091\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00517\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00385\",\"reason\":\"The current statement is consistent with Powell's earlier statement that the Fed is not positioned to allocate credit to favored beneficiaries.\",\"followUp\":\"On 2021-02-23 you said, \\\"We can combat housing discrimination and things like that in lending, but I do not think we are in a position of being able to allocate credit to worthy beneficiaries.\\\" Does that same view apply to allocating credit to or against any particular sector, including fossil fuel producers?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2111,
+    "completionTokens": 1091,
+    "totalTokens": 3202,
+    "cost": 0.0024281249999999997,
+    "finishReason": "stop"
+  }
+}

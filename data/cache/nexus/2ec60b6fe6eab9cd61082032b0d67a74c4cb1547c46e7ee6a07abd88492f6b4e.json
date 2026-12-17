@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00739\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00745\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00743\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00747\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00750\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00739\",\"reason\":\"The current sentence echoes Powell's earlier statement that there are significant technical and policy questions to explore, without walking it back.\",\"followUp\":\"On 2021-02-23 you said, \\\"So there are significant both technical and policy questions to do with how we would go about doing that.\\\" What specific technology and policy issues will the Fed explore over the next couple of years, and what milestones will you report?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1404,
+    "completionTokens": 2035,
+    "totalTokens": 3439,
+    "cost": 0.0035789999999999997,
+    "finishReason": "stop"
+  }
+}

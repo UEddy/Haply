@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence restates the bond-buying program's support rationale and substantial-progress condition, matching earlier sworn descriptions; no candidate conflicts.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased financial conditions and are providing substantial support to the economy.\\\" How does that support rationale square with the taper now underway?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2137,
+    "completionTokens": 3915,
+    "totalTokens": 6052,
+    "cost": 0.006673875,
+    "finishReason": "stop"
+  }
+}

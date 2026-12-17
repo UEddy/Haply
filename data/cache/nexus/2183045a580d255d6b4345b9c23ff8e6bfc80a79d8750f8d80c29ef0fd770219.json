@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01061\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00557\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00336\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01061\",\"reason\":\"The current statement aligns with Yellen's earlier characterization of affordable housing as a longstanding national problem; the other candidates address different policy details.\",\"followUp\":\"You said on 2021-11-30, \\\"Well, I think the issue of affordable housing is one that has plagued our country for many years.\\\" How do you now assess whether the challenge is growing, and what additional federal action would you recommend?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1774,
+    "completionTokens": 2707,
+    "totalTokens": 4481,
+    "cost": 0.00412158,
+    "finishReason": "stop"
+  }
+}

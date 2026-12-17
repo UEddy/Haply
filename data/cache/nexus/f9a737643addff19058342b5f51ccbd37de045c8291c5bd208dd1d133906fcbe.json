@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00385\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00491\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01032\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The current sentence concerns reviewing comments and engaging the OCC on proposed changes, which is not the same subject as any earlier candidate statement.\", \"followUp\": \"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1226,
+    "completionTokens": 646,
+    "totalTokens": 1872,
+    "cost": 0.00142875,
+    "finishReason": "stop"
+  }
+}

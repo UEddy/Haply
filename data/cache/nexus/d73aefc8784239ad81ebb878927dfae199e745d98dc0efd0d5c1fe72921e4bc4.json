@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00932\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00874\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00249\",\"reason\":\"The current sentence adds a specific climate transition-risk example but does not contradict Powell's earlier climate-risk statements; the closest consistent statement is his 2021-03-24 description of early-stage understanding and management of climate implications.\",\"followUp\":\"On 2021-03-24 you said, \\\"And as you know, we are in the early stages of trying to understand what the implications are both for financial stability and on a microprudential basis for individual financial institutions, how should they think about those risks and ultimately manage them over a longer period of time.\\\" Given your statement today that the transition to a lower-carbon economy may lead to sudden repricings, what specific steps has the Fed taken since then to move from understanding to being in a position to deal with those risks?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2254,
+    "completionTokens": 5851,
+    "totalTokens": 8105,
+    "cost": 0.008841179999999999,
+    "finishReason": "stop"
+  }
+}

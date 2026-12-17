@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00334\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00988\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00327\",\"reason\":\"The current sentence echoes Powell's earlier statement that price stability is needed to protect the labor market, with no conflict with prior sworn statements.\",\"followUp\":\"On 2021-11-30, you said, \\\"And in a sense, the risk of persistent high inflation is also a major risk to getting back to such a labor market.\\\" Today you say restoring price stability is essential for the labor market; how do you weigh that against the risk that tightening could cause a recession?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2026,
+    "completionTokens": 2999,
+    "totalTokens": 5025,
+    "cost": 0.00456147,
+    "finishReason": "stop"
+  }
+}

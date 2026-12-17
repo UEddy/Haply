@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00127\",\"reason\":\"The current sentence reiterates that fiscal and monetary policy are supporting demand, matching earlier statements that such policy support drove recovery and growth; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"Over the first half of 2021, ongoing vaccinations have led to a reopening of the economy and strong economic growth supported by accommodative monetary and fiscal policy.\\\" Do you still characterize fiscal and monetary policy as supporting aggregate demand now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1789,
+    "completionTokens": 5184,
+    "totalTokens": 6973,
+    "cost": 0.007836825,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00590\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00628\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00587\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01085\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00799\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00590\",\"reason\":\"The current statement is consistent with Yellen's earlier hope that Congress would act on the global minimum tax.\",\"followUp\":\"On 2021-06-16, you said, \\\"And I am hopeful that Congress will adopt changes to make—we have a global minimum tax, but we need to make changes to make it more effective.\\\" Today you say you are hopeful Congress will implement this global minimum tax. What specific legislative changes are you asking Congress to make now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2038,
+    "completionTokens": 1333,
+    "totalTokens": 3371,
+    "cost": 0.00270642,
+    "finishReason": "stop"
+  }
+}

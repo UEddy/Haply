@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00337\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00337\",\"reason\":\"The current long-run debt-sustainability warning aligns with Powell's earlier acknowledgment that the time to address budget deficits will come; the other candidates concern fiscal support or unrelated topics.\",\"followUp\":\"On 2021-02-23 you said, \\\"But that time will certainly come.\\\" Given your statement today that \\\"The laws of gravity have not been repealed,\\\" what specific fiscal trajectory do you see as unsustainable, and when does that time arrive?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1875,
+    "completionTokens": 2148,
+    "totalTokens": 4023,
+    "cost": 0.00386265,
+    "finishReason": "stop"
+  }
+}

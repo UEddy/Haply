@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00708\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00289\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00535\",\"reason\":\"The current sentence describes monetary policy as supportive, consistent with earlier statements that it is accommodative; no candidate contradicts it.\",\"followUp\":\"On 2021-02-23, you said, \\\"Monetary policy is accommodative, and it needs to continue to be accommodative.\\\" How do you reconcile that with your statement today that monetary policy is clearly supportive of people who want to get mortgages now, although most mortgage recipients have very high credit ratings?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1833,
+    "completionTokens": 3537,
+    "totalTokens": 5370,
+    "cost": 0.005366655,
+    "finishReason": "stop"
+  }
+}

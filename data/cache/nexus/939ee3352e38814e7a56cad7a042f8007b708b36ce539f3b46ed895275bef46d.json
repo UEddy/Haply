@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00969\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00860\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00270\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00195\",\"reason\":\"The current sentence repeats Powell's earlier characterization that unemployment remains elevated; the other candidates address different labor-market points.\",\"followUp\":\"On 2021-03-24 you said, 'However, the sectors of the economy most adversely affected by the resurgence of the virus, and by greater social distancing, remain weak, and the unemployment rate— still elevated at 6.2 percent—underestimates the shortfall, particularly as labor force participation remains notably below pre-pandemic levels.' How do you characterize the current unemployment level relative to that statement?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2134,
+    "completionTokens": 3980,
+    "totalTokens": 6114,
+    "cost": 0.00603378,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00362\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The earlier statement concerns long-term interest-rate trends, while the current statement concerns confidence in the U.S. government and the dollar's reserve-currency role.\", \"followUp\": \"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 748,
+    "completionTokens": 173,
+    "totalTokens": 921,
+    "cost": 0.0005399999999999999,
+    "finishReason": "stop"
+  }
+}

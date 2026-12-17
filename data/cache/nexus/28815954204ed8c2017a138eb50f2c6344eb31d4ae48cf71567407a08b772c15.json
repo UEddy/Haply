@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00538\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00269\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00333\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00541\",\"reason\":\"The current forecast of strong job gains in coming months matches Powell's February expectation that fast labor-market progress would return in coming months, and no candidate conflicts.\",\"followUp\":\"On 2021-02-23, you said, 'We expect that will begin to return in coming months and expect us to move carefully and patiently and with a lot of advanced warning.' How does that earlier expectation relate to your current statement that job gains should be strong in coming months?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2151,
+    "completionTokens": 3728,
+    "totalTokens": 5879,
+    "cost": 0.00565554,
+    "finishReason": "stop"
+  }
+}

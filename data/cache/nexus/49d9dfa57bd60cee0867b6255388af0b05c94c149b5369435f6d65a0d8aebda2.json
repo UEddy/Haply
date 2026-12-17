@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00178\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01078\",\"reason\":\"The current sentence echoes Powell's earlier statements that fiscal policy stepped up strongly to support people during the recovery; the remaining candidates are either consistent or unrelated.\",\"followUp\":\"On 2021-02-23, you said, \\\"Yes, and that is really been the story of this recovery, is fiscal policy has really stepped up and done that.\\\" How does that characterization square with your statement today that fiscal policy stepped in strongly to support people in their time of need?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1906,
+    "completionTokens": 2153,
+    "totalTokens": 4059,
+    "cost": 0.00394425,
+    "finishReason": "stop"
+  }
+}

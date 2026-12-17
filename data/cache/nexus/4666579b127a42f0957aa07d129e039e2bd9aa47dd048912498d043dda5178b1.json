@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00981\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00341\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00297\",\"reason\":\"Powell's current statement continues his earlier characterization of supply-side constraints, especially chips, as a major problem; no earlier statement is contradicted.\",\"followUp\":\"On 2021-09-28, you said, \\\"Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse.\\\" Do you still characterize those supply-side restrictions as having worsened, and how does that fit with your current emphasis on chips and lumber?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1751,
+    "completionTokens": 2817,
+    "totalTokens": 4568,
+    "cost": 0.0042860400000000005,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"balance sheet\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 538,
+    "completionTokens": 308,
+    "totalTokens": 846,
+    "cost": 0.0006394949999999999,
+    "finishReason": "stop"
+  }
+}

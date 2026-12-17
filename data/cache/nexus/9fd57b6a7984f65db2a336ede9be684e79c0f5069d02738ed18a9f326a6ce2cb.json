@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00359\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00359\",\"reason\":\"The current sentence is a general commitment to get inflation back under control, matching Powell's earlier statement that the Fed's tools are how you get control of inflation; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"And that is how you get control of inflation, and that is—and that is what you do.\\\" Today you say your part is to do what you can to get inflation back under control—what specific actions are you taking now, and how will you measure whether inflation is back under control?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2187,
+    "completionTokens": 7767,
+    "totalTokens": 9954,
+    "cost": 0.011714309999999999,
+    "finishReason": "stop"
+  }
+}

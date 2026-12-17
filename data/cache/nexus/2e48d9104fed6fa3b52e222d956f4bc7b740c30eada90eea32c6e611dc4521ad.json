@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"digital currency policy review\", \"financial regulation\", \"nonbank financial regulation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 521,
+    "completionTokens": 518,
+    "totalTokens": 1039,
+    "cost": 0.0008283149999999999,
+    "finishReason": "stop"
+  }
+}

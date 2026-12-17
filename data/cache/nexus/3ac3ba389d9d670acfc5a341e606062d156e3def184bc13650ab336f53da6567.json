@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"public investment\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 600,
+    "completionTokens": 1603,
+    "totalTokens": 2203,
+    "cost": 0.0026295,
+    "finishReason": "stop"
+  }
+}

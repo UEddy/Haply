@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01013\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00199\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00199\",\"reason\":\"The current statement echoes earlier warnings that supply constraints would be greater and more enduring than anticipated, but it conflicts with the earlier statement that broad price pressures were not yet visible.\",\"followUp\":\"On 2021-07-15 you said, 'We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.' Today you say price pressures have spread to a broad range of goods and services—what changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2081,
+    "completionTokens": 6590,
+    "totalTokens": 8671,
+    "cost": 0.009948015,
+    "finishReason": "stop"
+  }
+}

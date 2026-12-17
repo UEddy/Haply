@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2163,
+    "completionTokens": 4800,
+    "totalTokens": 6963,
+    "cost": 0.007949385,
+    "finishReason": "length"
+  }
+}

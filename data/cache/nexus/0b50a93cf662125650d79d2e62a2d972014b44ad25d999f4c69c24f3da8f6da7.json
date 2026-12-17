@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00329\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00855\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00324\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00622\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00372\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00465\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00186\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00622\", \"primaryConsistentId\": null, \"reason\": \"Powell earlier said the aim was to get back to the pre-crisis trend, but now says we are not going right back to the same economy, stepping away from that goal.\", \"followUp\": \"In February you said \\\"I was answering the question about the precrisis trend, which is what we are trying to get back to\\\" (2021-02-23); given your statement today that we are not going right back to the same economy, are you abandoning the pre-crisis trend as the Fed's goal for labor force participation?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1925,
+    "completionTokens": 547,
+    "totalTokens": 2472,
+    "cost": 0.0049809599999999996,
+    "finishReason": "stop"
+  }
+}

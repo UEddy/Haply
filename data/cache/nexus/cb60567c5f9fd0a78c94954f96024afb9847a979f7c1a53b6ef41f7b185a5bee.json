@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00894\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00897\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00191\",\"reason\":\"The current sentence restates the same claim as the November 2021 statement that high inflation burdens those least able to afford essentials.\",\"followUp\":\"On 2021-11-30 you said, \\\"We understand that high inflation imposes significant burdens, especially on those less able to meet the higher costs of essentials like food, housing, and transportation.\\\" How are you translating that awareness into policy now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1775,
+    "completionTokens": 1014,
+    "totalTokens": 2789,
+    "cost": 0.00217707,
+    "finishReason": "stop"
+  }
+}

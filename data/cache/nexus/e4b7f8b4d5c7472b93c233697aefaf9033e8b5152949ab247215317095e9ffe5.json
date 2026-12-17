@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00235\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00342\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00367\",\"reason\":\"The current sentence repeats the earlier position that revenue is needed to support spending and investments; the other candidates are only topically related or concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"I believe in responding to a crisis with a needed surge of spending that is temporary, that it was fully appropriate not to pay for it under the circumstances, but longer run, we do have to raise revenue to support permanent spending that we want to do.\\\" Which of the investments you now cite are the permanent spending that requires that long-run revenue?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1961,
+    "completionTokens": 4081,
+    "totalTokens": 6042,
+    "cost": 0.006183614999999999,
+    "finishReason": "stop"
+  }
+}

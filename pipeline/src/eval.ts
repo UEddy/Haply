@@ -7,6 +7,7 @@ import {
   NEXUS_AUTO_MODEL,
   resetCallLog,
   sumCallTokens,
+  UsageCapError,
 } from "./nexus";
 import { loadCorpora } from "./positions";
 import { buildTopicList, loadFlatPositions, processSentence } from "./match";
@@ -205,7 +206,7 @@ interface ReplayEvent {
   page: number;
   text: string;
   escalated: boolean;
-  screen: { positional: boolean; topics: string[] };
+  screen: { positional: boolean; topics: string[]; cached?: boolean };
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   judge: null | {
     relations: { priorSentenceId: string; relation: string }[];
@@ -213,11 +214,18 @@ interface ReplayEvent {
     primaryConsistentId: string | null;
     reason: string;
     followUp: string;
+    cached?: boolean;
+  };
+  check?: null | {
+    standsTogether: boolean;
+    reason: string;
+    cached?: boolean;
   };
   outcome: string;
   gateReason: string | null;
   card: Card | null;
   beatsTheAnswer: boolean | null;
+  allCallsUncached?: boolean;
   msToCard: number | null;
   msTotal: number;
 }
@@ -248,6 +256,8 @@ interface ReplayFile {
       completionTokens: number;
       totalTokens: number;
       calls: number;
+      cachedCalls?: number;
+      uncachedCalls?: number;
     };
   };
 }
@@ -330,6 +340,8 @@ interface SyntheticResult {
   escalated: boolean;
   candidateSentenceIds: string[][];
   judge: JudgeResult | null;
+  check: { standsTogether: boolean; reason: string } | null;
+  allCallsUncached: boolean;
   cardLabel: string | null;
   priorUsed: {
     sentenceId: string;
@@ -364,17 +376,23 @@ async function runSynthetic(
   const results: SyntheticResult[] = [];
   for (const c of cases) {
     const { corpus, sentence } = syntheticCorpus(c, simulatedDate);
-    const processed = await processSentence({
-      speaker: c.speaker,
-      currentCorpus: corpus,
-      corporaByPackage,
-      sentence,
-      contextSentences: [],
-      question: "",
-      positions: positionsBySpeaker.get(c.speaker)!,
-      topics: topicsBySpeaker.get(c.speaker)!,
-      replayDate: simulatedDate,
-    });
+    let processed;
+    try {
+      processed = await processSentence({
+        speaker: c.speaker,
+        currentCorpus: corpus,
+        corporaByPackage,
+        sentence,
+        contextSentences: [],
+        question: "",
+        positions: positionsBySpeaker.get(c.speaker)!,
+        topics: topicsBySpeaker.get(c.speaker)!,
+        replayDate: simulatedDate,
+      });
+    } catch (err) {
+      if (err instanceof UsageCapError) break;
+      throw err;
+    }
     const cardLabel = processed.card?.label ?? null;
     const expectedCardLabel = EXPECTED_CARD_LABEL[c.expectedLabel] ?? null;
     let priorUsed: SyntheticResult["priorUsed"] = null;
@@ -401,6 +419,13 @@ async function runSynthetic(
       escalated: processed.escalated,
       candidateSentenceIds: processed.candidates.map((x: PriorCandidate) => x.sentenceIds),
       judge: processed.judge,
+      check: processed.check
+        ? { standsTogether: processed.check.standsTogether, reason: processed.check.reason }
+        : null,
+      allCallsUncached:
+        !processed.screen.record.cached &&
+        !(processed.judgeRecord?.cached ?? false) &&
+        !(processed.check?.record?.cached ?? false),
       cardLabel,
       priorUsed,
       outcome: processed.outcome,
@@ -528,6 +553,8 @@ async function main(): Promise<void> {
 
   const priorRuns: Record<string, ReplayFile["metrics"] | null> = {};
   const replayFiles = new Map<string, ReplayFile>();
+  const incomplete: string[] = [];
+  let capHit = false;
   for (const s of sessions) {
     const key = `${s.hearing}:${s.speaker}`;
     const path = replayPath(s.hearing, s.speaker);
@@ -535,7 +562,21 @@ async function main(): Promise<void> {
       const existing = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
       priorRuns[key] = existing.metrics;
     }
-    await runReplay(s);
+    if (capHit) {
+      incomplete.push(`replay ${key}`);
+      continue;
+    }
+    try {
+      await runReplay(s);
+    } catch (err) {
+      if (err instanceof UsageCapError) {
+        capHit = true;
+        incomplete.push(`replay ${key}`);
+        console.error(`[eval] usage cap hit during replay ${key}; stopping API calls`);
+        continue;
+      }
+      throw err;
+    }
     const file = JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
     replayFiles.set(key, file);
   }
@@ -543,8 +584,8 @@ async function main(): Promise<void> {
   // 3. Evaluate labelled reversals A to D.
   const pairResults = cases.map((c) => {
     const key = `${c.hearing}:${c.speaker}`;
-    const file = replayFiles.get(key)!;
-    const event = file.events.find((e) => e.sentenceId === c.current.sentenceId) ?? null;
+    const file = replayFiles.get(key) ?? null;
+    const event = file?.events.find((e) => e.sentenceId === c.current.sentenceId) ?? null;
     const acceptedIds = new Set(c.acceptedPriors.map((p) => p.sentenceId));
     const changedCard =
       event?.card && event.card.label === "Position changed" ? event.card : null;
@@ -601,7 +642,28 @@ async function main(): Promise<void> {
   // 4. Control sessions: Position changed cards.
   const controlResults = controls.map((ctrl) => {
     const key = `${ctrl.hearing}:${ctrl.speaker}`;
-    const file = replayFiles.get(key)!;
+    const file = replayFiles.get(key) ?? null;
+    if (!file) {
+      return {
+        id: ctrl.id,
+        hearing: ctrl.hearing,
+        speaker: ctrl.speaker,
+        date: null as string | null,
+        simulatedDurationSeconds: null as number | null,
+        simulatedHours: null as number | null,
+        positionChangedCards: null as number | null,
+        cardsPerSimulatedHour: null as number | null,
+        notRun: true,
+        cards: [] as {
+          sentenceId: string;
+          current: { text: string; page: number; date: string; hearing: string };
+          prior: { text: string; page: number; date: string; hearing: string };
+          priorSentenceId: string | null;
+          msToCard: number | null;
+          beatsTheAnswer: boolean | null;
+        }[],
+      };
+    }
     const durationSeconds = file.metrics.simulatedDurationSeconds;
     const simulatedHours = durationSeconds / 3600;
     const changed = file.events.filter(
@@ -616,6 +678,7 @@ async function main(): Promise<void> {
       simulatedHours,
       positionChangedCards: changed.length,
       cardsPerSimulatedHour: simulatedHours > 0 ? changed.length / simulatedHours : null,
+      notRun: false,
       cards: changed.map((e) => ({
         sentenceId: e.sentenceId,
         current: {
@@ -641,11 +704,31 @@ async function main(): Promise<void> {
   const corpora = loadCorpora();
   const corporaByPackage = new Map(corpora.map((c) => [c.packageId, c]));
   resetCallLog();
-  const syntheticResults = await runSynthetic(
-    syntheticFile.cases,
-    syntheticFile.simulatedHearingDate,
-    corporaByPackage,
-  );
+  let syntheticResults: SyntheticResult[] = [];
+  if (capHit) {
+    incomplete.push(`synthetic (all ${syntheticFile.cases.length} cases)`);
+  } else {
+    try {
+      syntheticResults = await runSynthetic(
+        syntheticFile.cases,
+        syntheticFile.simulatedHearingDate,
+        corporaByPackage,
+      );
+    } catch (err) {
+      if (err instanceof UsageCapError) {
+        capHit = true;
+        console.error("[eval] usage cap hit during synthetic cases; stopping API calls");
+      } else {
+        throw err;
+      }
+    }
+    if (syntheticResults.length < syntheticFile.cases.length) {
+      capHit = true;
+      incomplete.push(
+        `synthetic (ran ${syntheticResults.length} of ${syntheticFile.cases.length} cases)`,
+      );
+    }
+  }
   const syntheticStats = sumCallTokens(callLog);
 
   // 6. Aggregate metrics across replays and synthetic run.
@@ -657,21 +740,29 @@ async function main(): Promise<void> {
   let completionTokens = 0;
   let totalTokens = 0;
   let calls = 0;
+  let cachedCalls = 0;
+  let uncachedCalls = 0;
   let costSum = 0;
   let anyCost = false;
   const modelsServed: Record<string, number> = {};
-  const sessionSummaries = sessions.map((s) => {
+  const sessionSummaries = sessions
+    .filter((s) => replayFiles.has(`${s.hearing}:${s.speaker}`))
+    .map((s) => {
     const key = `${s.hearing}:${s.speaker}`;
     const file = replayFiles.get(key)!;
     const m = file.metrics;
     sentencesScreened += m.sentencesScreened;
     escalatedCount += m.escalatedCount;
     sessionCards += file.events.filter((e) => e.card !== null).length;
-    sessionBeats += file.events.filter((e) => e.beatsTheAnswer === true).length;
+    sessionBeats += file.events.filter(
+      (e) => e.beatsTheAnswer === true && e.allCallsUncached !== false,
+    ).length;
     promptTokens += m.tokens.promptTokens;
     completionTokens += m.tokens.completionTokens;
     totalTokens += m.tokens.totalTokens;
     calls += m.tokens.calls;
+    cachedCalls += m.tokens.cachedCalls ?? 0;
+    uncachedCalls += m.tokens.uncachedCalls ?? m.tokens.calls;
     if (m.perCallCostSum !== null) {
       costSum += m.perCallCostSum;
       anyCost = true;
@@ -698,6 +789,8 @@ async function main(): Promise<void> {
   completionTokens += syntheticStats.completionTokens;
   totalTokens += syntheticStats.totalTokens;
   calls += syntheticStats.calls;
+  cachedCalls += syntheticStats.cachedCalls;
+  uncachedCalls += syntheticStats.uncachedCalls;
   if (syntheticStats.costSum !== null) {
     costSum += syntheticStats.costSum;
     anyCost = true;
@@ -709,11 +802,15 @@ async function main(): Promise<void> {
   const msToCardAll: number[] = [];
   for (const file of replayFiles.values()) {
     for (const e of file.events) {
-      if (e.card && e.msToCard !== null) msToCardAll.push(e.msToCard);
+      if (e.card && e.msToCard !== null && e.allCallsUncached !== false) {
+        msToCardAll.push(e.msToCard);
+      }
     }
   }
   for (const r of syntheticResults) {
-    if (r.cardLabel !== null && r.msToCard !== null) msToCardAll.push(r.msToCard);
+    if (r.cardLabel !== null && r.msToCard !== null && r.allCallsUncached) {
+      msToCardAll.push(r.msToCard);
+    }
   }
   msToCardAll.sort((a, b) => a - b);
 
@@ -794,12 +891,16 @@ async function main(): Promise<void> {
         completionTokens,
         totalTokens,
         calls,
+        cachedCalls,
+        uncachedCalls,
       },
       usageCostSum: anyCost ? costSum : null,
       modelsServed,
     },
     topics: topicMaps,
     previousRun,
+    usageCapHit: capHit,
+    incomplete,
   };
   writeFileSync(resolve(evalsDir, "results.json"), JSON.stringify(results, null, 2) + "\n");
 
@@ -809,6 +910,13 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push(`Generated: ${results.generatedAt}`);
   lines.push(`Model requested on every call: \`${NEXUS_AUTO_MODEL}\``);
+  lines.push(`Cached calls in this run: ${cachedCalls} of ${calls}`);
+  if (capHit) {
+    lines.push("");
+    lines.push(
+      `**Nexus usage cap (HTTP 402) was reached. API calls stopped. Not completed: ${incomplete.join("; ")}.**`,
+    );
+  }
   lines.push("");
   lines.push("## Escalation rate on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)");
   lines.push("");
@@ -893,14 +1001,16 @@ async function main(): Promise<void> {
   lines.push("|---|---|---|---|---|---|");
   for (const c of controlResults) {
     lines.push(
-      `| ${c.id} | ${c.hearing} | ${c.speaker} | ${c.positionChangedCards} | ${c.simulatedHours.toFixed(2)} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
+      `| ${c.id} | ${c.hearing} | ${c.speaker} | ${c.positionChangedCards ?? "not run"} | ${c.simulatedHours === null ? "not run" : c.simulatedHours.toFixed(2)} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
     );
   }
   lines.push("");
   for (const c of controlResults) {
-    lines.push(`### ${c.id} (${c.hearing}, ${c.speaker}, ${c.date})`);
+    lines.push(`### ${c.id} (${c.hearing}, ${c.speaker}, ${c.date ?? "not run"})`);
     lines.push("");
-    if (c.cards.length === 0) {
+    if (c.notRun) {
+      lines.push("- Not run (Nexus usage cap reached).");
+    } else if (c.cards.length === 0) {
       lines.push("- No Position changed cards.");
     } else {
       for (const card of c.cards) {
@@ -914,6 +1024,83 @@ async function main(): Promise<void> {
     }
     lines.push("");
   }
+  const demoReplay = replayFiles.get("CHRG-117shrg52248:powell") ?? null;
+  const demoChanged = demoReplay
+    ? demoReplay.events.filter((e) => e.card && e.card.label === "Position changed")
+    : [];
+  lines.push("## Position changed cards on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)");
+  lines.push("");
+  if (!demoReplay) {
+    lines.push("- Not run (Nexus usage cap reached).");
+  } else if (demoChanged.length === 0) {
+    lines.push("- No Position changed cards.");
+  } else {
+    lines.push(`Count: ${demoChanged.length}`);
+    lines.push("");
+    for (const e of demoChanged) {
+      const card = e.card!;
+      lines.push(
+        `- Current: "${card.current.text}" (${card.current.hearing}, ${card.current.date}, page ${card.current.page})`,
+      );
+      lines.push(
+        `  Prior: "${card.prior.text}" (${card.prior.hearing}, ${card.prior.date}, page ${card.prior.page})`,
+      );
+    }
+  }
+  lines.push("");
+  lines.push("## Comparison: task 004, task 004b, this run");
+  lines.push("");
+  lines.push(
+    "Task 004 and task 004b values are taken from git history at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file). Neither earlier run had the call cache, so cached calls are 0.",
+  );
+  lines.push("");
+  lines.push("| Metric | Task 004 | Task 004b | This run (004c) |");
+  lines.push("|---|---|---|---|");
+  const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
+    c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
+  const fmtEsc = (
+    e: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null | undefined,
+  ): string =>
+    e ? `${e.escalatedCount} of ${e.sentencesScreened} sentences (${fmtPct(e.escalationRate)})` : "null";
+  const curControl = (id: string): string => {
+    const c = controlResults.find((x) => x.id === id);
+    return c && c.positionChangedCards !== null ? String(c.positionChangedCards) : "not run";
+  };
+  const curNov30Changed = demoReplay ? String(demoChanged.length) : "not run";
+  lines.push(
+    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | ${fmtCatch(results.catchRate)} |`,
+  );
+  lines.push(
+    `| Synthetic correct | 23 of 24 | 19 of 24 | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
+  );
+  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | ${curNov30Changed} |`);
+  lines.push(
+    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | ${fmtEsc(escalationAfter)} |`,
+  );
+  lines.push(
+    `| p50 ms to card | 2547 | 8807 | ${results.metrics.p50MsToCard ?? "null"} |`,
+  );
+  lines.push(
+    `| p95 ms to card | 7332 | 17082 | ${results.metrics.p95MsToCard ?? "null"} |`,
+  );
+  lines.push(
+    `| Tokens | 4365216 | 11244793 | ${results.metrics.tokens.totalTokens} |`,
+  );
+  lines.push(
+    `| Calls (total) | 3401 | 4285 | ${results.metrics.tokens.calls} |`,
+  );
+  lines.push(
+    `| Calls cached | 0 | 0 | ${results.metrics.tokens.cachedCalls} |`,
+  );
+  lines.push(
+    `| Calls uncached | 3401 | 4285 | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | ${results.metrics.usageCostSum ?? "null"} |`,
+  );
+  lines.push("");
   lines.push("## Comparison with previous run");
   lines.push("");
   if (!previousRun) {
@@ -989,7 +1176,9 @@ async function main(): Promise<void> {
   lines.push(
     `- Tokens: prompt ${results.metrics.tokens.promptTokens}, completion ${results.metrics.tokens.completionTokens}, total ${results.metrics.tokens.totalTokens}`,
   );
-  lines.push(`- Calls: ${results.metrics.tokens.calls}`);
+  lines.push(
+    `- Calls: ${results.metrics.tokens.calls} (cached ${results.metrics.tokens.cachedCalls}, uncached ${results.metrics.tokens.uncachedCalls})`,
+  );
   lines.push(`- Sum of usage.cost: ${results.metrics.usageCostSum ?? "null"}`);
   lines.push(
     `- Models served: ${Object.entries(results.metrics.modelsServed)
@@ -999,11 +1188,11 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push("## Per-session summary");
   lines.push("");
-  lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Tokens | Calls | usage.cost sum |");
-  lines.push("|---|---|---|---|---|---|---|---|---|");
+  lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Tokens | Calls | Cached calls | usage.cost sum |");
+  lines.push("|---|---|---|---|---|---|---|---|---|---|");
   for (const s of sessionSummaries) {
     lines.push(
-      `| ${s.hearing} | ${s.speaker} | ${s.sentencesScreened} | ${s.escalatedCount} | ${fmtPct(s.escalationRate)} | ${s.cardsTotal} | ${s.tokens.totalTokens} | ${s.tokens.calls} | ${s.perCallCostSum ?? "null"} |`,
+      `| ${s.hearing} | ${s.speaker} | ${s.sentencesScreened} | ${s.escalatedCount} | ${fmtPct(s.escalationRate)} | ${s.cardsTotal} | ${s.tokens.totalTokens} | ${s.tokens.calls} | ${s.tokens.cachedCalls ?? 0} | ${s.perCallCostSum ?? "null"} |`,
     );
   }
   lines.push("");
@@ -1016,8 +1205,11 @@ async function main(): Promise<void> {
     `[eval] escalation before=${escalationBefore?.escalatedCount ?? "null"}/${escalationBefore?.sentencesScreened ?? "null"} after=${escalationAfter?.escalatedCount ?? "null"}/${escalationAfter?.sentencesScreened ?? "null"}`,
   );
   console.log(
-    `[eval] calls=${calls} tokens=${totalTokens} costSum=${anyCost ? costSum : "null"} models=${JSON.stringify(modelsServed)}`,
+    `[eval] calls=${calls} cached=${cachedCalls} uncached=${uncachedCalls} tokens=${totalTokens} costSum=${anyCost ? costSum : "null"} models=${JSON.stringify(modelsServed)}`,
   );
+  if (capHit) {
+    console.log(`[eval] usage cap hit; incomplete: ${incomplete.join("; ")}`);
+  }
 }
 
 main().catch((err) => {

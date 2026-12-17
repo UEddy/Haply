@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00400\",\"reason\":\"The current GDP-growth statement aligns with Powell's earlier March 2021 characterization of a very strong growth year; the other candidates are about different economic topics or only loosely related.\",\"followUp\":\"On 2021-03-24 you said, 'It is going to be a very, very strong year in the most likely case.' Does your current statement that real GDP is on track for its fastest increase in decades reflect that same growth outlook?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1853,
+    "completionTokens": 3459,
+    "totalTokens": 5312,
+    "cost": 0.005840745,
+    "finishReason": "stop"
+  }
+}

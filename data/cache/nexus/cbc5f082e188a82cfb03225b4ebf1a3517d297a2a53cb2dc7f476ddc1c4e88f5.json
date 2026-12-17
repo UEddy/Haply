@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00197\",\"reason\":\"Current sentence restates the Fed’s mandate and denies a credit-allocation role, consistent with earlier mandate statements; banking-strength/exposure statements are unrelated.\",\"followUp\":\"On 2021-03-24 you said, “The Fed’s response has been guided by our mandate to promote maximum employment and price stability for the American people, along with our responsibilities to promote the stability of the financial system.” Today you described the Fed’s mandate as including a well-regulated banking system and a sound payment system and said credit allocation is not its job—can you confirm that this is the same mandate and that the Fed will not allocate credit to or against fossil fuel producers?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1829,
+    "completionTokens": 8412,
+    "totalTokens": 10241,
+    "cost": 0.012679125,
+    "finishReason": "stop"
+  }
+}

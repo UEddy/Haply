@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52248-s00855\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00138\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00039\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00127\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00137\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00143\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00167\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00500\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00499\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00854\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00167\", \"reason\": \"The current sentence's general claim of accomplishment echoes her earlier statement that relief measures ensured America's recovery, while other candidates address different subjects.\", \"followUp\": \"On 2021-11-30 you said \\\"Thanks to your work, we have ensured that America will recover from this pandemic\\\" — given today's inflation, do you still consider those accomplishments a success?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2198,
+    "completionTokens": 420,
+    "totalTokens": 2618,
+    "cost": 0.00488758,
+    "finishReason": "stop"
+  }
+}

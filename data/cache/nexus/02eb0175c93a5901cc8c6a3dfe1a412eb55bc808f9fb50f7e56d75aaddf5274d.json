@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00487\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01086\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00934\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00589\",\"reason\":\"The current sentence aligns with the earlier support for raising expectations for very large institutions; the other candidates are only topically related or concern different subjects.\",\"followUp\":\"On 2021-03-24, you said, \\\"Particularly for the very large institutions, it was clear at the time that we needed to raise expectations across a very broad range of measures, including particularly capital liquidity risk management.\\\" How does that commitment square with your statement today that your job is to maintain the strength of these large financial institutions so that we never have to worry about bailing them out again?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1668,
+    "completionTokens": 3780,
+    "totalTokens": 5448,
+    "cost": 0.005730285,
+    "finishReason": "stop"
+  }
+}

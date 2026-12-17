@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00721\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00724\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00590\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00376\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00254\",\"reason\":\"The current statement is consistent with the earlier statement that Congress must enact anything affecting U.S. tax law, while the other candidates concern different tax or oversight subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"Anything that affects U.S. tax law must be enacted by the U.S. Congress.\\\" Which specific congressional implementation paths do you believe are available for Pillar One besides Senate treaty ratification?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1807,
+    "completionTokens": 2449,
+    "totalTokens": 4256,
+    "cost": 0.004351125,
+    "finishReason": "stop"
+  }
+}

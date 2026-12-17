@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial regulation\", \"financial stability\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 364,
+    "completionTokens": 245,
+    "totalTokens": 609,
+    "cost": 0.000504,
+    "finishReason": "stop"
+  }
+}

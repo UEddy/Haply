@@ -3,6 +3,10 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { findVerbatim, type Corpus } from "../../pipeline/src/verify";
+import {
+  formatFollowUpForWeb,
+  formatWebDate,
+} from "../../pipeline/src/export-web";
 import type { CardData, Position, ReplayData } from "../src/types";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -101,6 +105,38 @@ describe("web data export", () => {
       expect(p.sentenceId).not.toBe("");
       expect(p).not.toHaveProperty("claim");
     }
+  });
+
+  it("replaces the prior ISO date in exported follow-ups with the web date form", () => {
+    expect(formatWebDate("2021-07-15")).toBe("Jul 15, 2021");
+    expect(
+      formatFollowUpForWeb(
+        'On 2021-07-15, you said: "Those things are temporary." Do you still stand by that?',
+        "2021-07-15",
+      ),
+    ).toBe(
+      'On Jul 15, 2021, you said: "Those things are temporary." Do you still stand by that?',
+    );
+
+    const demo = replay.cards.find(
+      (c) =>
+        c.label === "Position changed" &&
+        c.prior.date === "2021-07-15" &&
+        c.prior.page === 24,
+    );
+    if (demo) {
+      expect(demo.followUp).toContain("Jul 15, 2021");
+      expect(demo.followUp).not.toContain("2021-07-15");
+    }
+
+    for (const card of replay.cards as CardData[]) {
+      expect(card.followUp, `followUp of card ${card.index}`).not.toMatch(
+        /\b\d{4}-\d{2}-\d{2}\b/,
+      );
+    }
+    expect(
+      replay.cards.some((c) => /[A-Z][a-z]{2} \d{1,2}, \d{4}/.test(c.followUp)),
+    ).toBe(true);
   });
 
   it("events carry screen result, served model and ms", () => {

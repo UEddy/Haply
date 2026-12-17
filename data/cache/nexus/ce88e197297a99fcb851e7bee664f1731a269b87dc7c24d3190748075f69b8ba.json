@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00790\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00562\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00232\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00562\",\"reason\":\"The current sentence expresses commitment to the diversity hiring and outreach process, consistent with the earlier statement that senior leadership focuses on diversity and hiring; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28 you said, 'If you talk to any of our senior leadership, the people who do the hiring, the people in all the divisions, you will see that they talk about diversity, that they focus on diversity and hiring.' Can you detail the specific diversity-hiring commitments and outreach process you are referring to now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2125,
+    "completionTokens": 4299,
+    "totalTokens": 6424,
+    "cost": 0.006511845,
+    "finishReason": "stop"
+  }
+}

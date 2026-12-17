@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00328\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00439\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00441\",\"primaryConsistentId\":\"CHRG-117shrg44741-s00439\",\"reason\":\"Powell's current reopening-shock description conflicts with his February expectation that pandemic-related inflation effects would not be large, while it aligns with his earlier expectation of reopening price pressure.\",\"followUp\":\"On 2021-02-23 you said, \\\"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.\\\" Given your current statement that reopening has driven inflation well above 2 percent, do you still believe those pandemic-related effects are not large?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2312,
+    "completionTokens": 3879,
+    "totalTokens": 6191,
+    "cost": 0.006623024999999999,
+    "finishReason": "stop"
+  }
+}

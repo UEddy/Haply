@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01158\",\"reason\":\"The current sentence restates the Fed's commitment to support the recovery and progress toward maximum employment and stable prices, matching earlier statements and conflicting with none.\",\"followUp\":\"On 2021-02-23, you said, \\\"Honestly, we are focused on making sure that we are providing the support that the economy needs to get back to maximum employment and stable prices.\\\" Today you say the Fed will do everything it can to support the recovery and foster progress toward maximum employment and stable prices. What specific policy actions are you taking now to deliver that support?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1810,
+    "completionTokens": 4160,
+    "totalTokens": 5970,
+    "cost": 0.0068761199999999995,
+    "finishReason": "stop"
+  }
+}

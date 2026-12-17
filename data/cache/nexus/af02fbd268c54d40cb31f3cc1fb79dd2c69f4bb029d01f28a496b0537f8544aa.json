@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00907\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00207\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00621\",\"reason\":\"The current sentence reiterates Yellen's earlier position that the tax gap is concentrated in opaque income of high-income earners and that the IRS needs resources; no candidate conflicts.\",\"followUp\":\"On 2021-09-28, you said, 'But there are a class of partnerships, businesses, high-income individuals who have opaque sources of income that the IRS does not have direct information about and that is where the tax gap is, not low-income people.' Today you say the tax gap reflects opaque sources of income mainly by high-income earners. How would your proposed IRS investment specifically close the gap from those opaque income sources?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2156,
+    "completionTokens": 2723,
+    "totalTokens": 4879,
+    "cost": 0.004148445,
+    "finishReason": "stop"
+  }
+}

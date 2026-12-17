@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00990\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00292\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00351\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00347\",\"primaryConsistentId\":null,\"reason\":\"Yellen's current statement qualifies her earlier transitory-inflation assessment by citing unanticipated COVID variants and Ukraine shocks, walking back the earlier characterization.\",\"followUp\":\"On 2021-06-16, you said, \\\"Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.\\\" Given your statement today that you were not anticipating COVID variants or the effects of Russia's invasion of Ukraine, do you still stand by that earlier assessment that inflation will not be permanent?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2408,
+    "completionTokens": 3138,
+    "totalTokens": 5546,
+    "cost": 0.004772835,
+    "finishReason": "stop"
+  }
+}

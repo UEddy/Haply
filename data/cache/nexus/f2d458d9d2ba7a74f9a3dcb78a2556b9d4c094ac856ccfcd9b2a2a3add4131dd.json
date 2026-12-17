@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00708\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01015\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00535\",\"reason\":\"The current sentence is consistent with Powell's earlier commitment that monetary policy should continue to be accommodative; no candidate conflicts with it.\",\"followUp\":\"On 2021-02-23, you said, \\\"Monetary policy is accommodative, and it needs to continue to be accommodative.\\\" You now say it will still be accommodative after slowing and stopping asset purchases and then raising interest rates—can you explain how you expect policy to remain accommodative through that sequence?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1723,
+    "completionTokens": 3724,
+    "totalTokens": 5447,
+    "cost": 0.00564633,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00328\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00439\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00439\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that reopening could put upward pressure on prices, while the other candidates concern different subjects or only loosely overlap.\",\"followUp\":\"On 2021-02-23 you said, \\\"We will also see perhaps—we do not know this, but we may see upward pressure on prices as the economy fully reopens.\\\" Today you say high inflation comes down to a handful of things tied to reopening—can you identify those items and explain how they fit with that earlier expectation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2272,
+    "completionTokens": 1695,
+    "totalTokens": 3967,
+    "cost": 0.0033945,
+    "finishReason": "stop"
+  }
+}

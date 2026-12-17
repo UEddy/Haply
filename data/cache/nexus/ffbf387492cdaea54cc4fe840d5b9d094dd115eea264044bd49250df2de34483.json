@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01170\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00841\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00311\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01004\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01188\",\"reason\":\"The current sentence echoes Powell's earlier characterization of price pressures as temporary factors that abate over time.\",\"followUp\":\"On 2021-07-15 you said, \\\"We can identify a half-dozen things just like that, and they look very much like temporary factors that will abate over time.\\\" Do you still view commodity price increases as temporary factors that will abate rather than keep going up?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2320,
+    "completionTokens": 4244,
+    "totalTokens": 6564,
+    "cost": 0.006431175,
+    "finishReason": "stop"
+  }
+}

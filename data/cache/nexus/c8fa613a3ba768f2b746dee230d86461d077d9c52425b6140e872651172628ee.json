@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00348\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00461\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00355\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01164\",\"reason\":\"The current sentence is consistent with earlier pandemic-shift and supply-chain explanations of inflation and does not contradict any earlier statement.\",\"followUp\":\"On 2021-11-30 you said, \\\"So I think both of these factors play into inflation in the United States and also to other countries.\\\" How does the insufficient domestic semiconductor capacity you cite today fit with those pandemic-related factors?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2109,
+    "completionTokens": 3065,
+    "totalTokens": 5174,
+    "cost": 0.004660725,
+    "finishReason": "stop"
+  }
+}

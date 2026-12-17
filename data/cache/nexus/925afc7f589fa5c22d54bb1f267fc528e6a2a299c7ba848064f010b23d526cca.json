@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"standsTogether\": true, \"reason\": \"Both statements affirm that fiscal policy decisions belong to Congress, not the Fed, while allowing the speaker to acknowledge at a high level that fiscal support was appropriate. The current statement's commitment to avoid giving fiscal advice and return to regular order is consistent with the earlier statement.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 501,
+    "completionTokens": 384,
+    "totalTokens": 885,
+    "cost": 0.000763875,
+    "finishReason": "stop"
+  }
+}

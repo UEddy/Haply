@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00718\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00423\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00254\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00586\",\"reason\":\"The current sentence echoes Yellen's earlier claim that lost tax revenue deprives the U.S. of resources needed for public investments; the other candidates are only topically or not substantively related.\",\"followUp\":\"On 2021-06-16 you said, \\\"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\\\" Today you say unpaid taxes deprive us of resources for critical investments—could you explain how the $7 trillion tax gap relates to those overseas income-shifting incentives?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2010,
+    "completionTokens": 2311,
+    "totalTokens": 4321,
+    "cost": 0.00415704,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00178\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00920\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00141\",\"reason\":\"The current sentence echoes Powell's earlier acknowledgment of substantial improvements for racial and ethnic groups, while the other candidates concern remaining disparities or different labor-market aspects.\",\"followUp\":\"On 2021-07-15 you said, 'Despite substantial improvements for all racial and ethnic groups, the hardest hit groups still have the most ground left to regain.' How do today's widespread improvements affect that assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1842,
+    "completionTokens": 5904,
+    "totalTokens": 7746,
+    "cost": 0.00891759,
+    "finishReason": "stop"
+  }
+}

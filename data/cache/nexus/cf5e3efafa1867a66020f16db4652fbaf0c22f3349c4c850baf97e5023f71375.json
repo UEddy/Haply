@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00739\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00743\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00745\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00747\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00750\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00739\",\"reason\":\"The current sentence reiterates the earlier commitment to examine technical and policy questions before deciding, while the other candidates address different aspects of digital-dollar policy.\",\"followUp\":\"On 2021-02-23 you said, 'So there are significant both technical and policy questions to do with how we would go about doing that.' Can you specify which technology and policy issues the Fed will explore over the next couple of years before making an informed recommendation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1407,
+    "completionTokens": 2676,
+    "totalTokens": 4083,
+    "cost": 0.0045416250000000005,
+    "finishReason": "stop"
+  }
+}

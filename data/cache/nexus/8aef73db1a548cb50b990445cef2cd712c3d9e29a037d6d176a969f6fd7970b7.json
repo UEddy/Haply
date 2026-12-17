@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00931\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00874\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00422\",\"reason\":\"The current statement is consistent with Powell's earlier commitment to use Fed tools to bring inflation back to 2 percent, and no earlier statement is clearly contradicted.\",\"followUp\":\"On 2021-03-24 you said, \\\"If it turns out that we do see substantially higher inflation, you know, that would risk persistent inflation materially above our goal, then, of course, we would use our tools to bring inflation back down to 2 percent.\\\" Now that inflation is substantially higher, what specific tools are you using, and how will you get inflation back to 2 percent?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1939,
+    "completionTokens": 7218,
+    "totalTokens": 9157,
+    "cost": 0.01088895,
+    "finishReason": "stop"
+  }
+}

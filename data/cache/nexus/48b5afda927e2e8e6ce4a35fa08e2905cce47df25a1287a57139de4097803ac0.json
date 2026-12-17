@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00256\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00322\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00254\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00537\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00256\",\"reason\":\"The current statement about beginning to reduce asset purchases as progress is assessed is closest to and compatible with the earlier condition of substantial further progress; the other candidates address different aspects of policy.\",\"followUp\":\"On 2021-02-23 you said, \\\"And so what it will take for us to begin to moderate the level of purchases, is substantial further progress toward our goals, which we have not really been making for the last 3 months, but expectations are that will pick up as the pandemic subsides.\\\" Today you say you will begin to reduce asset purchases as you assess progress. Can you confirm that any reduction will still wait until substantial further progress toward your goals has been made?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1859,
+    "completionTokens": 4600,
+    "totalTokens": 6459,
+    "cost": 0.00696135,
+    "finishReason": "stop"
+  }
+}

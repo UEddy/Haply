@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00860\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00139\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00191\",\"reason\":\"The current positive hiring characterization is closest to Powell's March 2021 statement that labor-market conditions had improved; the February slowdown and low-employment statements concern an earlier period and do not conflict with the current statement.\",\"followUp\":\"On 2021-03-24 you said, \\\"As with overall economic activity, conditions in the labor market have recently improved.\\\" How does that compare with your statement today that hiring is robust?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1973,
+    "completionTokens": 6713,
+    "totalTokens": 8686,
+    "cost": 0.010131705,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"monetary policy\", \"banking system strength\", \"financial regulation\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 529,
+    "completionTokens": 325,
+    "totalTokens": 854,
+    "cost": 0.000685875,
+    "finishReason": "stop"
+  }
+}

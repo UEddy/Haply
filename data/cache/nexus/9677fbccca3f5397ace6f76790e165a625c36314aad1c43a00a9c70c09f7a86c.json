@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00671\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00843\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00487\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00190\",\"reason\":\"Powell's current statement reaffirms the banking system's strength through the pandemic, matching his earlier statements that banks and the financial system are strong and resilient; the remaining candidates are unrelated.\",\"followUp\":\"On 2021-07-15 you said, \\\"So the financial system is strong, and the banks are strong.\\\" Today you describe that part of the financial system as critically very strong—what specific capital and liquidity measures support that assessment now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1986,
+    "completionTokens": 3701,
+    "totalTokens": 5687,
+    "cost": 0.00629625,
+    "finishReason": "stop"
+  }
+}

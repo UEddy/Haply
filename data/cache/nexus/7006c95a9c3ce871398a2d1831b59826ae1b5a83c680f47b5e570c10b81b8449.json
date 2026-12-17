@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00535\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00259\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00184\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00204\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00196\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01013\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00800\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01143\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00296\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00155\", \"relation\": \"consistent\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00535\", \"primaryConsistentId\": \"CHRG-117shrg48918-s00155\", \"reason\": \"Powell now says policy is and will continue adapting to higher inflation risk, stepping away from his earlier position that policy must remain accommodative, while remaining consistent with his stated readiness to adjust policy if inflation moved materially beyond goal.\", \"followUp\": \"On 2021-02-23 you said \\\"Monetary policy is accommodative, and it needs to continue to be accommodative\\\" — given 6.2 percent inflation, what specifically changed your view, and how far will this adaptation go?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2064,
+    "completionTokens": 570,
+    "totalTokens": 2634,
+    "cost": 0.0053976,
+    "finishReason": "stop"
+  }
+}

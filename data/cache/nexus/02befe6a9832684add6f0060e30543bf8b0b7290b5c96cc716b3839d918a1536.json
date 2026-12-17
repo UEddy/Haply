@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00819\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00631\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01080\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00159\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01085\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00812\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00159\",\"reason\":\"The current sentence restates the Pillar 2 enforcement mechanism described earlier and does not contradict any earlier statement.\",\"followUp\":\"On 2021-06-16, you said, 'But we do not need every country to go along with it, because the Pillar 2 minimum taxes contain an enforcement mechanism whereby we will be able to incent hold-out tax havens that do not want to go along with this deal to come onboard and establish a global minimum tax.' Today you describe a tough enforcement mechanism for China. How would that mechanism apply to China if it refuses to collect the tax itself?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1914,
+    "completionTokens": 5839,
+    "totalTokens": 7753,
+    "cost": 0.00882063,
+    "finishReason": "stop"
+  }
+}

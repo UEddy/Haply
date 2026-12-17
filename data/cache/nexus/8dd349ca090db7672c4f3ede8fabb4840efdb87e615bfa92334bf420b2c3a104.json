@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00418\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00219\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00889\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00228\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00229\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00888\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00597\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00416\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00509\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00721\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg51633-s00228\",\n  \"reason\": \"The current sentence echoes Yellen’s earlier characterization of stepped-up basis as a loophole that lets capital gains escape taxation, while the other candidates concern different tax provisions or proposal details.\",\n  \"followUp\": \"On 2021-06-16, you said, “We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.” Do you still regard stepped-up basis as a loophole that lets a very large portion of the wealthiest individuals’ income go untaxed?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1906,
+    "completionTokens": 1702,
+    "totalTokens": 3608,
+    "cost": 0.00326775,
+    "finishReason": "stop"
+  }
+}

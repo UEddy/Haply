@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00385\",\"reason\":\"Powell's current commitment to enforcing fair credit laws is consistent with his earlier statement that the Fed can combat housing discrimination in lending.\",\"followUp\":\"In your testimony on 2021-02-23, you said, \\\"We can combat housing discrimination and things like that in lending, but I do not think we are in a position of being able to allocate credit to worthy beneficiaries.\\\" How will that commitment shape the Fed's enforcement of fair credit laws as interest rates rise?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2084,
+    "completionTokens": 1071,
+    "totalTokens": 3155,
+    "cost": 0.002388,
+    "finishReason": "stop"
+  }
+}

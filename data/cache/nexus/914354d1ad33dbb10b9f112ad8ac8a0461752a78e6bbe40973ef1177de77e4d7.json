@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00178\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00189\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00187\",\"reason\":\"Current remarks reiterate that inflation is far from target and that restoring price stability is needed for sustained maximum employment, matching earlier statements that inflation was well above the 2 percent goal and that the Fed is committed to price stability and maximum employment.\",\"followUp\":\"On 2021-11-30 you said, \\\"As a result, overall inflation is running well above our 2 percent longer-run goal, with the PCE price index up 5 percent over the 12 months ending in October.\\\" Today you say inflation is very far from your target; what is your current assessment of how far inflation remains from the 2 percent goal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2144,
+    "completionTokens": 3832,
+    "totalTokens": 5976,
+    "cost": 0.006552,
+    "finishReason": "stop"
+  }
+}

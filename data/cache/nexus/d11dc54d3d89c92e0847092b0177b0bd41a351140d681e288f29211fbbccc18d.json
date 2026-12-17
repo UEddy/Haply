@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00263\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00271\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00263\",\"reason\":\"The current sentence endorses sustained/predictable IRS funding; the strongest match is the earlier long-period assured funding statement, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16, you said, \\\"And we think the certainty that comes with a long period of assured funding—and what we have proposed, we think, is within IRS’s wheelhouse to practically increase their expenditures at a pace of around 10 percent a year.\\\" How does that long-period assured funding commitment inform the sustained IRS funding you support today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1889,
+    "completionTokens": 3879,
+    "totalTokens": 5768,
+    "cost": 0.005880075,
+    "finishReason": "stop"
+  }
+}

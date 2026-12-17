@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00332\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00363\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00376\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00436\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00353\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00163\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00729\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00165\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00363\",\"reason\":\"The only substantive overlap is with the earlier statement that ARP funds were already having significant impact; the current sentence adds a stronger success characterization without contradicting it, and no earlier statement is walked back.\",\"followUp\":\"On 2021-09-28 you said, \\\"Well, I think we are already seeing significant impact of these funds.\\\" Today you say the ARP program succeeded better than anyone could have anticipated—what specific outcomes and metrics support that stronger claim?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1989,
+    "completionTokens": 2934,
+    "totalTokens": 4923,
+    "cost": 0.0051468749999999995,
+    "finishReason": "stop"
+  }
+}

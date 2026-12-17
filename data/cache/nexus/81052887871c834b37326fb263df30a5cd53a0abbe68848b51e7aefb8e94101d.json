@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00933\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00549\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00389\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00933\",\"reason\":\"The current statement reiterates that balance-sheet/MBS-sale details remain undecided, consistent with Powell's earlier statement that those decisions had not yet been made.\",\"followUp\":\"On 2021-07-15 you said, \\\"We have not made those kinds of decisions yet, but it is a reasonable starting place to think that we might hold the balance sheet constant for some time and then perhaps allow it to shrink under 8 trillion.\\\" What exactly remains undecided today about when balance-sheet normalization will be well underway and MBS sales will begin?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1927,
+    "completionTokens": 1482,
+    "totalTokens": 3409,
+    "cost": 0.00289197,
+    "finishReason": "stop"
+  }
+}

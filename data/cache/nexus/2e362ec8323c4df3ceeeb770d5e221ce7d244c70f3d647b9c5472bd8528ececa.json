@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00645\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00652\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00920\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00639\",\"reason\":\"The current sentence restates Powell's earlier view that the U.S. must eventually return to a sustainable fiscal path; the other candidates concern different fiscal topics.\",\"followUp\":\"On 2021-02-23 you said, 'I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.' Today you say we will need to get back on a sustainable path at some point—what is your current timetable for that?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1941,
+    "completionTokens": 3778,
+    "totalTokens": 5719,
+    "cost": 0.005728965,
+    "finishReason": "stop"
+  }
+}

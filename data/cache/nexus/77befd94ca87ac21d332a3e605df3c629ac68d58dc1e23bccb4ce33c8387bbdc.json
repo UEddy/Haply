@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00393\",\"reason\":\"The current sentence reiterates conditional readiness to react if inflation expectations or the inflation path become troubling, matching Powell's March 24 statement about using tools if inflation threatens to de-anchor expectations; no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, 'Let me just say we do not expect the kind of inflation that you talked about, but we have those tools, and if we were to face inflation that moved up and that threatened to de-anchor inflation expectations materially above 2 percent, then we would have those tools, and we would use them in a way to guide inflation back to 2 percent.' Today you say you will react if inflation expectations or the path of inflation move up in a troubling way. What specific threshold would be troubling, and which tools would you use?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2365,
+    "completionTokens": 2390,
+    "totalTokens": 4755,
+    "cost": 0.0036501449999999996,
+    "finishReason": "stop"
+  }
+}

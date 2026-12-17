@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00168\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00648\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00441\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00168\",\"reason\":\"The current sentence aligns with Powell’s earlier statement that the Fed aims to keep longer-term inflation expectations anchored at the 2 percent goal; no earlier statement is contradicted.\",\"followUp\":\"On 2021-02-23 you said, \\\"With this change, we aim to keep longer-term inflation expectations well anchored at our 2-percent goal.\\\" Given your current statement that measures have moved up from pandemic lows but remain broadly consistent with the goal, how are you assessing whether expectations remain well anchored?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2108,
+    "completionTokens": 4292,
+    "totalTokens": 6400,
+    "cost": 0.00718587,
+    "finishReason": "stop"
+  }
+}

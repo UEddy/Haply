@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00206\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00539\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00206\",\"reason\":\"The current sentence aligns with earlier statements that the Fed has fair-lending authorities and can combat housing and lending discrimination; no candidate conflicts.\",\"followUp\":\"On 2021-02-23, you said, 'We do have responsibilities and authorities for fair lending, for example, under a number of statutes, and we take those responsibilities very seriously and, I think, carry them out robustly, and that is an important part of our mandate.' Today you say you will use your supervisory and CRA enforcement authorities to try to eliminate discrimination—can you specify what additional steps the Fed will take?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2023,
+    "completionTokens": 3127,
+    "totalTokens": 5150,
+    "cost": 0.004753079999999999,
+    "finishReason": "stop"
+  }
+}

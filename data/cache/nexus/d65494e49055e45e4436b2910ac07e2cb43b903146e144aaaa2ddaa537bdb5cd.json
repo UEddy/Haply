@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01080\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00383\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01119\",\"reason\":\"The current sentence repeats Powell's earlier characterization that stablecoins resemble money market funds, without contradicting his prior statements.\",\"followUp\":\"On 2021-07-15 you said, \\\"And my point with stablecoins was that they are like money funds, they are like bank deposits, and they are growing incredibly fast but without appropriate regulation.\\\" Given your statement today that stablecoins sound a lot like money market funds, what specific reserve and transparency requirements should apply to stablecoins?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2351,
+    "completionTokens": 1413,
+    "totalTokens": 3764,
+    "cost": 0.003001125,
+    "finishReason": "stop"
+  }
+}

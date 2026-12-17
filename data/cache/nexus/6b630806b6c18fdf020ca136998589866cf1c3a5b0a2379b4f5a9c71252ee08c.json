@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"labor market\", \"fiscal policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 409,
+    "completionTokens": 218,
+    "totalTokens": 627,
+    "cost": 0.000480375,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00629\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00178\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00355\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00924\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00883\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00178\",\"primaryConsistentId\":\"CHRG-117shrg44741-s00629\",\"reason\":\"Current refusal to pass judgment on TCJA/CARES/ARP matches earlier refusal to comment on those laws, but conflicts with earlier praise of the CARES Act as historically important and providing critical support.\",\"followUp\":\"On 2021-03-24 you said, 'This historically important legislation provided critical support in our Nation’s hour of need.' Today you say you did not pass judgment on the CARES Act; which statement reflects your position?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1795,
+    "completionTokens": 3901,
+    "totalTokens": 5696,
+    "cost": 0.00591237,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s01029\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00215\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01078\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01033\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01019\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01028\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00214\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01030\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00518\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01062\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s01028\", \"reason\": \"Powell's current refusal to engage in fiscal debates matches his earlier sworn statements that he swore off fiscal involvement and that the Fed does not play a role in fiscal policy.\", \"followUp\": \"On 2021-07-15 you said \\\"But I swore it off, and I do think we should go back to regular order, which is the Fed does not play a role in fiscal policies.\\\" — can you explain why you believe maintaining that refusal is more important than informing Congress about the inflationary effects of a half-trillion or trillion dollar spending bill?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1775,
+    "completionTokens": 466,
+    "totalTokens": 2241,
+    "cost": 0.00445674,
+    "finishReason": "stop"
+  }
+}

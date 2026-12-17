@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s01095\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00826\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00830\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00828\",\"reason\":\"The current sentence aligns most closely with Yellen's earlier statement that the IRS has been starved of resources; the tax-gap and general investment statements are only loosely related.\",\"followUp\":\"On 2021-11-30, you said: \\\"And the IRS has been starved of resources over the last decade, so that they are not able to conduct meaningful audits of either high-income individuals or complex partnerships or corporations.\\\" Do you still characterize the IRS as suffering from huge under-investments?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1721,
+    "completionTokens": 2603,
+    "totalTokens": 4324,
+    "cost": 0.003964815,
+    "finishReason": "stop"
+  }
+}

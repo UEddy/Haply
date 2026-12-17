@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00415\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00760\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00416\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00589\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00422\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00596\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00586\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00591\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00881\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00075\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg51633-s00586\",\n  \"reason\": \"The current sentence most closely matches Yellen's earlier statement about tax-code incentives to move jobs and income overseas, and no earlier statement is contradicted.\",\n  \"followUp\": \"On 2021-06-16 you said, \\\"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\\\" Today you describe international provisions to reduce incentives to export jobs and profits to low-taxed areas; can you explain how those reforms would address the incentives you identified?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2296,
+    "completionTokens": 8790,
+    "totalTokens": 11086,
+    "cost": 0.013249994999999999,
+    "finishReason": "stop"
+  }
+}

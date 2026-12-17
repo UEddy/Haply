@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00467\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00356\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01046\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00889\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00444\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00261\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00444\",\"reason\":\"The current no-delay and work-through-issues answer aligns with earlier commitments to work as quickly as possible on implementation and guidance; no earlier statement is contradicted.\",\"followUp\":\"On 2021-03-24 you said, \\\"I do not want to promise that it will take less than 60 days, but we are going to try to get this done as soon as we possibly can.\\\" Does that remain your position on implementation now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1897,
+    "completionTokens": 8359,
+    "totalTokens": 10256,
+    "cost": 0.012600134999999998,
+    "finishReason": "stop"
+  }
+}

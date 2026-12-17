@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"housing market\", \"monetary policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 530,
+    "completionTokens": 241,
+    "totalTokens": 771,
+    "cost": 0.00056025,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00375\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01127\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00263\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s01127\",\"primaryConsistentId\":null,\"reason\":\"The current statement makes the tax-return backlog the number one priority, conflicting with earlier statements that safeguarding taxpayer data or protecting taxpayer information was the top or highest priority; the other candidates concern funding, modernization, or guidance and are not the same claim.\",\"followUp\":\"On 2021-09-28 you said, \\\"Protecting taxpayer information is the highest priority of the Internal Revenue Service.\\\" Today you say the number one priority is the tax-return backlog; which is the IRS's highest priority now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1831,
+    "completionTokens": 4018,
+    "totalTokens": 5849,
+    "cost": 0.00608814,
+    "finishReason": "stop"
+  }
+}

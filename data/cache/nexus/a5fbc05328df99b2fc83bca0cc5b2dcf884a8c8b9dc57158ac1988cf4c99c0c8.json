@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 405,
+    "completionTokens": 239,
+    "totalTokens": 644,
+    "cost": 0.000510375,
+    "finishReason": "stop"
+  }
+}

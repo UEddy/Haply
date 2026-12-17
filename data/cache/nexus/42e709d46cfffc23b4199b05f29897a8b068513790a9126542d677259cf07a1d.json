@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s00375\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01127\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00561\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00719\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01130\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00208\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00262\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00263\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00265\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00266\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg51633-s00375\", \"reason\": \"Yellen's current statement that taxpayer information protection is a very high priority matches her earlier sworn statements that safeguarding taxpayer data is a top priority.\", \"followUp\": \"On 2021-06-16 you stated 'But it is absolutely top priority to safeguard taxpayer data' — a year after the ProPublica leak, what specific changes has Treasury made, and will you commit to a briefing date with this committee?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1963,
+    "completionTokens": 416,
+    "totalTokens": 2379,
+    "cost": 0.00454098,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"fiscal policy\", \"debt sustainability\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 505,
+    "completionTokens": 270,
+    "totalTokens": 775,
+    "cost": 0.000585555,
+    "finishReason": "stop"
+  }
+}

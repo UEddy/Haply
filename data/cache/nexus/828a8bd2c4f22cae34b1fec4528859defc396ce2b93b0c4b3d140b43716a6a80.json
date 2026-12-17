@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00392\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00214\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00177\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00639\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00215\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01078\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00518\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01062\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00233\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01073\", \"relation\": \"consistent\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00233\", \"primaryConsistentId\": \"CHRG-117shrg47083-s00215\", \"reason\": \"Powell now says he has sworn off giving fiscal advice, whereas earlier he affirmatively characterized fiscal support as appropriate and remarkable, which conflicts with that stance; his earlier reluctance to comment on particular bills remains consistent.\", \"followUp\": \"On 2021-03-24 you said 'I think fiscal policy has provided a lot of support, and that has been appropriate' — does that kind of endorsement of fiscal policy count as the fiscal advice you now say you have sworn off giving?\"}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1979,
+    "completionTokens": 655,
+    "totalTokens": 2634,
+    "cost": 0.005652600000000001,
+    "finishReason": "stop"
+  }
+}

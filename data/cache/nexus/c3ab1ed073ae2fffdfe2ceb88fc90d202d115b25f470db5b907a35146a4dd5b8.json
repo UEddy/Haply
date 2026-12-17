@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00376\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01005\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00922\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00067\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00436\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00218\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s01005\",\"reason\":\"The current sentence restates the earlier claim that the funds have broad flexibility to serve varied needs, with no conflict.\",\"followUp\":\"On 2021-03-24 you said, \\\"There is a good deal of flexibility within the law on how the funds can be used.\\\" Which specific needs are the State and local fiscal relief funds now serving, and how are you measuring that impact?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1933,
+    "completionTokens": 2221,
+    "totalTokens": 4154,
+    "cost": 0.003393405,
+    "finishReason": "stop"
+  }
+}

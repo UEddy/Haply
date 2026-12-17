@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00871\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00874\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01110\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00872\",\"reason\":\"The current sentence echoes Powell's earlier statement that financial institutions worldwide are working hard on climate disclosure, while the other candidates address different aspects of climate policy.\",\"followUp\":\"On 2021-02-23 you said, \\\"But on disclosure—and this is really an SEC issue, but I would just say in general financial institutions everywhere, particularly the larger and medium-sized ones, are working hard on this question.\\\" What specific progress and focus around the world are you referring to now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1764,
+    "completionTokens": 2375,
+    "totalTokens": 4139,
+    "cost": 0.004163729999999999,
+    "finishReason": "stop"
+  }
+}

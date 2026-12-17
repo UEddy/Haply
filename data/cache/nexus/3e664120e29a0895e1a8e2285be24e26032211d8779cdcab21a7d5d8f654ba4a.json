@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"labor market\", \"supply chain\", \"pandemic conditions\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 405,
+    "completionTokens": 738,
+    "totalTokens": 1143,
+    "cost": 0.001258875,
+    "finishReason": "stop"
+  }
+}

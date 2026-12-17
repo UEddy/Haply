@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00310\",\"primaryConsistentId\":\"CHRG-117shrg44741-s00308\",\"reason\":\"Powell now calls the inflation uptick bigger than expected and uncertain in duration, walking back his earlier certainty that the rise would be temporary and not signal anything, while his expectation that inflation readings would move up remains consistent.\",\"followUp\":\"On 2021-02-23 you said, \\\"That will be a temporary effect, and it will not really signal anything.\\\" Today you say the uptick is bigger than you expected and that you are trying to understand whether it will pass quickly or whether you need to act. Which is it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1991,
+    "completionTokens": 7231,
+    "totalTokens": 9222,
+    "cost": 0.01090884,
+    "finishReason": "stop"
+  }
+}

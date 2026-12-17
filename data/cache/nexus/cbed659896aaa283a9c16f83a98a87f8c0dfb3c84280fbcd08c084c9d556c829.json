@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00416\",\"reason\":\"No earlier statement is contradicted; the current sentence reaffirms the 2 percent inflation and strong-labor-market goals, most directly matching the 2021-03-24 commitment to 2 percent inflation.\",\"followUp\":\"On 2021-03-24 you said, \\\"It is half of our mandate, so we are strongly committed to inflation at 2 percent over time.\\\" Given your statement today that global events have made it harder to achieve 2 percent inflation, what specifically has made that goal more difficult?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2183,
+    "completionTokens": 5898,
+    "totalTokens": 8081,
+    "cost": 0.008910779999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"program implementation\", \"irs administration\", \"family support investments\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 523,
+    "completionTokens": 309,
+    "totalTokens": 832,
+    "cost": 0.0006339,
+    "finishReason": "stop"
+  }
+}

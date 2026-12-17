@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00536\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00332\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00679\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00685\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00866\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00536\",\"reason\":\"The current sentence continues the earlier focus on diversity hiring, while the other candidates concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"Yes, and I am very focused on pursuing diversity and hiring to make sure that we do have diversity in the economics team at Treasury and throughout Treasury.\\\" How does that commitment extend to political appointments and Latino recruitment at Treasury today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1565,
+    "completionTokens": 2063,
+    "totalTokens": 3628,
+    "cost": 0.0036813749999999998,
+    "finishReason": "stop"
+  }
+}

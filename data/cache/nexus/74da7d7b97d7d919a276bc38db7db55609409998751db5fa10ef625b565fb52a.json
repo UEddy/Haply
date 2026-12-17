@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00858\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00775\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00858\",\"reason\":\"The only close match is Yellen's earlier statement that the child tax credit 'makes a huge difference'; the other candidates concern different outcomes or policies.\",\"followUp\":\"On 2021-09-28 you said, 'It makes a huge difference.' Could you explain how the expanded Child Tax Credit has made a huge difference to inequality?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2370,
+    "completionTokens": 2782,
+    "totalTokens": 5152,
+    "cost": 0.00423855,
+    "finishReason": "stop"
+  }
+}

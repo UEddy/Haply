@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"supply chain\", \"pandemic conditions\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 537,
+    "completionTokens": 282,
+    "totalTokens": 819,
+    "cost": 0.00059718,
+    "finishReason": "stop"
+  }
+}

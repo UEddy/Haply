@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00184\",\"reason\":\"The current sentence reiterates continued powerful monetary support until the recovery is complete, matching Powell's earlier commitments; no candidate conflicts.\",\"followUp\":\"On 2021-03-24 you said, \\\"But the recovery is far from complete, so at the Fed, we will continue to provide the economy the support that it needs for as long as it takes.\\\" Today you say support will continue until the recovery is complete—what specific conditions will determine when that support is withdrawn?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2046,
+    "completionTokens": 2724,
+    "totalTokens": 4770,
+    "cost": 0.00414912,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00923\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00192\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00537\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s01135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00541\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00155\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00167\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00541\",\"primaryConsistentId\":\"s00155\",\"reason\":\"The current statement confirms an aggressive move now, conflicting with the earlier pledge to move patiently with advanced warning, while aligning with earlier conditional readiness to adjust if inflation persisted.\",\"followUp\":\"On 2021-02-23 you said, \\\"We expect that will begin to return in coming months and expect us to move carefully and patiently and with a lot of advanced warning.\\\" How do you reconcile that with your statement today that it was important not to wait and telegraph the move?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2012,
+    "completionTokens": 6733,
+    "totalTokens": 8745,
+    "cost": 0.010853999999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"family support investments\"]}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 515,
+    "completionTokens": 50,
+    "totalTokens": 565,
+    "cost": 0.00092846,
+    "finishReason": "stop"
+  }
+}

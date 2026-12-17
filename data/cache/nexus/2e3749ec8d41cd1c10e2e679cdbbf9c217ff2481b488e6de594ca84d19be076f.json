@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00563\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00617\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00830\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00208\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00719\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s01130\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00562\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00262\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00375\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00760\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg47083-s00563\",\n  \"reason\": \"The current sentence reiterates Yellen's earlier support for IRS funding for taxpayer phone support and technology modernization; no earlier statement is contradicted.\",\n  \"followUp\": \"On 2021-03-24 you said, \\\"It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?\\\" Do you still maintain that the IRS needs additional funding for taxpayer phone support and technology modernization?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2086,
+    "completionTokens": 8409,
+    "totalTokens": 10495,
+    "cost": 0.01267692,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial regulation\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 442,
+    "completionTokens": 181,
+    "totalTokens": 623,
+    "cost": 0.00043725,
+    "finishReason": "stop"
+  }
+}

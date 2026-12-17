@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial stability\", \"asset prices\", \"market conditions\", \"banking system strength\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 534,
+    "completionTokens": 327,
+    "totalTokens": 861,
+    "cost": 0.0006664949999999999,
+    "finishReason": "stop"
+  }
+}

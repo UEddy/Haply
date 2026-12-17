@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"standsTogether\": true, \"reason\": \"The statements reflect a policy stance evolving with economic conditions: continued accommodation and patient forward guidance in 2021 can coexist with faster movement toward higher rates in 2022 as data improved. They are not logically incompatible.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 243,
+    "completionTokens": 634,
+    "totalTokens": 877,
+    "cost": 0.0010421249999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"program implementation\", \"affordable housing\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 491,
+    "completionTokens": 240,
+    "totalTokens": 731,
+    "cost": 0.0005441249999999999,
+    "finishReason": "stop"
+  }
+}

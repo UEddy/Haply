@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00351\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00990\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01180\",\"reason\":\"No prior statement conflicts; the strongest match is the 2021-11-30 statement that the infrastructure bill would lower inflationary pressures.\",\"followUp\":\"On 2021-11-30 you said, \\\"I think over time the infrastructure bill will increase the efficiency of our economy, modernize our ports, our rails, improve our roads and bridges, and enhance the potential output of the economy, raise our ability to supply goods and services efficiently, and in that sense over time will lower inflationary pressures.\\\" How does that compare with your current statement that proposals like this would lower costs and ease price pressures?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2508,
+    "completionTokens": 4789,
+    "totalTokens": 7297,
+    "cost": 0.00806667,
+    "finishReason": "stop"
+  }
+}

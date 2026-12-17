@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01066\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00275\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00275\",\"reason\":\"The current statement repeats Powell's earlier view that stablecoins lack appropriate regulation and need it, while the other candidates concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"I would agree that the more direct route would be to appropriately regulate stablecoins, which were not—we do not do right now, and that is going to be a very important thing that we do do.\\\" What specific fit-for-purpose regulatory scheme for stablecoins are you now asking Congress to enact?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2039,
+    "completionTokens": 2169,
+    "totalTokens": 4208,
+    "cost": 0.0033162,
+    "finishReason": "stop"
+  }
+}

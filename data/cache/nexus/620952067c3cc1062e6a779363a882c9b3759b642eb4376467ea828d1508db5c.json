@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00255\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00664\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00322\",\"reason\":\"The tentative path of holding the balance sheet constant and later shrinking it is compatible with Powell's earlier statement that balance-sheet growth would slow over time; the other candidates concern different subjects or stages.\",\"followUp\":\"On 2021-02-23 you said, 'Over time, it will—the growth of it will slow, but that decision is the one that we talked about earlier, where asset purchases will continue until we make significant further progress toward our goals.' How does your tentative path of holding the balance sheet constant and then shrinking it below $8 trillion fit with that earlier description?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1787,
+    "completionTokens": 5182,
+    "totalTokens": 6969,
+    "cost": 0.00783381,
+    "finishReason": "stop"
+  }
+}

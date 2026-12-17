@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00888\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00420\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00458\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00295\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00228\",\"reason\":\"The current statement endorses closing estate and gift tax loopholes, aligning with Yellen's earlier support for closing the stepped-up-basis loophole; no candidate conflicts.\",\"followUp\":\"On 2021-06-16, you said, \\\"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\\\" Does that remain the loophole you would close in estate and gift tax reform?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1956,
+    "completionTokens": 1656,
+    "totalTokens": 3612,
+    "cost": 0.0032175,
+    "finishReason": "stop"
+  }
+}

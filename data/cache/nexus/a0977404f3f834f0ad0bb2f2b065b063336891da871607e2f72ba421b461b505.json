@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00646\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00639\",\"reason\":\"The current statement that the U.S. is not on a sustainable path is consistent with Powell's earlier statement that it must eventually get back on a sustainable fiscal path; the other candidates concern fiscal support and are unrelated.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Today you say we are not on a sustainable path; what specific fiscal path do you recommend to get back on one?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1907,
+    "completionTokens": 1880,
+    "totalTokens": 3787,
+    "cost": 0.003535125,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00326\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00197\",\"reason\":\"The current sentence is consistent with Powell's earlier commitment that the Fed will do everything it can to achieve its price-stability goal; the other candidates are only topically related or concern different subjects.\",\"followUp\":\"On 2021-11-30 you said, \\\"At the Fed we will do everything we can to support a full recovery in employment and achieve our price-stability goal.\\\" Today you say the committee will make whatever moves it believes are appropriate to restore price stability. What specific moves are you prepared to make if inflation remains elevated?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1951,
+    "completionTokens": 1649,
+    "totalTokens": 3600,
+    "cost": 0.00253554,
+    "finishReason": "stop"
+  }
+}

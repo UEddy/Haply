@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"inflation\", \"monetary policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 514,
+    "completionTokens": 196,
+    "totalTokens": 710,
+    "cost": 0.00046028999999999997,
+    "finishReason": "stop"
+  }
+}

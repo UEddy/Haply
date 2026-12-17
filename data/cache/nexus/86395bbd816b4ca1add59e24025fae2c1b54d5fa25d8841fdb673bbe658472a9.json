@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00500\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00499\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00360\",\"reason\":\"The current statement is consistent with Yellen's earlier statement that the mid-session review would forecast higher inflation than prior projections.\",\"followUp\":\"On 2021-06-16 you said, \\\"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\\\" Given that you now say the numbers are not locked in but likely higher, what specific inflation rate does the administration now expect in the upcoming mid-session review?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2351,
+    "completionTokens": 1818,
+    "totalTokens": 4169,
+    "cost": 0.003608625,
+    "finishReason": "stop"
+  }
+}

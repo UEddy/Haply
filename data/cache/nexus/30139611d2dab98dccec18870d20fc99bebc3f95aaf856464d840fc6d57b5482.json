@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00805\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00813\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00886\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00887\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00622\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00597\",\"reason\":\"The current sentence matches Yellen's earlier statement that high-income individuals and companies are not paying their fair share; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said: 'Having the IRS collect just a few additional pieces of information that will be simple for financial institutions to provide will help the IRS target their audits on the individuals who are not paying their fair share and who lead honest taxpayers—who earn mainly wage income that is accurately reported to the IRS—lead them to feel that they are not getting fair treatment because high-income individuals and companies, either because of our tax laws or because they do not accurately report their income, are able to evade their responsibilities.' How does making the wealthy and large corporations pay their fair share reduce cost pressures?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2133,
+    "completionTokens": 6878,
+    "totalTokens": 9011,
+    "cost": 0.010380405,
+    "finishReason": "stop"
+  }
+}

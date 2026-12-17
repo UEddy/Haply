@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00305\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00522\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00849\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00166\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00849\",\"reason\":\"Current support for deficit reduction aligns with earlier statements that the Biden package would reduce deficits substantially or over time; the other candidates concern different fiscal claims.\",\"followUp\":\"On 2021-09-28, you said, \\\"And beyond a 10-year horizon, it will improve tax collections and reduce deficits substantially.\\\" Today you say you are supportive of deficit reduction; what specific deficit-reduction policies do you support now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1815,
+    "completionTokens": 3594,
+    "totalTokens": 5409,
+    "cost": 0.00603561,
+    "finishReason": "stop"
+  }
+}

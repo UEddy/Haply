@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00848\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00522\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00305\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00589\",\"reason\":\"No candidate conflicts; the current pay-for/deficit-reduction statement is most consistent with the 2021-11-30 statement that Build Back Better is fully paid for and will not add to deficits.\",\"followUp\":\"On 2021-11-30 you said, \\\"Well, I want to repeat again, Build Back Better is fully paid for and will not add to the debt or to deficits.\\\" Today you say it is appropriate to pay for it, or more than pay for it, to have deficit reduction—which specific investments are you referring to, and are they fully paid for?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1855,
+    "completionTokens": 8522,
+    "totalTokens": 10377,
+    "cost": 0.01284432,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01171\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00602\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00975\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00278\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00852\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00367\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00174\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01024\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00193\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00332\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52157-s00975\",\n  \"reason\": \"The current statement that the assessment depends significantly on how long supply chains take to improve is consistent with Powell's earlier statement that supply-chain bottlenecks were one of the major factors; the other candidates concern different claims or subjects.\",\n  \"followUp\": \"On 2021-09-28 you said, \\\"It is certainly one of the major factors.\\\" Today you say the assessment depends significantly on how long supply chains take to improve—could you explain how you now weigh supply-chain bottlenecks relative to the war and other factors?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2131,
+    "completionTokens": 3761,
+    "totalTokens": 5892,
+    "cost": 0.00570489,
+    "finishReason": "stop"
+  }
+}

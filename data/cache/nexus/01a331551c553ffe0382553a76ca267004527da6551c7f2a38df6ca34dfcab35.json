@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00740\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00744\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00738\",\"reason\":\"The current open-minded statement aligns with Powell's earlier commitment to carefully evaluate and consult on whether to issue a digital dollar; the other candidates address different aspects and do not conflict.\",\"followUp\":\"On 2021-02-23 you said, “So we are looking carefully, very carefully, at the question of whether we should issue a digital dollar, and it is something that central banks around the world are looking at and doing so appropriately because the technology now enables us to do that, and it also enables private sector actors to create their own kind of digital quasi-money type of instruments.” Can you confirm today that you still have no preconceived answer on whether the Fed should issue a digital dollar?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1411,
+    "completionTokens": 2228,
+    "totalTokens": 3639,
+    "cost": 0.003871125,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00417\",\"reason\":\"The current sentence restates Powell's earlier view that inflation expectations must be anchored at 2 percent for inflation to average 2 percent over time; no candidate conflicts.\",\"followUp\":\"On 2021-03-24 you said, \\\"To us that means inflation expectations need to be anchored at 2 percent, and that means that inflation has to average 2 percent over time.\\\" How are you measuring whether inflation expectations remain anchored at 2 percent today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2155,
+    "completionTokens": 2387,
+    "totalTokens": 4542,
+    "cost": 0.004326885,
+    "finishReason": "stop"
+  }
+}

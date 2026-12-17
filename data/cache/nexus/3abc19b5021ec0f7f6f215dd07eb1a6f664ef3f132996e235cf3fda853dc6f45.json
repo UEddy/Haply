@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00070\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00849\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00899\",\"reason\":\"The current sentence reiterates the budget's priority on a fairer tax system, matching Yellen's earlier statement that making tax laws fairer was central to Biden's budget tax proposals; the other candidates are only topically related.\",\"followUp\":\"In your 2021-06-16 testimony, you said, \\\"We have proposed to change the tax laws to make them much fairer on all of these dimensions, and that is central to the tax proposals President Biden has put into this budget.\\\" How does the current budget's priority on a fairer tax system carry forward that proposal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1987,
+    "completionTokens": 3790,
+    "totalTokens": 5777,
+    "cost": 0.00574731,
+    "finishReason": "stop"
+  }
+}

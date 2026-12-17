@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00418\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00889\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00226\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00880\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00281\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00480\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00226\",\"reason\":\"The current sentence is consistent with earlier statements that eliminating stepped-up basis defers tax until eventual sale, especially the farm example; no candidate conflicts.\",\"followUp\":\"On 2021-06-16 you said, \\\"Only if the farm were eventually sold would there be taxes.\\\" Does your current statement that an heir would inherit the original basis and pay taxes when the asset is eventually sold apply to family farms and small businesses in the same way?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2086,
+    "completionTokens": 4282,
+    "totalTokens": 6368,
+    "cost": 0.00648642,
+    "finishReason": "stop"
+  }
+}

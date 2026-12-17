@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00645\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00652\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00640\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00655\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00944\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00640\",\"reason\":\"The current sentence reiterates that fiscal consolidation should wait until the economy is strong and be done through a longer-term plan, consistent with Powell's earlier 'not now' statements; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.\\\" Today you said the time to do it is when the economy is strong, unemployment is low, and taxes are rolling in—what specific conditions would signal that the time has arrived?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2056,
+    "completionTokens": 3358,
+    "totalTokens": 5414,
+    "cost": 0.005100195,
+    "finishReason": "stop"
+  }
+}

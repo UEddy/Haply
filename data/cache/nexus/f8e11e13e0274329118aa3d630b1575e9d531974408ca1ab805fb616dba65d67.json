@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00951\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00143\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00455\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00138\",\"primaryConsistentId\":\"CHRG-117shrg52248-s00143\",\"reason\":\"The current sentence echoes earlier strong-recovery characterizations but conflicts with the earlier 'fragile' characterization of the same recovery.\",\"followUp\":\"On 2021-09-28 you said, \\\"We are in the midst of a fragile but rapid recovery from the pandemic-induced recession.\\\" How do you reconcile that with your current characterization of a robust recovery over the past year and a half?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2180,
+    "completionTokens": 4016,
+    "totalTokens": 6196,
+    "cost": 0.006088125,
+    "finishReason": "stop"
+  }
+}

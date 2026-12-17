@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00349\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00664\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00359\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00064\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00349\",\"reason\":\"The current sentence repeats Yellen's 2021-06-16 statement that the forecaster consensus viewed the inflation bout as temporary; the other candidates concern different economic topics.\",\"followUp\":\"On 2021-06-16, you said, 'And I think the consensus of forecasters is that this bout is temporary.' Which forecasters currently make up that consensus, and what duration do they expect?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1698,
+    "completionTokens": 1492,
+    "totalTokens": 3190,
+    "cost": 0.0028747499999999997,
+    "finishReason": "stop"
+  }
+}

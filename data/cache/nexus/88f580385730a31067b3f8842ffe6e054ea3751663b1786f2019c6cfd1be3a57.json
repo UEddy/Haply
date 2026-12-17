@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"climate change\", \"financial sector coordination\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 569,
+    "completionTokens": 244,
+    "totalTokens": 813,
+    "cost": 0.000579375,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00449\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00628\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00189\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00459\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00354\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01028\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00654\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00135\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00134\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s01028\", \"reason\": \"Powell's 'if I can stay in my role' framing while noting unfunded spending is short-term stimulative matches his earlier stance that the Fed should not play a role in fiscal policy, and no earlier statement conflicts.\", \"followUp\": \"On 2021-07-15 you said 'I did a lot of things last year that we had never done before... But I swore it off, and I do think we should go back to regular order, which is the Fed does not play a role in fiscal policies.' Given that, does your comment today that unfunded spending tends to be stimulative cross the line into fiscal policy commentary you previously swore off?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1947,
+    "completionTokens": 797,
+    "totalTokens": 2744,
+    "cost": 0.00614482,
+    "finishReason": "stop"
+  }
+}

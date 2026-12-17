@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": false, \"topics\": []}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 368,
+    "completionTokens": 30,
+    "totalTokens": 398,
+    "cost": 0.0006471999999999999,
+    "finishReason": "stop"
+  }
+}

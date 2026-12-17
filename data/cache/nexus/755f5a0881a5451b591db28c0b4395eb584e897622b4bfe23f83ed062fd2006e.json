@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00889\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00418\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00551\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00724\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00223\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00228\",\"reason\":\"Current support for eliminating stepped-up basis aligns with earlier statements calling it a loophole and unfair; no earlier statement conflicts.\",\"followUp\":\"On 2021-06-16 you said, \\\"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\\\" How do you reconcile that with the concern that eliminating stepped-up basis would impose a costly tax increase on family farms and ranches?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2050,
+    "completionTokens": 2990,
+    "totalTokens": 5040,
+    "cost": 0.004548149999999999,
+    "finishReason": "stop"
+  }
+}

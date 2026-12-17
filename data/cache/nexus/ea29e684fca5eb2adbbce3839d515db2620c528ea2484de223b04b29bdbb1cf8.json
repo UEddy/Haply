@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00959\",\"reason\":\"The current sentence echoes Yellen's earlier positive characterization of additional family support as helping children, while the other candidates concern different policies or implementation issues.\",\"followUp\":\"On 2021-03-24, you said, \\\"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\\\" How does that assessment inform your view that this is critical support to families raising children?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1143,
+    "completionTokens": 2186,
+    "totalTokens": 3329,
+    "cost": 0.003707625,
+    "finishReason": "stop"
+  }
+}

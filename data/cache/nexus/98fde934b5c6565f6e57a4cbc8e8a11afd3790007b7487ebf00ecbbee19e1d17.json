@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"monetary policy\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 561,
+    "completionTokens": 229,
+    "totalTokens": 790,
+    "cost": 0.00052227,
+    "finishReason": "stop"
+  }
+}

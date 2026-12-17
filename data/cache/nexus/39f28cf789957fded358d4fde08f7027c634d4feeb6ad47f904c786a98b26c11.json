@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"campaign finance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 356,
+    "completionTokens": 126,
+    "totalTokens": 482,
+    "cost": 0.0003225,
+    "finishReason": "stop"
+  }
+}

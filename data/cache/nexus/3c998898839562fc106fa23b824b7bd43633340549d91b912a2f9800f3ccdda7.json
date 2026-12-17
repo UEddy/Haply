@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00256\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00162\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00172\",\"reason\":\"The current sentence restates the same asset-purchase pace and substantial-progress threshold as the February 2021 statements; the other candidates concern different topics or only add context.\",\"followUp\":\"On 2021-02-23, you said, \\\"In addition, we will continue to increase our holdings of Treasury securities and agency mortgage-backed securities, at least at their current pace, until substantial further progress has been made toward our goals.\\\" Today you describe continuing increases at least at the current pace until substantial further progress toward maximum employment and price stability. Is the pace and threshold unchanged?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1991,
+    "completionTokens": 1816,
+    "totalTokens": 3807,
+    "cost": 0.0034279949999999997,
+    "finishReason": "stop"
+  }
+}

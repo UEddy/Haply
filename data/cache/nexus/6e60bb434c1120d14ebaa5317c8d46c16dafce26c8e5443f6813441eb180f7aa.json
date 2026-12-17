@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"labor market\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 397,
+    "completionTokens": 302,
+    "totalTokens": 699,
+    "cost": 0.000601875,
+    "finishReason": "stop"
+  }
+}

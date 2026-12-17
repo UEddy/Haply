@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00196\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00259\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00295\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01140\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00374\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00259\", \"primaryConsistentId\": null, \"reason\": \"Powell earlier described monetary policy as supporting housing, whereas now he identifies housing as the channel most sensitive to tightening policy, expecting moderation in housing demand and slower price increases.\", \"followUp\": \"On 2021-07-15 you said \\\"Really, the larger point is that monetary policy is supporting this, and that is something—that is a discussion we are going to be having as—on an ongoing basis.\\\" How do you reconcile that earlier support for housing with your current expectation that rate increases will moderate housing demand and slow housing price growth?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1768,
+    "completionTokens": 478,
+    "totalTokens": 2246,
+    "cost": 0.00449974,
+    "finishReason": "stop"
+  }
+}

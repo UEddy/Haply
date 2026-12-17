@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00274\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00893\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00864\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00814\",\"reason\":\"The current difficulty getting people to work is consistent with Powell's earlier statement that many people were not yet back at work; no candidate contradicts it.\",\"followUp\":\"On 2021-07-15 you said, \\\"We want to put—we want people to get back to work, and there are a lot of people who are not back to work yet.\\\" Given that you now say it is harder to get people to work, what specific labor-supply barriers in housing construction are you seeing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2200,
+    "completionTokens": 8109,
+    "totalTokens": 10309,
+    "cost": 0.012932639999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"affordable housing\", \"tax policy\", \"fiscal policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 557,
+    "completionTokens": 361,
+    "totalTokens": 918,
+    "cost": 0.000720975,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00892\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00319\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00275\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00786\",\"reason\":\"The current remark echoes Powell's earlier warning that automation may leave workers struggling to find jobs, while the other candidates concern different labor-market conditions.\",\"followUp\":\"On 2021-02-23 you said, \\\"So we may find that many of the people who are not going back to work, are not back at work now, may really struggle to find jobs because businesses are being automated.\\\" How does that earlier warning square with your statement today that workers' skills may not be up to new technological opportunities and that this has been a long-run trend?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2158,
+    "completionTokens": 2949,
+    "totalTokens": 5107,
+    "cost": 0.005190854999999999,
+    "finishReason": "stop"
+  }
+}

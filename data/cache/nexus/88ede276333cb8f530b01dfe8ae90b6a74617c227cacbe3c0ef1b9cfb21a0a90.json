@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00129\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00185\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00201\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00332\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00328\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00129\",\"reason\":\"The current sentence echoes earlier statements that the economic path depends on external factors such as the virus, while the other candidates concern different topics.\",\"followUp\":\"In your 2021-02-23 testimony, you said, \\\"The path of the economy continues to depend significantly on the course of the virus and the measures undertaken to control its spread.\\\" Today you say the ability to achieve a soft landing depends on factors outside your control. Which outside factors are most important now, and how are you accounting for them?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2117,
+    "completionTokens": 3149,
+    "totalTokens": 5266,
+    "cost": 0.004786784999999999,
+    "finishReason": "stop"
+  }
+}

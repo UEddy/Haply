@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00937\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00351\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00217\",\"reason\":\"The current sentence aligns with Yellen’s earlier statement that the President’s legislation would help families meet burdensome costs; no candidate conflicts.\",\"followUp\":\"On 2021-11-30, you said, \\\"These are some of the most burdensome items in family budgets, ones that have risen more rapidly than the general level of prices over time, and the bill will help families meet those burdensome expenditures.\\\" How do the clean energy and prescription drug elements you cite today fit with that earlier description of the legislation’s cost relief?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2278,
+    "completionTokens": 2844,
+    "totalTokens": 5122,
+    "cost": 0.00433086,
+    "finishReason": "stop"
+  }
+}

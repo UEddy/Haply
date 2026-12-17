@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00397\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00763\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00249\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00397\",\"reason\":\"The current sentence echoes Powell's earlier nationwide strong housing-price characterization and adds an expectation of moderation, with no conflict.\",\"followUp\":\"On 2021-07-15 you said, \\\"Price increases are very strong in housing, and it is right across the country.\\\" Today you describe a very hot housing market nationwide and say prices should stop rising so fast as demand moderates—what evidence are you seeing that demand is moderating enough to slow price increases?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2000,
+    "completionTokens": 2450,
+    "totalTokens": 4450,
+    "cost": 0.003737775,
+    "finishReason": "stop"
+  }
+}

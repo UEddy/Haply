@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00827\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00828\",\"reason\":\"The current sentence aligns with earlier statements that the IRS has been starved of resources over the last decade; the tax-gap statements are unrelated.\",\"followUp\":\"On 2021-11-30, you said, \\\"And the IRS has been starved of resources over the last decade, so that they are not able to conduct meaningful audits of either high-income individuals or complex partnerships or corporations.\\\" How does that decade-long resource starvation connect to the decades of underfunding you describe today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1875,
+    "completionTokens": 3774,
+    "totalTokens": 5649,
+    "cost": 0.00635163,
+    "finishReason": "stop"
+  }
+}

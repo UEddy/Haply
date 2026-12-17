@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00688\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01026\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00310\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00301\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg55794-s00131\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00350\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00267\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01188\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00346\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg52248-s00267\", \"primaryConsistentId\": \"CHRG-117shrg47083-s00421\", \"reason\": \"The current sentence reasserts the March 2021 'transitory or temporary' characterization verbatim, while Powell had earlier said it was time to retire the word 'transitory,' so that earlier retirement is walked back.\", \"followUp\": \"On 2021-11-30 you said 'I think it is probably a good time to retire that word and try to explain more clearly what we mean' — why are you now, a year later, telling us your view is unchanged and that inflation pressures are 'transitory or temporary'?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1918,
+    "completionTokens": 590,
+    "totalTokens": 2508,
+    "cost": 0.00520026,
+    "finishReason": "stop"
+  }
+}

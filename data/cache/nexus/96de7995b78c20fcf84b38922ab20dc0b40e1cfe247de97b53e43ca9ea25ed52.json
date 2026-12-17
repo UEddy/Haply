@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00830\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00617\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00830\",\"reason\":\"The current $80 billion IRS funding request is consistent with Yellen's earlier statements that IRS resources are needed to ensure taxes due are paid; no candidate conflicts.\",\"followUp\":\"On 2021-11-30, you said, 'These are very important resources that are needed to make sure that the wealthiest individuals and corporations particularly comply with the tax laws and pay their fair share what is due.' Do you still support that same resource request, and how does the $80 billion you now urge Congress to approve ensure that people pay the taxes that are due?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2179,
+    "completionTokens": 5012,
+    "totalTokens": 7191,
+    "cost": 0.007581749999999999,
+    "finishReason": "stop"
+  }
+}

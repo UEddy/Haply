@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00509\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00553\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00509\",\"reason\":\"The current sentence concerns the Child Tax Credit's impact, and only candidates 2 and 7 address that subject consistently, with no changed position.\",\"followUp\":\"On 2021-06-16 you said, \\\"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\\\" Given that the payments expire at the end of the year, do you still support continuing the expanded Child Tax Credit?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1809,
+    "completionTokens": 2206,
+    "totalTokens": 4015,
+    "cost": 0.003987375,
+    "finishReason": "stop"
+  }
+}

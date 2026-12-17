@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00375\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00170\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00375\",\"reason\":\"The current sentence is consistent with earlier statements that the Fed has and will use its tools to address inflation and restore price stability, and it does not conflict with any earlier statement.\",\"followUp\":\"On 2021-11-30, you said, \\\"We will use our tools to make sure that higher inflation does not become entrenched.\\\" Today you say you have the tools and resolve to restore price stability; what specific tools and judgment are you relying on to accomplish that task?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1606,
+    "completionTokens": 3730,
+    "totalTokens": 5336,
+    "cost": 0.0056548200000000005,
+    "finishReason": "stop"
+  }
+}

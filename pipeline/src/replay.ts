@@ -102,6 +102,7 @@ interface SentenceEvent {
     totalTokens: number;
     ms: number;
     cost: number | null;
+    cached: boolean;
   };
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   escalated: boolean;
@@ -118,6 +119,19 @@ interface SentenceEvent {
     totalTokens: number;
     ms: number;
     cost: number | null;
+    cached: boolean;
+  };
+  check: null | {
+    standsTogether: boolean;
+    reason: string;
+    modelRequested: string;
+    modelServed: string;
+    promptTokens: number;
+    completionTokens: number;
+    totalTokens: number;
+    ms: number;
+    cost: number | null;
+    cached: boolean;
   };
   outcome: string;
   outcomeLabel: string | null;
@@ -125,6 +139,7 @@ interface SentenceEvent {
   card: Card | null;
   cardIndex: number | null;
   beatsTheAnswer: boolean | null;
+  allCallsUncached: boolean;
   msTotal: number;
   msToCard: number | null;
   promptTokens: number;
@@ -222,6 +237,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
 
     const screen = processed.screen;
     const judgeRecord = processed.judgeRecord;
+    const checkRecord = processed.check?.record ?? null;
     let beatsTheAnswer: boolean | null = null;
     let cardIndex: number | null = null;
     let outcomeLabel: string | null = null;
@@ -254,6 +270,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         totalTokens: screen.record.totalTokens,
         ms: screen.record.ms,
         cost: screen.record.cost,
+        cached: screen.record.cached,
       },
       candidates: processed.scoredCandidates,
       escalated: processed.escalated,
@@ -271,6 +288,21 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             totalTokens: judgeRecord.totalTokens,
             ms: judgeRecord.ms,
             cost: judgeRecord.cost,
+            cached: judgeRecord.cached,
+          }
+        : null,
+      check: processed.check
+        ? {
+            standsTogether: processed.check.standsTogether,
+            reason: processed.check.reason,
+            modelRequested: checkRecord?.modelRequested ?? "",
+            modelServed: checkRecord?.modelServed ?? "",
+            promptTokens: checkRecord?.promptTokens ?? 0,
+            completionTokens: checkRecord?.completionTokens ?? 0,
+            totalTokens: checkRecord?.totalTokens ?? 0,
+            ms: checkRecord?.ms ?? 0,
+            cost: checkRecord?.cost ?? null,
+            cached: checkRecord?.cached ?? false,
           }
         : null,
       outcome: processed.outcome,
@@ -279,12 +311,25 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       card: processed.card,
       cardIndex,
       beatsTheAnswer,
+      allCallsUncached:
+        !screen.record.cached &&
+        !(judgeRecord?.cached ?? false) &&
+        !(checkRecord?.cached ?? false),
       msTotal: processed.msTotal,
       msToCard: processed.card?.msToCard ?? null,
-      promptTokens: screen.record.promptTokens + (judgeRecord?.promptTokens ?? 0),
-      completionTokens: screen.record.completionTokens + (judgeRecord?.completionTokens ?? 0),
-      totalTokens: screen.record.totalTokens + (judgeRecord?.totalTokens ?? 0),
-      cost: sumCosts([screen.record, judgeRecord]),
+      promptTokens:
+        screen.record.promptTokens +
+        (judgeRecord?.promptTokens ?? 0) +
+        (checkRecord?.promptTokens ?? 0),
+      completionTokens:
+        screen.record.completionTokens +
+        (judgeRecord?.completionTokens ?? 0) +
+        (checkRecord?.completionTokens ?? 0),
+      totalTokens:
+        screen.record.totalTokens +
+        (judgeRecord?.totalTokens ?? 0) +
+        (checkRecord?.totalTokens ?? 0),
+      cost: sumCosts([screen.record, judgeRecord, checkRecord]),
     };
     results[index] = event;
   };
@@ -312,9 +357,13 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
   for (const c of cards) {
     cardsByLabel[c.label] = (cardsByLabel[c.label] ?? 0) + 1;
   }
-  const msSorted = cards.map((c) => c.msToCard).sort((a, b) => a - b);
+  const uncachedCardEvents = events.filter((e) => e.card !== null && e.allCallsUncached);
+  const msSorted = uncachedCardEvents
+    .map((e) => e.msToCard)
+    .filter((x): x is number => x !== null)
+    .sort((a, b) => a - b);
   const escalatedCount = events.filter((e) => e.escalated).length;
-  const beatsCount = events.filter((e) => e.beatsTheAnswer === true).length;
+  const beatsCount = uncachedCardEvents.filter((e) => e.beatsTheAnswer === true).length;
 
   const runEnd = Date.now();
   const afterRange = usageRangeAround(runStart, runEnd);
@@ -342,7 +391,9 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     p50MsToCard: percentile(msSorted, 0.5),
     p95MsToCard: percentile(msSorted, 0.95),
     cardsBeatingAnswer: beatsCount,
-    shareCardsBeatAnswer: cards.length > 0 ? beatsCount / cards.length : null,
+    shareCardsBeatAnswer:
+      uncachedCardEvents.length > 0 ? beatsCount / uncachedCardEvents.length : null,
+    cardsTimedCount: uncachedCardEvents.length,
     totalCost,
     perCallCostSum: stats.costSum,
     simulatedDurationSeconds: durationSeconds,
@@ -357,6 +408,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       completionTokens: stats.completionTokens,
       totalTokens: stats.totalTokens,
       calls: stats.calls,
+      cachedCalls: stats.cachedCalls,
+      uncachedCalls: stats.uncachedCalls,
     },
     usageSavings: {
       before: usageBefore,

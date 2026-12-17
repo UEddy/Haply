@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00959\",\"reason\":\"The current sentence echoes Yellen's earlier statement that additional support helps children succeed in the long run; the other candidates concern different subjects.\",\"followUp\":\"On 2021-03-24, you said, \\\"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\\\" How does that connect to your statement today that quality childcare influences the course of children's success over their whole lives?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1424,
+    "completionTokens": 1355,
+    "totalTokens": 2779,
+    "cost": 0.0025665,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00938\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00935\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00971\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01224\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00936\",\"reason\":\"The current statement endorses moving to renewables over the medium term, consistent with Yellen's earlier description of the administration's clean electricity plan to shift the electricity sector to renewables by 2035; the other candidates are only loosely related or about different subjects.\",\"followUp\":\"On 2021-09-28, you said, 'And he has proposed a clean electricity plan that would, by 2035, shift entirely the electricity sector to reliance on renewables.' Given your statement today that we absolutely need to move to renewables over the medium term, how do you assess the near-term supply effects of reducing oil and gas tax incentives?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1844,
+    "completionTokens": 2102,
+    "totalTokens": 3946,
+    "cost": 0.0038445,
+    "finishReason": "stop"
+  }
+}

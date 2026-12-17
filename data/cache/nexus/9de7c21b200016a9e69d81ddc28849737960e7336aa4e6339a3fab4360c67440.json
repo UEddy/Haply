@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00438\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01005\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00310\",\"reason\":\"The current sentence restates the earlier view that base effects are temporary, matching Powell's prior sworn characterization.\",\"followUp\":\"On 2021-02-23 you said, \\\"That will be a temporary effect, and it will not really signal anything.\\\" How does that square with your statement today that inflation is being temporarily boosted by base effects?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2271,
+    "completionTokens": 2850,
+    "totalTokens": 5121,
+    "cost": 0.00433944,
+    "finishReason": "stop"
+  }
+}

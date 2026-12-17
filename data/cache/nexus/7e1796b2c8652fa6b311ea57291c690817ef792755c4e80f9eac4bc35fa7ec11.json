@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01086\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01058\",\"reason\":\"The current sentence identifies cyber risk as the issue Powell loses sleep over, matching his earlier statement that it is the thing he worries most about; the other candidates concern different financial-stability topics.\",\"followUp\":\"On 2021-07-15, you said: \\\"And we have not had to face a significant cyberevent from a financial stability standpoint, and I hope we do not, but that is the thing I worry the most about.\\\" Today you say cyber risk is the one you tend to lose sleep over—what specific cyber risk or scenario currently concerns you most?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1835,
+    "completionTokens": 1836,
+    "totalTokens": 3671,
+    "cost": 0.003436245,
+    "finishReason": "stop"
+  }
+}

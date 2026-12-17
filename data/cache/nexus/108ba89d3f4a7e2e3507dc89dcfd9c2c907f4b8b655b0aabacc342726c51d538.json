@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00440\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"consistent\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00440\",\"primaryConsistentId\":\"CHRG-117shrg47083-s00416\",\"reason\":\"Powell's discomfort with inflation well above 2% conflicts with his earlier 'good problem to have' characterization of reopening price pressure, while it aligns with his commitment to the 2% target.\",\"followUp\":\"On 2021-02-23, you said, \\\"A good problem to have.\\\" Today you say you are not comfortable with inflation well above 2 percent. What changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2422,
+    "completionTokens": 2914,
+    "totalTokens": 5336,
+    "cost": 0.00521751,
+    "finishReason": "stop"
+  }
+}

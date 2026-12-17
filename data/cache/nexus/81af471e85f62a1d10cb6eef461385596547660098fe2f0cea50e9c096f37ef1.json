@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"monetary policy\", \"asset prices\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 499,
+    "completionTokens": 170,
+    "totalTokens": 669,
+    "cost": 0.0004421249999999999,
+    "finishReason": "stop"
+  }
+}

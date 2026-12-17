@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00489\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00426\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00191\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00191\",\"reason\":\"The current sentence echoes Powell's earlier statement that high inflation burdens lower-income people; the other candidates concern different topics or claims.\",\"followUp\":\"On 2021-11-30 you said, \\\"We understand that high inflation imposes significant burdens, especially on those less able to meet the higher costs of essentials like food, housing, and transportation.\\\" How are you weighing those burdens now against the risk that tightening slows other parts of the economy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2090,
+    "completionTokens": 1940,
+    "totalTokens": 4030,
+    "cost": 0.00366141,
+    "finishReason": "stop"
+  }
+}

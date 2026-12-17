@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial sector coordination\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 520,
+    "completionTokens": 814,
+    "totalTokens": 1334,
+    "cost": 0.0012726749999999998,
+    "finishReason": "stop"
+  }
+}

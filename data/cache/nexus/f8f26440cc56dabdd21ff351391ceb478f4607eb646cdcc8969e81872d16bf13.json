@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00988\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00189\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00202\",\"reason\":\"The current sentence reiterates that the Delta surge slowed economic progress, matching Powell's September statement that the Delta variant was slowing the recovery; no earlier position is contradicted.\",\"followUp\":\"On 2021-09-28 you said, \\\"The Delta variant has led to a surge in cases, causing human suffering and slowing the recovery.\\\" Today you describe the Delta rise as temporarily slowing progress this past summer—what evidence shows the slowdown was temporary?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1915,
+    "completionTokens": 3011,
+    "totalTokens": 4926,
+    "cost": 0.00457827,
+    "finishReason": "stop"
+  }
+}

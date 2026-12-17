@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00379\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00416\",\"reason\":\"The current sentence reiterates a strong commitment to getting inflation to 2 percent, matching the earlier commitment to inflation at 2 percent over time; the other candidates concern different subjects or only overlap topically.\",\"followUp\":\"On 2021-03-24 you said, \\\"It is half of our mandate, so we are strongly committed to inflation at 2 percent over time.\\\" Today you say you are strongly committed to getting inflation down to 2 percent but will be flexible as data come in—how do you reconcile that flexibility with your earlier commitment to inflation averaging 2 percent over time?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1922,
+    "completionTokens": 2315,
+    "totalTokens": 4237,
+    "cost": 0.00419325,
+    "finishReason": "stop"
+  }
+}

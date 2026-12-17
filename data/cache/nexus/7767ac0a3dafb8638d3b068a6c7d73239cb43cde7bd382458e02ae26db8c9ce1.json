@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00561\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00811\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00462\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00462\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00887\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00561\",\"reason\":\"The current full-payment claim matches Yellen's earlier statement that the proposal was fully paid for or more than fully paid for.\",\"followUp\":\"On 2021-11-30, you said, \\\"",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1819,
+    "completionTokens": 2400,
+    "totalTokens": 4219,
+    "cost": 0.00422406,
+    "finishReason": "length"
+  }
+}

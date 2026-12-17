@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00338\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01013\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00323\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00338\",\"primaryConsistentId\":\"s01013\",\"reason\":\"The current statement says high inflation requires both strong demand and supply constraints, consistent with the earlier demand-hit-supply-constraints statement but conflicting with the earlier statement that inflation was not tied to a tight labor market or tight economy.\",\"followUp\":\"On 2021-07-15 you said, \\\"And it is also not tied to, you know, the things that inflation is usually tied to, which is a tight labor market, a tight economy, that kind of thing.\\\" How do you reconcile that with your statement today that high inflation could not occur without strong demand and labor-market supply issues reflected in high wages?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2207,
+    "completionTokens": 4074,
+    "totalTokens": 6281,
+    "cost": 0.006938625,
+    "finishReason": "stop"
+  }
+}

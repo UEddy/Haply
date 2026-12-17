@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00610\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00315\",\"reason\":\"The current statement characterizes 2.2–2.3% forecasts as above the last 30 years but not high, consistent with the earlier statement that inflation averaged below 2% for over 25 years.\",\"followUp\":\"On 2021-02-23 you said, \\\"We have averaged less than 2 percent inflation for more than the last 25 years.\\\" Today you said the 2.3 and 2.2 percent forecasts are higher than for the last 30 years but not that high. How should we understand that comparison?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1882,
+    "completionTokens": 6231,
+    "totalTokens": 8113,
+    "cost": 0.010022849999999998,
+    "finishReason": "stop"
+  }
+}

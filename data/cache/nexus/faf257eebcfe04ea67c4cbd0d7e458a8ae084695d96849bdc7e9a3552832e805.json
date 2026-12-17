@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52248-s00407\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01055\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00127\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00606\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00349\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00278\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00699\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00349\", \"primaryConsistentId\": null, \"reason\": \"Powell earlier expected China-related disruptions to bring somewhat slower growth, but now says China is emerging from lockdowns and growth is picking up, stepping away from that earlier expectation.\", \"followUp\": \"In March 2021 you said \\\"The sense of it, though, really is that there will be a little bit slower growth and maybe some modest upward pressure on prices of those goods, but that should be something that is temporary\\\" (2021-03-24); given that China's growth is now picking up, do you still expect those price pressures to prove temporary, or has that expectation changed?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2004,
+    "completionTokens": 709,
+    "totalTokens": 2713,
+    "cost": 0.005846540000000001,
+    "finishReason": "stop"
+  }
+}

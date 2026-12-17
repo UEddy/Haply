@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00800\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00405\",\"reason\":\"Powell now says the Fed is lowering demand while allowing supply to recover, aligning with his earlier expectation that bottlenecks would abate over time but contrasting with his earlier call to keep supporting the economy with patience.\",\"followUp\":\"On 2021-02-23 you said, 'Beyond that, I just think it is up to us to continue what we can do to support the economy, really, with some patience in order so that they will have time to get across.' How do you reconcile that with saying today that you are trying to lower demand while giving the supply side time to recover?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1726,
+    "completionTokens": 5835,
+    "totalTokens": 7561,
+    "cost": 0.00881322,
+    "finishReason": "stop"
+  }
+}

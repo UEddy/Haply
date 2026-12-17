@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"fiscal policy\", \"treasury market functioning\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 424,
+    "completionTokens": 347,
+    "totalTokens": 771,
+    "cost": 0.00067656,
+    "finishReason": "stop"
+  }
+}

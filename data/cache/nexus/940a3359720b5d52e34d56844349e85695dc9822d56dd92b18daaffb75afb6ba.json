@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00688\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00942\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00302\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00688\",\"reason\":\"The current sentence repeats the earlier characterization that the identified inflation factors are temporary, with no walk-back shown.\",\"followUp\":\"On 2021-07-15 you said, \\\"So—and we think that those things are clearly temporary.\\\" Which specific inflation drivers are you still describing as clearly temporary today, and what has changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1579,
+    "completionTokens": 5008,
+    "totalTokens": 6587,
+    "cost": 0.00757125,
+    "finishReason": "stop"
+  }
+}

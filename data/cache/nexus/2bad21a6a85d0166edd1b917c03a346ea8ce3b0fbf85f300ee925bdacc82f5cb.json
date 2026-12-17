@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00206\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00722\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00206\",\"reason\":\"The current sentence is consistent with Yellen's earlier statements that the tax gap is huge and estimated around $7 trillion over the next decade; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said, \\\"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\\\" Today you describe a huge tax gap estimated at $7 trillion—is that the same estimate, and over what period?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1994,
+    "completionTokens": 3018,
+    "totalTokens": 5012,
+    "cost": 0.00458973,
+    "finishReason": "stop"
+  }
+}

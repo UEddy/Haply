@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00308\",\"reason\":\"The current statement is consistent with Powell's February forecast that inflation readings would move up as base effects dropped out; the other candidates are unrelated or only topical.\",\"followUp\":\"On 2021-02-23 you said, 'First, as the very low readings of last March and April drop out of the 12-month calculation as we move forward this year, we expect readings on inflation to move up.' How does that base-effect expectation inform your view that inflation will remain elevated in coming months before moderating?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2068,
+    "completionTokens": 6047,
+    "totalTokens": 8115,
+    "cost": 0.00980337,
+    "finishReason": "stop"
+  }
+}

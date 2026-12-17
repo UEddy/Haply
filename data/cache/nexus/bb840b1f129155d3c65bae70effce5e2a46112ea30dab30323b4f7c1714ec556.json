@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00301\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s01038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00493\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00645\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00301\",\"primaryConsistentId\":null,\"reason\":\"The current sentence retracts Powell's earlier expectation that inflation would decline as supply blockages abated, most directly contradicting his 2021-09-28 statement 'We do believe that it will.'\",\"followUp\":\"On 2021-09-28, you said, 'We do believe that it will.' You now say you no longer believe that and were wrong to say it would—what specifically changed in your assessment of supply blockages and inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1690,
+    "completionTokens": 2950,
+    "totalTokens": 4640,
+    "cost": 0.00448545,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00418\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00622\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00150\",\"reason\":\"Yellen's current agreement with the senator's Child Tax Credit poverty and hunger claims aligns with her earlier statement that expanded payments reduced child food insecurity; no candidate conflicts.\",\"followUp\":\"On 2021-11-30 you said, \\\"Families are using these funds for essential needs like food, and in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.\\\" Today you agreed with the senator's statement that the expansion reduced hunger by 25 percent; which figure should Congress rely on, and why?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2224,
+    "completionTokens": 2666,
+    "totalTokens": 4890,
+    "cost": 0.004063455,
+    "finishReason": "stop"
+  }
+}

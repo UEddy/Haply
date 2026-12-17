@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00479\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00199\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00702\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01188\",\"reason\":\"The current sentence echoes Powell's earlier characterization of identified factors as temporary and expected to abate over time; the other candidates concern different inflation drivers, uncertainty, or policy points.\",\"followUp\":\"On 2021-07-15 you said, \\\"We can identify a half-dozen things just like that, and they look very much like temporary factors that will abate over time.\\\" Today you say factors outside your control tend to wash out over time. Which factors are you referring to now, and what is your current timetable for them to wash out?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1888,
+    "completionTokens": 2116,
+    "totalTokens": 4004,
+    "cost": 0.0038246699999999996,
+    "finishReason": "stop"
+  }
+}

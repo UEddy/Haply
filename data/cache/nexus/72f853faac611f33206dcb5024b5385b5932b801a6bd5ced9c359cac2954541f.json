@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00326\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00955\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00197\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01065\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00204\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00222\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01074\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52248-s00192\",\n  \"reason\": \"The current sentence reaffirms the same price-stability commitment as the strongest prior statement, and no earlier statement is contradicted.\",\n  \"followUp\": \"On 2021-11-30 you said, 'We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched.' Today you say you are determined to take the measures necessary to restore price stability—what specific measures are you prepared to take now?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1685,
+    "completionTokens": 4561,
+    "totalTokens": 6246,
+    "cost": 0.0074638199999999995,
+    "finishReason": "stop"
+  }
+}

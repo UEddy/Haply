@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00488\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00488\",\"reason\":\"The current statement is consistent with earlier remarks that the inflation trend was lower while inflation remained high, and no candidate shows a clear walk-back.\",\"followUp\":\"On 2021-11-30 you said, \\\"But for now we have lower inflation trend.\\\" How do you reconcile that with today's statement that inflation has been running lower over the last four or five months but is still far too high?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2112,
+    "completionTokens": 6491,
+    "totalTokens": 8603,
+    "cost": 0.009800115,
+    "finishReason": "stop"
+  }
+}

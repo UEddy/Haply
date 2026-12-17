@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00519\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01024\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00193\",\"reason\":\"The current statement that the U.S. recovery is further advanced is broadly consistent with Powell's earlier statement that the recovery had progressed more quickly than expected; the other candidates are only topically related or about different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"The recovery has progressed more quickly than generally expected and looks to be strengthening.\\\" How does that compare with your statement today that we are further advanced in our recovery relative to near-peer economies?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1878,
+    "completionTokens": 3120,
+    "totalTokens": 4998,
+    "cost": 0.0047418600000000005,
+    "finishReason": "stop"
+  }
+}

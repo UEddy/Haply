@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00765\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00333\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00971\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00444\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00922\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00765\",\"reason\":\"The current sentence reiterates that the beneficial ownership database needs funding, matching Yellen's 2021-06-16 statement; the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16, you said: 'Part of it is to build the beneficial ownership database, which was authorized by the NDAA Act since the beginning, but it needs funds in order to do that.' What specific full funding level for building that database are you requesting for fiscal 2023, and how does the $22 million in additional FinCEN funding fit into that request?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1976,
+    "completionTokens": 1878,
+    "totalTokens": 3854,
+    "cost": 0.003558,
+    "finishReason": "stop"
+  }
+}

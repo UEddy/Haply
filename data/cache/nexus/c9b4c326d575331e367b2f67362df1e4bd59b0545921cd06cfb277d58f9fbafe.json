@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00558\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00761\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01067\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01062\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01067\",\"reason\":\"The current sentence echoes Yellen's earlier statement that ARP state and local funds can be used for housing affordability; the other candidates concern different programs or aspects.\",\"followUp\":\"On 2021-11-30, you said, \\\"The funds that were made available to State and local governments in the ARP can also be used to address longer-term problems with respect to housing affordability.\\\" How are you encouraging states to use those funds to boost affordable housing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1816,
+    "completionTokens": 2231,
+    "totalTokens": 4047,
+    "cost": 0.0040275,
+    "finishReason": "stop"
+  }
+}

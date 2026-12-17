@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00959\",\"reason\":\"The current sentence echoes Yellen's earlier statement that additional support helps children, while the other candidates concern different policy subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\\\" How does that long-run success rationale inform your view of making the Child Tax Credit permanent?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1311,
+    "completionTokens": 1030,
+    "totalTokens": 2341,
+    "cost": 0.002036625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00824\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00516\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00750\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00757\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00562\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00516\",\"reason\":\"The current openness to improving the process is consistent with the earlier commitment to identifying diverse candidates in leadership search processes, with no contradiction among the other statements.\",\"followUp\":\"On 2021-11-30, you said: \\\"And it is essential, we believe, that diverse candidates be identified and be given every chance to do well and win those processes as they go forward.\\\" What specific process changes are you open to now to broaden the array of voices in Fed leadership?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2016,
+    "completionTokens": 6825,
+    "totalTokens": 8841,
+    "cost": 0.010989825,
+    "finishReason": "stop"
+  }
+}

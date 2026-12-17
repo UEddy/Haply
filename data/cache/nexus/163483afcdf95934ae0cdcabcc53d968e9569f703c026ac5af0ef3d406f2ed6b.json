@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00959\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00934\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00190\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00975\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00200\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00958\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00659\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00843\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00221\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00651\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00959\", \"reason\": \"Powell's current claim that the banking system is strong, well-capitalized, and better at managing risks than before the global financial crisis directly matches his earlier sworn statements about a highly capitalized, well-fortified banking system.\", \"followUp\": \"On 2021-09-28 you said \\\"We have a very highly capitalized banking system, one that is much better at measuring its risks, so that more traditional—making bad loans, losing money, and things like that, that will happen, but the banks are really well fortified against that.\\\" Given the Fed's rapid rate increases, does that assessment still hold for the parts of capital markets outside the banking system?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2029,
+    "completionTokens": 477,
+    "totalTokens": 2506,
+    "cost": 0.004851619999999999,
+    "finishReason": "stop"
+  }
+}

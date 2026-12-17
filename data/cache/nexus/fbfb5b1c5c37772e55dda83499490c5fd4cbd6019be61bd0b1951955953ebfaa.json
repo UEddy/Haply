@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"diversity and inclusion\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 541,
+    "completionTokens": 352,
+    "totalTokens": 893,
+    "cost": 0.0007073549999999999,
+    "finishReason": "stop"
+  }
+}

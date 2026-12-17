@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00305\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00235\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00722\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00069\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00476\",\"reason\":\"The current long-term deficit-reduction claim aligns with Yellen's earlier statement that the budget is paid for over 15 years; the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16 you said, \\\"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\\\" How does that relate to your statement that beyond a 10-year horizon the package will improve tax collections and reduce deficits substantially?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1716,
+    "completionTokens": 3592,
+    "totalTokens": 5308,
+    "cost": 0.005448644999999999,
+    "finishReason": "stop"
+  }
+}

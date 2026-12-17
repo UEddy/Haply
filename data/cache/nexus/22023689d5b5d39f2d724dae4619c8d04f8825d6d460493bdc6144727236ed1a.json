@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"community development\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 555,
+    "completionTokens": 274,
+    "totalTokens": 829,
+    "cost": 0.000591195,
+    "finishReason": "stop"
+  }
+}

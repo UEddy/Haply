@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00967\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00938\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00940\",\"reason\":\"The current statement aligns with Yellen's earlier cost-focused claim that clean-energy policy would not raise typical family energy costs; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28 you said, \\\"Well, that is certainly something we would want to avoid, and I do not believe that the President’s program is going to lead to increases in the cost of energy for the typical family.\\\" Do you still hold that view, and how does it relate to your current statement that investments in renewables are necessary to bring down utility bills?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2136,
+    "completionTokens": 5907,
+    "totalTokens": 8043,
+    "cost": 0.008924295,
+    "finishReason": "stop"
+  }
+}

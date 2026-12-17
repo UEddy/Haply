@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00300\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00188\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00844\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01124\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00221\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01013\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00184\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00300\", \"reason\": \"The current statement repeats Powell's long-standing framing that inflation reflects demand exceeding supply and that Fed tools can moderate demand while supply recovers, matching his earlier sworn statements.\", \"followUp\": \"On 2021-09-28 you said \\\"And this is really a mismatch between demand and supply, and we need those supply blockages to alleviate, to abate before inflation can come down.\\\" Nearly a year later, why have supply blockages still not abated, and how much of today's inflation do you now attribute to demand rather than supply?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2434,
+    "completionTokens": 669,
+    "totalTokens": 3103,
+    "cost": 0.0063511999999999996,
+    "finishReason": "stop"
+  }
+}

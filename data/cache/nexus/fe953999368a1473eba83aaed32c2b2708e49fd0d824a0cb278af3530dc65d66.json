@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00826\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00205\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01095\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00826\",\"reason\":\"The current sentence repeats Yellen's earlier characterization of the tax gap as enormous; the remaining candidates address composition, causes, or remedies rather than the same claim.\",\"followUp\":\"On 2021-11-30, you said, \\\"Sir, we have an enormous tax gap.\\\" What is your current estimate of the size of that gap, and how would the administration's enforcement proposals reduce it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1984,
+    "completionTokens": 2325,
+    "totalTokens": 4309,
+    "cost": 0.0042315,
+    "finishReason": "stop"
+  }
+}

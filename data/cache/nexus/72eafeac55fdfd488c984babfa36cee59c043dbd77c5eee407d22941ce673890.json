@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01112\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01112\",\"reason\":\"The current 'under siege' characterization is consistent with the earlier statement that resource declines and the pandemic put special strains on the IRS; the other candidates are only topically related.\",\"followUp\":\"On 2021-06-16 you said, \\\"The decrease over the last decade of about 20 percent in real terms of resources, and more recently the pandemic, has put special strains on the IRS.\\\" When you say today that the IRS is under siege, are you referring to those same resource and pandemic strains?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1759,
+    "completionTokens": 1724,
+    "totalTokens": 3483,
+    "cost": 0.003245625,
+    "finishReason": "stop"
+  }
+}

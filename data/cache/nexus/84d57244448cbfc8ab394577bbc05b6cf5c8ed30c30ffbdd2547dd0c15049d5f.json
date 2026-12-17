@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00461\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00235\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00355\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00857\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00204\",\"reason\":\"The current statement aligns with earlier claims that the Child Tax Credit reduced child poverty and financial insecurity, and no earlier statement conflicts with the claim about its inflation contribution.\",\"followUp\":\"On 2021-06-16 you said, \\\"And we really need to do that in order to assist hardworking low-income families, for example with the Child Tax Credit that you mentioned that is working now to reduce child poverty by almost 50 percent and give children and families the opportunities they need to succeed in America, and to get ahead.\\\" How does that nearly 50 percent reduction compare with the dramatic reduction in childhood poverty and financial insecurity you describe today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2281,
+    "completionTokens": 2378,
+    "totalTokens": 4659,
+    "cost": 0.00435843,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00262\",\"reason\":\"The current sentence is consistent with earlier statements that IRS under-resourcing for auditors contributes to the tax gap; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said, “We have proposed an increase in mandatory spending because the IRS really does not have the kind of budget certainty that it needs to undertake long-term programs of modernization of their technology, and hiring and training and retaining the qualified cadre of staff that are needed to improve their audit performance, and trying to close the tax gap.” Given your statement today that the tax gap partly exists because the IRS has been deprived of revenue to hire auditors, how would the proposed mandatory spending address that hiring shortfall while using the information the IRS already has?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2107,
+    "completionTokens": 6277,
+    "totalTokens": 8384,
+    "cost": 0.00947871,
+    "finishReason": "stop"
+  }
+}

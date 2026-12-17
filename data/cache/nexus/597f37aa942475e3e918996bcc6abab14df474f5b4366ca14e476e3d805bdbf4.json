@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"housing market\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 507,
+    "completionTokens": 357,
+    "totalTokens": 864,
+    "cost": 0.00070137,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00836\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00506\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00487\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00221\",\"reason\":\"The current sentence reaffirms that pandemic experience validates financial-system and bank strength/capital, matching Powell's earlier statement that banks proved resilient with higher capital; no candidate conflicts.\",\"followUp\":\"On 2021-02-23 you said, \\\"As a separate matter, as you know, we intervene to require the banks to limit their dividend growth to zero and also to limit their share buybacks, and the result of what you see now is a banking system that has higher capital than it did going into the pandemic, and particularly for the largest banks, and one where the banks have taken very large reserves against losses and so have proven themselves pretty resilient.\\\" How does the experience of the pandemic bear that out now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2190,
+    "completionTokens": 3319,
+    "totalTokens": 5509,
+    "cost": 0.0050427,
+    "finishReason": "stop"
+  }
+}
