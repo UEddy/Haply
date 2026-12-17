@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00439\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00328\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00198\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00196\",\"reason\":\"The current sentence restates the same pandemic/reopening supply-demand explanation for higher prices seen in the September 2021 inflation statement, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-09-28 you said, \\\"As the economy continues to reopen, we are seeing upward pressure on prices, particularly due to supply bottlenecks in some sectors.\\\" Do you still attribute the current higher prices to those pandemic-related supply and demand imbalances?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2131,
+    "completionTokens": 4036,
+    "totalTokens": 6167,
+    "cost": 0.006853125,
+    "finishReason": "stop"
+  }
+}

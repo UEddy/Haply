@@ -24,7 +24,7 @@ Haply's card shows his words to the same committee on Jul 15, 2021: "So—and we
 
 1. **Corpus.** Hearing transcripts come from govinfo.gov (U.S. Government Publishing Office). Each sentence is kept with its speaker and printed page number. Written questions for the record are kept apart from spoken testimony.
 2. **Screen every sentence.** Each sentence the official speaks goes to Fireworks Nexus with the model set to Nexus Auto, which decides whether it states a position.
-3. **Escalate what states a position.** Only sentences that state a position are compared with the official's earlier sworn sentences on the same topic; in the Nov 30, 2021 replay, 132 of 215 screened sentences (61.4%) went to the judge.
+3. **Escalate what states a position.** Only sentences that state a position are compared with the official's earlier sworn sentences on the same topic; in the Nov 30, 2021 replay, 131 of 215 screened sentences (60.9%) went to the judge.
 4. **Gate.** Both quotes are checked character for character against the transcript, and the speaker must match. Anything else is dropped.
 5. **Card.** The card shows both quotes with date, hearing and page, a link to the govinfo PDF, and a drafted follow-up question.
 
@@ -34,12 +34,13 @@ Haply records, for every call, which model Nexus Auto served, the tokens used, t
 
 Every number here comes from [`data/evals/report.md`](data/evals/report.md).
 
-**The Nov 30, 2021 replay.** One uncached run on Dec 17, 2026. It is the run the live replay shows.
-- Sentences: 215 of Powell's sentences were screened, and 132 (61.4%) went up to the judge.
-- Cards: 81 in all, 12 of them "Position changed".
-- Time to card: p50 5.3 s, p95 12.8 s (including queue; the same work-only figures because no call waited for a semaphore slot). 54 of 81 cards appeared before the answer ended on the clock scaled to the hearing video length (9972.14 s).
-- Cost: 391 Nexus calls. The API's `usage.cost` came to $0.89, about $0.32 per hour of hearing video and $0.011 per card.
-- Models: Nexus Auto served 383 calls with `deepseek-v4p1-flash-1214-ultrafast` and 8 with `glm-5p3`.
+**The Nov 30, 2021 replay.** The first of three uncached runs on Dec 17, 2026. It is the run the live replay shows.
+- Sentences: 215 of Powell's sentences were screened, and 131 (60.9%) went up to the judge.
+- Cards: 79 in all, 12 of them "Position changed".
+- Time to card: p50 5.7 s, p95 12.7 s (including queue; the same work-only figures because no call waited for a semaphore slot). 52 of 79 cards appeared before the answer ended on the clock scaled to the hearing video length (9972.14 s).
+- Cost: 397 Nexus calls. The API's `usage.cost` came to $0.84, about $0.30 per hour of hearing video and $0.011 per card.
+- Models: Nexus Auto served 394 calls with `deepseek-v4p1-flash-1214-ultrafast` and 3 with `glm-5p3`.
+- Spread across three uncached runs: p50 time to card 5.2 s to 5.7 s, 77 to 79 cards, and 11 to 13 "Position changed" cards (median 12).
 
 **Real reversals.** Four pairs, labelled by hand, with both statements under oath. Haply caught 2 of 4 (A and D). For B and C it showed a "Position changed" card against a different earlier sentence than the labelled one, so those don't count.
 

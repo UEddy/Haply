@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00201\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00752\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00201\",\"reason\":\"The current statement that the new variant is a risk to the baseline aligns with Powell's earlier statement that risks to the outlook remain and the path depends on the virus; no candidate contradicts it.\",\"followUp\":\"On 2021-09-28, you said, \\\"The path of the economy continues to depend on the course of the virus, and risks to the outlook remain.\\\" How does the new variant risk to the baseline affect that assessment?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00201\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00752\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00201\",\"reason\":\"The current remark continues Powell's earlier characterization that risks to the economic outlook remain, while the other candidates concern different economic topics.\",\"followUp\":\"On 2021-09-28, you said: 'The path of the economy continues to depend on the course of the virus, and risks to the outlook remain.' How does the new variant's risk to the baseline relate to that assessment?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1898,
-    "completionTokens": 2770,
-    "totalTokens": 4668,
-    "cost": 0.004805745,
+    "completionTokens": 2344,
+    "totalTokens": 4242,
+    "cost": 0.00357801,
     "finishReason": "stop"
   }
 }

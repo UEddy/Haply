@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00143\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00890\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00919\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00193\",\"reason\":\"The current sentence repeats the same unequal-burden characterization Powell gave in the 2021-09-28 and 2021-02-23 statements; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28, you said, 'The downturn has not fallen equally on all Americans, and those least able to shoulder the burden have been the hardest hit.' Do you still stand by that characterization today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1985,
+    "completionTokens": 4453,
+    "totalTokens": 6438,
+    "cost": 0.007423875,
+    "finishReason": "stop"
+  }
+}

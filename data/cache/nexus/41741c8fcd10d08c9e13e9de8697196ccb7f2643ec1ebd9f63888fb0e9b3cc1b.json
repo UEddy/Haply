@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00579\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00154\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00155\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00156\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00401\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01140\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01143\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00800\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01013\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01014\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01015\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01016\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00296\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01021\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg52157-s00252\", \"primaryConsistentId\": null, \"reason\": \"Powell earlier characterized the articulated test for raising interest rates as a separate, substantially higher bar that had not been reached, but now states that the test he articulated has clearly been met.\", \"followUp\": \"On 2021-09-28 you testified that \\\"The test for raising interest rates is substantially higher.\\\" — what changed between September and today that now makes the test clearly met?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1916,
+    "completionTokens": 3415,
+    "totalTokens": 5331,
+    "cost": 0.0177084,
+    "finishReason": "stop"
+  }
+}

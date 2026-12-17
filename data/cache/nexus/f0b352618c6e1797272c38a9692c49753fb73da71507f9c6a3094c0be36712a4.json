@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00908\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00637\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00638\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00185\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00252\",\"reason\":\"The current sentence reaffirms the rate-hike test and does not conflict with earlier statements that the test is separate or higher; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28 you said, \\\"The test for raising interest rates is substantially higher.\\\" Does your statement today that \\\"there is still a three-part test\\\" mean that substantially higher test remains unchanged?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1561,
+    "completionTokens": 3974,
+    "totalTokens": 5535,
+    "cost": 0.006546375,
+    "finishReason": "stop"
+  }
+}

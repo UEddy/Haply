@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00854\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00130\",\"reason\":\"The current sentence is consistent with earlier statements that COVID-19 resurgences weigh on activity and employment, and it does not contradict any earlier statement.\",\"followUp\":\"On 2021-02-23 you said, \\\"The resurgence in COVID–19 cases, hospitalizations, and deaths in recent months is causing great hardship for millions of Americans and is weighing on economic activity and job creation.\\\" How do the downside risks from Omicron compare with that earlier assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1790,
+    "completionTokens": 3292,
+    "totalTokens": 5082,
+    "cost": 0.0052954049999999996,
+    "finishReason": "stop"
+  }
+}

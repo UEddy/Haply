@@ -34,6 +34,7 @@ export interface ReplayArgs {
   fresh?: boolean;
   noScreen?: boolean;
   concurrency?: number;
+  runLabel?: string;
 }
 
 function parseArgs(argv: string[]): ReplayArgs {
@@ -42,12 +43,14 @@ function parseArgs(argv: string[]): ReplayArgs {
   let fresh = false;
   let noScreen = false;
   let concurrency = 8;
+  let runLabel: string | undefined;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
     else if (a === "--speaker") speaker = argv[++i] ?? "";
     else if (a === "--fresh") fresh = true;
     else if (a === "--no-screen") noScreen = true;
+    else if (a === "--run-label") runLabel = argv[++i] ?? "";
     else if (a === "--concurrency") {
       const raw = argv[++i] ?? "";
       const parsed = Number(raw);
@@ -60,7 +63,10 @@ function parseArgs(argv: string[]): ReplayArgs {
   if (!hearing) throw new Error("Missing --hearing");
   if (!speaker) throw new Error("Missing --speaker");
   if (noScreen && !fresh) throw new Error("--no-screen can only be used together with --fresh");
-  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen, concurrency };
+  if (runLabel !== undefined && runLabel.trim().length === 0) {
+    throw new Error("--run-label requires a non-empty name");
+  }
+  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen, concurrency, runLabel };
 }
 
 function wordCount(text: string): number {
@@ -195,6 +201,7 @@ interface SentenceEvent {
     totalTokens: number;
     ms: number;
     queueMs: number;
+    ttftMs: number | null;
     cost: number | null;
     cached: boolean;
     attempts: number;
@@ -219,6 +226,7 @@ interface SentenceEvent {
     totalTokens: number;
     ms: number;
     queueMs: number;
+    ttftMs: number | null;
     cost: number | null;
     cached: boolean;
     attempts: number;
@@ -244,6 +252,7 @@ interface SentenceEvent {
     totalTokens: number;
     ms: number;
     queueMs: number;
+    ttftMs: number | null;
     cost: number | null;
     cached: boolean;
     attempts: number;
@@ -429,6 +438,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         totalTokens: screen.record.totalTokens,
         ms: screen.record.ms,
         queueMs: screen.record.queueMs,
+        ttftMs: screen.record.ttftMs,
         cost: screen.record.cost,
         cached: screen.record.cached,
         attempts: screenAttempts.attempts,
@@ -454,6 +464,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             totalTokens: judgeRecord.totalTokens,
             ms: judgeRecord.ms,
             queueMs: judgeRecord.queueMs,
+            ttftMs: judgeRecord.ttftMs,
             cost: judgeRecord.cost,
             cached: judgeRecord.cached,
             attempts: judgeAttempts.attempts,
@@ -481,6 +492,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             totalTokens: checkRecord?.totalTokens ?? 0,
             ms: checkRecord?.ms ?? 0,
             queueMs: checkRecord?.queueMs ?? 0,
+            ttftMs: checkRecord?.ttftMs ?? null,
             cost: checkRecord?.cost ?? null,
             cached: checkRecord?.cached ?? false,
             attempts: checkAttempts.attempts,
@@ -534,7 +546,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       try {
         await processOne(idx, witnessSentences[idx]);
       } catch (err) {
-        if (args.noScreen && err instanceof UsageCapError) {
+        if (err instanceof UsageCapError) {
           capState.error = err;
           return;
         }
@@ -605,6 +617,39 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       events.map((e) => e.residualMs).filter((x): x is number => x !== null),
     ),
   };
+  const ttftStats = (values: (number | null | undefined)[]): { p50: number | null; p95: number | null } => {
+    const sorted = values
+      .filter((x): x is number => typeof x === "number")
+      .sort((a, b) => a - b);
+    return { p50: percentile(sorted, 0.5), p95: percentile(sorted, 0.95) };
+  };
+  const stageTtftMs = {
+    screen: ttftStats(events.filter((e) => !e.screen.cached).map((e) => e.screen.ttftMs)),
+    judge: ttftStats(
+      events.filter((e) => e.judge && !e.judge.cached).map((e) => e.judge?.ttftMs),
+    ),
+  };
+  const medianOf = (values: number[]): number | null => {
+    const sorted = [...values].sort((a, b) => a - b);
+    return percentile(sorted, 0.5);
+  };
+  const stageCompletionTokensMedian = {
+    screen: medianOf(
+      events
+        .filter((e) => !e.screen.cached && e.screen.modelServed !== "")
+        .map((e) => e.screen.completionTokens),
+    ),
+    judge: medianOf(
+      events
+        .filter((e) => e.judge && !e.judge.cached && e.judge.modelServed !== "")
+        .map((e) => e.judge!.completionTokens),
+    ),
+    check: medianOf(
+      events
+        .filter((e) => e.check && !e.check.cached && e.check.modelServed !== "")
+        .map((e) => e.check!.completionTokens),
+    ),
+  };
 
   const runEnd = Date.now();
   const afterRange = usageRangeAround(runStart, runEnd);
@@ -641,6 +686,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       uncachedCardEvents.length > 0 ? beatsWorkCount / uncachedCardEvents.length : null,
     cardsTimedCount: uncachedCardEvents.length,
     stageMs,
+    stageTtftMs,
+    stageCompletionTokensMedian,
     anyQueueWait: events.some((e) => e.queueMs > 0),
     totalCost,
     perCallCostSum: stats.costSum,
@@ -696,6 +743,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     },
     speaker: args.speaker,
     fresh: args.fresh === true,
+    ...(args.runLabel ? { runLabel: args.runLabel } : {}),
     concurrency,
     ...(args.noScreen ? { noScreen: true } : {}),
     ...(usageCap
@@ -725,7 +773,11 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
   };
 
   const suffix = args.noScreen ? "noscreen-fresh" : args.fresh ? "fresh" : "auto";
-  const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-${suffix}.json`);
+  const labelSuffix = args.runLabel ? `-${args.runLabel}` : "";
+  const outPath = resolve(
+    replaysDir,
+    `${corpus.packageId}-${args.speaker}-${suffix}${labelSuffix}.json`,
+  );
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
 
   console.log(`[replay] wrote ${outPath}`);

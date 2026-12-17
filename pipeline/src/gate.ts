@@ -159,11 +159,15 @@ function latestConsistentPrior(args: GateArgs, changedId: string): ResolvedPrior
   return passing[0] ?? null;
 }
 
-function ensureChangedFollowUp(followUp: string, prior: ResolvedPrior): string {
+function ensureChangedFollowUp(
+  followUp: string,
+  prior: ResolvedPrior,
+  currentSentenceText: string,
+): string {
   const text = prior.sentence.text;
   const date = prior.corpus.date;
   if (followUp.includes(text) && followUp.includes(date)) return followUp;
-  return `On ${date}, you said: "${text}" Do you still stand by that?`;
+  return `On ${date}, you told this committee: "${text}" Today you said: "${currentSentenceText}" What changed?`;
 }
 
 export function gateCard(args: GateArgs): GateResult {
@@ -209,7 +213,7 @@ export function gateCard(args: GateArgs): GateResult {
           },
           prior,
           latestConsistent: latest ? toCardPrior(latest) : null,
-          followUp: ensureChangedFollowUp(judge.followUp, resolved.value),
+          followUp: ensureChangedFollowUp(judge.followUp, resolved.value, currentSentence.text),
           servedBy,
           msToCard,
         },

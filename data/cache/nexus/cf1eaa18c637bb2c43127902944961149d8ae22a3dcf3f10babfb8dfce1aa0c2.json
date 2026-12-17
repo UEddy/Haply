@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s01167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00514\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00652\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00487\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00623\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00487\",\"reason\":\"The current statement's 'banking system is strong' aligns with Powell's earlier statement that large financial institutions at the heart of the system proved resilient; no candidate is contradicted.\",\"followUp\":\"On 2021-02-23, you said, 'Well, I think that the large financial institutions that are at the heart of our financial system proved resilient.' Do you still assess the banking system as strong today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1834,
+    "completionTokens": 5603,
+    "totalTokens": 7437,
+    "cost": 0.00846603,
+    "finishReason": "stop"
+  }
+}

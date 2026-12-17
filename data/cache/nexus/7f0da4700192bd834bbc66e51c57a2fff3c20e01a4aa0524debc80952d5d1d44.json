@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00607\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00664\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00607\",\"primaryConsistentId\":\"s00128\",\"reason\":\"The current 5 percent GDP projection is consistent with earlier statements of fastest growth in decades, but it revises the February 6 to 7 percent range downward.\",\"followUp\":\"On 2021-02-23 you said, \\\"In the range of 6 to 7 percent.\\\" You now say GDP appears on track to grow about 5 percent in 2021—what changed?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00607\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00664\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00607\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00128\",\"reason\":\"Powell's current GDP-growth characterization matches his July statement that GDP was on track for its fastest increase in decades, while his about-5-percent 2021 track differs from his February 6-to-7-percent range.\",\"followUp\":\"On 2021-02-23 you said, \\\"In the range of 6 to 7 percent.\\\" Today you say GDP appears on track to grow about 5 percent in 2021; what accounts for the downward revision?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1858,
-    "completionTokens": 5166,
-    "totalTokens": 7024,
-    "cost": 0.00781071,
+    "completionTokens": 5303,
+    "totalTokens": 7161,
+    "cost": 0.00865125,
     "finishReason": "stop"
   }
 }

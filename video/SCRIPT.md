@@ -24,13 +24,13 @@ If either quote doesn't match the transcript exactly, there's no card.
 I built it with Claude Code as my coding agent, running on GitHub Actions and pointed at Fireworks Nexus with the model set to Nexus Auto.
 I wrote each task and reviewed each run. Auto picked the model per turn: a DeepSeek flash model for almost every turn, and a GLM model for a few.
 Haply calls Nexus Auto at runtime too. It screens every sentence of testimony and only escalates the ones that look like a position.
-On the Nov 30 hearing, about 59 percent of sentences went up to the judge, and the whole hearing cost about 42 cents per hour of video.
+On the Nov 30 hearing, about 61 percent of sentences went up to the judge, and the whole hearing cost about 30 cents per hour of video.
 
 ## 1:30 Demo (about 45 s)
 [Replay screen: the Nov 30 hearing plays sentence by sentence.]
 Here's the real Nov 30 hearing, replayed from the transcript.
 [Card lands on "retire that word".]
-Powell says it's time to retire that word, and the card lands about six seconds later: July 15, page 24, "clearly temporary", with a follow-up question ready.
+Powell says it's time to retire that word, and the card lands about seven seconds later: July 15, page 24, "clearly temporary", with a follow-up question ready.
 [Record screen: Powell's timeline on inflation.]
 This is his record on inflation across six hearings, with the point where his position changed.
 [Evals panel.]

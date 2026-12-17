@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00419\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00196\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00131\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00312\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00315\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00144\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00420\", \"relation\": \"changed\"}\n  ],\n  \"primaryChangedId\": \"CHRG-117shrg47083-s00420\",\n  \"primaryConsistentId\": \"CHRG-117shrg52157-s00197\",\n  \"reason\": \"The current statement extends upward inflation factors into next year, conflicting with the earlier non-persistence expectation but aligning with the later longer-lasting supply-effect characterization.\",\n  \"followUp\": \"On 2021-03-24 you said, \\\"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\\\" Given that you now say factors pushing inflation upward will linger well into next year, how do you reconcile those statements?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1973,
+    "completionTokens": 8168,
+    "totalTokens": 10141,
+    "cost": 0.012333315,
+    "finishReason": "stop"
+  }
+}

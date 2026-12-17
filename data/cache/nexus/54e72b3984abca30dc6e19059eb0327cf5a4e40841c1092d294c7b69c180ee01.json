@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"has slowed\",\"currentPhrase\":\"rapid improvement\",\"reason\":\"The earlier last line reports that labor-market improvement had slowed, while the current last line reports newer conditions of rapid improvement, diminishing slack, and brisk wage growth; it states no view and does not repeat the earlier description.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 710,
+    "completionTokens": 715,
+    "totalTokens": 1425,
+    "cost": 0.0013387499999999999,
+    "finishReason": "stop"
+  }
+}

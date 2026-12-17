@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"financial regulation\", \"fed governance\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 461,
-    "completionTokens": 229,
-    "totalTokens": 690,
-    "cost": 0.000394365,
+    "completionTokens": 162,
+    "totalTokens": 623,
+    "cost": 0.000293865,
     "finishReason": "stop"
   }
 }

@@ -84,6 +84,17 @@ export interface StageTiming {
   p95: number | null;
 }
 
+export interface StageTtft {
+  p50: number | null;
+  p95: number | null;
+}
+
+export interface RunSpread {
+  runCount: number;
+  p50MsToCard: { min: number; max: number };
+  positionChangedCards: { min: number; max: number };
+}
+
 export interface Metrics {
   sentencesScreened: number | null;
   escalatedCount: number | null;
@@ -101,6 +112,13 @@ export interface Metrics {
   shareCardsBeatAnswerWork: number | null;
   cardsTimedCount: number | null;
   stageMs: Record<string, StageTiming> | null;
+  stageTtftMs: { screen: StageTtft; judge: StageTtft } | null;
+  stageCompletionTokensMedian: {
+    screen: number | null;
+    judge: number | null;
+    check: number | null;
+  } | null;
+  runSpread: RunSpread | null;
   anyQueueWait: boolean | null;
   totalCost: number | null;
   costPerHearingHour: number | null;

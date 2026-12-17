@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00138\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00187\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00988\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00195\",\"reason\":\"The current statement is consistent with earlier statements that inflation was elevated and the labor market was improving without participation rising; no prior characterization is contradicted.\",\"followUp\":\"On 2021-09-28 you said, \\\"Inflation is elevated and will likely remain so in coming months before moderating.\\\" Today you cite elevated inflation pressures—do you still expect inflation to moderate in coming months?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2156,
+    "completionTokens": 6251,
+    "totalTokens": 8407,
+    "cost": 0.00972195,
+    "finishReason": "stop"
+  }
+}

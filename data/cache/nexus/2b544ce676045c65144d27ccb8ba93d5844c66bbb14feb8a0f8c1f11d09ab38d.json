@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"economic inequality\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 408,
-    "completionTokens": 211,
-    "totalTokens": 619,
-    "cost": 0.0004695,
+    "completionTokens": 269,
+    "totalTokens": 677,
+    "cost": 0.0005565,
     "finishReason": "stop"
   }
 }

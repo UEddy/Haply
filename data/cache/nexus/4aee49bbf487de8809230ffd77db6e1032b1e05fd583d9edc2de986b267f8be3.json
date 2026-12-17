@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"monetary policy\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 446,
-    "completionTokens": 265,
-    "totalTokens": 711,
-    "cost": 0.0005596049999999999,
+    "completionTokens": 218,
+    "totalTokens": 664,
+    "cost": 0.00037811999999999996,
     "finishReason": "stop"
   }
 }

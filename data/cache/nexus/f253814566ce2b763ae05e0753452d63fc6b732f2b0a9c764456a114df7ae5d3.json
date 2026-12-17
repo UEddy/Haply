@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00426\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00435\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00426\",\"reason\":\"The current sentence aligns with the earlier statement that low-inflation dynamics would persist; the other candidates concern different subjects or only overlap topically.\",\"followUp\":\"On 2021-03-24 you said, 'We think those dynamics have not gone away overnight and will not.' Given your current statement that markets are baking in a return to lower inflation, do you still expect those low-inflation dynamics to persist?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00435\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00424\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that long-term low-inflation dynamics remain intact, while the other candidates are only topically related or concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"Long term, we think that the inflation dynamics that we have seen around the world for a quarter of a century are essentially intact and, you know, we have got a world that is short of demand, with very low inflation.\\\" Do you still expect those long-term low-inflation dynamics to persist after the current high inflation?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1844,
-    "completionTokens": 8907,
-    "totalTokens": 10751,
-    "cost": 0.013422104999999998,
+    "completionTokens": 4692,
+    "totalTokens": 6536,
+    "cost": 0.0077295,
     "finishReason": "stop"
   }
 }

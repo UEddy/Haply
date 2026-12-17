@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00688\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s00688\",\"primaryConsistentId\":null,\"reason\":\"The current sentence retires the 'transitory' characterization, conflicting with Powell's earlier statement that reopening-related inflation drivers were clearly temporary; the other candidates concern different inflation measures, targets, or forecasts.\",\"followUp\":\"On 2021-07-15 you said, 'So—and we think that those things are clearly temporary.' Now that you say it is time to retire 'transitory,' are you abandoning that earlier characterization of the reopening-related inflation drivers?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00688\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00800\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00688\",\"primaryConsistentId\":null,\"reason\":\"The current sentence retires the 'transitory' characterization that Powell earlier applied to reopening-related inflation drivers, while no candidate states the same substantive claim as the current sentence.\",\"followUp\":\"On 2021-07-15 you said, 'So—and we think that those things are clearly temporary.' Now you say it is time to retire 'transitory'; what exactly has changed in your characterization of those inflation drivers?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2224,
-    "completionTokens": 3657,
-    "totalTokens": 5881,
-    "cost": 0.006261435,
+    "completionTokens": 2632,
+    "totalTokens": 4856,
+    "cost": 0.004012455,
     "finishReason": "stop"
   }
 }

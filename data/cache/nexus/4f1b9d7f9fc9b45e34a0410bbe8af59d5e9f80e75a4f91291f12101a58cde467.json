@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"labor market\", \"inflation\", \"monetary policy\", \"balance sheet\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 461,
-    "completionTokens": 253,
-    "totalTokens": 714,
-    "cost": 0.00054135,
+    "completionTokens": 354,
+    "totalTokens": 815,
+    "cost": 0.000581865,
     "finishReason": "stop"
   }
 }

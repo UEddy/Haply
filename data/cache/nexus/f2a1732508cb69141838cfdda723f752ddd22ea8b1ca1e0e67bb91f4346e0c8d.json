@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"economic outlook\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 511,
-    "completionTokens": 202,
-    "totalTokens": 713,
-    "cost": 0.00035423999999999997,
+    "completionTokens": 195,
+    "totalTokens": 706,
+    "cost": 0.00034374,
     "finishReason": "stop"
   }
 }

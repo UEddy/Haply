@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00988\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00404\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01068\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00349\",\"primaryConsistentId\":null,\"reason\":\"The current admission that inflation was missed because supply-side problems were not predicted conflicts with the earlier expectation that bottleneck price pressure would be temporary.\",\"followUp\":\"On 2021-03-24 you said, \\\"The sense of it, though, really is that there will be a little bit slower growth and maybe some modest upward pressure on prices of those goods, but that should be something that is temporary.\\\" Given that you now say you did not predict the supply-side problems, do you still stand by that temporary characterization?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1997,
+    "completionTokens": 6524,
+    "totalTokens": 8521,
+    "cost": 0.01050621,
+    "finishReason": "stop"
+  }
+}

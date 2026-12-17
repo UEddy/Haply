@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation\",\"currentPhrase\":\"now look at an economy that is very strong and inflationary pressures that are high\",\"reason\":\"The earlier line planned continued accommodation well into next year, while the current line characterizes the economy as strong with high inflation and stresses that asset purchases add accommodation, departing from that plan.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 787,
+    "completionTokens": 1180,
+    "totalTokens": 1967,
+    "cost": 0.0018233099999999999,
+    "finishReason": "stop"
+  }
+}

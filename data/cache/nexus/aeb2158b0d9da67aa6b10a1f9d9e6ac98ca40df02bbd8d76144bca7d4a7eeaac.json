@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"inflation\", \"housing market\"]}",
+    "content": "{\"positional\": false, \"topics\": []}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 443,
-    "completionTokens": 255,
-    "totalTokens": 698,
-    "cost": 0.000548625,
+    "completionTokens": 1255,
+    "totalTokens": 1698,
+    "cost": 0.0019332299999999998,
     "finishReason": "stop"
   }
 }

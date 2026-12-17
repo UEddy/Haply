@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"The test for raising interest rates is substantially higher\", \"currentPhrase\": \"the test that we have articulated I think clearly has been met now\", \"reason\": \"Earlier Powell characterized the bar for raising rates as substantially higher; now he states his view that the test has been met, departing from the earlier characterization on the same point.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 754,
+    "completionTokens": 168,
+    "totalTokens": 922,
+    "cost": 0.0017856799999999998,
+    "finishReason": "stop"
+  }
+}

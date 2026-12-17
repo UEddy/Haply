@@ -15,7 +15,8 @@
     "topics": "tsx src/topics.ts",
     "eval": "tsx src/eval.ts",
     "savings": "tsx src/savings.ts",
-    "probe:effort": "tsx src/probe-effort.ts"
+    "probe:effort": "tsx src/probe-effort.ts",
+    "probe:stream": "tsx src/probe-stream.ts"
   },
   "devDependencies": {
     "@types/node": "26.6.12",

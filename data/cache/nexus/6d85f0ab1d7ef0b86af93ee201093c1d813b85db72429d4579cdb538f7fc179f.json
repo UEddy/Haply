@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"The current sentence aligns with Powell's earlier statement that asset purchases add accommodation and support the economy; the other candidates concern different purposes or topics.\",\"followUp\":\"On 2021-09-28 you said, \\\"Right now, we are buying $120 billion worth of securities every month, and all of those purchases add to accommodation.\\\" Given the taper now underway, what purpose are the remaining purchases serving?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"The current sentence says asset purchases served the purpose of supporting the economy through lower longer-term rates, aligning with the earlier statement that the purchases add to accommodation; the other candidates are only loosely related.\",\"followUp\":\"On 2021-09-28 you said, \\\"Right now, we are buying $120 billion worth of securities every month, and all of those purchases add to accommodation.\\\" Given the taper, how do you characterize the continuing purchases' purpose now?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1902,
-    "completionTokens": 2762,
-    "totalTokens": 4664,
-    "cost": 0.00482685,
+    "completionTokens": 4366,
+    "totalTokens": 6268,
+    "cost": 0.00661104,
     "finishReason": "stop"
   }
 }

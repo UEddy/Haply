@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01175\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00895\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01240\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00310\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00522\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01175\",\"reason\":\"The current sentence restates the earlier view that caregiving and school closures are holding back labor force participation; the remaining candidates concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"If you just include children and schools being closed and caretaking at home and that kind of thing, it is still a mediumsize factor that is holding back participation.\\\" How does that assessment square with your statement today that caregiving responsibilities and the possibility of schools closing again are keeping people from returning to work?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1733,
+    "completionTokens": 1670,
+    "totalTokens": 3403,
+    "cost": 0.0031548749999999997,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00743\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00277\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00318\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00275\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01115\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00748\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00319\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00271\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00280\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01119\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00743\", \"reason\": \"Powell's current explanation that the report is delayed because the Fed is 'trying to get it right' echoes his earlier sworn position that the U.S. need not be first but has a responsibility to get a digital dollar right.\", \"followUp\": \"In February 2021 you testified that 'We need to get it right, but this is something we are investing time and labor in right across the Federal Reserve System' (2021-02-23); given that nearly a year has passed, what specific issues still need to be resolved before the discussion paper can be released?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 1975,
-    "completionTokens": 495,
-    "totalTokens": 2470,
-    "cost": 0.0049429999999999995,
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00743\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01115\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00743\",\"reason\":\"The current sentence echoes Powell's earlier commitment to getting digital currency right and investing time in it, while the other candidates address different digital-currency issues.\",\"followUp\":\"On 2021-02-23 you said, \\\"We need to get it right, but this is something we are investing time and labor in right across the Federal Reserve System.\\\" Given that, can you specify what work remains and when the delayed digital-currency report will be released?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1966,
+    "completionTokens": 2497,
+    "totalTokens": 4463,
+    "cost": 0.0044665799999999995,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00743\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01029\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00622\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00645\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00191\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00743\",\"reason\":\"The current explanation that the delay reflects trying to get the digital-currency report right is consistent with Powell's earlier statement about investing time and labor to get it right.\",\"followUp\":\"On 2021-02-23 you said, \\\"We need to get it right, but this is something we are investing time and labor in right across the Federal Reserve System.\\\" Given that the report has been delayed several times, what specific time and labor constraints are causing the delay, and when will the report be released?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2177,
+    "completionTokens": 1099,
+    "totalTokens": 3276,
+    "cost": 0.002366385,
+    "finishReason": "stop"
+  }
+}

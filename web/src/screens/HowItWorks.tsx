@@ -41,6 +41,28 @@ function formatUsd(n: number): string {
   return n >= 1 ? `$${n.toFixed(2)}` : `$${n.toFixed(4)}`;
 }
 
+function formatBasis(basis: unknown): string | null {
+  if (typeof basis === "string" && basis.trim().length > 0) return basis;
+  if (!basis || typeof basis !== "object" || Array.isArray(basis)) return null;
+  const b = basis as Record<string, unknown>;
+  const model = typeof b.baselineModelId === "string" ? b.baselineModelId : null;
+  const providerRaw = typeof b.baselineProvider === "string" ? b.baselineProvider : null;
+  const provider = providerRaw
+    ? providerRaw
+        .replace(/^PROVIDER_/, "")
+        .toLowerCase()
+        .replace(/^./, (ch) => ch.toUpperCase())
+    : null;
+  const hasPriceVersions =
+    Array.isArray(b.priceVersionIds) && b.priceVersionIds.length > 0;
+  const parts: string[] = [];
+  if (model) parts.push(provider ? `${model} (${provider})` : model);
+  else if (provider) parts.push(provider);
+  if (hasPriceVersions) parts.push("list prices");
+  if (parts.length === 0) return null;
+  return `baseline: ${parts.join(" ")}`;
+}
+
 function countOf(label: string, data: ReplayData): number | null {
   if (label === "No prior statement") return data.metrics.noPriorStatementCount;
   const v = data.metrics.cardsByLabel?.[label];
@@ -56,6 +78,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
   const savingsTotal = savings?.total ?? null;
   const videoClock = data.hearing.clock === "video-length";
   const noQueueWait = m.anyQueueWait === false;
+  const runSpread = m.runSpread ?? null;
 
   return (
     <div className="how-screen">
@@ -130,6 +153,14 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           <span className="metric-sub mono">
             source: uncached fresh replay cards, msToCard
           </span>
+          {runSpread ? (
+            <span className="metric-sub mono">
+              three uncached runs: p50 {formatMs(runSpread.p50MsToCard.min)} to{" "}
+              {formatMs(runSpread.p50MsToCard.max)}; Position changed{" "}
+              {formatNumber(runSpread.positionChangedCards.min)} to{" "}
+              {formatNumber(runSpread.positionChangedCards.max)} cards
+            </span>
+          ) : null}
         </div>
 
         <div className="metric">
@@ -302,11 +333,29 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                   <th className="mono">Stage</th>
                   <th className="mono">Median</th>
                   <th className="mono">p95</th>
+                  <th className="mono">TTFT p50</th>
+                  <th className="mono">TTFT p95</th>
+                  <th className="mono">Median completion tokens</th>
                 </tr>
               </thead>
               <tbody>
                 {STAGES.map((stage) => {
                   const timing = m.stageMs?.[stage];
+                  const ttft =
+                    stage === "screen"
+                      ? m.stageTtftMs?.screen
+                      : stage === "judge"
+                        ? m.stageTtftMs?.judge
+                        : null;
+                  const tokens =
+                    stage === "screen"
+                      ? m.stageCompletionTokensMedian?.screen
+                      : stage === "judge"
+                        ? m.stageCompletionTokensMedian?.judge
+                        : stage === "check"
+                          ? m.stageCompletionTokensMedian?.check
+                          : null;
+                  const hasModelStage = stage === "screen" || stage === "judge" || stage === "check";
                   return (
                     <tr key={stage}>
                       <td className="mono">{stage}</td>
@@ -322,6 +371,39 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                           formatMs(timing.p95)
                         ) : (
                           <NotMeasured />
+                        )}
+                      </td>
+                      <td className="mono">
+                        {stage === "screen" || stage === "judge" ? (
+                          ttft && ttft.p50 !== null ? (
+                            formatMs(ttft.p50)
+                          ) : (
+                            <NotMeasured />
+                          )
+                        ) : (
+                          "n/a"
+                        )}
+                      </td>
+                      <td className="mono">
+                        {stage === "screen" || stage === "judge" ? (
+                          ttft && ttft.p95 !== null ? (
+                            formatMs(ttft.p95)
+                          ) : (
+                            <NotMeasured />
+                          )
+                        ) : (
+                          "n/a"
+                        )}
+                      </td>
+                      <td className="mono">
+                        {hasModelStage ? (
+                          tokens !== null && tokens !== undefined ? (
+                            formatNumber(tokens)
+                          ) : (
+                            <NotMeasured />
+                          )
+                        ) : (
+                          "n/a"
                         )}
                       </td>
                     </tr>
@@ -364,7 +446,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           <span className="metric-sub mono">
             source: usageSavings query
             {savings?.range ? `, ${savings.range.start} to ${savings.range.end}` : ""}
-            {savings?.basis ? `, basis ${typeof savings.basis === "string" ? savings.basis : JSON.stringify(savings.basis)}` : ""}
+            {savings?.basis ? `, ${formatBasis(savings.basis) ?? "basis not described"}` : ""}
           </span>
         </div>
       </section>

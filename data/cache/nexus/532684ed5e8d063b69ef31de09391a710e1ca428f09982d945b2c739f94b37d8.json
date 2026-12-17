@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not going to be going into a period of high inflation for a long period of time\",\"currentPhrase\":\"risk of more persist inflation has risen\",\"reason\":\"The earlier statement categorically downplayed prolonged high inflation, while the current statement says the risk of more persistent inflation has risen, revising the risk assessment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "totalTokens": 0,
+    "cost": null,
+    "finishReason": "stop"
+  }
+}

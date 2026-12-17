@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00194\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01178\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00194\",\"reason\":\"The current sentence closely matches Candidate 1's earlier statement that joblessness continues to fall disproportionately on African Americans and Hispanics, and no candidate conflicts with it.\",\"followUp\":\"On 2021-09-28 you said, \\\"In particular, despite progress, joblessness continues to fall disproportionately on lower-wage workers in the service sector and on African Americans and Hispanics.\\\" Do you still include lower-wage service workers in that characterization today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1765,
+    "completionTokens": 3593,
+    "totalTokens": 5358,
+    "cost": 0.0060513749999999995,
+    "finishReason": "stop"
+  }
+}

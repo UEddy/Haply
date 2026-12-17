@@ -17,6 +17,7 @@
     "topics": "npm run topics -w pipeline",
     "savings": "npm run savings -w pipeline",
     "probe:effort": "npm run probe:effort -w pipeline",
+    "probe:stream": "npm run probe:stream -w pipeline",
     "replay": "npm run replay -w pipeline"
   }
 }

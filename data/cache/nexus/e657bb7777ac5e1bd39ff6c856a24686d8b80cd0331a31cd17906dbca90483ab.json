@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00748\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00763\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00732\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00748\",\"reason\":\"The current sentence echoes Powell's July 15 statement that cross-country female labor force participation differences include childcare approaches; all other candidates concern different subjects.\",\"followUp\":\"On 2021-07-15, you said, \\\"And one of the differences economic researchers point to—there is a lot of research on this—is just a different approach on childcare.\\\" Could you elaborate on which specific childcare availability differences are statistically significant in the cross-country comparisons you mentioned today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2061,
+    "completionTokens": 1161,
+    "totalTokens": 3222,
+    "cost": 0.002514375,
+    "finishReason": "stop"
+  }
+}

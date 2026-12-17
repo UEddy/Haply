@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00652\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00450\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00645\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01015\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00446\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01124\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01015\",\"reason\":\"The current sentence echoes Powell's earlier description of interest-rate transmission supporting economic activity; the other candidates concern different subjects.\",\"followUp\":\"On 2021-02-23 you said, 'We change interest rates, and that works its way through the economy, and that supports economic activity or restrains it, depending on where interest rates are.' How do the channels you described account for the costs and benefits of QE bond purchases, including effects on asset valuations and inequality?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2138,
+    "completionTokens": 2989,
+    "totalTokens": 5127,
+    "cost": 0.005262464999999999,
+    "finishReason": "stop"
+  }
+}

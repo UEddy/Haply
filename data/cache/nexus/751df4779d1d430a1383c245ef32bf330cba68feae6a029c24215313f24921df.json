@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00476\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01089\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00958\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01051\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00815\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00199\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00346\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01063\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00681\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00476\", \"reason\": \"Powell's current framing of persistent high inflation as a major risk matches his earlier sworn statements identifying persistent inflation as the key risk, with no walk-back.\", \"followUp\": \"In February you said, \\\"So the real question is: As we go through this, are we going to find ourselves in a situation where inflation expectations are de-anchored and inflation is moving up and it is persistent?\\\" (2021-02-23) — have we now found ourselves in that situation, and what does that mean for the labor market goals you described today?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2220,
+    "completionTokens": 810,
+    "totalTokens": 3030,
+    "cost": 0.00658422,
+    "finishReason": "stop"
+  }
+}

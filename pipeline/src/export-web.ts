@@ -109,6 +109,15 @@ interface ReplayFile {
     shareCardsBeatAnswerWork?: number | null;
     cardsTimedCount?: number;
     stageMs?: Record<string, { median: number | null; p95: number | null }> | null;
+    stageTtftMs?: {
+      screen: { p50: number | null; p95: number | null };
+      judge: { p50: number | null; p95: number | null };
+    } | null;
+    stageCompletionTokensMedian?: {
+      screen: number | null;
+      judge: number | null;
+      check: number | null;
+    } | null;
     anyQueueWait?: boolean;
     totalCost?: number | null;
     costPerHearingHour?: number | null;
@@ -319,6 +328,37 @@ async function main(): Promise<void> {
       tEnd: s.tEnd,
     }));
 
+  interface RunSpreadFile {
+    runCount?: number;
+    spread?: {
+      p50MsToCard?: { min: number | null; max: number | null };
+      positionChangedCards?: { min: number | null; max: number | null };
+    };
+  }
+  const runSpreadPath = resolve(dataDir, "evals", "run-spread.json");
+  let runSpread: {
+    runCount: number;
+    p50MsToCard: { min: number; max: number };
+    positionChangedCards: { min: number; max: number };
+  } | null = null;
+  if (existsSync(runSpreadPath)) {
+    const raw = readJson<RunSpreadFile>(runSpreadPath);
+    const p50 = raw.spread?.p50MsToCard;
+    const changed = raw.spread?.positionChangedCards;
+    if (
+      typeof raw.runCount === "number" &&
+      typeof p50?.min === "number" &&
+      typeof p50?.max === "number" &&
+      typeof changed?.min === "number" &&
+      typeof changed?.max === "number"
+    ) {
+      runSpread = {
+        runCount: raw.runCount,
+        p50MsToCard: { min: p50.min, max: p50.max },
+        positionChangedCards: { min: changed.min, max: changed.max },
+      };
+    }
+  }
   const m = replay.metrics;
   const metrics = {
     sentencesScreened: m.sentencesScreened,
@@ -337,6 +377,9 @@ async function main(): Promise<void> {
     shareCardsBeatAnswerWork: m.shareCardsBeatAnswerWork ?? null,
     cardsTimedCount: m.cardsTimedCount ?? null,
     stageMs: m.stageMs ?? null,
+    stageTtftMs: m.stageTtftMs ?? null,
+    stageCompletionTokensMedian: m.stageCompletionTokensMedian ?? null,
+    runSpread: runSpread,
     anyQueueWait: m.anyQueueWait ?? null,
     totalCost: m.totalCost ?? null,
     costPerHearingHour: m.costPerHearingHour ?? null,

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00195\",\"primaryConsistentId\":null,\"reason\":\"The current statement extends upward inflation pressure well into next year, whereas Powell earlier said inflation would remain elevated only in coming months before moderating.\",\"followUp\":\"On 2021-09-28 you said, \\\"Inflation is elevated and will likely remain so in coming months before moderating.\\\" Today you say upward factors will linger well into next year—what changed in your assessment of when inflation will moderate?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2061,
+    "completionTokens": 5854,
+    "totalTokens": 7915,
+    "cost": 0.009553874999999998,
+    "finishReason": "stop"
+  }
+}

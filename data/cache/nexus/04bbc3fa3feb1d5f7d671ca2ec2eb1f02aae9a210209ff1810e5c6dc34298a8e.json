@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00578\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"The current sentence repeats Powell's earlier claim that asset purchases increase accommodation, while his current high-inflation characterization conflicts with his July statement that broad price pressures were not visible.\",\"followUp\":\"On 2021-07-15 you said, \\\"We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.\\\" Today you describe inflationary pressures as high—what changed in your assessment?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00578\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00246\",\"reason\":\"Powell now says inflationary pressures are high, reversing his July statement that broad price pressures were not really visible, while his claim that asset purchases increase accommodation matches his September statement.\",\"followUp\":\"On 2021-07-15 you said, \\\"We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.\\\" Today you say inflationary pressures are high—what changed?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1888,
-    "completionTokens": 5765,
-    "totalTokens": 7653,
-    "cost": 0.008709435,
+    "completionTokens": 6890,
+    "totalTokens": 8778,
+    "cost": 0.010727684999999999,
     "finishReason": "stop"
   }
 }

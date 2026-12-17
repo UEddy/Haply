@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"continue to add accommodation\",\"currentPhrase\":\"we now look at an economy that is very strong and inflationary pressures that are high\",\"reason\":\"The earlier last line states a plan to keep adding accommodation until mid-next year. The current last line characterizes newer economic conditions—strong growth and high inflation—without itself withdrawing or replacing that plan.\"}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 787,
-    "completionTokens": 2033,
-    "totalTokens": 2820,
-    "cost": 0.0031028099999999997,
-    "finishReason": "stop"
+    "completionTokens": 2400,
+    "totalTokens": 3187,
+    "cost": 0.00365331,
+    "finishReason": "length"
   }
 }

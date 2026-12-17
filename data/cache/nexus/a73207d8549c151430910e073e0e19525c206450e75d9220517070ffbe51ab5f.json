@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00269\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00602\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00278\",\"reason\":\"The current sentence reiterates uncertainty around forecasts, matching the March 2021 statement about uncertainty around projections; no earlier statement conflicts.\",\"followUp\":\"On 2021-03-24 you said, 'There are a bunch of other things that go into it, and, of course, there is a good amount of uncertainty around that.' Today you say there is tremendous uncertainty around your forecasts and that you have been saying so for some time; what specifically has changed in your forecast model since then?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00269\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00603\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00278\",\"reason\":\"The current statement about tremendous uncertainty in forecasts aligns with Powell's earlier statement of a good amount of uncertainty around projections; the other candidates concern different topics.\",\"followUp\":\"On 2021-03-24 you said, 'There are a bunch of other things that go into it, and, of course, there is a good amount of uncertainty around that.' How does that earlier 'good amount of uncertainty' compare with the 'tremendous uncertainty' you describe today, and what specifically has changed in your forecast model?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1837,
-    "completionTokens": 3211,
-    "totalTokens": 5048,
-    "cost": 0.004877685,
+    "completionTokens": 2745,
+    "totalTokens": 4582,
+    "cost": 0.004178685,
     "finishReason": "stop"
   }
 }

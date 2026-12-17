@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"financial regulation\"]}",
+    "content": "{\"positional\": true, \"topics\": [\"financial regulation\", \"market conditions\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 403,
-    "completionTokens": 335,
-    "totalTokens": 738,
-    "cost": 0.000653625,
+    "completionTokens": 287,
+    "totalTokens": 690,
+    "cost": 0.00048093,
     "finishReason": "stop"
   }
 }

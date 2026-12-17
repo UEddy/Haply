@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00182\",\"reason\":\"The current sentence directly echoes the earlier statement that the economy has continued to strengthen; the other candidates concern different subjects or ordinary later updates, not conflicting positions.\",\"followUp\":\"On 2021-09-28 you said, \\\"Since we last met, the economy has continued to strengthen.\\\" Given that you now say the need for bond buying has diminished, what pace of faster taper are you considering at the December meeting?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01191\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00182\",\"reason\":\"The current sentence repeats the September 2021 claim that the economy continued to strengthen, but it moves away from the July 2021 statement that broad price pressures were not yet visible by citing continued significant inflationary pressures.\",\"followUp\":\"On 2021-07-15 you said, 'We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.' What changed in your assessment of inflationary pressures since then?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2108,
-    "completionTokens": 4393,
-    "totalTokens": 6501,
-    "cost": 0.00714039,
+    "completionTokens": 7324,
+    "totalTokens": 9432,
+    "cost": 0.011049584999999999,
     "finishReason": "stop"
   }
 }

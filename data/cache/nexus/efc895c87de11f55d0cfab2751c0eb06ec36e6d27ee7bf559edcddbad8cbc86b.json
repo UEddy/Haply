@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00421\",\"primaryConsistentId\":null,\"reason\":\"The current sentence qualifies and retreats from Powell's earlier use of \\\"transitory\\\" to characterize inflation; the other candidates concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"We expect that they will be transitory or temporary.\\\" Given your statement today that \\\"transitory\\\" has different meanings to different people, what did you mean by \\\"transitory\\\" then, and do you still stand by that characterization?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2253,
+    "completionTokens": 4749,
+    "totalTokens": 7002,
+    "cost": 0.00791031,
+    "finishReason": "stop"
+  }
+}

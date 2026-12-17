@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00341\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00420\",\"primaryConsistentId\":\"CHRG-117shrg44741-s00476\",\"reason\":\"Powell now says the threat of persistently higher inflation has grown, conflicting with earlier expectations that price effects would not be persistent and would be transitory.\",\"followUp\":\"On 2021-03-24 you said, \\\"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\\\" Given your statement today that the threat of persistently higher inflation has grown, what changed in your assessment?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00341\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00420\",\"primaryConsistentId\":null,\"reason\":\"Powell now says the threat of persistently higher inflation has grown, whereas earlier he expected inflation effects to be transitory and not persistent.\",\"followUp\":\"On 2021-03-24 you said, \\\"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\\\" Given that you now say the threat of persistently higher inflation has grown, what changed in your assessment?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1948,
-    "completionTokens": 5462,
-    "totalTokens": 7410,
-    "cost": 0.008255384999999999,
+    "completionTokens": 4291,
+    "totalTokens": 6239,
+    "cost": 0.006498884999999999,
     "finishReason": "stop"
   }
 }

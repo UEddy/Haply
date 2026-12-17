@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00366\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00823\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00366\",\"reason\":\"The current 'no precedent' statement echoes Powell's July 2021 statement that there was no prior example of reopening a $20 trillion economy with substantial fiscal and monetary support; the other candidates are only topically related.\",\"followUp\":\"On 2021-07-15 you said, \\\"We do not have, you know, another example of the last time we reopened a $20 trillion economy with lots of fiscal and monetary support.\\\" Today you say there is no precedent really for it. What specifically is unprecedented, and how does that affect your inflation assessment?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00365\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00823\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00365\",\"reason\":\"The current sentence echoes Powell's July 2021 statement that this inflation is unique in history; the other candidates concern different inflation issues.\",\"followUp\":\"On 2021-07-15 you said, \\\"This particular inflation is just unique in history.\\\" Today you say there is no precedent really for it—what specifically is unprecedented about this episode, and how is the Fed accounting for that?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1856,
-    "completionTokens": 1886,
-    "totalTokens": 3742,
-    "cost": 0.003468405,
+    "completionTokens": 1818,
+    "totalTokens": 3674,
+    "cost": 0.002788695,
     "finishReason": "stop"
   }
 }

@@ -180,19 +180,118 @@ function writeCache(key: string, result: RawChatResult): void {
   renameSync(tmp, path);
 }
 
-async function rawChat(body: Record<string, unknown>): Promise<RawChatResult> {
+interface RawChatWithTtft {
+  result: RawChatResult;
+  ttftMs: number | null;
+}
+
+interface StreamUsage {
+  prompt_tokens?: number;
+  completion_tokens?: number;
+  total_tokens?: number;
+  cost?: number;
+}
+
+async function parseStream(
+  res: Response,
+  startedPerf: number,
+): Promise<RawChatWithTtft> {
+  const reader = res.body?.getReader();
+  if (!reader) throw new Error("Streaming response had no body");
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let content = "";
+  let ttftMs: number | null = null;
+  let modelServed: string | null = null;
+  let finishReason: string | null = null;
+  let usage: StreamUsage | undefined;
+  const handleLine = (line: string): void => {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith("data:")) return;
+    const payload = trimmed.slice(5).trim();
+    if (payload === "" || payload === "[DONE]") return;
+    let chunk: {
+      model?: string;
+      choices?: {
+        delta?: {
+          content?: string | null;
+          reasoning_content?: string | null;
+          reasoning?: string | null;
+        };
+        finish_reason?: string | null;
+      }[];
+      usage?: StreamUsage | null;
+    };
+    try {
+      chunk = JSON.parse(payload) as typeof chunk;
+    } catch {
+      return;
+    }
+    if (typeof chunk.model === "string" && chunk.model.length > 0) {
+      modelServed = chunk.model;
+    }
+    const choice = chunk.choices?.[0];
+    const delta = choice?.delta;
+    if (delta) {
+      const hasContent = typeof delta.content === "string" && delta.content.length > 0;
+      const hasReasoning =
+        (typeof delta.reasoning_content === "string" && delta.reasoning_content.length > 0) ||
+        (typeof delta.reasoning === "string" && delta.reasoning.length > 0);
+      if ((hasContent || hasReasoning) && ttftMs === null) {
+        ttftMs = Math.round(performance.now() - startedPerf);
+      }
+      if (typeof delta.content === "string") content += delta.content;
+    }
+    if (typeof choice?.finish_reason === "string") finishReason = choice.finish_reason;
+    if (chunk.usage && typeof chunk.usage === "object") usage = chunk.usage;
+  };
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    let nl = buffer.indexOf("\n");
+    while (nl >= 0) {
+      handleLine(buffer.slice(0, nl));
+      buffer = buffer.slice(nl + 1);
+      nl = buffer.indexOf("\n");
+    }
+  }
+  buffer += decoder.decode();
+  if (buffer.trim().length > 0) handleLine(buffer);
+  return {
+    result: {
+      content,
+      modelServed: modelServed ?? NEXUS_AUTO_MODEL,
+      promptTokens: usage?.prompt_tokens ?? 0,
+      completionTokens: usage?.completion_tokens ?? 0,
+      totalTokens:
+        usage?.total_tokens ??
+        (usage?.prompt_tokens ?? 0) + (usage?.completion_tokens ?? 0),
+      cost: typeof usage?.cost === "number" ? usage.cost : null,
+      finishReason,
+    },
+    ttftMs,
+  };
+}
+
+async function rawChat(body: Record<string, unknown>): Promise<RawChatWithTtft> {
   if (usageCapHit) throw new UsageCapError(402, "usage cap already reached");
   const maxAttempts = 5;
   let lastErr: unknown;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
+      const startedPerf = performance.now();
       const res = await fetch(`${INFERENCE_BASE}/chat/completions`, {
         method: "POST",
         headers: {
           Authorization: `Bearer ${apiKey()}`,
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(body),
+        body: JSON.stringify({
+          ...body,
+          stream: true,
+          stream_options: { include_usage: true },
+        }),
       });
       if (res.status === 402) {
         const text = await res.text();
@@ -213,32 +312,34 @@ async function rawChat(body: Record<string, unknown>): Promise<RawChatResult> {
         const text = await res.text();
         throw new HttpStatusError(res.status, text);
       }
-      const json = (await res.json()) as {
-        model?: string;
-        choices?: {
-          message?: { content?: string | null };
-          finish_reason?: string | null;
-        }[];
-        usage?: {
-          prompt_tokens?: number;
-          completion_tokens?: number;
-          total_tokens?: number;
-          cost?: number;
+      const contentType = res.headers.get("content-type") ?? "";
+      if (contentType.includes("application/json")) {
+        const json = (await res.json()) as {
+          model?: string;
+          choices?: {
+            message?: { content?: string | null };
+            finish_reason?: string | null;
+          }[];
+          usage?: StreamUsage;
         };
-      };
-      const choice = json.choices?.[0];
-      const content = choice?.message?.content ?? "";
-      return {
-        content,
-        modelServed: json.model ?? NEXUS_AUTO_MODEL,
-        promptTokens: json.usage?.prompt_tokens ?? 0,
-        completionTokens: json.usage?.completion_tokens ?? 0,
-        totalTokens:
-          json.usage?.total_tokens ??
-          (json.usage?.prompt_tokens ?? 0) + (json.usage?.completion_tokens ?? 0),
-        cost: typeof json.usage?.cost === "number" ? json.usage.cost : null,
-        finishReason: choice?.finish_reason ?? null,
-      };
+        const choice = json.choices?.[0];
+        const content = choice?.message?.content ?? "";
+        return {
+          result: {
+            content,
+            modelServed: json.model ?? NEXUS_AUTO_MODEL,
+            promptTokens: json.usage?.prompt_tokens ?? 0,
+            completionTokens: json.usage?.completion_tokens ?? 0,
+            totalTokens:
+              json.usage?.total_tokens ??
+              (json.usage?.prompt_tokens ?? 0) + (json.usage?.completion_tokens ?? 0),
+            cost: typeof json.usage?.cost === "number" ? json.usage.cost : null,
+            finishReason: choice?.finish_reason ?? null,
+          },
+          ttftMs: null,
+        };
+      }
+      return await parseStream(res, startedPerf);
     } catch (err) {
       lastErr = err;
       if (err instanceof HttpStatusError || err instanceof UsageCapError) throw err;
@@ -288,7 +389,7 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
       return { ...record, content: hitInside.content };
     }
     const started = Date.now();
-    const result = await rawChat(body);
+    const { result, ttftMs } = await rawChat(body);
     const ms = Date.now() - started;
     writeCache(key, result);
     const record: CallRecord = {
@@ -300,7 +401,7 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
       totalTokens: result.totalTokens,
       ms,
       queueMs,
-      ttftMs: null,
+      ttftMs,
       cost: result.cost,
       finishReason: result.finishReason,
       cached: false,

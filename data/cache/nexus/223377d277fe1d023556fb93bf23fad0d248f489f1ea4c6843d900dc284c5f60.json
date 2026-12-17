@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00935\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00501\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00355\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00355\",\"reason\":\"The current refusal to get into particular legislation is consistent with Powell's earlier statement that the Fed does not publicly advocate for or against fiscal legislation; the other candidates concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"And we never then take that into the public sphere and say, you know, please do not do that for this reason or that reason.\\\" Does that same principle apply to the care economy legislation now before Congress?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2004,
+    "completionTokens": 3609,
+    "totalTokens": 5613,
+    "cost": 0.006165,
+    "finishReason": "stop"
+  }
+}

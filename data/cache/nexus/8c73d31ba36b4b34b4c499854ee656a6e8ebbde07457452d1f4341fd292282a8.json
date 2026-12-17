@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"upward pressure on prices\",\"currentPhrase\":\"It does.\",\"reason\":\"The earlier last line reports then-current price pressure from supply bottlenecks, while the current last line only confirms that unfunded spending is stimulative in the short term; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 652,
+    "completionTokens": 667,
+    "totalTokens": 1319,
+    "cost": 0.0012449999999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00854\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00202\",\"reason\":\"The current sentence aligns with earlier statements that COVID-19 surges weigh on activity and recovery and does not contradict any earlier expectation.\",\"followUp\":\"On 2021-09-28 you said, \\\"The Delta variant has led to a surge in cases, causing human suffering and slowing the recovery.\\\" How do the Omicron variant and recent rise in cases change your assessment of downside risks to employment and activity?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00130\",\"reason\":\"The current statement is consistent with Powell's earlier characterization that a COVID resurgence weighs on economic activity and jobs, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-02-23, you said, \\\"The resurgence in COVID–19 cases, hospitalizations, and deaths in recent months is causing great hardship for millions of Americans and is weighing on economic activity and job creation.\\\" How does the Omicron variant change your assessment of those risks to employment and economic activity?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1772,
-    "completionTokens": 4010,
-    "totalTokens": 5782,
-    "cost": 0.0066795,
+    "completionTokens": 5492,
+    "totalTokens": 7264,
+    "cost": 0.008299065,
     "finishReason": "stop"
   }
 }

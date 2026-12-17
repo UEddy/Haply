@@ -200,6 +200,19 @@ describe("gateCard", () => {
     }
   });
 
+  it("uses the exact fallback follow-up with both sentences when the judge follow-up lacks the earlier sentence and date", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({ followUp: "What changed since then?" }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUp).toBe(
+        'On 2021-07-15, you told this committee: "And we think that those things are clearly temporary." Today you said: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." What changed?',
+      );
+    }
+  });
+
   it("accepts a valid consistent card", () => {
     const res = gateCard({
       ...baseArgs,

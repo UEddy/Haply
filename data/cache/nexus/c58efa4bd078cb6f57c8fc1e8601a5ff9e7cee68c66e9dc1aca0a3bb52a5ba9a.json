@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"Powell's current explanation aligns with earlier statements that asset purchases continued until substantial progress to support the economy, but conflicts with his September statement that the Fed would not subtract accommodation until well into mid-2022.\",\"followUp\":\"On 2021-09-28 you said, 'We would continue to add accommodation, not subtract it, until well into the middle of next year.' Given the Fed is now beginning to taper, how do you reconcile that with your current explanation that the program was continued until substantial further progress was made?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence restates the asset-purchase rationale of supporting the economy through lower longer-term rates and the substantial-progress threshold, without contradicting any earlier statement.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased financial conditions and are providing substantial support to the economy.\\\" How does that support operate through lower longer-term interest rates?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2137,
-    "completionTokens": 8556,
-    "totalTokens": 10693,
-    "cost": 0.012897435,
+    "completionTokens": 5662,
+    "totalTokens": 7799,
+    "cost": 0.008556435,
     "finishReason": "stop"
   }
 }

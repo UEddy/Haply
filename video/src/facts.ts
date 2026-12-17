@@ -2,14 +2,14 @@
 // in .agent/runs/ after the final eval run, with its source next to it. A null value makes the
 // render fail, so nothing unverified can reach the video.
 export const FACTS: Record<string, string | null> = {
-  // "Web replay (uncached run)": 126 of 215 sentences escalated.
-  escalationRate: "58.6%",
-  // Same section: usage.cost sum 1.15187511 over the Senate video's 9972.14 s (media run 50027643803 log) = 0.4158.
-  costPerHearingHour: "$0.42",
-  // Same section: p50 ms to card 10057.
-  timeToCardP50: "10.1 s",
-  // Same section: the "retire that word" card, msToCard 6277.
-  demoTimeToCard: "6.3 s",
+  // "Web replay (uncached run)": 131 of 215 sentences escalated.
+  escalationRate: "60.9%",
+  // Same section: usage.cost sum 0.84337111 over the Senate video's 9972.14 s (media run 50027643803 log) = 0.3045.
+  costPerHearingHour: "$0.30",
+  // Same section: p50 ms to card 5658.
+  timeToCardP50: "5.7 s",
+  // Same section: the "retire that word" card, msToCard 7031.
+  demoTimeToCard: "7.0 s",
   // "Labelled reversals A to D": A and D caught.
   catchRate: "2 of 4",
   hearings: "8", // data/hearings.json (8 entries)

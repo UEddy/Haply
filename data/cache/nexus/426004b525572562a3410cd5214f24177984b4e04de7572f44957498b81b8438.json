@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00919\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00256\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s01141\",\"reason\":\"Powell now says it is appropriate to discuss wrapping up asset purchases a few months earlier, which conflicts with his 2021-09-28 statement that the Fed would continue adding accommodation until well into the middle of next year, while remaining consistent with his earlier evaluation of taper timing.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" Given that you now say it is appropriate to discuss wrapping up purchases a few months earlier, what changed?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00536\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00919\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00256\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s01141\",\"reason\":\"The current statement continues the earlier plan to discuss tapering at the next meeting, but conflicts with the September 2021 commitment to keep adding accommodation until well into mid-2022.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" Now you say it is appropriate to discuss wrapping up purchases a few months earlier—what changed?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2002,
-    "completionTokens": 7397,
-    "totalTokens": 9399,
-    "cost": 0.01115829,
+    "completionTokens": 4726,
+    "totalTokens": 6728,
+    "cost": 0.007811085,
     "finishReason": "stop"
   }
 }

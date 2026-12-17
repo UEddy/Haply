@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00420\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00197\",\"reason\":\"Powell now says upward inflation factors will linger well into next year, conflicting with his March 2021 expectation that the effects would not be persistent and would be transitory.\",\"followUp\":\"In your 2021-03-24 testimony you said, \\\"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\\\" Today you say factors pushing inflation upward will linger well into next year. How do you reconcile those statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1952,
+    "completionTokens": 9241,
+    "totalTokens": 11193,
+    "cost": 0.013923914999999999,
+    "finishReason": "stop"
+  }
+}

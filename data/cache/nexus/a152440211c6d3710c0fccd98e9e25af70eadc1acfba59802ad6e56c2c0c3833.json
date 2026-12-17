@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence restates the support rationale for continued asset purchases, matching earlier statements that purchases support the economy; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased financial conditions and are providing substantial support to the economy.\\\" How does that support compare with the support from lower longer-term rates you described today?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence restates the same rationale for continued asset purchases—supporting the economy until substantial further progress—and does not walk back any earlier characterization.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased financial conditions and are providing substantial support to the economy.\\\" What specific support are the remaining purchases providing now?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2101,
-    "completionTokens": 6282,
-    "totalTokens": 8383,
-    "cost": 0.010210875,
+    "completionTokens": 4285,
+    "totalTokens": 6386,
+    "cost": 0.007185975,
     "finishReason": "stop"
   }
 }

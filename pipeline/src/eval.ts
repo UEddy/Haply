@@ -207,7 +207,7 @@ interface ReplayEvent {
   page: number;
   text: string;
   escalated: boolean;
-  screen: { positional: boolean; topics: string[]; cached?: boolean };
+  screen: { positional: boolean; topics: string[]; cached?: boolean; ttftMs?: number | null };
   screenFailed?: boolean;
   candidates: { sentenceIds: string[]; topic: string; date: string; score: number }[];
   judge: null | {
@@ -217,6 +217,7 @@ interface ReplayEvent {
     reason: string;
     followUp: string;
     cached?: boolean;
+    ttftMs?: number | null;
   };
   check?: null | {
     earlierKind?: string;
@@ -230,6 +231,7 @@ interface ReplayEvent {
     reason: string;
     modelServed?: string;
     cached?: boolean;
+    ttftMs?: number | null;
   };
   outcome: string;
   gateReason: string | null;
@@ -274,6 +276,15 @@ interface ReplayFile {
     shareCardsBeatAnswerWork?: number | null;
     cardsTimedCount?: number;
     stageMs?: Record<string, { median: number | null; p95: number | null }>;
+    stageTtftMs?: {
+      screen: { p50: number | null; p95: number | null };
+      judge: { p50: number | null; p95: number | null };
+    } | null;
+    stageCompletionTokensMedian?: {
+      screen: number | null;
+      judge: number | null;
+      check: number | null;
+    } | null;
     anyQueueWait?: boolean;
     totalCost?: number | null;
     costPerHearingHour?: number | null;
@@ -551,6 +562,11 @@ interface PreviousResults {
   freshReplay?: {
     generatedAt?: string;
     metrics?: {
+      sentencesScreened?: number;
+      escalatedCount?: number;
+      escalationRate?: number | null;
+      cardsTotal?: number;
+      cardsByLabel?: Record<string, number>;
       p50MsToCard?: number | null;
       p95MsToCard?: number | null;
       totalCost?: number | null;
@@ -571,13 +587,6 @@ async function main(): Promise<void> {
   mkdirSync(evalsDir, { recursive: true });
   mkdirSync(replaysDir, { recursive: true });
 
-  const reportPath = resolve(evalsDir, "report.md");
-  let preservedNoScreen = "";
-  if (existsSync(reportPath)) {
-    const existingReport = readFileSync(reportPath, "utf8");
-    const idx = existingReport.indexOf("## Screen vs every sentence to the judge");
-    if (idx >= 0) preservedNoScreen = existingReport.slice(idx);
-  }
   const tokenLimitsPath = resolve(evalsDir, "token-limits.json");
   const tokenLimits = existsSync(tokenLimitsPath)
     ? (JSON.parse(readFileSync(tokenLimitsPath, "utf8")) as {
@@ -660,9 +669,59 @@ async function main(): Promise<void> {
       })
     : null;
 
+  const probeStreamPath = resolve(evalsDir, "probe-stream.json");
+  const probeStream = existsSync(probeStreamPath)
+    ? (JSON.parse(readFileSync(probeStreamPath, "utf8")) as {
+        generatedAt?: string;
+        modelRequested?: string;
+        sourceReplay?: string;
+        selection?: string;
+        usageCapReached?: boolean;
+        notRunNote?: string | null;
+        summary: {
+          requested: number;
+          completed: number;
+          all200: boolean;
+          allUsageWithCost: boolean;
+          allModelServed: boolean;
+          allParsed: boolean;
+          adoptStreaming: boolean;
+          failedConditions: string[];
+        };
+        requests: {
+          kind: string;
+          sentenceId: string;
+          status: number;
+          error: string | null;
+          usageInFinalChunk: boolean;
+          usageIncludesCost: boolean;
+          usagePresent: boolean;
+          streamOptionsUsed: boolean;
+          modelServed: string | null;
+          ttftMs: number | null;
+          totalMs: number;
+          parsed: boolean;
+          shapeOk: boolean;
+          contentLength: number;
+        }[];
+      })
+    : null;
+
   const resultsPath = resolve(evalsDir, "results.json");
   let previousResults: PreviousResults | null = null;
-  if (existsSync(resultsPath)) {
+  // Prefer the committed results at HEAD so the comparison stays against task 005b
+  // even when the eval is re-run in the same working tree.
+  try {
+    const raw = execFileSync("git", ["show", "HEAD:data/evals/results.json"], {
+      cwd: root,
+      encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    previousResults = JSON.parse(raw) as PreviousResults;
+  } catch {
+    previousResults = null;
+  }
+  if (!previousResults && existsSync(resultsPath)) {
     try {
       previousResults = JSON.parse(readFileSync(resultsPath, "utf8")) as PreviousResults;
     } catch {
@@ -1073,6 +1132,8 @@ async function main(): Promise<void> {
   const reportShareBeatsWork = freshMetrics?.shareCardsBeatAnswerWork ?? null;
   const reportCardsTimed = freshMetrics?.cardsTimedCount ?? null;
   const reportStageMs = freshMetrics?.stageMs ?? null;
+  const reportStageTtft = freshMetrics?.stageTtftMs ?? null;
+  const reportStageCompletion = freshMetrics?.stageCompletionTokensMedian ?? null;
   const reportTotalCost = freshMetrics?.totalCost ?? null;
   const reportCostPerHour = freshMetrics?.costPerHearingHour ?? null;
   const reportCostPerCard = freshMetrics?.costPerCard ?? null;
@@ -1138,6 +1199,89 @@ async function main(): Promise<void> {
     incomplete,
   };
   writeFileSync(resolve(evalsDir, "results.json"), JSON.stringify(results, null, 2) + "\n");
+
+  const loadReplayFile = (name: string): ReplayFile | null => {
+    const path = resolve(replaysDir, name);
+    if (!existsSync(path)) return null;
+    return JSON.parse(readFileSync(path, "utf8")) as ReplayFile;
+  };
+  const freshPath = resolve(replaysDir, "CHRG-117shrg52248-powell-fresh.json");
+  const freshFile = loadReplayFile("CHRG-117shrg52248-powell-fresh.json");
+  const freshRunFiles: { label: string; file: ReplayFile | null }[] = [
+    { label: "Run 1", file: freshFile },
+    { label: "Run 2", file: loadReplayFile("CHRG-117shrg52248-powell-fresh-run2.json") },
+    { label: "Run 3", file: loadReplayFile("CHRG-117shrg52248-powell-fresh-run3.json") },
+  ];
+  const noscreenFile = loadReplayFile("CHRG-117shrg52248-powell-noscreen-fresh.json");
+  const freshChanged = freshFile
+    ? freshFile.events.filter((e) => e.card && e.card.label === "Position changed")
+    : [];
+  const cardKey = (c: { current: { text: string }; prior: { text: string } }): string =>
+    `${c.current.text}\u0000${c.prior.text}`;
+  const numericStats = (
+    values: (number | null | undefined)[],
+  ): { min: number | null; max: number | null; median: number | null } => {
+    const nums = values.filter((x): x is number => typeof x === "number" && Number.isFinite(x));
+    if (nums.length === 0) return { min: null, max: null, median: null };
+    const sorted = [...nums].sort((a, b) => a - b);
+    const mid = Math.floor(sorted.length / 2);
+    const median =
+      sorted.length % 2 === 1 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+    return { min: sorted[0], max: sorted[sorted.length - 1], median };
+  };
+  const runMetricsOf = (file: ReplayFile) => {
+    const escalated = file.events.filter((e) => e.escalated).length;
+    const judgeResults = file.events.filter((e) => e.judge !== null).length;
+    const cards = file.events.filter((e) => e.card !== null).length;
+    const changed = file.events.filter(
+      (e) => e.card && e.card.label === "Position changed",
+    ).length;
+    return {
+      sentencesSentToJudge: escalated,
+      judgeResults,
+      cards,
+      positionChangedCards: changed,
+      p50MsToCard: file.metrics.p50MsToCard,
+      p95MsToCard: file.metrics.p95MsToCard,
+      cardsBeatingAnswer: file.metrics.cardsBeatingAnswer,
+      cardsTimedCount: file.metrics.cardsTimedCount ?? cards,
+      calls: file.metrics.tokens.calls,
+      usageCostSum: file.metrics.totalCost ?? file.metrics.perCallCostSum,
+      modelsServed: file.metrics.modelsServed,
+    };
+  };
+  const runSummaries = freshRunFiles.map((r) => ({
+    label: r.label,
+    file: r.file,
+    metrics: r.file ? runMetricsOf(r.file) : null,
+  }));
+  const spreadStats = {
+    sentencesSentToJudge: numericStats(runSummaries.map((r) => r.metrics?.sentencesSentToJudge)),
+    cards: numericStats(runSummaries.map((r) => r.metrics?.cards)),
+    positionChangedCards: numericStats(runSummaries.map((r) => r.metrics?.positionChangedCards)),
+    p50MsToCard: numericStats(runSummaries.map((r) => r.metrics?.p50MsToCard)),
+    p95MsToCard: numericStats(runSummaries.map((r) => r.metrics?.p95MsToCard)),
+    cardsBeatingAnswer: numericStats(runSummaries.map((r) => r.metrics?.cardsBeatingAnswer)),
+    calls: numericStats(runSummaries.map((r) => r.metrics?.calls)),
+    usageCostSum: numericStats(runSummaries.map((r) => r.metrics?.usageCostSum)),
+  };
+  writeFileSync(
+    resolve(evalsDir, "run-spread.json"),
+    JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        runCount: runSummaries.filter((r) => r.file).length,
+        runs: runSummaries.map((r) => ({
+          label: r.label,
+          generatedAt: r.file?.generatedAt ?? null,
+          ...(r.metrics ?? {}),
+        })),
+        spread: spreadStats,
+      },
+      null,
+      2,
+    ) + "\n",
+  );
 
   // 7. report.md
   const checkRows: {
@@ -1272,10 +1416,10 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  lines.push("## Relation checks made in this run");
+  lines.push("## Relation checks made in this eval (cached replay)");
   lines.push("");
   lines.push(
-    "The check wording has now been revised three times (task 004d, task 004e and task 005) after seeing results on these same cases, so the eval cases are no longer held out.",
+    "These rows come from the eval replays read from the call cache, not from fresh run 1. The check wording has now been revised three times (task 004d, task 004e and task 005) after seeing results on these same cases, so the eval cases are no longer held out.",
   );
   lines.push("");
   lines.push(
@@ -1341,20 +1485,18 @@ async function main(): Promise<void> {
     }
     lines.push("");
   }
-  const demoReplay = replayFiles.get("CHRG-117shrg52248:powell") ?? null;
-  const demoChanged = demoReplay
-    ? demoReplay.events.filter((e) => e.card && e.card.label === "Position changed")
-    : [];
-  lines.push("## Position changed cards on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)");
+  lines.push(
+    "## Position changed cards on the Nov 30, 2021 replay (CHRG-117shrg52248, powell, fresh run 1)",
+  );
   lines.push("");
-  if (!demoReplay) {
-    lines.push("- Not run (Nexus usage cap reached).");
-  } else if (demoChanged.length === 0) {
+  if (!freshFile) {
+    lines.push("- Not run (fresh run 1 file missing).");
+  } else if (freshChanged.length === 0) {
     lines.push("- No Position changed cards.");
   } else {
-    lines.push(`Count: ${demoChanged.length}`);
+    lines.push(`Count: ${freshChanged.length}`);
     lines.push("");
-    for (const e of demoChanged) {
+    for (const e of freshChanged) {
       const card = e.card!;
       lines.push(
         `- Current: "${card.current.text}" (${card.current.hearing}, ${card.current.date}, page ${card.current.page})`,
@@ -1368,7 +1510,7 @@ async function main(): Promise<void> {
   lines.push("## Comparison: task 004, task 004b, task 004c, task 004d, task 004e, task 005, this run");
   lines.push("");
   lines.push(
-    "Task 004, task 004b, task 004c, task 004d and task 004e values are taken from git history of the report at HEAD (`data/evals/report.md`, whose previous-run column records task 004; `data/evals/results.json` and the committed replay file supply the task 004 p50, p95, `usage.cost` and Nov 30 replay card count, and the task 004b Nov 30 replay card count comes from the committed replay file; the committed report and results supply the task 004c, task 004d and task 004e values). Task 005 values come from `data/evals/results.json` as it stood before this run. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
+    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005b values come from `data/evals/results.json` as it stood before this run. This run (005c) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
   );
   lines.push("");
   lines.push(
@@ -1379,8 +1521,8 @@ async function main(): Promise<void> {
     `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005b) |");
-  lines.push("|---|---|---|---|---|---|---|---|");
+  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005b) | This run (005c) |");
+  lines.push("|---|---|---|---|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
   const fmtEsc = (
@@ -1391,7 +1533,7 @@ async function main(): Promise<void> {
     const c = controlResults.find((x) => x.id === id);
     return c && c.positionChangedCards !== null ? String(c.positionChangedCards) : "not run";
   };
-  const curNov30Changed = demoReplay ? String(demoChanged.length) : "not run";
+  const curNov30Changed = freshFile ? String(freshChanged.length) : "not run";
   const prevCatch = previousRun?.catchRate ?? null;
   const prevSynth = previousRun?.synthetic ?? null;
   const prevControl = (id: string): string => {
@@ -1407,38 +1549,90 @@ async function main(): Promise<void> {
       : "null";
   const prevFreshMetrics = previousRun?.freshReplay?.metrics ?? null;
   const prevTokens = previousRun?.metrics?.tokens ?? null;
+  const curSynth = syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`;
+  const prevFreshM = previousRun?.freshReplay?.metrics;
+  const prevEscForRow =
+    prevFreshM &&
+    typeof prevFreshM.sentencesScreened === "number" &&
+    typeof prevFreshM.escalatedCount === "number"
+      ? {
+          sentencesScreened: prevFreshM.sentencesScreened,
+          escalatedCount: prevFreshM.escalatedCount,
+          escalationRate: prevFreshM.escalationRate ?? null,
+        }
+      : previousRun?.escalation?.after ?? null;
   lines.push(
-    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${fmtCatch(prevCatch)} | ${fmtCatch(results.catchRate)} |`,
+    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${fmtCatch(prevCatch)} | ${fmtCatch(results.catchRate)} |`,
   );
   lines.push(
-    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 | 22 of 24 | ${prevSynth ? `${prevSynth.correct} of ${prevSynth.total}` : "null"} | ${syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`} |`,
+    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 | 22 of 24 | 22 of 24 | ${prevSynth ? `${prevSynth.correct} of ${prevSynth.total}` : "null"} | ${curSynth} |`,
   );
-  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 | 5 | ${prevControl("control-powell-48918")} | ${curControl("control-powell-48918")} |`);
-  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 | 0 | ${prevControl("control-yellen-52157")} | ${curControl("control-yellen-52157")} |`);
-  lines.push(`| Position changed cards, Nov 30, 2021 replay | 8 | 15 | 0 | 18 | 16 | ${prevNov30Changed} | ${curNov30Changed} |`);
+  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 | 5 | 5 | ${prevControl("control-powell-48918")} | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 | 0 | 0 | ${prevControl("control-yellen-52157")} | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 8 | 15 | 0 | 18 | 16 | 12 | ${prevNov30Changed} | ${curNov30Changed} |`);
   lines.push(
-    `| Escalation rate, Nov 30, 2021 replay | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | ${fmtEsc(previousRun?.escalation?.after)} | ${fmtEsc(reportEscalation)} |`,
-  );
-  lines.push(
-    `| p50 ms to card | 2547 | 8807 | 9086 | null | 10387 | ${rms(prevFreshMetrics?.p50MsToCard)} | ${rms(reportP50)} |`,
+    `| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 126 of 215 sentences (58.6%) | ${fmtEsc(prevEscForRow)} | ${fmtEsc(reportEscalation)} |`,
   );
   lines.push(
-    `| p95 ms to card | 7332 | 17082 | 21603 | null | 24615 | ${rms(prevFreshMetrics?.p95MsToCard)} | ${rms(reportP95)} |`,
+    `| p50 ms to card (fresh run 1) | 2547 | 8807 | 9086 | null | 10387 | 9330 | ${rms(prevFreshMetrics?.p50MsToCard)} | ${rms(reportP50)} |`,
   );
   lines.push(
-    `| Tokens | 4365216 | 11244793 | 9142340 | 101706 | 106228 | ${prevTokens?.totalTokens ?? "null"} | ${results.metrics.tokens.totalTokens} |`,
+    `| p95 ms to card (fresh run 1) | 7332 | 17082 | 21603 | null | 24615 | 28896 | ${rms(prevFreshMetrics?.p95MsToCard)} | ${rms(reportP95)} |`,
   );
   lines.push(
-    `| Calls (total) | 3401 | 4285 | 4037 | 4045 | 4083 | ${prevTokens?.calls ?? "null"} | ${results.metrics.tokens.calls} |`,
+    `| Tokens (eval, all sessions + synthetic) | 4365216 | 11244793 | 9142340 | 101706 | 106228 | 233695 | ${prevTokens?.totalTokens ?? "null"} | ${results.metrics.tokens.totalTokens} |`,
   );
   lines.push(
-    `| Calls cached | 0 | 0 | 497 | 3951 | 4005 | ${prevTokens?.cachedCalls ?? "null"} | ${results.metrics.tokens.cachedCalls} |`,
+    `| Calls (eval, all sessions + synthetic) | 3401 | 4285 | 4037 | 4045 | 4083 | 4064 | ${prevTokens?.calls ?? "null"} | ${results.metrics.tokens.calls} |`,
   );
   lines.push(
-    `| Calls uncached | 3401 | 4285 | 3540 | 94 | 78 | ${prevTokens?.uncachedCalls ?? "null"} | ${results.metrics.tokens.uncachedCalls} |`,
+    `| Calls cached (eval) | 0 | 0 | 497 | 3951 | 4005 | 3938 | ${prevTokens?.cachedCalls ?? "null"} | ${results.metrics.tokens.cachedCalls} |`,
   );
   lines.push(
-    `| Sum of usage.cost | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 | 0.10271478499999999 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
+    `| Calls uncached (eval) | 3401 | 4285 | 3540 | 94 | 78 | 126 | ${prevTokens?.uncachedCalls ?? "null"} | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost (eval, all sessions + synthetic) | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 | 0.10271478499999999 | 0.21002528999999995 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
+  );
+  lines.push("");
+  // Plain comparison against task 005b.
+  const b005b = {
+    p50: previousRun?.freshReplay?.metrics?.p50MsToCard ?? 5258,
+    p95: previousRun?.freshReplay?.metrics?.p95MsToCard ?? 12813,
+    cards: previousRun?.freshReplay?.metrics?.cardsTotal ?? 81,
+    changed: previousRun?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] ?? previousRun?.sessions?.find((x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell")?.cardsByLabel?.["Position changed"] ?? 12,
+    catchCaught: previousRun?.catchRate?.caught ?? 2,
+    catchTotal: previousRun?.catchRate?.total ?? 4,
+    synthCorrect: previousRun?.synthetic?.correct ?? 21,
+    synthTotal: previousRun?.synthetic?.total ?? 24,
+    controlPowell: previousRun?.controls?.find((x) => x.id === "control-powell-48918")?.positionChangedCards ?? 6,
+    controlYellen: previousRun?.controls?.find((x) => x.id === "control-yellen-52157")?.positionChangedCards ?? 0,
+  };
+  const curPowellControl = controlResults.find((x) => x.id === "control-powell-48918")?.positionChangedCards ?? null;
+  const curYellenControl = controlResults.find((x) => x.id === "control-yellen-52157")?.positionChangedCards ?? null;
+  const curCards = freshFile ? runMetricsOf(freshFile).cards : null;
+  const curChanged = freshFile ? freshChanged.length : null;
+  const cmpText = (name: string, prev: number | null, cur: number | null, higherIsWorse: boolean): string => {
+    if (prev === null || cur === null) return `${name}: 005b ${prev ?? "null"} to ${cur ?? "null"}`;
+    if (cur === prev) return `${name}: unchanged at ${cur}`;
+    const worse = higherIsWorse ? cur > prev : cur < prev;
+    return `${name}: ${prev} to ${cur} (${worse ? "regression" : "improvement"}, ${cur > prev ? "+" : ""}${cur - prev})`;
+  };
+  lines.push(
+    `In this eval all ${results.metrics.tokens.calls} calls were served from the call cache, so the eval-wide token and \`usage.cost\` totals are 0 by design; fresh run 1 made ${freshFile ? freshFile.metrics.tokens.calls : "null"} uncached calls with ${freshFile ? freshFile.metrics.tokens.totalTokens : "null"} tokens and \`usage.cost\` ${freshFile ? freshFile.metrics.totalCost : "null"}, as shown in the Web replay section.`,
+  );
+  lines.push("");
+  lines.push(
+    `Compared plainly with task 005b (p50 ${b005b.p50} ms, p95 ${b005b.p95} ms, ${b005b.cards} cards, ${b005b.changed} Position changed, catches ${b005b.catchCaught} of ${b005b.catchTotal}, synthetic ${b005b.synthCorrect} of ${b005b.synthTotal}, controls ${b005b.controlPowell} and ${b005b.controlYellen}): ${[
+      cmpText("p50 ms to card", b005b.p50, reportP50, true),
+      cmpText("p95 ms to card", b005b.p95, reportP95, true),
+      cmpText("cards on the Nov 30 fresh run 1", b005b.cards, curCards, true),
+      cmpText("Position changed cards on the Nov 30 fresh run 1", b005b.changed, curChanged, true),
+      cmpText("catches", b005b.catchCaught, results.catchRate.caught, false),
+      cmpText("synthetic correct", b005b.synthCorrect, results.synthetic.correct, false),
+      cmpText("control-powell-48918 Position changed cards", b005b.controlPowell, curPowellControl, true),
+      cmpText("control-yellen-52157 Position changed cards", b005b.controlYellen, curYellenControl, true),
+    ].join("; ")}. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.`,
   );
   lines.push("");
   lines.push("## Comparison with previous run");
@@ -1462,8 +1656,19 @@ async function main(): Promise<void> {
     lines.push(
       `| Catch rate | ${fmtCatch(previousRun.catchRate)} | ${fmtCatch(results.catchRate)} |`,
     );
+    const prevEscFresh = previousRun.freshReplay?.metrics;
+    const prevEscValue =
+      prevEscFresh &&
+      typeof prevEscFresh.sentencesScreened === "number" &&
+      typeof prevEscFresh.escalatedCount === "number"
+        ? {
+            sentencesScreened: prevEscFresh.sentencesScreened,
+            escalatedCount: prevEscFresh.escalatedCount,
+            escalationRate: prevEscFresh.escalationRate ?? null,
+          }
+        : previousRun.escalation?.after;
     lines.push(
-      `| Escalation, Nov 30, 2021 replay | ${fmtEsc(previousRun.escalation?.after)} | ${fmtEsc(escalationAfter)} |`,
+      `| Escalation, Nov 30, 2021 replay (fresh run 1) | ${fmtEsc(prevEscValue)} | ${fmtEsc(reportEscalation)} |`,
     );
     lines.push(
       `| Escalation, all sessions | ${fmtEsc(previousRun.escalation?.allSessions)} | ${fmtEsc({ sentencesScreened, escalatedCount, escalationRate: sentencesScreened > 0 ? escalatedCount / sentencesScreened : null })} |`,
@@ -1477,12 +1682,12 @@ async function main(): Promise<void> {
         `| Position changed cards per simulated hour, ${c.id} | ${prev && prev.cardsPerSimulatedHour !== null ? prev.cardsPerSimulatedHour.toFixed(2) : "null"} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
       );
     }
-    lines.push(`| Prompt tokens | ${prevMetrics?.tokens?.promptTokens ?? "null"} | ${curMetrics.tokens.promptTokens} |`);
+    lines.push(`| Prompt tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.promptTokens ?? "null"} | ${curMetrics.tokens.promptTokens} |`);
     lines.push(
-      `| Completion tokens | ${prevMetrics?.tokens?.completionTokens ?? "null"} | ${curMetrics.tokens.completionTokens} |`,
+      `| Completion tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.completionTokens ?? "null"} | ${curMetrics.tokens.completionTokens} |`,
     );
-    lines.push(`| Total tokens | ${prevMetrics?.tokens?.totalTokens ?? "null"} | ${curMetrics.tokens.totalTokens} |`);
-    lines.push(`| Calls | ${prevMetrics?.tokens?.calls ?? "null"} | ${curMetrics.tokens.calls} |`);
+    lines.push(`| Total tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.totalTokens ?? "null"} | ${curMetrics.tokens.totalTokens} |`);
+    lines.push(`| Calls (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.calls ?? "null"} | ${curMetrics.tokens.calls} |`);
     lines.push("");
     lines.push("### Synthetic confusion table");
     lines.push("");
@@ -1511,20 +1716,20 @@ async function main(): Promise<void> {
   lines.push(
     `Latency and answer-timing below come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
-  lines.push(`- p50 ms to card: ${rms(reportP50)}`);
-  lines.push(`- p95 ms to card: ${rms(reportP95)}`);
+  lines.push(`- p50 ms to card (fresh run 1): ${rms(reportP50)}`);
+  lines.push(`- p95 ms to card (fresh run 1): ${rms(reportP95)}`);
   lines.push(
     `- Cards that appeared before the answer ended: ${reportBeats ?? "null"} of ${reportCardsTimed ?? "null"} timed cards (${fmtPct(reportShareBeats)})`,
   );
   lines.push(
-    `- Tokens: prompt ${results.metrics.tokens.promptTokens}, completion ${results.metrics.tokens.completionTokens}, total ${results.metrics.tokens.totalTokens}`,
+    `- Tokens (eval, all sessions + synthetic): prompt ${results.metrics.tokens.promptTokens}, completion ${results.metrics.tokens.completionTokens}, total ${results.metrics.tokens.totalTokens}`,
   );
   lines.push(
-    `- Calls: ${results.metrics.tokens.calls} (cached ${results.metrics.tokens.cachedCalls}, uncached ${results.metrics.tokens.uncachedCalls})`,
+    `- Calls (eval, all sessions + synthetic): ${results.metrics.tokens.calls} (cached ${results.metrics.tokens.cachedCalls}, uncached ${results.metrics.tokens.uncachedCalls})`,
   );
-  lines.push(`- Sum of usage.cost: ${results.metrics.usageCostSum ?? "null"}`);
+  lines.push(`- Sum of usage.cost (eval, all sessions + synthetic): ${results.metrics.usageCostSum ?? "null"}`);
   lines.push(
-    `- Models served: ${Object.entries(results.metrics.modelsServed)
+    `- Models served (eval, all sessions + synthetic): ${Object.entries(results.metrics.modelsServed)
       .map(([m, n]) => `${m} (${n})`)
       .join(", ")}`,
   );
@@ -1549,16 +1754,77 @@ async function main(): Promise<void> {
     "Per-stage `ms` and per-event `queueMs` from the same uncached fresh replay. Retrieval and the gate make no model call, so they are timed with `performance.now()`.",
   );
   lines.push("");
-  lines.push("| Stage | Median ms | p95 ms |");
-  lines.push("|---|---|---|");
+  lines.push("| Stage | Median ms | p95 ms | TTFT p50 ms | TTFT p95 ms | Median completion tokens |");
+  lines.push("|---|---|---|---|---|---|");
   for (const stage of ["screen", "retrieval", "judge", "check", "gate", "queue", "other"]) {
     const row = reportStageMs?.[stage];
-    lines.push(`| ${stage} | ${rms(row?.median)} | ${rms(row?.p95)} |`);
+    const ttft =
+      stage === "screen"
+        ? reportStageTtft?.screen
+        : stage === "judge"
+          ? reportStageTtft?.judge
+          : null;
+    const tokens =
+      stage === "screen"
+        ? reportStageCompletion?.screen
+        : stage === "judge"
+          ? reportStageCompletion?.judge
+          : stage === "check"
+            ? reportStageCompletion?.check
+            : null;
+    lines.push(
+      `| ${stage} | ${rms(row?.median)} | ${rms(row?.p95)} | ${ttft ? rms(ttft.p50) : "-"} | ${ttft ? rms(ttft.p95) : "-"} | ${tokens === null || tokens === undefined ? "-" : rms(tokens)} |`,
+    );
   }
   lines.push("");
   lines.push(
     `Each model stage row uses the record of the attempt that parsed. The per-event \`attempts\`, \`msAll\`, \`tokensAll\`, \`costAll\` and \`retryWaitMs\` fields cover every attempt of that stage, including failed parse attempts and the 1.5 s waits between screen retries. \`residualMs\` is \`msToCard\` minus every stage's \`msAll\`, every stage's \`retryWaitMs\`, retrieval time and gate time. In this run the median of \`residualMs\` is ${rms(reportStageMs?.other?.median)} ms and p95 is ${rms(reportStageMs?.other?.p95)} ms (row \`other\` above). What remains is JavaScript scheduling and loop overhead between timed stages plus any semaphore queue wait; no model call or timed stage is left out.`,
   );
+  lines.push("");
+  lines.push(
+    reportStageTtft
+      ? "TTFT is the time from the request start to the first streaming chunk that carries content or reasoning text, measured on uncached calls of the fresh replay. Median completion tokens is the median of the parsed attempt's completion tokens for that stage."
+      : "TTFT was not measured because streaming was not adopted.",
+  );
+  lines.push("");
+  lines.push("## Streaming probe");
+  lines.push("");
+  if (!probeStream) {
+    lines.push("- No probe-stream.json was found.");
+  } else {
+    const ps = probeStream.summary;
+    lines.push(
+      `Generated: ${probeStream.generatedAt ?? "not recorded"}. Model requested: \`${probeStream.modelRequested ?? "auto"}\`. Source replay: \`${probeStream.sourceReplay ?? "not recorded"}\`. ${probeStream.selection ?? ""}`,
+    );
+    lines.push("");
+    lines.push("| Kind | Sentence | Status | Final chunk usage | Usage cost | stream_options | Served model | TTFT ms | Total ms | Parsed | Shape ok |");
+    lines.push("|---|---|---|---|---|---|---|---|---|---|---|");
+    for (const r of probeStream.requests) {
+      lines.push(
+        `| ${mdCell(r.kind)} | ${mdCell(r.sentenceId)} | ${r.status} | ${r.usageInFinalChunk ? "yes" : "no"} | ${r.usageIncludesCost ? "yes" : "no"} | ${r.streamOptionsUsed ? "include_usage" : "no"} | ${mdCell(r.modelServed ?? "null")} | ${r.ttftMs ?? "null"} | ${r.totalMs} | ${r.parsed ? "yes" : "no"} | ${r.shapeOk ? "yes" : "no"} |`,
+      );
+    }
+    for (const r of probeStream.requests) {
+      if (r.status !== 200) {
+        lines.push("");
+        lines.push(`- Error for ${r.kind} ${r.sentenceId}: HTTP ${r.status} ${mdCell(r.error ?? "")}`);
+      }
+    }
+    lines.push("");
+    lines.push(
+      `Summary: completed ${ps.completed} of ${ps.requested}; usage cap reached: ${probeStream.usageCapReached ? "yes" : "no"}; all HTTP 200: ${ps.all200 ? "yes" : "no"}; every request carried usage with cost: ${ps.allUsageWithCost ? "yes" : "no"}; every request carried the served model: ${ps.allModelServed ? "yes" : "no"}; every content parsed as the same JSON shape: ${ps.allParsed ? "yes" : "no"}.`,
+    );
+    lines.push("");
+    lines.push(
+      ps.adoptStreaming
+        ? "Streaming adopted for every `chat` call: all 8 requests returned 200, every one carried `usage` with `cost` and the served model, and every content parsed. `ttftMs` is now recorded on every uncached call."
+        : `Streaming not adopted; non-streaming stays in place and \`ttftMs\` stays null. Failed condition(s): ${ps.failedConditions.join("; ") || "not recorded"}.`,
+    );
+    if (probeStream.notRunNote) {
+      lines.push("");
+      lines.push(`- ${probeStream.notRunNote}`);
+    }
+  }
   lines.push("");
   lines.push("## Cost in the metrics");
   lines.push("");
@@ -1580,7 +1846,11 @@ async function main(): Promise<void> {
     `- Replay usageSavings before: ${freshMetrics?.usageSavings?.before?.totalCostUsd ?? "null"}, after: ${freshMetrics?.usageSavings?.after?.totalCostUsd ?? "null"}, delta: ${freshMetrics?.usageSavings?.delta ?? "null"} (the before and after totals did not move within one run).`,
   );
   lines.push("");
-  lines.push("## Per-session summary");
+  lines.push("## Per-session summary (eval replays from cache)");
+  lines.push("");
+  lines.push(
+    "These rows come from the eval replays read from the call cache, not from fresh run 1. The CHRG-117shrg52248 row can therefore differ from fresh run 1 in the Web replay section.",
+  );
   lines.push("");
   lines.push("| Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Screen failures | Tokens | Calls | Cached calls | usage.cost sum |");
   lines.push("|---|---|---|---|---|---|---|---|---|---|---|");
@@ -1666,10 +1936,6 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push("## Web replay (uncached run)");
   lines.push("");
-  const freshPath = resolve(replaysDir, "CHRG-117shrg52248-powell-fresh.json");
-  const freshFile = existsSync(freshPath)
-    ? (JSON.parse(readFileSync(freshPath, "utf8")) as ReplayFile)
-    : null;
   let previousFreshFile: ReplayFile | null = null;
   try {
     const raw = execFileSync("git", ["show", "HEAD:data/replays/CHRG-117shrg52248-powell-fresh.json"], {
@@ -1829,9 +2095,265 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  if (preservedNoScreen) {
-    lines.push(preservedNoScreen.replace(/\n+$/, ""));
+  // Run-to-run spread across the three fresh runs.
+  lines.push("## Run-to-run spread (three fresh runs, Nov 30, 2021)");
+  lines.push("");
+  const presentRuns = runSummaries.filter((r) => r.metrics !== null);
+  if (presentRuns.length === 0) {
+    lines.push("- No fresh run files were found.");
+  } else {
+    if (presentRuns.length < 3) {
+      lines.push(
+        `- Only ${presentRuns.length} of 3 fresh run files were found: ${presentRuns.map((r) => r.label).join(", ")}.`,
+      );
+      lines.push("");
+    }
+    const cell = (v: number | string | null | undefined): string =>
+      v === null || v === undefined ? "null" : String(v);
+    const runCell = (fn: (m: NonNullable<(typeof runSummaries)[number]["metrics"]>) => string): string[] =>
+      runSummaries.map((r) => (r.metrics ? fn(r.metrics) : "not run"));
+    const spreadCell = (st: { min: number | null; max: number | null; median: number | null }): [string, string, string] => [
+      cell(st.min),
+      cell(st.max),
+      cell(st.median),
+    ];
+    const modelsStrings = runSummaries.map((r) =>
+      r.metrics
+        ? Object.entries(r.metrics.modelsServed)
+            .map(([m, n]) => `${m} (${n})`)
+            .join(", ")
+        : "not run",
+    );
+    lines.push(
+      "| Metric | Run 1 | Run 2 | Run 3 | Min | Max | Median |",
+    );
+    lines.push("|---|---|---|---|---|---|---|");
+    const row = (
+      label: string,
+      values: string[],
+      st: { min: number | null; max: number | null; median: number | null },
+    ): void => {
+      const [mn, mx, md] = spreadCell(st);
+      lines.push(`| ${label} | ${values.join(" | ")} | ${mn} | ${mx} | ${md} |`);
+    };
+    row(
+      "Sentences sent to the judge (escalated)",
+      runCell((m) => `${m.sentencesSentToJudge} (${m.judgeResults} returned a judge result)`),
+      spreadStats.sentencesSentToJudge,
+    );
+    row("Cards", runCell((m) => String(m.cards)), spreadStats.cards);
+    row(
+      "Position changed cards",
+      runCell((m) => String(m.positionChangedCards)),
+      spreadStats.positionChangedCards,
+    );
+    row("p50 ms to card", runCell((m) => cell(m.p50MsToCard)), spreadStats.p50MsToCard);
+    row("p95 ms to card", runCell((m) => cell(m.p95MsToCard)), spreadStats.p95MsToCard);
+    row(
+      "Cards before the answer ended (count; of cards timed)",
+      runCell((m) => `${m.cardsBeatingAnswer} of ${m.cardsTimedCount}`),
+      spreadStats.cardsBeatingAnswer,
+    );
+    row("Calls", runCell((m) => String(m.calls)), spreadStats.calls);
+    row(
+      "Sum of `usage.cost`",
+      runCell((m) => cell(m.usageCostSum)),
+      spreadStats.usageCostSum,
+    );
+    lines.push(
+      `| Models served | ${modelsStrings.join(" | ")} | n/a | n/a | n/a |`,
+    );
     lines.push("");
+    // Each Position changed card across the three runs.
+    const cardMap = new Map<
+      string,
+      { card: Card; runs: Set<number>; firstOrder: number }
+    >();
+    let order = 0;
+    freshRunFiles.forEach((rf, idx) => {
+      if (!rf.file) return;
+      for (const e of rf.file.events) {
+        if (!e.card || e.card.label !== "Position changed") continue;
+        const key = cardKey(e.card);
+        const existing = cardMap.get(key);
+        if (existing) {
+          existing.runs.add(idx + 1);
+        } else {
+          cardMap.set(key, { card: e.card, runs: new Set([idx + 1]), firstOrder: order++ });
+        }
+      }
+    });
+    const totalRuns = presentRuns.length;
+    const sortedCards = [...cardMap.values()].sort(
+      (a, b) => b.runs.size - a.runs.size || a.firstOrder - b.firstOrder,
+    );
+    lines.push("### Position changed cards across the three runs");
+    lines.push("");
+    if (sortedCards.length === 0) {
+      lines.push("- No Position changed cards in any run.");
+    } else {
+      for (const item of sortedCards) {
+        const c = item.card;
+        const runList = [...item.runs].sort((a, b) => a - b).join(", ");
+        lines.push(
+          `- Current: "${c.current.text}" (${c.current.hearing}, ${c.current.date}, page ${c.current.page})`,
+        );
+        lines.push(
+          `  Prior: "${c.prior.text}" (${c.prior.hearing}, ${c.prior.date}, page ${c.prior.page})`,
+        );
+        lines.push(`  Produced by ${item.runs.size} of ${totalRuns} runs (run ${runList})`);
+      }
+    }
+  }
+  lines.push("");
+
+  // Screen vs no-screen comparison, run 1 against the new no-screen run.
+  lines.push("## Screen vs every sentence to the judge (Nov 30, 2021)");
+  lines.push("");
+  if (!freshFile || !noscreenFile) {
+    lines.push(
+      `- Comparison not available: ${!freshFile ? "fresh run 1 file is missing" : "no-screen fresh file is missing"}.`,
+    );
+  } else {
+    const fsM = runMetricsOf(freshFile);
+    const nsM = runMetricsOf(noscreenFile);
+    const fmtCached = (f: ReplayFile): string =>
+      `${f.metrics.tokens.calls} (${f.metrics.tokens.cachedCalls ?? 0} cached)`;
+    const costOf = (f: ReplayFile): number | null =>
+      f.metrics.totalCost ?? f.metrics.perCallCostSum ?? null;
+    const fmtModels = (f: ReplayFile): string =>
+      Object.entries(f.metrics.modelsServed)
+        .map(([m, n]) => `${m} (${n})`)
+        .join(", ");
+    lines.push(
+      `Comparison of the screened fresh run 1 (\`data/replays/CHRG-117shrg52248-powell-fresh.json\`) against the no-screen fresh run (\`data/replays/CHRG-117shrg52248-powell-noscreen-fresh.json\`), both for CHRG-117shrg52248 (powell, Nov 30, 2021). The no-screen run completed ${noscreenFile.events.length} sentences${noscreenFile.metrics.screenFailures ? ` with ${noscreenFile.metrics.screenFailures} screen failures` : " with no HTTP 402"}. The earlier comparison (Dec 17, before task 005) found the no-screen run cost 1.20x the screened run; this one replaces it.`,
+    );
+    lines.push("");
+    lines.push("| Metric | Screened run | No-screen run |");
+    lines.push("|---|---|---|");
+    lines.push(
+      `| Run date | ${freshFile.generatedAt.slice(0, 10)} (generated ${freshFile.generatedAt}) | ${noscreenFile.generatedAt.slice(0, 10)} (generated ${noscreenFile.generatedAt}) |`,
+    );
+    lines.push(`| Calls | ${fmtCached(freshFile)} | ${fmtCached(noscreenFile)} |`);
+    lines.push(
+      `| Prompt tokens | ${freshFile.metrics.tokens.promptTokens} | ${noscreenFile.metrics.tokens.promptTokens} |`,
+    );
+    lines.push(
+      `| Completion tokens | ${freshFile.metrics.tokens.completionTokens} | ${noscreenFile.metrics.tokens.completionTokens} |`,
+    );
+    lines.push(
+      `| Total tokens | ${freshFile.metrics.tokens.totalTokens} | ${noscreenFile.metrics.tokens.totalTokens} |`,
+    );
+    lines.push(
+      `| Sum of \`usage.cost\` | ${costOf(freshFile) ?? "null"} | ${costOf(noscreenFile) ?? "null"} |`,
+    );
+    lines.push(
+      `| Sentences sent to the judge (escalated) | ${fsM.sentencesSentToJudge} (${fsM.judgeResults} returned a judge result) | ${nsM.sentencesSentToJudge} (${nsM.judgeResults} returned a judge result) |`,
+    );
+    lines.push(
+      `| p50 ms to card | ${rms(freshFile.metrics.p50MsToCard)} | ${rms(noscreenFile.metrics.p50MsToCard)} |`,
+    );
+    lines.push(
+      `| p95 ms to card | ${rms(freshFile.metrics.p95MsToCard)} | ${rms(noscreenFile.metrics.p95MsToCard)} |`,
+    );
+    lines.push(
+      `| Cards that appeared before the answer ended out of cards timed | ${freshFile.metrics.cardsBeatingAnswer} of ${freshFile.metrics.cardsTimedCount ?? fsM.cards} | ${noscreenFile.metrics.cardsBeatingAnswer} of ${noscreenFile.metrics.cardsTimedCount ?? nsM.cards} |`,
+    );
+    lines.push(
+      `| Cards by label | Consistent with the record: ${freshFile.metrics.cardsByLabel["Consistent with the record"] ?? 0}; Position changed: ${fsM.positionChangedCards} | Consistent with the record: ${noscreenFile.metrics.cardsByLabel["Consistent with the record"] ?? 0}; Position changed: ${nsM.positionChangedCards} |`,
+    );
+    lines.push(`| Models served with counts | ${fmtModels(freshFile)} | ${fmtModels(noscreenFile)} |`);
+    lines.push("");
+    const ratio = (a: number | null, b: number | null): string => {
+      if (a === null || b === null || b === 0) return "null";
+      return `${(a / b).toFixed(3)} (${a}/${b})`;
+    };
+    lines.push(
+      `Ratio of no-screen to screened: calls ${ratio(noscreenFile.metrics.tokens.calls, freshFile.metrics.tokens.calls)}, total tokens ${ratio(noscreenFile.metrics.tokens.totalTokens, freshFile.metrics.tokens.totalTokens)}, \`usage.cost\` ${ratio(costOf(noscreenFile), costOf(freshFile))}.`,
+    );
+    lines.push("");
+    const topicCount =
+      (freshFile as unknown as { topics?: { canonical?: string[] } }).topics?.canonical?.length ??
+      (noscreenFile as unknown as { topics?: { canonical?: string[] } }).topics?.canonical?.length ??
+      null;
+    lines.push(
+      `The no-screen run used the full canonical topic list (${topicCount ?? "not recorded"} topics) for retrieval because there is no screen to supply topics.`,
+    );
+    lines.push("");
+    lines.push("### Position changed cards in only one of the two runs");
+    lines.push("");
+    const changedOf = (f: ReplayFile): ReplayEvent[] =>
+      f.events.filter((e) => e.card && e.card.label === "Position changed");
+    const changedS = changedOf(freshFile);
+    const changedN = changedOf(noscreenFile);
+    const keyOfCard = (e: ReplayEvent): string => cardKey(e.card!);
+    const mapS = new Map(changedS.map((e) => [keyOfCard(e), e]));
+    const mapN = new Map(changedN.map((e) => [keyOfCard(e), e]));
+    const onlyS = changedS.filter((e) => !mapN.has(keyOfCard(e)));
+    const onlyN = changedN.filter((e) => !mapS.has(keyOfCard(e)));
+    const demoCardS = changedS.find(
+      (e) =>
+        e.card!.current.text.includes("retire that word") &&
+        e.card!.prior.text.includes("clearly temporary"),
+    );
+    const demoCardN = changedN.find(
+      (e) =>
+        e.card!.current.text.includes("retire that word") &&
+        e.card!.prior.text.includes("clearly temporary"),
+    );
+    if (demoCardS && !demoCardN) {
+      const nsEvent = noscreenFile.events.find((e) => e.sentenceId === demoCardS.sentenceId);
+      const judgeNote = nsEvent
+        ? nsEvent.judge
+          ? ` In the no-screen run that sentence was sent to the judge, which returned ${nsEvent.judge.primaryChangedId ? `a different primary changed id (${nsEvent.judge.primaryChangedId})` : "no primary changed id"}.`
+          : ""
+        : "";
+      lines.push(
+        `The card for "${demoCardS.card!.current.text}" against "${demoCardS.card!.prior.text}" does not appear in the no-screen run (\`msToCard\` null); in the screened run it is present with \`msToCard\` ${rms(demoCardS.msToCard)}.${judgeNote}`,
+      );
+    } else if (demoCardN && !demoCardS) {
+      lines.push(
+        `The card for "${demoCardN.card!.current.text}" against "${demoCardN.card!.prior.text}" appears in the no-screen run (\`msToCard\` ${rms(demoCardN.msToCard)}) but not in the screened run.`,
+      );
+    } else if (demoCardS && demoCardN) {
+      lines.push(
+        `The card for "${demoCardS.card!.current.text}" against "${demoCardS.card!.prior.text}" appears in both runs.`,
+      );
+    }
+    lines.push("");
+    const writeChangedList = (title: string, list: ReplayEvent[]): void => {
+      lines.push(`${title} (${list.length} cards):`);
+      lines.push("");
+      if (list.length === 0) {
+        lines.push("- None.");
+      } else {
+        for (const e of list) {
+          const c = e.card!;
+          lines.push(
+            `- Current: "${c.current.text}" (${e.sentenceId})`,
+          );
+          lines.push(`  Prior: "${c.prior.text}"`);
+        }
+      }
+      lines.push("");
+    };
+    writeChangedList("Only in the screened run", onlyS);
+    writeChangedList("Only in the no-screen run", onlyN);
+    const currentTextS = new Map(changedS.map((e) => [e.card!.current.text, e]));
+    const currentTextN = new Map(changedN.map((e) => [e.card!.current.text, e]));
+    const diffPrior: string[] = [];
+    for (const [text, es] of currentTextS) {
+      const en = currentTextN.get(text);
+      if (en && en.card!.prior.text !== es.card!.prior.text) {
+        diffPrior.push(`${es.sentenceId}`);
+      }
+    }
+    if (diffPrior.length > 0) {
+      lines.push(
+        `${diffPrior.join(", ")} ${diffPrior.length === 1 ? "appears" : "appear"} in both runs but against different prior quotes, so the cards are each listed as appearing in only one run.`,
+      );
+      lines.push("");
+    }
   }
   writeFileSync(resolve(evalsDir, "report.md"), lines.join("\n"));
 

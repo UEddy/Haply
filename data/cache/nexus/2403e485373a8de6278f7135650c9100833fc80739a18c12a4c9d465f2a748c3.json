@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\n  \"relations\": [\n    {\n      \"priorSentenceId\": \"CHRG-117shrg48918-s01141\",\n      \"relation\": \"consistent\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg52157-s00248\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg44741-s00277\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg47083-s00177\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg44741-s00186\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg48918-s00309\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg48918-s00868\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg44741-s01078\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg44741-s00628\",\n      \"relation\": \"unrelated\"\n    },\n    {\n      \"priorSentenceId\": \"CHRG-117shrg44741-s00929\",\n      \"relation\": \"unrelated\"\n    }\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg48918-s01141\",\n  \"reason\": \"The current 'yes' affirming active deliberation over the pace of tapering is in line with Powell's July statement that the Fed was evaluating when to taper asset purchases, with no walk-back; the September statement about not yet meeting the substantial-further-progress test reflects an ordinary data update rather than the same claim, and the other candidates concern different subjects.\",\n  \"followUp\": \"On 2021-07-15 you said, 'We are in the process of evaluating, you know, when it will be appropriate for us to taper, which is to say reduce, our asset purchases.' Given that the taper has now begun, what specific pace of reduction is the Fed prepared to commit to, and by what date?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2010,
+    "completionTokens": 1687,
+    "totalTokens": 3697,
+    "cost": 0.0102368,
+    "finishReason": "stop"
+  }
+}
