@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"no longer expect\",\"reason\":\"The earlier line expected prices to be transitory or temporary, while the current line withdraws that expectation and says the word is no longer used.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 644,
+    "completionTokens": 297,
+    "totalTokens": 941,
+    "cost": 0.000498105,
+    "finishReason": "stop"
+  }
+}

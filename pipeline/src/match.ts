@@ -280,6 +280,7 @@ Return JSON only: {"positional": boolean, "topics": string[]}`;
     completionTokens: res.completionTokens,
     totalTokens: res.totalTokens,
     ms: res.ms,
+    queueMs: res.queueMs,
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
@@ -417,6 +418,7 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
     completionTokens: res.completionTokens,
     totalTokens: res.totalTokens,
     ms: res.ms,
+    queueMs: res.queueMs,
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
@@ -436,6 +438,8 @@ Return JSON only: {"relations": [{"priorSentenceId": string, "relation": "consis
 
 export interface CheckResult {
   earlierKind: string;
+  currentStatesView: boolean | null;
+  wordingOnly: boolean | null;
   relation: string;
   earlierPhrase: string;
   currentPhrase: string;
@@ -476,6 +480,8 @@ export async function checkRelation(args: {
   fresh?: boolean;
 }): Promise<{
   earlierKind: string;
+  currentStatesView: boolean | null;
+  wordingOnly: boolean | null;
   relation: string;
   earlierPhrase: string;
   currentPhrase: string;
@@ -500,16 +506,22 @@ First, what kind of claim is the last line of the earlier statement?
 - "view": an expectation, forecast, judgment, characterization, plan or goal of the speaker.
 - "report": a description of data or conditions as they stood at that time.
 
+Next, answer two questions about the last line of the current statement:
+- "currentStatesView": true if the last line itself states the speaker's view, expectation, judgment or plan in its own words (words such as "that" or "it" may point to earlier lines). false if it only agrees with, confirms or answers the question, for example "yes", "that's right" or "so yes", without stating the view.
+- "wordingOnly": true if the two last lines say the same thing in different words, so that the speaker's position on the point did not change.
+
 Then pick the one relation that fits best:
 - "revised": the last line of the current statement departs from a view, expectation, characterization or plan stated in the last line of the earlier statement, on the same specific point. This includes withdrawing or replacing an earlier word or description, saying an earlier expectation did not hold, or now expecting something different from what was expected before.
 - "new_conditions": the current statement reports newer data or conditions, but does not depart from any view stated in the earlier statement.
 - "same": the last line of the current statement repeats or agrees with the earlier view, even if the lines before it say something else.
 - "unrelated": the two statements are about different points.
 Copy the shortest phrase from the last line of each statement that shows your answer, character for character.
-Return JSON only: {"earlierKind": "view" | "report", "relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
+Return JSON only: {"earlierKind": "view" | "report", "currentStatesView": boolean, "wordingOnly": boolean, "relation": "revised" | "new_conditions" | "same" | "unrelated", "earlierPhrase": string, "currentPhrase": string, "reason": string}`;
 
   const res = await chatJson<{
     earlierKind?: unknown;
+    currentStatesView?: unknown;
+    wordingOnly?: unknown;
     relation?: unknown;
     earlierPhrase?: unknown;
     currentPhrase?: unknown;
@@ -537,6 +549,7 @@ Return JSON only: {"earlierKind": "view" | "report", "relation": "revised" | "ne
     completionTokens: res.completionTokens,
     totalTokens: res.totalTokens,
     ms: res.ms,
+    queueMs: res.queueMs,
     ttftMs: res.ttftMs,
     cost: res.cost,
     finishReason: res.finishReason,
@@ -545,6 +558,9 @@ Return JSON only: {"earlierKind": "view" | "report", "relation": "revised" | "ne
   const rawKind =
     typeof res.data.earlierKind === "string" ? res.data.earlierKind.trim().toLowerCase() : "";
   const earlierKind = EARLIER_KINDS.has(rawKind) ? rawKind : "";
+  const currentStatesView =
+    typeof res.data.currentStatesView === "boolean" ? res.data.currentStatesView : null;
+  const wordingOnly = typeof res.data.wordingOnly === "boolean" ? res.data.wordingOnly : null;
   const rawRelation =
     typeof res.data.relation === "string" ? res.data.relation.trim().toLowerCase() : "";
   const relation = CHECK_RELATIONS.has(rawRelation) ? rawRelation : "";
@@ -554,6 +570,8 @@ Return JSON only: {"earlierKind": "view" | "report", "relation": "revised" | "ne
     typeof res.data.currentPhrase === "string" ? res.data.currentPhrase.trim() : "";
   return {
     earlierKind,
+    currentStatesView,
+    wordingOnly,
     relation,
     earlierPhrase,
     currentPhrase,
@@ -598,6 +616,8 @@ export interface ProcessedSentence {
   outcome: "not_positional" | "no_prior_statement" | "card" | "no_card" | "rejected";
   reason?: string;
   screenFailed: boolean;
+  retrievalMs: number | null;
+  gateMs: number | null;
   msTotal: number;
 }
 
@@ -631,6 +651,7 @@ export async function processSentence(args: {
         completionTokens: 0,
         totalTokens: 0,
         ms: 0,
+        queueMs: 0,
         ttftMs: null,
         cost: 0,
         finishReason: null,
@@ -674,6 +695,7 @@ export async function processSentence(args: {
         completionTokens: 0,
         totalTokens: 0,
         ms: 0,
+        queueMs: 0,
         ttftMs: null,
         cost: null,
         finishReason: null,
@@ -694,9 +716,12 @@ export async function processSentence(args: {
   let card: Card | null = null;
   let outcome: ProcessedSentence["outcome"] = "not_positional";
   let reason: string | undefined = screenFailure;
+  let retrievalMs: number | null = null;
+  let gateMs: number | null = null;
 
   if (screen.positional) {
     const queryText = args.sentence.text;
+    const retrievalStarted = performance.now();
     const retrieved = retrieveCandidates({
       positions: args.positions,
       speaker: args.speaker,
@@ -704,6 +729,7 @@ export async function processSentence(args: {
       topics: args.noScreen ? args.topics : screen.topics,
       queryText,
     });
+    retrievalMs = performance.now() - retrievalStarted;
     candidates = retrieved.candidates;
     scoredCandidates = retrieved.scored;
 
@@ -759,6 +785,8 @@ export async function processSentence(args: {
             });
             check = {
               earlierKind: checked.earlierKind,
+              currentStatesView: checked.currentStatesView,
+              wordingOnly: checked.wordingOnly,
               relation: checked.relation,
               earlierPhrase: checked.earlierPhrase,
               currentPhrase: checked.currentPhrase,
@@ -771,6 +799,8 @@ export async function processSentence(args: {
             if (err instanceof UsageCapError) throw err;
             check = {
               earlierKind: "",
+              currentStatesView: null,
+              wordingOnly: null,
               relation: "",
               earlierPhrase: "",
               currentPhrase: "",
@@ -782,6 +812,8 @@ export async function processSentence(args: {
           }
           const revisedAccepted =
             check.earlierKind === "view" &&
+            check.currentStatesView === true &&
+            check.wordingOnly === false &&
             check.relation === "revised" &&
             check.earlierPhraseMatched &&
             check.currentPhraseMatched;
@@ -801,6 +833,7 @@ export async function processSentence(args: {
           reason = check && check.relation !== "" ? "relation_not_revised" : "judge_unrelated";
         } else {
           const msToCard = Date.now() - started;
+          const gateStarted = performance.now();
           gate = gateCard({
             currentCorpus: args.currentCorpus,
             corporaByPackage: args.corporaByPackage,
@@ -812,6 +845,7 @@ export async function processSentence(args: {
             servedBy: judgeRecord.modelServed,
             msToCard,
           });
+          gateMs = performance.now() - gateStarted;
           if (gate.ok) {
             card = gate.card;
             outcome = "card";
@@ -843,6 +877,8 @@ export async function processSentence(args: {
     outcome,
     reason,
     screenFailed,
+    retrievalMs,
+    gateMs,
     msTotal: Date.now() - started,
   };
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"effects will be persistent\",\"currentPhrase\":\"threat of persistently higher inflation has grown\",\"reason\":\"The earlier statement expected inflation effects not to be persistent, while the current statement says the threat of persistently higher inflation has grown.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 796,
+    "completionTokens": 372,
+    "totalTokens": 1168,
+    "cost": 0.000611745,
+    "finishReason": "stop"
+  }
+}

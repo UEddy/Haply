@@ -1296,6 +1296,27 @@ button {
   color: var(--ink-soft);
 }
 
+.metric-stage {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10.5px;
+  color: var(--ink-soft);
+}
+
+.metric-stage th,
+.metric-stage td {
+  padding: 2px 0;
+  text-align: left;
+  font-weight: 400;
+}
+
+.metric-stage th {
+  color: var(--ink-muted);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .metric-not {
   font-family: var(--mono);
   font-size: 12px;

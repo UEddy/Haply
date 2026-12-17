@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory influences\",\"currentPhrase\":\"better term than ‘‘transitory.’’\",\"",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 782,
+    "completionTokens": 400,
+    "totalTokens": 1182,
+    "cost": 0.0006536399999999999,
+    "finishReason": "length"
+  }
+}

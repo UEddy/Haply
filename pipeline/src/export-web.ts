@@ -98,8 +98,17 @@ interface ReplayFile {
     noPriorStatementCount: number;
     p50MsToCard: number | null;
     p95MsToCard: number | null;
+    p50MsToCardWork?: number | null;
+    p95MsToCardWork?: number | null;
     cardsBeatingAnswer: number;
+    cardsBeatingAnswerWork?: number | null;
     shareCardsBeatAnswer: number | null;
+    shareCardsBeatAnswerWork?: number | null;
+    cardsTimedCount?: number;
+    stageMs?: Record<string, { median: number | null; p95: number | null }> | null;
+    totalCost?: number | null;
+    costPerHearingHour?: number | null;
+    costPerCard?: number | null;
     tokens: {
       promptTokens: number;
       completionTokens: number;
@@ -316,11 +325,43 @@ async function main(): Promise<void> {
     noPriorStatementCount: m.noPriorStatementCount,
     p50MsToCard: m.p50MsToCard,
     p95MsToCard: m.p95MsToCard,
+    p50MsToCardWork: m.p50MsToCardWork ?? null,
+    p95MsToCardWork: m.p95MsToCardWork ?? null,
     cardsBeatingAnswer: m.cardsBeatingAnswer,
+    cardsBeatingAnswerWork: m.cardsBeatingAnswerWork ?? null,
     shareCardsBeatAnswer: m.shareCardsBeatAnswer,
+    shareCardsBeatAnswerWork: m.shareCardsBeatAnswerWork ?? null,
+    cardsTimedCount: m.cardsTimedCount ?? null,
+    stageMs: m.stageMs ?? null,
+    totalCost: m.totalCost ?? null,
+    costPerHearingHour: m.costPerHearingHour ?? null,
+    costPerCard: m.costPerCard ?? null,
     tokens: m.tokens,
     modelsServed: m.modelsServed,
   };
+
+  interface SavingsFile {
+    generatedAt?: string;
+    range?: { start: string; end: string };
+    basis?: unknown;
+    total?: unknown;
+  }
+  const savingsPath = resolve(dataDir, "evals", "savings.json");
+  let accountSavings: {
+    generatedAt?: string;
+    range: { start: string; end: string } | null;
+    basis: unknown;
+    total: unknown;
+  } | null = null;
+  if (existsSync(savingsPath)) {
+    const savings = readJson<SavingsFile>(savingsPath);
+    accountSavings = {
+      generatedAt: savings.generatedAt,
+      range: savings.range ?? null,
+      basis: savings.basis ?? null,
+      total: savings.total ?? null,
+    };
+  }
 
   const positions: {
     topic: string;
@@ -378,6 +419,7 @@ async function main(): Promise<void> {
     cards,
     transcript,
     metrics,
+    accountSavings,
   });
   write("hearings.json", exportHearings);
   write("positions.json", positions);

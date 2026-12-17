@@ -7,6 +7,7 @@ import {
   NEXUS_AUTO_MODEL,
   queryUsageSavings,
   resetCallLog,
+  setConcurrency,
   sumCallTokens,
   usageRangeAround,
   UsageCapError,
@@ -31,6 +32,7 @@ export interface ReplayArgs {
   speaker: string;
   fresh?: boolean;
   noScreen?: boolean;
+  concurrency?: number;
 }
 
 function parseArgs(argv: string[]): ReplayArgs {
@@ -38,17 +40,26 @@ function parseArgs(argv: string[]): ReplayArgs {
   let speaker = "";
   let fresh = false;
   let noScreen = false;
+  let concurrency = 8;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
     else if (a === "--speaker") speaker = argv[++i] ?? "";
     else if (a === "--fresh") fresh = true;
     else if (a === "--no-screen") noScreen = true;
+    else if (a === "--concurrency") {
+      const raw = argv[++i] ?? "";
+      const parsed = Number(raw);
+      if (!Number.isInteger(parsed) || parsed < 1) {
+        throw new Error(`Invalid --concurrency value: ${raw}`);
+      }
+      concurrency = parsed;
+    }
   }
   if (!hearing) throw new Error("Missing --hearing");
   if (!speaker) throw new Error("Missing --speaker");
   if (noScreen && !fresh) throw new Error("--no-screen can only be used together with --fresh");
-  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen };
+  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen, concurrency };
 }
 
 function wordCount(text: string): number {
@@ -109,6 +120,7 @@ interface SentenceEvent {
     completionTokens: number;
     totalTokens: number;
     ms: number;
+    queueMs: number;
     cost: number | null;
     cached: boolean;
   };
@@ -127,11 +139,14 @@ interface SentenceEvent {
     completionTokens: number;
     totalTokens: number;
     ms: number;
+    queueMs: number;
     cost: number | null;
     cached: boolean;
   };
   check: null | {
     earlierKind: string;
+    currentStatesView: boolean | null;
+    wordingOnly: boolean | null;
     relation: string;
     earlierPhrase: string;
     currentPhrase: string;
@@ -144,18 +159,24 @@ interface SentenceEvent {
     completionTokens: number;
     totalTokens: number;
     ms: number;
+    queueMs: number;
     cost: number | null;
     cached: boolean;
   };
+  retrievalMs: number | null;
+  gateMs: number | null;
   outcome: string;
   outcomeLabel: string | null;
   gateReason: string | null;
   card: Card | null;
   cardIndex: number | null;
   beatsTheAnswer: boolean | null;
+  beatsTheAnswerWork: boolean | null;
   allCallsUncached: boolean;
   msTotal: number;
   msToCard: number | null;
+  msToCardWork: number | null;
+  queueMs: number;
   promptTokens: number;
   completionTokens: number;
   totalTokens: number;
@@ -164,6 +185,8 @@ interface SentenceEvent {
 
 export async function runReplay(args: ReplayArgs): Promise<void> {
   mkdirSync(replaysDir, { recursive: true });
+  const concurrency = args.concurrency ?? 8;
+  setConcurrency(concurrency);
   const corpusPath = resolve(corpusDir, `${args.hearing}.json`);
   const corpus = JSON.parse(readFileSync(corpusPath, "utf8")) as Corpus;
   if (!corpus.turns.some((t) => t.speaker === args.speaker)) {
@@ -254,13 +277,21 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     const screen = processed.screen;
     const judgeRecord = processed.judgeRecord;
     const checkRecord = processed.check?.record ?? null;
+    const eventQueueMs =
+      screen.record.queueMs +
+      (judgeRecord?.queueMs ?? 0) +
+      (checkRecord?.queueMs ?? 0);
     let beatsTheAnswer: boolean | null = null;
+    let beatsTheAnswerWork: boolean | null = null;
+    let msToCardWork: number | null = null;
     let cardIndex: number | null = null;
     let outcomeLabel: string | null = null;
     if (processed.card) {
       cardIndex = cards.length;
       cards.push(processed.card);
+      msToCardWork = Math.max(0, processed.card.msToCard - eventQueueMs);
       beatsTheAnswer = processed.card.msToCard / 1000 < remainingTurnSeconds;
+      beatsTheAnswerWork = msToCardWork / 1000 < remainingTurnSeconds;
       outcomeLabel = processed.card.label;
     } else if (processed.outcome === "no_prior_statement") {
       outcomeLabel = "No prior statement";
@@ -285,6 +316,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         completionTokens: screen.record.completionTokens,
         totalTokens: screen.record.totalTokens,
         ms: screen.record.ms,
+        queueMs: screen.record.queueMs,
         cost: screen.record.cost,
         cached: screen.record.cached,
       },
@@ -304,6 +336,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             completionTokens: judgeRecord.completionTokens,
             totalTokens: judgeRecord.totalTokens,
             ms: judgeRecord.ms,
+            queueMs: judgeRecord.queueMs,
             cost: judgeRecord.cost,
             cached: judgeRecord.cached,
           }
@@ -311,6 +344,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       check: processed.check
         ? {
             earlierKind: processed.check.earlierKind,
+            currentStatesView: processed.check.currentStatesView,
+            wordingOnly: processed.check.wordingOnly,
             relation: processed.check.relation,
             earlierPhrase: processed.check.earlierPhrase,
             currentPhrase: processed.check.currentPhrase,
@@ -323,22 +358,28 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
             completionTokens: checkRecord?.completionTokens ?? 0,
             totalTokens: checkRecord?.totalTokens ?? 0,
             ms: checkRecord?.ms ?? 0,
+            queueMs: checkRecord?.queueMs ?? 0,
             cost: checkRecord?.cost ?? null,
             cached: checkRecord?.cached ?? false,
           }
         : null,
+      retrievalMs: processed.retrievalMs,
+      gateMs: processed.gateMs,
       outcome: processed.outcome,
       outcomeLabel,
       gateReason: processed.reason ?? null,
       card: processed.card,
       cardIndex,
       beatsTheAnswer,
+      beatsTheAnswerWork,
       allCallsUncached:
         !screen.record.cached &&
         !(judgeRecord?.cached ?? false) &&
         !(checkRecord?.cached ?? false),
       msTotal: processed.msTotal,
       msToCard: processed.card?.msToCard ?? null,
+      msToCardWork,
+      queueMs: eventQueueMs,
       promptTokens:
         screen.record.promptTokens +
         (judgeRecord?.promptTokens ?? 0) +
@@ -357,7 +398,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
   };
 
   const capState: { error: UsageCapError | null } = { error: null };
-  const workers = Array.from({ length: 8 }, async () => {
+  const workers = Array.from({ length: concurrency }, async () => {
     while (true) {
       if (capState.error) return;
       const idx = nextIdx++;
@@ -400,9 +441,39 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     .map((e) => e.msToCard)
     .filter((x): x is number => x !== null)
     .sort((a, b) => a - b);
+  const msWorkSorted = uncachedCardEvents
+    .map((e) => e.msToCardWork)
+    .filter((x): x is number => x !== null)
+    .sort((a, b) => a - b);
   const escalatedCount = events.filter((e) => e.escalated).length;
   const beatsCount = uncachedCardEvents.filter((e) => e.beatsTheAnswer === true).length;
+  const beatsWorkCount = uncachedCardEvents.filter((e) => e.beatsTheAnswerWork === true).length;
   const screenFailureSentenceIds = events.filter((e) => e.screenFailed).map((e) => e.sentenceId);
+
+  const medianP95 = (values: number[]): { median: number | null; p95: number | null } => {
+    const sorted = [...values].sort((a, b) => a - b);
+    return { median: percentile(sorted, 0.5), p95: percentile(sorted, 0.95) };
+  };
+  const stageMs = {
+    screen: medianP95(events.map((e) => e.screen.ms)),
+    retrieval: medianP95(
+      events.map((e) => e.retrievalMs).filter((x): x is number => x !== null),
+    ),
+    judge: medianP95(
+      events
+        .map((e) => e.judge?.ms)
+        .filter((x): x is number => typeof x === "number"),
+    ),
+    check: medianP95(
+      events
+        .map((e) => e.check?.ms)
+        .filter((x): x is number => typeof x === "number"),
+    ),
+    gate: medianP95(
+      events.map((e) => e.gateMs).filter((x): x is number => x !== null),
+    ),
+    queue: medianP95(events.map((e) => e.queueMs)),
+  };
 
   const runEnd = Date.now();
   const afterRange = usageRangeAround(runStart, runEnd);
@@ -416,10 +487,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       : null;
 
   const simulatedHours = durationSeconds / 3600;
-  // Only treat the Usage Savings delta as the run's cost when it actually moved;
-  // otherwise the API has not settled the run's usage yet.
-  const totalCost =
-    usageDelta !== null && (usageDelta > 0 || stats.calls === 0) ? usageDelta : null;
+  // Sum of usage.cost over the run's calls; null when any call lacked usage.cost.
+  const totalCost = stats.costSum;
   const metrics = {
     sentencesScreened: events.length,
     escalatedCount,
@@ -431,15 +500,23 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     screenFailureSentenceIds,
     p50MsToCard: percentile(msSorted, 0.5),
     p95MsToCard: percentile(msSorted, 0.95),
+    p50MsToCardWork: percentile(msWorkSorted, 0.5),
+    p95MsToCardWork: percentile(msWorkSorted, 0.95),
     cardsBeatingAnswer: beatsCount,
+    cardsBeatingAnswerWork: beatsWorkCount,
     shareCardsBeatAnswer:
       uncachedCardEvents.length > 0 ? beatsCount / uncachedCardEvents.length : null,
+    shareCardsBeatAnswerWork:
+      uncachedCardEvents.length > 0 ? beatsWorkCount / uncachedCardEvents.length : null,
     cardsTimedCount: uncachedCardEvents.length,
+    stageMs,
     totalCost,
     perCallCostSum: stats.costSum,
     simulatedDurationSeconds: durationSeconds,
     costPerHearingHour:
       totalCost !== null && simulatedHours > 0 ? totalCost / simulatedHours : null,
+    costPerCard:
+      totalCost !== null && cards.length > 0 ? totalCost / cards.length : null,
     modelsServed: stats.servedCounts,
     modelsRequested: {
       auto: NEXUS_AUTO_MODEL,
@@ -487,6 +564,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     },
     speaker: args.speaker,
     fresh: args.fresh === true,
+    concurrency,
     ...(args.noScreen ? { noScreen: true } : {}),
     ...(usageCap
       ? {

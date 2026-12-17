@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"will linger well into next year\",\"reason\":\"The earlier statement expected upward price pressure to be transitory or temporary, while the current statement says factors pushing inflation upward will linger well into next year, departing from that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 738,
+    "completionTokens": 467,
+    "totalTokens": 1205,
+    "cost": 0.0007538099999999999,
+    "finishReason": "stop"
+  }
+}

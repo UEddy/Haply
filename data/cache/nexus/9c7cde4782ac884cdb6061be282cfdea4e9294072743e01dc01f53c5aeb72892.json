@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"We do not really see price pressures\",\"currentPhrase\":\"inflationary pressures are high\",\"reason\":\"The earlier statement reported little broad price pressure at that time, while the current statement characterizes inflationary pressures as high, departing from the earlier characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 745,
+    "completionTokens": 811,
+    "totalTokens": 1556,
+    "cost": 0.0012694949999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"prices moving up broadly\",\"currentPhrase\":\"price pressures have spread to a broad range\",\"reason\":\"The earlier line characterized broad price pressures as not really visible, while the current line states that price pressures have spread broadly, replacing that earlier characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 708,
+    "completionTokens": 2273,
+    "totalTokens": 2981,
+    "cost": 0.003675,
+    "finishReason": "stop"
+  }
+}

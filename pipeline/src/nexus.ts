@@ -20,6 +20,7 @@ export interface CallRecord {
   completionTokens: number;
   totalTokens: number;
   ms: number;
+  queueMs: number;
   ttftMs: number | null;
   cost: number | null;
   finishReason: string | null;
@@ -60,24 +61,29 @@ function apiKey(): string {
 class Semaphore {
   private active = 0;
   private queue: (() => void)[] = [];
-  constructor(private readonly max: number) {}
-  async acquire(): Promise<void> {
+  constructor(private max: number) {}
+  setMax(max: number): void {
+    this.max = max;
+  }
+  async acquire(): Promise<number> {
+    const requestedAt = performance.now();
     if (this.active < this.max) {
       this.active++;
-      return;
+      return 0;
     }
     await new Promise<void>((res) => this.queue.push(res));
     this.active++;
+    return performance.now() - requestedAt;
   }
   release(): void {
     this.active--;
     const next = this.queue.shift();
     if (next) next();
   }
-  async run<T>(fn: () => Promise<T>): Promise<T> {
-    await this.acquire();
+  async run<T>(fn: (queueMs: number) => Promise<T>): Promise<T> {
+    const queueMs = await this.acquire();
     try {
-      return await fn();
+      return await fn(queueMs);
     } finally {
       this.release();
     }
@@ -85,6 +91,13 @@ class Semaphore {
 }
 
 const limiter = new Semaphore(8);
+
+export function setConcurrency(max: number): void {
+  if (!Number.isInteger(max) || max < 1) {
+    throw new Error(`Invalid concurrency: ${max}`);
+  }
+  limiter.setMax(max);
+}
 
 // ---------------------------------------------------------------------------
 // Chat completions
@@ -246,6 +259,7 @@ function cachedRecord(tag: string, result: RawChatResult): CallRecord {
     completionTokens: 0,
     totalTokens: 0,
     ms: 0,
+    queueMs: 0,
     ttftMs: null,
     cost: 0,
     finishReason: result.finishReason,
@@ -264,14 +278,14 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
     callLog.push(record);
     return { ...record, content: hit.content };
   }
-  const started = Date.now();
-  return limiter.run(async () => {
+  return limiter.run(async (queueMs) => {
     const hitInside = fresh ? null : readCache(key);
     if (hitInside) {
       const record = cachedRecord(tag, hitInside);
       callLog.push(record);
       return { ...record, content: hitInside.content };
     }
+    const started = Date.now();
     const result = await rawChat(body);
     const ms = Date.now() - started;
     writeCache(key, result);
@@ -283,6 +297,7 @@ export async function chat(opts: ChatOptions): Promise<CallRecord & { content: s
       completionTokens: result.completionTokens,
       totalTokens: result.totalTokens,
       ms,
+      queueMs,
       ttftMs: null,
       cost: result.cost,
       finishReason: result.finishReason,
@@ -322,7 +337,7 @@ export async function chatJson<T = unknown>(
 ): Promise<CallRecord & { content: string; data: T }> {
   let lastRes: (CallRecord & { content: string }) | null = null;
   let lastErr: unknown = null;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 4; attempt++) {
     const maxTokens =
       attempt === 0
         ? opts.maxTokens
@@ -345,12 +360,39 @@ export async function chatJson<T = unknown>(
 }
 
 // ---------------------------------------------------------------------------
-// Usage Savings API (actual cost)
+// Usage Savings API (actual cost, baseline cost and estimated savings)
 // ---------------------------------------------------------------------------
+export interface MoneyValue {
+  units: number | null;
+  nanos: number | null;
+  currencyCode: string | null;
+  usd: number | null;
+}
+
 export interface UsageSavingsModelRow {
   model: string;
   costUsd: number | null;
+  actualTotalCost: MoneyValue | null;
+  baselineCost: MoneyValue | null;
+  estimatedSavings: MoneyValue | null;
+  estimatedSavingsFraction: number | null;
+  cacheHitRateFraction: number | null;
   inputTokens: number;
+  cacheReadInputTokens: number;
+  cacheWriteInputTokens: number;
+  outputTokens: number;
+}
+
+export interface UsageSavingsTotal {
+  costUsd: number | null;
+  actualTotalCost: MoneyValue | null;
+  baselineCost: MoneyValue | null;
+  estimatedSavings: MoneyValue | null;
+  estimatedSavingsFraction: number | null;
+  cacheHitRateFraction: number | null;
+  inputTokens: number;
+  cacheReadInputTokens: number;
+  cacheWriteInputTokens: number;
   outputTokens: number;
 }
 
@@ -360,8 +402,10 @@ export interface UsageSavingsSnapshot {
   accountFound: boolean;
   range: { start: string; end: string };
   totalCostUsd: number | null;
+  total: UsageSavingsTotal | null;
   byModel: UsageSavingsModelRow[];
   rawTotalSize: number | null;
+  basis: unknown;
 }
 
 interface ProtoDate {
@@ -378,12 +422,72 @@ function isoDay(d: Date): string {
   return d.toISOString().slice(0, 10);
 }
 
-function moneyToUsd(m: { units?: string | number; nanos?: number } | undefined): number | null {
-  if (!m) return null;
-  const units = Number(m.units ?? 0);
-  const nanos = Number(m.nanos ?? 0);
-  if (!Number.isFinite(units) || !Number.isFinite(nanos)) return null;
-  return units + nanos / 1e9;
+interface RawMoney {
+  units?: string | number;
+  nanos?: number | string;
+  currencyCode?: string;
+}
+
+function parseMoney(m: RawMoney | undefined | null): MoneyValue | null {
+  if (!m || typeof m !== "object") return null;
+  const unitsRaw = m.units ?? null;
+  const nanosRaw = m.nanos ?? null;
+  const units = unitsRaw === null ? null : Number(unitsRaw);
+  const nanos = nanosRaw === null ? null : Number(nanosRaw);
+  const currencyCode = typeof m.currencyCode === "string" ? m.currencyCode : null;
+  const usd =
+    units !== null && nanos !== null && Number.isFinite(units) && Number.isFinite(nanos)
+      ? units + nanos / 1e9
+      : null;
+  return {
+    units: units !== null && Number.isFinite(units) ? units : null,
+    nanos: nanos !== null && Number.isFinite(nanos) ? nanos : null,
+    currencyCode,
+    usd,
+  };
+}
+
+function moneyToUsd(m: RawMoney | undefined | null): number | null {
+  return parseMoney(m)?.usd ?? null;
+}
+
+function numOrNull(v: unknown): number | null {
+  if (v === undefined || v === null) return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
+}
+
+function numOrZero(v: unknown): number {
+  const n = numOrNull(v);
+  return n ?? 0;
+}
+
+interface RawUsageSavingsFields {
+  actualTotalCost?: RawMoney;
+  baselineCost?: RawMoney;
+  estimatedSavings?: RawMoney;
+  estimatedSavingsFraction?: number | string;
+  cacheHitRateFraction?: number | string;
+  inputTokens?: string | number;
+  cacheReadInputTokens?: string | number;
+  cacheWriteInputTokens?: string | number;
+  outputTokens?: string | number;
+}
+
+function parseSavingsFields(row: RawUsageSavingsFields | undefined): UsageSavingsTotal {
+  const actualTotalCost = parseMoney(row?.actualTotalCost);
+  return {
+    costUsd: actualTotalCost?.usd ?? null,
+    actualTotalCost,
+    baselineCost: parseMoney(row?.baselineCost),
+    estimatedSavings: parseMoney(row?.estimatedSavings),
+    estimatedSavingsFraction: numOrNull(row?.estimatedSavingsFraction),
+    cacheHitRateFraction: numOrNull(row?.cacheHitRateFraction),
+    inputTokens: numOrZero(row?.inputTokens),
+    cacheReadInputTokens: numOrZero(row?.cacheReadInputTokens),
+    cacheWriteInputTokens: numOrZero(row?.cacheWriteInputTokens),
+    outputTokens: numOrZero(row?.outputTokens),
+  };
 }
 
 let accountNameCache: string | null | undefined;
@@ -408,24 +512,36 @@ export async function discoverAccountName(): Promise<string | null> {
   }
 }
 
+function failedSnapshot(
+  range: { start: string; end: string },
+  accountFound: boolean,
+  error: string,
+): UsageSavingsSnapshot {
+  return {
+    ok: false,
+    error,
+    accountFound,
+    range,
+    totalCostUsd: null,
+    total: null,
+    byModel: [],
+    rawTotalSize: null,
+    basis: null,
+  };
+}
+
 export async function queryUsageSavings(
   startDate: Date,
   endDate: Date,
+  opts?: { groupBy?: string[]; timeDimension?: string; scope?: string },
 ): Promise<UsageSavingsSnapshot> {
   const accountName = await discoverAccountName();
   const range = { start: isoDay(startDate), end: isoDay(endDate) };
   if (!accountName) {
-    return {
-      ok: false,
-      error: "account id not found",
-      accountFound: false,
-      range,
-      totalCostUsd: null,
-      byModel: [],
-      rawTotalSize: null,
-    };
+    return failedSnapshot(range, false, "account id not found");
   }
   try {
+    // endDate is exclusive: it must be the day after the last day in range.
     const res = await fetch(`${API_BASE}/${accountName}/usageSavings:query`, {
       method: "POST",
       headers: {
@@ -435,56 +551,46 @@ export async function queryUsageSavings(
       body: JSON.stringify({
         startDate: protoDate(startDate),
         endDate: protoDate(endDate),
-        groupBy: ["MODEL"],
+        scope: opts?.scope ?? "ACCOUNT",
+        groupBy: opts?.groupBy ?? ["MODEL"],
+        timeDimension: opts?.timeDimension ?? "DAY",
       }),
     });
     if (!res.ok) {
       const text = await res.text();
-      return {
-        ok: false,
-        error: `usageSavings query failed: HTTP ${res.status} ${text.slice(0, 200)}`,
-        accountFound: true,
+      return failedSnapshot(
         range,
-        totalCostUsd: null,
-        byModel: [],
-        rawTotalSize: null,
-      };
+        true,
+        `usageSavings query failed: HTTP ${res.status} ${text.slice(0, 200)}`,
+      );
     }
     const json = (await res.json()) as {
-      total?: { actualTotalCost?: { units?: string; nanos?: number } };
-      usageSavings?: {
-        actualTotalCost?: { units?: string; nanos?: number };
-        inputTokens?: string;
-        outputTokens?: string;
-        dimensions?: { model?: string };
-      }[];
+      total?: RawUsageSavingsFields;
+      usageSavings?: (RawUsageSavingsFields & { dimensions?: { model?: string } })[];
       totalSize?: number;
+      basis?: unknown;
     };
-    const byModel: UsageSavingsModelRow[] = (json.usageSavings ?? []).map((row) => ({
-      model: row.dimensions?.model ?? "",
-      costUsd: moneyToUsd(row.actualTotalCost),
-      inputTokens: Number(row.inputTokens ?? 0),
-      outputTokens: Number(row.outputTokens ?? 0),
-    }));
+    const byModel: UsageSavingsModelRow[] = (json.usageSavings ?? []).map((row) => {
+      const fields = parseSavingsFields(row);
+      return {
+        model: row.dimensions?.model ?? "",
+        ...fields,
+      };
+    });
+    const total = json.total ? parseSavingsFields(json.total) : null;
     return {
       ok: true,
       error: null,
       accountFound: true,
       range,
-      totalCostUsd: moneyToUsd(json.total?.actualTotalCost),
+      totalCostUsd: total?.actualTotalCost?.usd ?? null,
+      total,
       byModel,
       rawTotalSize: json.totalSize ?? null,
+      basis: json.basis ?? null,
     };
   } catch (err) {
-    return {
-      ok: false,
-      error: err instanceof Error ? err.message : String(err),
-      accountFound: true,
-      range,
-      totalCostUsd: null,
-      byModel: [],
-      rawTotalSize: null,
-    };
+    return failedSnapshot(range, true, err instanceof Error ? err.message : String(err));
   }
 }
 
@@ -512,6 +618,7 @@ export function sumCallTokens(records: CallRecord[]): {
   let totalTokens = 0;
   let costSum = 0;
   let anyCost = false;
+  let missingCost = false;
   let cachedCalls = 0;
   let uncachedCalls = 0;
   const servedCounts: Record<string, number> = {};
@@ -522,6 +629,8 @@ export function sumCallTokens(records: CallRecord[]): {
     if (r.cost !== null) {
       costSum += r.cost;
       anyCost = true;
+    } else {
+      missingCost = true;
     }
     if (r.cached) cachedCalls++;
     else uncachedCalls++;
@@ -534,7 +643,7 @@ export function sumCallTokens(records: CallRecord[]): {
     promptTokens,
     completionTokens,
     totalTokens,
-    costSum: anyCost ? costSum : null,
+    costSum: anyCost && !missingCost ? costSum : null,
     servedCounts,
   };
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"it needs to continue to be accommodative\", \"currentPhrase\": \"we need to have restrictive policy\", \"reason\": \"The earlier statement held that policy should remain accommodative; the current statement says policy needs to be restrictive, a direct reversal of the earlier stance.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 692,
+    "completionTokens": 155,
+    "totalTokens": 847,
+    "cost": 0.00160064,
+    "finishReason": "stop"
+  }
+}

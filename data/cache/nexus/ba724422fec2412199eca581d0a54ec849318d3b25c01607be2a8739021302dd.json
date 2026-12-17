@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"report\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"fragile but rapid recovery\", \"currentPhrase\": \"a situation of strength\", \"reason\": \"The earlier statement characterized the recovery as fragile; the current statement now characterizes the economy as being in a situation of strength, departing from the earlier characterization on the same point.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 690,
+    "completionTokens": 182,
+    "totalTokens": 872,
+    "cost": 0.0017269,
+    "finishReason": "stop"
+  }
+}

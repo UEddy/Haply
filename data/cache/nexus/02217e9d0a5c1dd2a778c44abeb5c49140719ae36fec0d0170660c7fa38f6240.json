@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"has slowed\",\"currentPhrase\":\"most recent data\",\"reason\":\"The earlier last line reports that labor-market improvement had slowed at that time. The current last line reports newer data and also states an expectation of strong growth, without contradicting an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 862,
+    "completionTokens": 966,
+    "totalTokens": 1828,
+    "cost": 0.0015032399999999999,
+    "finishReason": "stop"
+  }
+}

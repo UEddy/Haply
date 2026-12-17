@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"A good problem to have.\",\"currentPhrase\":\"not comfortable with that.\",\"reason\":\"The earlier statement characterized reopening-related inflation pressure as a good problem, while the current statement says the speaker is not comfortable with inflation driven well above 2 percent by reopening.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 861,
+    "completionTokens": 427,
+    "totalTokens": 1288,
+    "cost": 0.000694365,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"should help as well\",\"currentPhrase\":\"it has not happened\",\"reason\":\"The earlier line expected schools reopening in the fall to help, while the current line says the expected significant increase in labor supply did not happen.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 650,
+    "completionTokens": 864,
+    "totalTokens": 1514,
+    "cost": 0.0013486499999999998,
+    "finishReason": "stop"
+  }
+}

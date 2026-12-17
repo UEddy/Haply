@@ -79,6 +79,11 @@ export interface Tokens {
   calls: number | null;
 }
 
+export interface StageTiming {
+  median: number | null;
+  p95: number | null;
+}
+
 export interface Metrics {
   sentencesScreened: number | null;
   escalatedCount: number | null;
@@ -88,10 +93,46 @@ export interface Metrics {
   noPriorStatementCount: number | null;
   p50MsToCard: number | null;
   p95MsToCard: number | null;
+  p50MsToCardWork: number | null;
+  p95MsToCardWork: number | null;
   cardsBeatingAnswer: number | null;
+  cardsBeatingAnswerWork: number | null;
   shareCardsBeatAnswer: number | null;
+  shareCardsBeatAnswerWork: number | null;
+  cardsTimedCount: number | null;
+  stageMs: Record<string, StageTiming> | null;
+  totalCost: number | null;
+  costPerHearingHour: number | null;
+  costPerCard: number | null;
   tokens: Tokens | null;
   modelsServed: Record<string, number> | null;
+}
+
+export interface MoneyValue {
+  units: number | null;
+  nanos: number | null;
+  currencyCode: string | null;
+  usd: number | null;
+}
+
+export interface AccountSavingsTotal {
+  costUsd: number | null;
+  actualTotalCost: MoneyValue | null;
+  baselineCost: MoneyValue | null;
+  estimatedSavings: MoneyValue | null;
+  estimatedSavingsFraction: number | null;
+  cacheHitRateFraction: number | null;
+  inputTokens: number;
+  cacheReadInputTokens: number;
+  cacheWriteInputTokens: number;
+  outputTokens: number;
+}
+
+export interface AccountSavings {
+  generatedAt?: string;
+  range: { start: string; end: string } | null;
+  basis: unknown;
+  total: AccountSavingsTotal | null;
 }
 
 export interface HearingInfo {
@@ -111,6 +152,7 @@ export interface ReplayData {
   cards: CardData[];
   transcript: TranscriptSentence[];
   metrics: Metrics;
+  accountSavings?: AccountSavings | null;
 }
 
 export interface HearingRow {

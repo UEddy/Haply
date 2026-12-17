@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"expanding\",\"currentPhrase\":\"has not moved up\",\"reason\":\"The earlier line characterized participation as expanding, while the current line says participation has not moved up from low rates, departing from that characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 802,
+    "completionTokens": 1178,
+    "totalTokens": 1980,
+    "cost": 0.0018207899999999999,
+    "finishReason": "stop"
+  }
+}

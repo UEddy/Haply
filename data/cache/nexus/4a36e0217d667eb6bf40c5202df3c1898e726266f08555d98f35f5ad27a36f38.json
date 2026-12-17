@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"fragile but rapid recovery\",\"currentPhrase\":\"robust recovery\",\"reason\":\"The earlier line characterizes the recovery as fragile but rapid, while the current line characterizes it as robust, departing from the earlier fragility characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 829,
+    "completionTokens": 1812,
+    "totalTokens": 2641,
+    "cost": 0.002771625,
+    "finishReason": "stop"
+  }
+}

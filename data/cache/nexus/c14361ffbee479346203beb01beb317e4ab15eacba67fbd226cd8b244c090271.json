@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"We do believe that it will.\",\"currentPhrase\":\"I was wrong to say that it would.\",\"reason\":\"The earlier line expressed belief that inflation would come down as supply blockages abated; the current line withdraws that expectation and says the earlier statement was wrong.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 613,
+    "completionTokens": 393,
+    "totalTokens": 1006,
+    "cost": 0.000641505,
+    "finishReason": "stop"
+  }
+}

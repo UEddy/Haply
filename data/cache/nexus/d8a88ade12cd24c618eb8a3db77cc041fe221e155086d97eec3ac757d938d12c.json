@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"supply side restrictions that are so much at the heart of the inflation\",\"currentPhrase\":\"not really a supply chain issue, mostly, but some of it is\",\"reason\":\"The earlier line characterized supply-side restrictions as central to inflation, while the current line says inflation is mostly not a supply-chain issue, though partly it is.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 675,
+    "completionTokens": 989,
+    "totalTokens": 1664,
+    "cost": 0.00153597,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"not going to be going into a period of high inflation for a long period of time\",\"currentPhrase\":\"the greatest pain would be if we allow this high inflation to just continue\",\"reason\":\"The earlier last line forecasts that high inflation will not persist, while the current last line makes a different judgment that allowing high inflation to continue would cause the greatest pain; it neither restates nor revises the earlier forecast.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 832,
+    "completionTokens": 1323,
+    "totalTokens": 2155,
+    "cost": 0.002038515,
+    "finishReason": "stop"
+  }
+}

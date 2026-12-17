@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not subtract it\",\"currentPhrase\":\"yes\",\"reason\":\"The earlier line planned to keep adding accommodation and not subtract it until mid-next year, while the current line answers yes to considering a faster taper, departing from that plan.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 780,
+    "completionTokens": 579,
+    "totalTokens": 1359,
+    "cost": 0.001161,
+    "finishReason": "stop"
+  }
+}

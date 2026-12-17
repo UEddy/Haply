@@ -27,6 +27,7 @@ const STEPS = [
 ];
 
 const LABELS = ["Position changed", "Consistent with the record", "No prior statement"] as const;
+const STAGES = ["screen", "retrieval", "judge", "check", "gate", "queue"] as const;
 
 function NotMeasured() {
   return <span className="metric-not">not measured</span>;
@@ -34,6 +35,10 @@ function NotMeasured() {
 
 function formatMs(ms: number): string {
   return `${formatNumber(ms)} ms`;
+}
+
+function formatUsd(n: number): string {
+  return n >= 1 ? `$${n.toFixed(2)}` : `$${n.toFixed(4)}`;
 }
 
 function countOf(label: string, data: ReplayData): number | null {
@@ -45,6 +50,10 @@ function countOf(label: string, data: ReplayData): number | null {
 export function HowItWorks({ data }: { data: ReplayData }) {
   const m = data.metrics;
   const servedModels = Object.entries(m.modelsServed ?? {});
+  const calls = m.tokens?.calls ?? null;
+  const cards = m.cardsTotal ?? null;
+  const savings = data.accountSavings ?? null;
+  const savingsTotal = savings?.total ?? null;
 
   return (
     <div className="how-screen">
@@ -112,6 +121,10 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           ) : (
             <span className="metric-value mono">{formatMs(m.p50MsToCard)}</span>
           )}
+          <span className="metric-sub mono">including queue</span>
+          <span className="metric-sub mono">
+            source: uncached fresh replay cards, msToCard
+          </span>
         </div>
 
         <div className="metric">
@@ -121,6 +134,72 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           ) : (
             <span className="metric-value mono">{formatMs(m.p95MsToCard)}</span>
           )}
+          <span className="metric-sub mono">including queue</span>
+          <span className="metric-sub mono">
+            source: uncached fresh replay cards, msToCard
+          </span>
+        </div>
+
+        <div className="metric">
+          <span className="metric-label mono">Time to card, p50</span>
+          {m.p50MsToCardWork === null ? (
+            <NotMeasured />
+          ) : (
+            <span className="metric-value mono">{formatMs(m.p50MsToCardWork)}</span>
+          )}
+          <span className="metric-sub mono">work only, queue excluded</span>
+          <span className="metric-sub mono">
+            source: msToCard minus queue wait before the card
+          </span>
+        </div>
+
+        <div className="metric">
+          <span className="metric-label mono">Time to card, p95</span>
+          {m.p95MsToCardWork === null ? (
+            <NotMeasured />
+          ) : (
+            <span className="metric-value mono">{formatMs(m.p95MsToCardWork)}</span>
+          )}
+          <span className="metric-sub mono">work only, queue excluded</span>
+          <span className="metric-sub mono">
+            source: msToCard minus queue wait before the card
+          </span>
+        </div>
+
+        <div className="metric">
+          <span className="metric-label mono">Cost of the run</span>
+          {m.totalCost === null ? (
+            <NotMeasured />
+          ) : (
+            <span className="metric-value mono">{formatUsd(m.totalCost)}</span>
+          )}
+          <span className="metric-sub mono">
+            source: sum of usage.cost, {calls === null ? "calls not measured" : `${formatNumber(calls)} calls`}
+          </span>
+        </div>
+
+        <div className="metric">
+          <span className="metric-label mono">Cost per hearing hour</span>
+          {m.costPerHearingHour === null ? (
+            <NotMeasured />
+          ) : (
+            <span className="metric-value mono">{formatUsd(m.costPerHearingHour)}</span>
+          )}
+          <span className="metric-sub mono">
+            source: sum of usage.cost over the replay timeline duration
+          </span>
+        </div>
+
+        <div className="metric">
+          <span className="metric-label mono">Cost per card</span>
+          {m.costPerCard === null ? (
+            <NotMeasured />
+          ) : (
+            <span className="metric-value mono">{formatUsd(m.costPerCard)}</span>
+          )}
+          <span className="metric-sub mono">
+            source: sum of usage.cost over {cards === null ? "cards not measured" : `${formatNumber(cards)} cards`}
+          </span>
         </div>
 
         <div className="metric metric-wide">
@@ -194,6 +273,83 @@ export function HowItWorks({ data }: { data: ReplayData }) {
               ))}
             </ul>
           )}
+        </div>
+
+        <div className="metric metric-wide">
+          <span className="metric-label mono">Per-stage time, median / p95</span>
+          {m.stageMs === null ? (
+            <NotMeasured />
+          ) : (
+            <table className="metric-stage">
+              <thead>
+                <tr>
+                  <th className="mono">Stage</th>
+                  <th className="mono">Median</th>
+                  <th className="mono">p95</th>
+                </tr>
+              </thead>
+              <tbody>
+                {STAGES.map((stage) => {
+                  const timing = m.stageMs?.[stage];
+                  return (
+                    <tr key={stage}>
+                      <td className="mono">{stage}</td>
+                      <td className="mono">
+                        {timing && timing.median !== null ? (
+                          formatMs(timing.median)
+                        ) : (
+                          <NotMeasured />
+                        )}
+                      </td>
+                      <td className="mono">
+                        {timing && timing.p95 !== null ? (
+                          formatMs(timing.p95)
+                        ) : (
+                          <NotMeasured />
+                        )}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          )}
+          <span className="metric-sub mono">
+            source: uncached fresh replay, per-call ms and per-event queueMs
+          </span>
+        </div>
+
+        <div className="metric metric-wide">
+          <span className="metric-label mono">Fireworks account, build week</span>
+          {savingsTotal === null || savingsTotal.actualTotalCost?.usd === null || savingsTotal.actualTotalCost === null ? (
+            <NotMeasured />
+          ) : (
+            <>
+              <span className="metric-value mono">
+                {formatUsd(savingsTotal.actualTotalCost.usd)}
+              </span>
+              <span className="metric-sub mono">
+                actual total cost; baseline{" "}
+                {savingsTotal.baselineCost?.usd === null ||
+                savingsTotal.baselineCost === null
+                  ? "not measured"
+                  : formatUsd(savingsTotal.baselineCost.usd)}
+                , estimated savings{" "}
+                {savingsTotal.estimatedSavings?.usd === null ||
+                savingsTotal.estimatedSavings === null
+                  ? "not measured"
+                  : formatUsd(savingsTotal.estimatedSavings.usd)}
+              </span>
+            </>
+          )}
+          <span className="metric-sub mono">
+            whole Fireworks account for the build week, including the coding agent's own calls, not this replay
+          </span>
+          <span className="metric-sub mono">
+            source: usageSavings query
+            {savings?.range ? `, ${savings.range.start} to ${savings.range.end}` : ""}
+            {savings?.basis ? `, basis ${typeof savings.basis === "string" ? savings.basis : JSON.stringify(savings.basis)}` : ""}
+          </span>
         </div>
       </section>
     </div>

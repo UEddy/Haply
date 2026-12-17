@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"monetary policy is supporting this\",\"currentPhrase\":\"three main channels I would point to\",\"reason\":\"The earlier last line characterizes monetary policy as supporting housing and calls for ongoing discussion, while the current last line identifies three transmission channels; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 815,
+    "completionTokens": 662,
+    "totalTokens": 1477,
+    "cost": 0.00104652,
+    "finishReason": "stop"
+  }
+}

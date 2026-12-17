@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"inflation will move back down over the course of next year\",\"currentPhrase\":\"Inflation has obviously surprised to the upside over the past year\",\"reason\":\"The earlier line states an expectation that inflation would decline; the current line reports newer inflation conditions and possible further surprises without explicitly withdrawing that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 703,
+    "completionTokens": 735,
+    "totalTokens": 1438,
+    "cost": 0.00115518,
+    "finishReason": "stop"
+  }
+}

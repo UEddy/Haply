@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"large or persistent\",\"currentPhrase\":\"well above 2 percent\",\"reason\":\"Earlier he judged reopening price effects would not be large or persistent; now he characterizes reopening as having driven inflation well above 2 percent, departing from the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 911,
+    "completionTokens": 617,
+    "totalTokens": 1528,
+    "cost": 0.00097974,
+    "finishReason": "stop"
+  }
+}

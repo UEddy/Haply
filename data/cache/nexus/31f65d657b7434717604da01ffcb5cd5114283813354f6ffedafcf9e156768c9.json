@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"that has been appropriate\",\"currentPhrase\":\"not a national emergency\",\"reason\":\"The earlier line judges fiscal support appropriate; the current line reports that the emergency condition has changed and states a plan to avoid fiscal advice, without withdrawing the earlier judgment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 892,
+    "completionTokens": 1371,
+    "totalTokens": 2263,
+    "cost": 0.002110965,
+    "finishReason": "stop"
+  }
+}

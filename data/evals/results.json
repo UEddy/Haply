@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:19:03.319Z",
+  "generatedAt": "2026-12-17T22:43:53.490Z",
   "modelRequested": "auto",
   "pairs": [
     {
@@ -54,7 +54,7 @@
           "relation": "unrelated"
         },
         {
-          "priorSentenceId": "CHRG-117shrg44741-s00166",
+          "priorSentenceId": "CHRG-117shrg44741-s00987",
           "relation": "unrelated"
         },
         {
@@ -63,10 +63,6 @@
         },
         {
           "priorSentenceId": "CHRG-117shrg48918-s00955",
-          "relation": "unrelated"
-        },
-        {
-          "priorSentenceId": "CHRG-117shrg44741-s00987",
           "relation": "unrelated"
         },
         {
@@ -82,7 +78,11 @@
           "relation": "unrelated"
         },
         {
-          "priorSentenceId": "CHRG-117shrg44741-s00800",
+          "priorSentenceId": "CHRG-117shrg47083-s00424",
+          "relation": "unrelated"
+        },
+        {
+          "priorSentenceId": "CHRG-117shrg44741-s00480",
           "relation": "unrelated"
         }
       ],
@@ -254,25 +254,10 @@
           "relation": "unrelated"
         }
       ],
-      "cardLabel": "Position changed",
-      "cardPriorSentenceId": "CHRG-117shrg52248-s00372",
-      "cardPriorUsed": {
-        "sentenceId": "CHRG-117shrg52248-s00372",
-        "hearing": "CHRG-117shrg52248",
-        "date": "2021-11-30",
-        "page": 14,
-        "text": "I think my baseline expectation is still, as I mentioned, and of most forecasters, is still that inflation will move back down over the course of next year, closer to our target.",
-        "accepted": false,
-        "acceptedQuote": null
-      },
-      "cardLatestConsistent": {
-        "text": "As it continues, bottlenecks, hiring difficulties, and other constraints could again prove to be greater and more enduring than anticipated, posing upside risks to inflation.",
-        "page": 8,
-        "hearing": "CHRG-117shrg52157",
-        "date": "2021-09-28",
-        "govinfoUrl": "https://www.govinfo.gov/content/pkg/CHRG-117shrg52157/pdf/CHRG-117shrg52157.pdf",
-        "sentenceId": "CHRG-117shrg52157-s00199"
-      },
+      "cardLabel": "Consistent with the record",
+      "cardPriorSentenceId": null,
+      "cardPriorUsed": null,
+      "cardLatestConsistent": null,
       "caught": false,
       "outcome": "card",
       "gateReason": null
@@ -401,7 +386,7 @@
             "hearing": "CHRG-117shrg47083"
           },
           "priorSentenceId": "CHRG-117shrg47083-s00272",
-          "msToCard": 3947,
+          "msToCard": 4354,
           "beatsTheAnswer": true
         },
         {
@@ -419,7 +404,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00441",
-          "msToCard": 3241,
+          "msToCard": 3321,
           "beatsTheAnswer": true
         },
         {
@@ -437,7 +422,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00440",
-          "msToCard": 3307,
+          "msToCard": 2473,
           "beatsTheAnswer": true
         },
         {
@@ -455,7 +440,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00640",
-          "msToCard": 7472,
+          "msToCard": 3240,
           "beatsTheAnswer": false
         },
         {
@@ -473,7 +458,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00310",
-          "msToCard": 2738,
+          "msToCard": 3244,
           "beatsTheAnswer": true
         }
       ]
@@ -596,12 +581,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "clearly temporary",
           "currentPhrase": "no longer think that those things are clearly temporary",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement characterized those things as clearly temporary; the current statement explicitly withdraws that characterization."
+          "reason": "The earlier line characterized the things as clearly temporary; the current line explicitly withdraws that characterization."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -616,8 +603,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 818,
-        "msToCard": 817
+        "msTotal": 2784,
+        "msToCard": 2783
       },
       {
         "id": "syn-r02",
@@ -725,12 +712,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
-          "earlierPhrase": "expect that they will be transitory or temporary",
-          "currentPhrase": "no longer expect that they will be transitory or temporary",
+          "earlierPhrase": "transitory or temporary",
+          "currentPhrase": "no longer expect",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement expected transitory or temporary price effects, while the current statement explicitly withdraws that expectation and the word used to describe it."
+          "reason": "The earlier line expected prices to be transitory or temporary, while the current line withdraws that expectation and says the word is no longer used."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -745,8 +734,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 2215,
-        "msToCard": 2214
+        "msTotal": 1260,
+        "msToCard": 1258
       },
       {
         "id": "syn-r03",
@@ -851,12 +840,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
-          "earlierPhrase": "believe that it will",
-          "currentPhrase": "no longer believe that it will",
+          "earlierPhrase": "We do believe that it will.",
+          "currentPhrase": "I was wrong to say that it would.",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement forecast that inflation would come down once supply blockages abated; the current statement explicitly withdraws that forecast and says the earlier expectation was wrong."
+          "reason": "The earlier line expressed belief that inflation would come down as supply blockages abated; the current line withdraws that expectation and says the earlier statement was wrong."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -871,8 +862,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 1185,
-        "msToCard": 1184
+        "msTotal": 1168,
+        "msToCard": 1168
       },
       {
         "id": "syn-r04",
@@ -979,12 +970,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
-          "earlierPhrase": "does not seem likely",
+          "earlierPhrase": "does not seem likely that would result",
           "currentPhrase": "did result",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement judged very large, persistent increases unlikely, while the current statement says they did occur and were persistent."
+          "reason": "The earlier line expected that very large, persistent increases were unlikely, while the current line states that such increases did occur and persisted."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -999,8 +992,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 815,
-        "msToCard": 814
+        "msTotal": 2468,
+        "msToCard": 2467
       },
       {
         "id": "syn-r05",
@@ -1101,6 +1094,8 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "do not expect",
           "currentPhrase": "now expect",
@@ -1121,8 +1116,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 738,
-        "msToCard": 737
+        "msTotal": 2070,
+        "msToCard": 2068
       },
       {
         "id": "syn-r06",
@@ -1231,12 +1226,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
-          "earlierPhrase": "clearly temporary",
-          "currentPhrase": "retire the word temporary",
+          "earlierPhrase": "temporary",
+          "currentPhrase": "lasting",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement characterized the items as temporary, while the current statement withdraws that characterization and says they turned out to be lasting."
+          "reason": "The earlier line characterized the things as temporary, while the current line says they turned out lasting and retires the word temporary."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -1251,8 +1248,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 819,
-        "msToCard": 817
+        "msTotal": 1042,
+        "msToCard": 1040
       },
       {
         "id": "syn-r07",
@@ -1362,12 +1359,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "transitory or temporary",
           "currentPhrase": "was a mistake",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement expected prices to be transitory or temporary, while the current statement says that expectation was a mistake and has been abandoned."
+          "reason": "The earlier statement expected transitory or temporary price pressure, while the current statement says that expectation was a mistake and has been abandoned."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -1382,8 +1381,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 849,
-        "msToCard": 848
+        "msTotal": 2131,
+        "msToCard": 2130
       },
       {
         "id": "syn-r08",
@@ -1493,12 +1492,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "this bout is temporary",
-          "currentPhrase": "this bout has not proved temporary",
+          "currentPhrase": "has not proved temporary",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier statement characterized the bout as temporary, while the current statement says it has not proved temporary and the consensus was wrong."
+          "reason": "The earlier statement expressed the view that the inflation bout was temporary; the current statement says it has not proved temporary, directly departing from that earlier expectation."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -1513,8 +1514,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 1152,
-        "msToCard": 1151
+        "msTotal": 1594,
+        "msToCard": 1594
       },
       {
         "id": "syn-c01",
@@ -1631,8 +1632,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 8
+        "msTotal": 12,
+        "msToCard": 10
       },
       {
         "id": "syn-c02",
@@ -1744,12 +1745,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "retire that word",
           "currentPhrase": "transitory or temporary",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier last line recommends retiring the word, while the current last line still uses it to state an expectation, departing from that earlier view on the same point."
+          "reason": "The earlier last line says it is time to retire the word, while the current last line still uses it to state an expectation, departing from that earlier plan."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -1764,8 +1767,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 3577,
-        "msToCard": 3575
+        "msTotal": 6051,
+        "msToCard": 6049
       },
       {
         "id": "syn-c03",
@@ -1882,8 +1885,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 12,
-        "msToCard": 12
+        "msTotal": 10,
+        "msToCard": 9
       },
       {
         "id": "syn-c04",
@@ -2124,8 +2127,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 11,
-        "msToCard": 11
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-c06",
@@ -2243,8 +2246,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 15,
-        "msToCard": 14
+        "msTotal": 10,
+        "msToCard": 9
       },
       {
         "id": "syn-c07",
@@ -2477,12 +2480,14 @@
         },
         "check": {
           "earlierKind": "view",
+          "currentStatesView": true,
+          "wordingOnly": false,
           "relation": "revised",
           "earlierPhrase": "retire that word",
           "currentPhrase": "transitory or temporary",
           "earlierPhraseMatched": true,
           "currentPhraseMatched": true,
-          "reason": "The earlier last line calls for retiring the word, while the current last line again uses it to describe the expectation, departing from that earlier word-retirement view."
+          "reason": "The earlier last line calls for retiring the word, while the current last line again states an expectation using “transitory or temporary,” departing from that plan."
         },
         "screenFailed": false,
         "allCallsUncached": false,
@@ -2497,8 +2502,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 3462,
-        "msToCard": 3459
+        "msTotal": 7218,
+        "msToCard": 7215
       },
       {
         "id": "syn-u01",
@@ -2609,7 +2614,7 @@
         "outcome": "no_card",
         "gateReason": "judge_unrelated",
         "correct": true,
-        "msTotal": 8,
+        "msTotal": 9,
         "msToCard": null
       },
       {
@@ -2824,13 +2829,13 @@
     },
     "after": {
       "sentencesScreened": 215,
-      "escalatedCount": 129,
-      "escalationRate": 0.6
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907
     },
     "allSessions": {
       "sentencesScreened": 1805,
-      "escalatedCount": 1130,
-      "escalationRate": 0.6260387811634349
+      "escalatedCount": 1128,
+      "escalationRate": 0.6249307479224376
     }
   },
   "sessions": [
@@ -2838,30 +2843,922 @@
       "hearing": "CHRG-117shrg52248",
       "speaker": "powell",
       "sentencesScreened": 215,
-      "escalatedCount": 129,
-      "escalationRate": 0.6,
-      "cardsTotal": 80,
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907,
+      "cardsTotal": 71,
       "cardsByLabel": {
-        "Consistent with the record": 64,
-        "Position changed": 16
+        "Consistent with the record": 59,
+        "Position changed": 12
       },
       "screenFailures": 0,
       "screenFailureSentenceIds": [],
       "simulatedHours": 4.114777777777783,
       "tokens": {
-        "promptTokens": 0,
-        "completionTokens": 0,
-        "totalTokens": 0,
-        "calls": 514,
-        "cachedCalls": 514,
-        "uncachedCalls": 0
+        "promptTokens": 29674,
+        "completionTokens": 26741,
+        "totalTokens": 56415,
+        "calls": 490,
+        "cachedCalls": 453,
+        "uncachedCalls": 37
       },
-      "perCallCostSum": 0,
+      "perCallCostSum": 0.04397450999999999,
       "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 511,
+        "deepseek-v4p1-flash-1214-ultrafast": 487,
         "glm-5p3": 3
       },
       "priorRunMetrics": {
+        "sentencesScreened": 215,
+        "escalatedCount": 129,
+        "escalationRate": 0.6,
+        "cardsTotal": 80,
+        "cardsByLabel": {
+          "Consistent with the record": 64,
+          "Position changed": 16
+        },
+        "noPriorStatementCount": 3,
+        "screenFailures": 0,
+        "screenFailureSentenceIds": [],
+        "p50MsToCard": null,
+        "p95MsToCard": null,
+        "cardsBeatingAnswer": 0,
+        "shareCardsBeatAnswer": null,
+        "cardsTimedCount": 0,
+        "totalCost": null,
+        "perCallCostSum": 0,
+        "simulatedDurationSeconds": 14813.200000000019,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 511,
+          "glm-5p3": 3
+        },
+        "modelsRequested": {
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 0,
+          "completionTokens": 0,
+          "totalTokens": 0,
+          "calls": 514,
+          "cachedCalls": 514,
+          "uncachedCalls": 0
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "delta": 0
+        }
+      }
+    },
+    {
+      "hearing": "CHRG-117shrg55794",
+      "speaker": "powell",
+      "sentencesScreened": 508,
+      "escalatedCount": 330,
+      "escalationRate": 0.6496062992125984,
+      "cardsTotal": 148,
+      "cardsByLabel": {
+        "Consistent with the record": 139,
+        "Position changed": 9
+      },
+      "screenFailures": 0,
+      "screenFailureSentenceIds": [],
+      "simulatedHours": 2.9006666666666647,
+      "tokens": {
+        "promptTokens": 33079,
+        "completionTokens": 53902,
+        "totalTokens": 86981,
+        "calls": 1177,
+        "cachedCalls": 1140,
+        "uncachedCalls": 37
+      },
+      "perCallCostSum": 0.08552568499999998,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 1165,
+        "glm-5p3": 12
+      },
+      "priorRunMetrics": {
+        "sentencesScreened": 508,
+        "escalatedCount": 330,
+        "escalationRate": 0.6496062992125984,
+        "cardsTotal": 145,
+        "cardsByLabel": {
+          "Consistent with the record": 134,
+          "Position changed": 11
+        },
+        "noPriorStatementCount": 1,
+        "screenFailures": 0,
+        "screenFailureSentenceIds": [],
+        "p50MsToCard": null,
+        "p95MsToCard": null,
+        "cardsBeatingAnswer": 0,
+        "shareCardsBeatAnswer": null,
+        "cardsTimedCount": 0,
+        "totalCost": null,
+        "perCallCostSum": 0.034242869999999995,
+        "simulatedDurationSeconds": 10442.399999999992,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 1160,
+          "glm-5p3": 11
+        },
+        "modelsRequested": {
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 18738,
+          "completionTokens": 19275,
+          "totalTokens": 38013,
+          "calls": 1171,
+          "cachedCalls": 1140,
+          "uncachedCalls": 31
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "delta": 0
+        }
+      }
+    },
+    {
+      "hearing": "CHRG-117shrg55411",
+      "speaker": "yellen",
+      "sentencesScreened": 396,
+      "escalatedCount": 233,
+      "escalationRate": 0.5883838383838383,
+      "cardsTotal": 97,
+      "cardsByLabel": {
+        "Consistent with the record": 91,
+        "Position changed": 6
+      },
+      "screenFailures": 0,
+      "screenFailureSentenceIds": [],
+      "simulatedHours": 6.60888888888888,
+      "tokens": {
+        "promptTokens": 12263,
+        "completionTokens": 13721,
+        "totalTokens": 25984,
+        "calls": 852,
+        "cachedCalls": 837,
+        "uncachedCalls": 15
+      },
+      "perCallCostSum": 0.023019265,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 848,
+        "glm-5p3": 4
+      },
+      "priorRunMetrics": {
+        "sentencesScreened": 396,
+        "escalatedCount": 233,
+        "escalationRate": 0.5883838383838383,
+        "cardsTotal": 96,
+        "cardsByLabel": {
+          "Consistent with the record": 89,
+          "Position changed": 7
+        },
+        "noPriorStatementCount": 6,
+        "screenFailures": 0,
+        "screenFailureSentenceIds": [],
+        "p50MsToCard": null,
+        "p95MsToCard": null,
+        "cardsBeatingAnswer": 0,
+        "shareCardsBeatAnswer": null,
+        "cardsTimedCount": 0,
+        "totalCost": null,
+        "perCallCostSum": 0.017440964999999996,
+        "simulatedDurationSeconds": 23791.999999999967,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 848,
+          "glm-5p3": 3
+        },
+        "modelsRequested": {
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 8316,
+          "completionTokens": 10176,
+          "totalTokens": 18492,
+          "calls": 851,
+          "cachedCalls": 837,
+          "uncachedCalls": 14
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "delta": 0
+        }
+      }
+    },
+    {
+      "hearing": "CHRG-117shrg48918",
+      "speaker": "powell",
+      "sentencesScreened": 429,
+      "escalatedCount": 287,
+      "escalationRate": 0.668997668997669,
+      "cardsTotal": 130,
+      "cardsByLabel": {
+        "Consistent with the record": 125,
+        "Position changed": 5
+      },
+      "screenFailures": 0,
+      "screenFailureSentenceIds": [],
+      "simulatedHours": 3.4406666666666634,
+      "tokens": {
+        "promptTokens": 12082,
+        "completionTokens": 8630,
+        "totalTokens": 20712,
+        "calls": 949,
+        "cachedCalls": 935,
+        "uncachedCalls": 14
+      },
+      "perCallCostSum": 0.013966859999999998,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 944,
+        "glm-5p3": 4,
+        "deepseek-v4p1-flash-1214": 1
+      },
+      "priorRunMetrics": {
+        "sentencesScreened": 429,
+        "escalatedCount": 286,
+        "escalationRate": 0.6666666666666666,
+        "cardsTotal": 130,
+        "cardsByLabel": {
+          "Consistent with the record": 125,
+          "Position changed": 5
+        },
+        "noPriorStatementCount": 4,
+        "screenFailures": 1,
+        "screenFailureSentenceIds": [
+          "CHRG-117shrg48918-s00533"
+        ],
+        "p50MsToCard": null,
+        "p95MsToCard": null,
+        "cardsBeatingAnswer": 0,
+        "shareCardsBeatAnswer": null,
+        "cardsTimedCount": 0,
+        "totalCost": null,
+        "perCallCostSum": 0.024260089999999998,
+        "simulatedDurationSeconds": 12386.399999999989,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 949,
+          "glm-5p3": 5,
+          "deepseek-v4p1-flash-1214": 1
+        },
+        "modelsRequested": {
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 9567,
+          "completionTokens": 14116,
+          "totalTokens": 23683,
+          "calls": 955,
+          "cachedCalls": 941,
+          "uncachedCalls": 14
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "delta": 0
+        }
+      }
+    },
+    {
+      "hearing": "CHRG-117shrg52157",
+      "speaker": "yellen",
+      "sentencesScreened": 257,
+      "escalatedCount": 152,
+      "escalationRate": 0.5914396887159533,
+      "cardsTotal": 57,
+      "cardsByLabel": {
+        "Consistent with the record": 57,
+        "Position changed": 0
+      },
+      "screenFailures": 0,
+      "screenFailureSentenceIds": [],
+      "simulatedHours": 2.88955555555556,
+      "tokens": {
+        "promptTokens": 6134,
+        "completionTokens": 15493,
+        "totalTokens": 21627,
+        "calls": 514,
+        "cachedCalls": 508,
+        "uncachedCalls": 6
+      },
+      "perCallCostSum": 0.02409033,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 512,
+        "glm-5p3": 2
+      },
+      "priorRunMetrics": {
+        "sentencesScreened": 257,
+        "escalatedCount": 152,
+        "escalationRate": 0.5914396887159533,
+        "cardsTotal": 56,
+        "cardsByLabel": {
+          "Consistent with the record": 56,
+          "Position changed": 0
+        },
+        "noPriorStatementCount": 5,
+        "screenFailures": 0,
+        "screenFailureSentenceIds": [],
+        "p50MsToCard": null,
+        "p95MsToCard": null,
+        "cardsBeatingAnswer": 0,
+        "shareCardsBeatAnswer": null,
+        "cardsTimedCount": 0,
+        "totalCost": null,
+        "perCallCostSum": 0.014738745,
+        "simulatedDurationSeconds": 10402.400000000016,
+        "costPerHearingHour": null,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 512,
+          "glm-5p3": 2
+        },
+        "modelsRequested": {
+          "auto": "auto"
+        },
+        "tokens": {
+          "promptTokens": 4125,
+          "completionTokens": 9068,
+          "totalTokens": 13193,
+          "calls": 514,
+          "cachedCalls": 508,
+          "uncachedCalls": 6
+        },
+        "usageSavings": {
+          "before": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "after": {
+            "ok": true,
+            "error": null,
+            "accountFound": true,
+            "range": {
+              "start": "2026-12-16",
+              "end": "2026-12-19"
+            },
+            "totalCostUsd": 13.801715865,
+            "byModel": [
+              {
+                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                "costUsd": 10.473519215,
+                "inputTokens": 10175061,
+                "outputTokens": 14677660
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3",
+                "costUsd": 3.32813455,
+                "inputTokens": 512798,
+                "outputTokens": 140514
+              },
+              {
+                "model": "accounts/fireworks/models/glm-5p3-flash",
+                "costUsd": 0.0000621,
+                "inputTokens": 234,
+                "outputTokens": 54
+              }
+            ],
+            "rawTotalSize": 3
+          },
+          "delta": 0
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "p50MsToCard": null,
+    "p95MsToCard": null,
+    "cardsConsideredForMs": 0,
+    "cardsBeatingAnswer": 0,
+    "cardsTotal": 503,
+    "shareCardsBeatAnswer": 0,
+    "tokens": {
+      "promptTokens": 103629,
+      "completionTokens": 130066,
+      "totalTokens": 233695,
+      "calls": 4064,
+      "cachedCalls": 3938,
+      "uncachedCalls": 126
+    },
+    "usageCostSum": 0.21002528999999995,
+    "modelsServed": {
+      "deepseek-v4p1-flash-1214-ultrafast": 4036,
+      "glm-5p3": 27,
+      "deepseek-v4p1-flash-1214": 1
+    }
+  },
+  "topics": {
+    "powell": {
+      "labelCount": 254,
+      "canonical": [
+        "monetary policy",
+        "inflation",
+        "economic outlook",
+        "financial stability",
+        "financial regulation",
+        "banking system strength",
+        "nonbank financial regulation",
+        "treasury market functioning",
+        "balance sheet",
+        "market conditions",
+        "asset prices",
+        "energy prices",
+        "housing market",
+        "labor market",
+        "supply chain",
+        "pandemic conditions",
+        "fiscal policy",
+        "climate financial risk",
+        "digital currency policy review",
+        "community development",
+        "diversity and inclusion",
+        "economic inequality",
+        "fed governance"
+      ],
+      "fallbacks": []
+    },
+    "yellen": {
+      "labelCount": 344,
+      "canonical": [
+        "affordable housing",
+        "tax policy",
+        "international tax",
+        "tax enforcement",
+        "irs administration",
+        "fiscal policy",
+        "debt sustainability",
+        "economic outlook",
+        "inflation policy",
+        "monetary policy",
+        "climate change",
+        "energy policy",
+        "china policy",
+        "national security",
+        "financial sector coordination",
+        "international financial institutions",
+        "small business relief",
+        "public investment",
+        "supply chains",
+        "family support investments",
+        "diversity and inclusion",
+        "program implementation",
+        "campaign finance",
+        "gun violence policy"
+      ],
+      "fallbacks": []
+    }
+  },
+  "previousRun": {
+    "generatedAt": "2026-12-17T13:19:03.319Z",
+    "catchRate": {
+      "caught": 2,
+      "total": 4
+    },
+    "escalation": {
+      "before": {
+        "sentencesScreened": 215,
+        "escalatedCount": 129,
+        "escalationRate": 0.6
+      },
+      "after": {
+        "sentencesScreened": 215,
+        "escalatedCount": 129,
+        "escalationRate": 0.6
+      },
+      "allSessions": {
+        "sentencesScreened": 1805,
+        "escalatedCount": 1130,
+        "escalationRate": 0.6260387811634349
+      }
+    },
+    "controls": [
+      {
+        "id": "control-powell-48918",
+        "hearing": "CHRG-117shrg48918",
+        "speaker": "powell",
+        "date": "2021-07-15",
+        "simulatedDurationSeconds": 12386.399999999989,
+        "simulatedHours": 3.4406666666666634,
+        "positionChangedCards": 5,
+        "cardsPerSimulatedHour": 1.4532067428792883,
+        "notRun": false,
+        "cards": [
+          {
+            "sentenceId": "CHRG-117shrg48918-s00138",
+            "current": {
+              "text": "However, the unemployment rate remains elevated in June, at 5.9 percent, and this figure understates the shortfall in employment, particularly as participation in the labor market has not moved up from the low rates that have prevailed for most of the past year.",
+              "page": 6,
+              "date": "2021-07-15",
+              "hearing": "CHRG-117shrg48918"
+            },
+            "prior": {
+              "text": "So the reason that unemployment does not go down further given the level of growth is really just that we see participation expanding.",
+              "page": 11,
+              "date": "2021-03-24",
+              "hearing": "CHRG-117shrg47083"
+            },
+            "priorSentenceId": "CHRG-117shrg47083-s00272",
+            "msToCard": 3947,
+            "beatsTheAnswer": true
+          },
+          {
+            "sentenceId": "CHRG-117shrg48918-s00339",
+            "current": {
+              "text": "This is a shock going through the system associated with reopening of the economy, and it has driven inflation well above 2 percent.",
+              "page": 13,
+              "date": "2021-07-15",
+              "hearing": "CHRG-117shrg48918"
+            },
+            "prior": {
+              "text": "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.",
+              "page": 17,
+              "date": "2021-02-23",
+              "hearing": "CHRG-117shrg44741"
+            },
+            "priorSentenceId": "CHRG-117shrg44741-s00441",
+            "msToCard": 3241,
+            "beatsTheAnswer": true
+          },
+          {
+            "sentenceId": "CHRG-117shrg48918-s00340",
+            "current": {
+              "text": "And, you know, of course, we are not comfortable with that.",
+              "page": 13,
+              "date": "2021-07-15",
+              "hearing": "CHRG-117shrg48918"
+            },
+            "prior": {
+              "text": "A good problem to have.",
+              "page": 16,
+              "date": "2021-02-23",
+              "hearing": "CHRG-117shrg44741"
+            },
+            "priorSentenceId": "CHRG-117shrg44741-s00440",
+            "msToCard": 3307,
+            "beatsTheAnswer": true
+          },
+          {
+            "sentenceId": "CHRG-117shrg48918-s00460",
+            "current": {
+              "text": "There is no evidence that there is, but you know, we should not wait until the urgent need arises.",
+              "page": 17,
+              "date": "2021-07-15",
+              "hearing": "CHRG-117shrg48918"
+            },
+            "prior": {
+              "text": "I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.",
+              "page": 23,
+              "date": "2021-02-23",
+              "hearing": "CHRG-117shrg44741"
+            },
+            "priorSentenceId": "CHRG-117shrg44741-s00640",
+            "msToCard": 7472,
+            "beatsTheAnswer": false
+          },
+          {
+            "sentenceId": "CHRG-117shrg48918-s00811",
+            "current": {
+              "text": "I think we are experiencing a big uptick in inflation, bigger than many expected, bigger than certainly I expected, and we are trying to understand whether it is something that will pass through fairly quickly or whether, in fact, we need to act.",
+              "page": 27,
+              "date": "2021-07-15",
+              "hearing": "CHRG-117shrg48918"
+            },
+            "prior": {
+              "text": "That will be a temporary effect, and it will not really signal anything.",
+              "page": 13,
+              "date": "2021-02-23",
+              "hearing": "CHRG-117shrg44741"
+            },
+            "priorSentenceId": "CHRG-117shrg44741-s00310",
+            "msToCard": 2738,
+            "beatsTheAnswer": true
+          }
+        ]
+      },
+      {
+        "id": "control-yellen-52157",
+        "hearing": "CHRG-117shrg52157",
+        "speaker": "yellen",
+        "date": "2021-09-28",
+        "simulatedDurationSeconds": 10402.400000000016,
+        "simulatedHours": 2.88955555555556,
+        "positionChangedCards": 0,
+        "cardsPerSimulatedHour": 0,
+        "notRun": false,
+        "cards": []
+      }
+    ],
+    "synthetic": {
+      "correct": 22,
+      "total": 24,
+      "confusion": {
+        "changed": {
+          "Position changed": 8,
+          "Consistent with the record": 0,
+          "No card": 0
+        },
+        "consistent": {
+          "Position changed": 2,
+          "Consistent with the record": 6,
+          "No card": 0
+        },
+        "none": {
+          "Position changed": 0,
+          "Consistent with the record": 0,
+          "No card": 8
+        }
+      }
+    },
+    "metrics": {
+      "tokens": {
+        "promptTokens": 46941,
+        "completionTokens": 59287,
+        "totalTokens": 106228,
+        "calls": 4083,
+        "cachedCalls": 4005,
+        "uncachedCalls": 78
+      },
+      "p50MsToCard": null,
+      "p95MsToCard": null,
+      "usageCostSum": 0.10271478499999999,
+      "modelsServed": {
+        "deepseek-v4p1-flash-1214-ultrafast": 4057,
+        "glm-5p3": 25,
+        "deepseek-v4p1-flash-1214": 1
+      }
+    },
+    "freshReplay": {
+      "generatedAt": "2026-12-17T13:18:05.753Z",
+      "metrics": {
         "sentencesScreened": 215,
         "escalatedCount": 129,
         "escalationRate": 0.6,
@@ -2964,297 +3861,400 @@
         }
       }
     },
-    {
-      "hearing": "CHRG-117shrg55794",
-      "speaker": "powell",
-      "sentencesScreened": 508,
-      "escalatedCount": 330,
-      "escalationRate": 0.6496062992125984,
-      "cardsTotal": 145,
-      "cardsByLabel": {
-        "Consistent with the record": 134,
-        "Position changed": 11
+    "sessions": [
+      {
+        "hearing": "CHRG-117shrg52248",
+        "speaker": "powell",
+        "sentencesScreened": 215,
+        "escalatedCount": 129,
+        "escalationRate": 0.6,
+        "cardsTotal": 80,
+        "cardsByLabel": {
+          "Consistent with the record": 64,
+          "Position changed": 16
+        },
+        "screenFailures": 0,
+        "screenFailureSentenceIds": [],
+        "simulatedHours": 4.114777777777783,
+        "tokens": {
+          "promptTokens": 0,
+          "completionTokens": 0,
+          "totalTokens": 0,
+          "calls": 514,
+          "cachedCalls": 514,
+          "uncachedCalls": 0
+        },
+        "perCallCostSum": 0,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 511,
+          "glm-5p3": 3
+        },
+        "priorRunMetrics": {
+          "sentencesScreened": 215,
+          "escalatedCount": 129,
+          "escalationRate": 0.6,
+          "cardsTotal": 80,
+          "cardsByLabel": {
+            "Consistent with the record": 64,
+            "Position changed": 16
+          },
+          "noPriorStatementCount": 3,
+          "screenFailures": 0,
+          "screenFailureSentenceIds": [],
+          "p50MsToCard": 10387,
+          "p95MsToCard": 24615,
+          "cardsBeatingAnswer": 50,
+          "shareCardsBeatAnswer": 0.625,
+          "cardsTimedCount": 80,
+          "totalCost": null,
+          "perCallCostSum": 1.357491954999999,
+          "simulatedDurationSeconds": 14813.200000000019,
+          "costPerHearingHour": null,
+          "modelsServed": {
+            "deepseek-v4p1-flash-1214-ultrafast": 511,
+            "glm-5p3": 3
+          },
+          "modelsRequested": {
+            "auto": "auto"
+          },
+          "tokens": {
+            "promptTokens": 585324,
+            "completionTokens": 787623,
+            "totalTokens": 1372947,
+            "calls": 514,
+            "cachedCalls": 0,
+            "uncachedCalls": 514
+          },
+          "usageSavings": {
+            "before": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "after": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "delta": 0
+          }
+        }
       },
-      "screenFailures": 0,
-      "screenFailureSentenceIds": [],
-      "simulatedHours": 2.9006666666666647,
-      "tokens": {
-        "promptTokens": 18738,
-        "completionTokens": 19275,
-        "totalTokens": 38013,
-        "calls": 1171,
-        "cachedCalls": 1140,
-        "uncachedCalls": 31
-      },
-      "perCallCostSum": 0.034242869999999995,
-      "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 1160,
-        "glm-5p3": 11
-      },
-      "priorRunMetrics": {
+      {
+        "hearing": "CHRG-117shrg55794",
+        "speaker": "powell",
         "sentencesScreened": 508,
         "escalatedCount": 330,
         "escalationRate": 0.6496062992125984,
-        "cardsTotal": 146,
+        "cardsTotal": 145,
         "cardsByLabel": {
           "Consistent with the record": 134,
-          "Position changed": 12
+          "Position changed": 11
         },
-        "noPriorStatementCount": 1,
         "screenFailures": 0,
         "screenFailureSentenceIds": [],
-        "p50MsToCard": null,
-        "p95MsToCard": null,
-        "cardsBeatingAnswer": 0,
-        "shareCardsBeatAnswer": null,
-        "cardsTimedCount": 0,
-        "totalCost": null,
-        "perCallCostSum": 0.039731005,
-        "simulatedDurationSeconds": 10442.399999999992,
-        "costPerHearingHour": null,
-        "modelsServed": {
-          "deepseek-v4p1-flash-1214-ultrafast": 1157,
-          "glm-5p3": 12
-        },
-        "modelsRequested": {
-          "auto": "auto"
-        },
+        "simulatedHours": 2.9006666666666647,
         "tokens": {
-          "promptTokens": 14599,
-          "completionTokens": 23106,
-          "totalTokens": 37705,
-          "calls": 1169,
+          "promptTokens": 18738,
+          "completionTokens": 19275,
+          "totalTokens": 38013,
+          "calls": 1171,
           "cachedCalls": 1140,
-          "uncachedCalls": 29
+          "uncachedCalls": 31
         },
-        "usageSavings": {
-          "before": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+        "perCallCostSum": 0.034242869999999995,
+        "modelsServed": {
+          "deepseek-v4p1-flash-1214-ultrafast": 1160,
+          "glm-5p3": 11
+        },
+        "priorRunMetrics": {
+          "sentencesScreened": 508,
+          "escalatedCount": 330,
+          "escalationRate": 0.6496062992125984,
+          "cardsTotal": 146,
+          "cardsByLabel": {
+            "Consistent with the record": 134,
+            "Position changed": 12
           },
-          "after": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+          "noPriorStatementCount": 1,
+          "screenFailures": 0,
+          "screenFailureSentenceIds": [],
+          "p50MsToCard": null,
+          "p95MsToCard": null,
+          "cardsBeatingAnswer": 0,
+          "shareCardsBeatAnswer": null,
+          "cardsTimedCount": 0,
+          "totalCost": null,
+          "perCallCostSum": 0.039731005,
+          "simulatedDurationSeconds": 10442.399999999992,
+          "costPerHearingHour": null,
+          "modelsServed": {
+            "deepseek-v4p1-flash-1214-ultrafast": 1157,
+            "glm-5p3": 12
           },
-          "delta": 0
+          "modelsRequested": {
+            "auto": "auto"
+          },
+          "tokens": {
+            "promptTokens": 14599,
+            "completionTokens": 23106,
+            "totalTokens": 37705,
+            "calls": 1169,
+            "cachedCalls": 1140,
+            "uncachedCalls": 29
+          },
+          "usageSavings": {
+            "before": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "after": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "delta": 0
+          }
         }
-      }
-    },
-    {
-      "hearing": "CHRG-117shrg55411",
-      "speaker": "yellen",
-      "sentencesScreened": 396,
-      "escalatedCount": 233,
-      "escalationRate": 0.5883838383838383,
-      "cardsTotal": 96,
-      "cardsByLabel": {
-        "Consistent with the record": 89,
-        "Position changed": 7
       },
-      "screenFailures": 0,
-      "screenFailureSentenceIds": [],
-      "simulatedHours": 6.60888888888888,
-      "tokens": {
-        "promptTokens": 8316,
-        "completionTokens": 10176,
-        "totalTokens": 18492,
-        "calls": 851,
-        "cachedCalls": 837,
-        "uncachedCalls": 14
-      },
-      "perCallCostSum": 0.017440964999999996,
-      "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 848,
-        "glm-5p3": 3
-      },
-      "priorRunMetrics": {
+      {
+        "hearing": "CHRG-117shrg55411",
+        "speaker": "yellen",
         "sentencesScreened": 396,
         "escalatedCount": 233,
         "escalationRate": 0.5883838383838383,
-        "cardsTotal": 95,
+        "cardsTotal": 96,
         "cardsByLabel": {
           "Consistent with the record": 89,
-          "Position changed": 6
+          "Position changed": 7
         },
-        "noPriorStatementCount": 6,
         "screenFailures": 0,
         "screenFailureSentenceIds": [],
-        "p50MsToCard": null,
-        "p95MsToCard": null,
-        "cardsBeatingAnswer": 0,
-        "shareCardsBeatAnswer": null,
-        "cardsTimedCount": 0,
-        "totalCost": null,
-        "perCallCostSum": 0.011252025,
-        "simulatedDurationSeconds": 23791.999999999967,
-        "costPerHearingHour": null,
+        "simulatedHours": 6.60888888888888,
+        "tokens": {
+          "promptTokens": 8316,
+          "completionTokens": 10176,
+          "totalTokens": 18492,
+          "calls": 851,
+          "cachedCalls": 837,
+          "uncachedCalls": 14
+        },
+        "perCallCostSum": 0.017440964999999996,
         "modelsServed": {
-          "deepseek-v4p1-flash-1214-ultrafast": 844,
+          "deepseek-v4p1-flash-1214-ultrafast": 848,
           "glm-5p3": 3
         },
-        "modelsRequested": {
-          "auto": "auto"
-        },
-        "tokens": {
-          "promptTokens": 4766,
-          "completionTokens": 6474,
-          "totalTokens": 11240,
-          "calls": 847,
-          "cachedCalls": 837,
-          "uncachedCalls": 10
-        },
-        "usageSavings": {
-          "before": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+        "priorRunMetrics": {
+          "sentencesScreened": 396,
+          "escalatedCount": 233,
+          "escalationRate": 0.5883838383838383,
+          "cardsTotal": 95,
+          "cardsByLabel": {
+            "Consistent with the record": 89,
+            "Position changed": 6
           },
-          "after": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+          "noPriorStatementCount": 6,
+          "screenFailures": 0,
+          "screenFailureSentenceIds": [],
+          "p50MsToCard": null,
+          "p95MsToCard": null,
+          "cardsBeatingAnswer": 0,
+          "shareCardsBeatAnswer": null,
+          "cardsTimedCount": 0,
+          "totalCost": null,
+          "perCallCostSum": 0.011252025,
+          "simulatedDurationSeconds": 23791.999999999967,
+          "costPerHearingHour": null,
+          "modelsServed": {
+            "deepseek-v4p1-flash-1214-ultrafast": 844,
+            "glm-5p3": 3
           },
-          "delta": 0
+          "modelsRequested": {
+            "auto": "auto"
+          },
+          "tokens": {
+            "promptTokens": 4766,
+            "completionTokens": 6474,
+            "totalTokens": 11240,
+            "calls": 847,
+            "cachedCalls": 837,
+            "uncachedCalls": 10
+          },
+          "usageSavings": {
+            "before": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "after": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "delta": 0
+          }
         }
-      }
-    },
-    {
-      "hearing": "CHRG-117shrg48918",
-      "speaker": "powell",
-      "sentencesScreened": 429,
-      "escalatedCount": 286,
-      "escalationRate": 0.6666666666666666,
-      "cardsTotal": 130,
-      "cardsByLabel": {
-        "Consistent with the record": 125,
-        "Position changed": 5
       },
-      "screenFailures": 1,
-      "screenFailureSentenceIds": [
-        "CHRG-117shrg48918-s00533"
-      ],
-      "simulatedHours": 3.4406666666666634,
-      "tokens": {
-        "promptTokens": 9567,
-        "completionTokens": 14116,
-        "totalTokens": 23683,
-        "calls": 955,
-        "cachedCalls": 941,
-        "uncachedCalls": 14
-      },
-      "perCallCostSum": 0.024260089999999998,
-      "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 949,
-        "glm-5p3": 5,
-        "deepseek-v4p1-flash-1214": 1
-      },
-      "priorRunMetrics": {
+      {
+        "hearing": "CHRG-117shrg48918",
+        "speaker": "powell",
         "sentencesScreened": 429,
         "escalatedCount": 286,
         "escalationRate": 0.6666666666666666,
@@ -3263,553 +4263,331 @@
           "Consistent with the record": 125,
           "Position changed": 5
         },
-        "noPriorStatementCount": 4,
         "screenFailures": 1,
         "screenFailureSentenceIds": [
           "CHRG-117shrg48918-s00533"
         ],
-        "p50MsToCard": null,
-        "p95MsToCard": null,
-        "cardsBeatingAnswer": 0,
-        "shareCardsBeatAnswer": null,
-        "cardsTimedCount": 0,
-        "totalCost": null,
-        "perCallCostSum": 0.013422644999999999,
-        "simulatedDurationSeconds": 12386.399999999989,
-        "costPerHearingHour": null,
+        "simulatedHours": 3.4406666666666634,
+        "tokens": {
+          "promptTokens": 9567,
+          "completionTokens": 14116,
+          "totalTokens": 23683,
+          "calls": 955,
+          "cachedCalls": 941,
+          "uncachedCalls": 14
+        },
+        "perCallCostSum": 0.024260089999999998,
         "modelsServed": {
-          "deepseek-v4p1-flash-1214-ultrafast": 947,
-          "glm-5p3": 4,
+          "deepseek-v4p1-flash-1214-ultrafast": 949,
+          "glm-5p3": 5,
           "deepseek-v4p1-flash-1214": 1
         },
-        "modelsRequested": {
-          "auto": "auto"
-        },
-        "tokens": {
-          "promptTokens": 6463,
-          "completionTokens": 7660,
-          "totalTokens": 14123,
-          "calls": 952,
-          "cachedCalls": 941,
-          "uncachedCalls": 11
-        },
-        "usageSavings": {
-          "before": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+        "priorRunMetrics": {
+          "sentencesScreened": 429,
+          "escalatedCount": 286,
+          "escalationRate": 0.6666666666666666,
+          "cardsTotal": 130,
+          "cardsByLabel": {
+            "Consistent with the record": 125,
+            "Position changed": 5
           },
-          "after": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+          "noPriorStatementCount": 4,
+          "screenFailures": 1,
+          "screenFailureSentenceIds": [
+            "CHRG-117shrg48918-s00533"
+          ],
+          "p50MsToCard": null,
+          "p95MsToCard": null,
+          "cardsBeatingAnswer": 0,
+          "shareCardsBeatAnswer": null,
+          "cardsTimedCount": 0,
+          "totalCost": null,
+          "perCallCostSum": 0.013422644999999999,
+          "simulatedDurationSeconds": 12386.399999999989,
+          "costPerHearingHour": null,
+          "modelsServed": {
+            "deepseek-v4p1-flash-1214-ultrafast": 947,
+            "glm-5p3": 4,
+            "deepseek-v4p1-flash-1214": 1
           },
-          "delta": 0
+          "modelsRequested": {
+            "auto": "auto"
+          },
+          "tokens": {
+            "promptTokens": 6463,
+            "completionTokens": 7660,
+            "totalTokens": 14123,
+            "calls": 952,
+            "cachedCalls": 941,
+            "uncachedCalls": 11
+          },
+          "usageSavings": {
+            "before": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "after": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "delta": 0
+          }
         }
-      }
-    },
-    {
-      "hearing": "CHRG-117shrg52157",
-      "speaker": "yellen",
-      "sentencesScreened": 257,
-      "escalatedCount": 152,
-      "escalationRate": 0.5914396887159533,
-      "cardsTotal": 56,
-      "cardsByLabel": {
-        "Consistent with the record": 56,
-        "Position changed": 0
       },
-      "screenFailures": 0,
-      "screenFailureSentenceIds": [],
-      "simulatedHours": 2.88955555555556,
-      "tokens": {
-        "promptTokens": 4125,
-        "completionTokens": 9068,
-        "totalTokens": 13193,
-        "calls": 514,
-        "cachedCalls": 508,
-        "uncachedCalls": 6
-      },
-      "perCallCostSum": 0.014738745,
-      "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 512,
-        "glm-5p3": 2
-      },
-      "priorRunMetrics": {
+      {
+        "hearing": "CHRG-117shrg52157",
+        "speaker": "yellen",
         "sentencesScreened": 257,
         "escalatedCount": 152,
         "escalationRate": 0.5914396887159533,
-        "cardsTotal": 57,
+        "cardsTotal": 56,
         "cardsByLabel": {
           "Consistent with the record": 56,
-          "Position changed": 1
+          "Position changed": 0
         },
-        "noPriorStatementCount": 5,
         "screenFailures": 0,
         "screenFailureSentenceIds": [],
-        "p50MsToCard": null,
-        "p95MsToCard": null,
-        "cardsBeatingAnswer": 0,
-        "shareCardsBeatAnswer": null,
-        "cardsTimedCount": 0,
-        "totalCost": null,
-        "perCallCostSum": 0.0034556249999999995,
-        "simulatedDurationSeconds": 10402.400000000016,
-        "costPerHearingHour": null,
+        "simulatedHours": 2.88955555555556,
+        "tokens": {
+          "promptTokens": 4125,
+          "completionTokens": 9068,
+          "totalTokens": 13193,
+          "calls": 514,
+          "cachedCalls": 508,
+          "uncachedCalls": 6
+        },
+        "perCallCostSum": 0.014738745,
         "modelsServed": {
-          "deepseek-v4p1-flash-1214-ultrafast": 509,
+          "deepseek-v4p1-flash-1214-ultrafast": 512,
           "glm-5p3": 2
         },
-        "modelsRequested": {
-          "auto": "auto"
-        },
-        "tokens": {
-          "promptTokens": 1743,
-          "completionTokens": 1868,
-          "totalTokens": 3611,
-          "calls": 511,
-          "cachedCalls": 508,
-          "uncachedCalls": 3
-        },
-        "usageSavings": {
-          "before": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+        "priorRunMetrics": {
+          "sentencesScreened": 257,
+          "escalatedCount": 152,
+          "escalationRate": 0.5914396887159533,
+          "cardsTotal": 57,
+          "cardsByLabel": {
+            "Consistent with the record": 56,
+            "Position changed": 1
           },
-          "after": {
-            "ok": true,
-            "error": null,
-            "accountFound": true,
-            "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
-            },
-            "totalCostUsd": 13.801715865,
-            "byModel": [
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 10.473519215,
-                "inputTokens": 10175061,
-                "outputTokens": 14677660
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 3.32813455,
-                "inputTokens": 512798,
-                "outputTokens": 140514
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
-                "inputTokens": 234,
-                "outputTokens": 54
-              }
-            ],
-            "rawTotalSize": 3
+          "noPriorStatementCount": 5,
+          "screenFailures": 0,
+          "screenFailureSentenceIds": [],
+          "p50MsToCard": null,
+          "p95MsToCard": null,
+          "cardsBeatingAnswer": 0,
+          "shareCardsBeatAnswer": null,
+          "cardsTimedCount": 0,
+          "totalCost": null,
+          "perCallCostSum": 0.0034556249999999995,
+          "simulatedDurationSeconds": 10402.400000000016,
+          "costPerHearingHour": null,
+          "modelsServed": {
+            "deepseek-v4p1-flash-1214-ultrafast": 509,
+            "glm-5p3": 2
           },
-          "delta": 0
+          "modelsRequested": {
+            "auto": "auto"
+          },
+          "tokens": {
+            "promptTokens": 1743,
+            "completionTokens": 1868,
+            "totalTokens": 3611,
+            "calls": 511,
+            "cachedCalls": 508,
+            "uncachedCalls": 3
+          },
+          "usageSavings": {
+            "before": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "after": {
+              "ok": true,
+              "error": null,
+              "accountFound": true,
+              "range": {
+                "start": "2026-12-16",
+                "end": "2026-12-19"
+              },
+              "totalCostUsd": 13.801715865,
+              "byModel": [
+                {
+                  "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+                  "costUsd": 10.473519215,
+                  "inputTokens": 10175061,
+                  "outputTokens": 14677660
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3",
+                  "costUsd": 3.32813455,
+                  "inputTokens": 512798,
+                  "outputTokens": 140514
+                },
+                {
+                  "model": "accounts/fireworks/models/glm-5p3-flash",
+                  "costUsd": 0.0000621,
+                  "inputTokens": 234,
+                  "outputTokens": 54
+                }
+              ],
+              "rawTotalSize": 3
+            },
+            "delta": 0
+          }
         }
       }
-    }
-  ],
-  "metrics": {
-    "p50MsToCard": null,
-    "p95MsToCard": null,
-    "cardsConsideredForMs": 0,
-    "cardsBeatingAnswer": 0,
-    "cardsTotal": 507,
-    "shareCardsBeatAnswer": 0,
-    "tokens": {
-      "promptTokens": 46941,
-      "completionTokens": 59287,
-      "totalTokens": 106228,
-      "calls": 4083,
-      "cachedCalls": 4005,
-      "uncachedCalls": 78
-    },
-    "usageCostSum": 0.10271478499999999,
-    "modelsServed": {
-      "deepseek-v4p1-flash-1214-ultrafast": 4057,
-      "glm-5p3": 25,
-      "deepseek-v4p1-flash-1214": 1
-    }
-  },
-  "topics": {
-    "powell": {
-      "labelCount": 254,
-      "canonical": [
-        "monetary policy",
-        "inflation",
-        "economic outlook",
-        "financial stability",
-        "financial regulation",
-        "banking system strength",
-        "nonbank financial regulation",
-        "treasury market functioning",
-        "balance sheet",
-        "market conditions",
-        "asset prices",
-        "energy prices",
-        "housing market",
-        "labor market",
-        "supply chain",
-        "pandemic conditions",
-        "fiscal policy",
-        "climate financial risk",
-        "digital currency policy review",
-        "community development",
-        "diversity and inclusion",
-        "economic inequality",
-        "fed governance"
-      ],
-      "fallbacks": []
-    },
-    "yellen": {
-      "labelCount": 344,
-      "canonical": [
-        "affordable housing",
-        "tax policy",
-        "international tax",
-        "tax enforcement",
-        "irs administration",
-        "fiscal policy",
-        "debt sustainability",
-        "economic outlook",
-        "inflation policy",
-        "monetary policy",
-        "climate change",
-        "energy policy",
-        "china policy",
-        "national security",
-        "financial sector coordination",
-        "international financial institutions",
-        "small business relief",
-        "public investment",
-        "supply chains",
-        "family support investments",
-        "diversity and inclusion",
-        "program implementation",
-        "campaign finance",
-        "gun violence policy"
-      ],
-      "fallbacks": []
-    }
-  },
-  "previousRun": {
-    "generatedAt": "2026-12-17T13:12:34.839Z",
-    "catchRate": {
-      "caught": 2,
-      "total": 4
-    },
-    "escalation": {
-      "before": {
-        "sentencesScreened": 215,
-        "escalatedCount": 129,
-        "escalationRate": 0.6
-      },
-      "after": {
-        "sentencesScreened": 215,
-        "escalatedCount": 129,
-        "escalationRate": 0.6
-      },
-      "allSessions": {
-        "sentencesScreened": 1805,
-        "escalatedCount": 1130,
-        "escalationRate": 0.6260387811634349
-      }
-    },
-    "controls": [
-      {
-        "id": "control-powell-48918",
-        "hearing": "CHRG-117shrg48918",
-        "speaker": "powell",
-        "date": "2021-07-15",
-        "simulatedDurationSeconds": 12386.399999999989,
-        "simulatedHours": 3.4406666666666634,
-        "positionChangedCards": 5,
-        "cardsPerSimulatedHour": 1.4532067428792883,
-        "notRun": false,
-        "cards": [
-          {
-            "sentenceId": "CHRG-117shrg48918-s00138",
-            "current": {
-              "text": "However, the unemployment rate remains elevated in June, at 5.9 percent, and this figure understates the shortfall in employment, particularly as participation in the labor market has not moved up from the low rates that have prevailed for most of the past year.",
-              "page": 6,
-              "date": "2021-07-15",
-              "hearing": "CHRG-117shrg48918"
-            },
-            "prior": {
-              "text": "So the reason that unemployment does not go down further given the level of growth is really just that we see participation expanding.",
-              "page": 11,
-              "date": "2021-03-24",
-              "hearing": "CHRG-117shrg47083"
-            },
-            "priorSentenceId": "CHRG-117shrg47083-s00272",
-            "msToCard": 2651,
-            "beatsTheAnswer": true
-          },
-          {
-            "sentenceId": "CHRG-117shrg48918-s00339",
-            "current": {
-              "text": "This is a shock going through the system associated with reopening of the economy, and it has driven inflation well above 2 percent.",
-              "page": 13,
-              "date": "2021-07-15",
-              "hearing": "CHRG-117shrg48918"
-            },
-            "prior": {
-              "text": "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.",
-              "page": 17,
-              "date": "2021-02-23",
-              "hearing": "CHRG-117shrg44741"
-            },
-            "priorSentenceId": "CHRG-117shrg44741-s00441",
-            "msToCard": 3230,
-            "beatsTheAnswer": true
-          },
-          {
-            "sentenceId": "CHRG-117shrg48918-s00340",
-            "current": {
-              "text": "And, you know, of course, we are not comfortable with that.",
-              "page": 13,
-              "date": "2021-07-15",
-              "hearing": "CHRG-117shrg48918"
-            },
-            "prior": {
-              "text": "A good problem to have.",
-              "page": 16,
-              "date": "2021-02-23",
-              "hearing": "CHRG-117shrg44741"
-            },
-            "priorSentenceId": "CHRG-117shrg44741-s00440",
-            "msToCard": 2253,
-            "beatsTheAnswer": true
-          },
-          {
-            "sentenceId": "CHRG-117shrg48918-s00460",
-            "current": {
-              "text": "There is no evidence that there is, but you know, we should not wait until the urgent need arises.",
-              "page": 17,
-              "date": "2021-07-15",
-              "hearing": "CHRG-117shrg48918"
-            },
-            "prior": {
-              "text": "I think that we are going to need to do that, and that is going to need to happen, but it does not need to happen now.",
-              "page": 23,
-              "date": "2021-02-23",
-              "hearing": "CHRG-117shrg44741"
-            },
-            "priorSentenceId": "CHRG-117shrg44741-s00640",
-            "msToCard": 3434,
-            "beatsTheAnswer": false
-          },
-          {
-            "sentenceId": "CHRG-117shrg48918-s00811",
-            "current": {
-              "text": "I think we are experiencing a big uptick in inflation, bigger than many expected, bigger than certainly I expected, and we are trying to understand whether it is something that will pass through fairly quickly or whether, in fact, we need to act.",
-              "page": 27,
-              "date": "2021-07-15",
-              "hearing": "CHRG-117shrg48918"
-            },
-            "prior": {
-              "text": "That will be a temporary effect, and it will not really signal anything.",
-              "page": 13,
-              "date": "2021-02-23",
-              "hearing": "CHRG-117shrg44741"
-            },
-            "priorSentenceId": "CHRG-117shrg44741-s00310",
-            "msToCard": 2465,
-            "beatsTheAnswer": true
-          }
-        ]
-      },
-      {
-        "id": "control-yellen-52157",
-        "hearing": "CHRG-117shrg52157",
-        "speaker": "yellen",
-        "date": "2021-09-28",
-        "simulatedDurationSeconds": 10402.400000000016,
-        "simulatedHours": 2.88955555555556,
-        "positionChangedCards": 1,
-        "cardsPerSimulatedHour": 0.3460739829270163,
-        "notRun": false,
-        "cards": [
-          {
-            "sentenceId": "CHRG-117shrg52157-s00715",
-            "current": {
-              "text": "We have discussed this with the IRS commissioner and he is addressing it and I would be happy to get you more details.",
-              "page": 24,
-              "date": "2021-09-28",
-              "hearing": "CHRG-117shrg52157"
-            },
-            "prior": {
-              "text": "I have not had a detailed discussion with the IRS Commissioner about the issue that you raise, but, you know, in general, the IRS needs more funding to be able to work appropriately to put in place the technology it needs to collect taxes.",
-              "page": 21,
-              "date": "2021-03-24",
-              "hearing": "CHRG-117shrg47083"
-            },
-            "priorSentenceId": "CHRG-117shrg47083-s00561",
-            "msToCard": 1041,
-            "beatsTheAnswer": true
-          }
-        ]
-      }
-    ],
-    "synthetic": {
-      "correct": 22,
-      "total": 24,
-      "confusion": {
-        "changed": {
-          "Position changed": 8,
-          "Consistent with the record": 0,
-          "No card": 0
-        },
-        "consistent": {
-          "Position changed": 2,
-          "Consistent with the record": 6,
-          "No card": 0
-        },
-        "none": {
-          "Position changed": 0,
-          "Consistent with the record": 0,
-          "No card": 8
-        }
-      }
-    },
-    "metrics": {
-      "tokens": {
-        "promptTokens": 46262,
-        "completionTokens": 55444,
-        "totalTokens": 101706,
-        "calls": 4045,
-        "cachedCalls": 3951,
-        "uncachedCalls": 94
-      },
-      "p50MsToCard": null,
-      "p95MsToCard": null,
-      "usageCostSum": 0.099166935,
-      "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 4004,
-        "glm-5p3": 40,
-        "deepseek-v4p1-flash-1214": 1
-      }
-    }
+    ]
   },
   "freshReplay": {
-    "generatedAt": "2026-12-17T13:18:05.753Z",
+    "generatedAt": "2026-12-17T22:35:13.614Z",
     "metrics": {
       "sentencesScreened": 215,
       "escalatedCount": 129,
       "escalationRate": 0.6,
-      "cardsTotal": 80,
+      "cardsTotal": 79,
       "cardsByLabel": {
-        "Consistent with the record": 64,
-        "Position changed": 16
+        "Consistent with the record": 62,
+        "Position changed": 17
       },
-      "noPriorStatementCount": 3,
+      "noPriorStatementCount": 2,
       "screenFailures": 0,
       "screenFailureSentenceIds": [],
-      "p50MsToCard": 10387,
-      "p95MsToCard": 24615,
-      "cardsBeatingAnswer": 50,
-      "shareCardsBeatAnswer": 0.625,
-      "cardsTimedCount": 80,
-      "totalCost": null,
-      "perCallCostSum": 1.357491954999999,
+      "p50MsToCard": 9330,
+      "p95MsToCard": 28896,
+      "p50MsToCardWork": 9330,
+      "p95MsToCardWork": 28896,
+      "cardsBeatingAnswer": 49,
+      "cardsBeatingAnswerWork": 49,
+      "shareCardsBeatAnswer": 0.620253164556962,
+      "shareCardsBeatAnswerWork": 0.620253164556962,
+      "cardsTimedCount": 79,
+      "stageMs": {
+        "screen": {
+          "median": 906,
+          "p95": 1267
+        },
+        "retrieval": {
+          "median": 4.942079000000376,
+          "p95": 7.961562000000413
+        },
+        "judge": {
+          "median": 3551,
+          "p95": 9332
+        },
+        "check": {
+          "median": 1535,
+          "p95": 3318
+        },
+        "gate": {
+          "median": 1.1211130000010598,
+          "p95": 1.974170999994385
+        },
+        "queue": {
+          "median": 0,
+          "p95": 0
+        }
+      },
+      "totalCost": 1.3356050449999992,
+      "perCallCostSum": 1.3356050449999992,
       "simulatedDurationSeconds": 14813.200000000019,
-      "costPerHearingHour": null,
+      "costPerHearingHour": 0.3245874059622493,
+      "costPerCard": 0.016906392974683535,
       "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 511,
-        "glm-5p3": 3
+        "deepseek-v4p1-flash-1214-ultrafast": 485,
+        "glm-5p3": 21
       },
       "modelsRequested": {
         "auto": "auto"
       },
       "tokens": {
-        "promptTokens": 585324,
-        "completionTokens": 787623,
-        "totalTokens": 1372947,
-        "calls": 514,
+        "promptTokens": 565766,
+        "completionTokens": 738616,
+        "totalTokens": 1304382,
+        "calls": 506,
         "cachedCalls": 0,
-        "uncachedCalls": 514
+        "uncachedCalls": 506
       },
       "usageSavings": {
         "before": {
@@ -3820,28 +4598,184 @@
             "start": "2026-12-16",
             "end": "2026-12-19"
           },
-          "totalCostUsd": 13.801715865,
+          "totalCostUsd": 19.287672423,
+          "total": {
+            "costUsd": 19.287672423,
+            "actualTotalCost": {
+              "units": 19,
+              "nanos": 287672423,
+              "currencyCode": "USD",
+              "usd": 19.287672423
+            },
+            "baselineCost": {
+              "units": 522,
+              "nanos": 230117400,
+              "currencyCode": "USD",
+              "usd": 522.2301174
+            },
+            "estimatedSavings": {
+              "units": 502,
+              "nanos": 942444977,
+              "currencyCode": "USD",
+              "usd": 502.942444977
+            },
+            "estimatedSavingsFraction": 0.9630667175630802,
+            "cacheHitRateFraction": 0.8119409607224842,
+            "inputTokens": 15649685,
+            "cacheReadInputTokens": 67567187,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 22305897
+          },
           "byModel": [
             {
               "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 10.473519215,
-              "inputTokens": 10175061,
-              "outputTokens": 14677660
+              "costUsd": 15.562921919,
+              "actualTotalCost": {
+                "units": 15,
+                "nanos": 562921919,
+                "currencyCode": "USD",
+                "usd": 15.562921919
+              },
+              "baselineCost": {
+                "units": 508,
+                "nanos": 726652400,
+                "currencyCode": "USD",
+                "usd": 508.7266524
+              },
+              "estimatedSavings": {
+                "units": 493,
+                "nanos": 163730481,
+                "currencyCode": "USD",
+                "usd": 493.163730481
+              },
+              "estimatedSavingsFraction": 0.9694080861586878,
+              "cacheHitRateFraction": 0.7607308535685332,
+              "inputTokens": 14713843,
+              "cacheReadInputTokens": 46781102,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 22025753
             },
             {
               "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 3.32813455,
-              "inputTokens": 512798,
-              "outputTokens": 140514
+              "costUsd": 1.15727717,
+              "actualTotalCost": {
+                "units": 1,
+                "nanos": 157277170,
+                "currencyCode": "USD",
+                "usd": 1.15727717
+              },
+              "baselineCost": {
+                "units": 3,
+                "nanos": 501740600,
+                "currencyCode": "USD",
+                "usd": 3.5017405999999998
+              },
+              "estimatedSavings": {
+                "units": 2,
+                "nanos": 344463430,
+                "currencyCode": "USD",
+                "usd": 2.3444634300000002
+              },
+              "estimatedSavingsFraction": 0.669513735540548,
+              "cacheHitRateFraction": 0.6080810697057014,
+              "inputTokens": 423682,
+              "cacheReadInputTokens": 657363,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 83777
             },
             {
               "model": "accounts/fireworks/models/glm-5p3-flash",
               "costUsd": 0.0000621,
+              "actualTotalCost": {
+                "units": 0,
+                "nanos": 62100,
+                "currencyCode": "USD",
+                "usd": 0.0000621
+              },
+              "baselineCost": {
+                "units": 0,
+                "nanos": 2016000,
+                "currencyCode": "USD",
+                "usd": 0.002016
+              },
+              "estimatedSavings": {
+                "units": 0,
+                "nanos": 1953900,
+                "currencyCode": "USD",
+                "usd": 0.0019539
+              },
+              "estimatedSavingsFraction": 0.9691964285714286,
+              "cacheHitRateFraction": 0,
               "inputTokens": 234,
+              "cacheReadInputTokens": 0,
+              "cacheWriteInputTokens": 0,
               "outputTokens": 54
+            },
+            {
+              "model": "accounts/fireworks/models/glm-5p3",
+              "costUsd": 2.40788144,
+              "actualTotalCost": {
+                "units": 2,
+                "nanos": 407881440,
+                "currencyCode": "USD",
+                "usd": 2.40788144
+              },
+              "baselineCost": {
+                "units": 3,
+                "nanos": 705796800,
+                "currencyCode": "USD",
+                "usd": 3.7057968
+              },
+              "estimatedSavings": {
+                "units": 1,
+                "nanos": 297915360,
+                "currencyCode": "USD",
+                "usd": 1.29791536
+              },
+              "estimatedSavingsFraction": 0.35023921441132444,
+              "cacheHitRateFraction": 0.9759719304228047,
+              "inputTokens": 171368,
+              "cacheReadInputTokens": 6960624,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 81410
+            },
+            {
+              "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+              "costUsd": 0.159529794,
+              "actualTotalCost": {
+                "units": 0,
+                "nanos": 159529794,
+                "currencyCode": "USD",
+                "usd": 0.159529794
+              },
+              "baselineCost": {
+                "units": 6,
+                "nanos": 293911600,
+                "currencyCode": "USD",
+                "usd": 6.2939116
+              },
+              "estimatedSavings": {
+                "units": 6,
+                "nanos": 134381806,
+                "currencyCode": "USD",
+                "usd": 6.134381806
+              },
+              "estimatedSavingsFraction": 0.9746533151180579,
+              "cacheHitRateFraction": 0.9747896459869879,
+              "inputTokens": 340558,
+              "cacheReadInputTokens": 13168098,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 114903
             }
           ],
-          "rawTotalSize": 3
+          "rawTotalSize": 5,
+          "basis": {
+            "baselineModelId": "claude-opus-5-5",
+            "baselineProvider": "PROVIDER_ANTHROPIC",
+            "priceVersionIds": [
+              "global-public-list-20261208T180000Z-r44-991689ae1532"
+            ]
+          }
         },
         "after": {
           "ok": true,
@@ -3851,28 +4785,184 @@
             "start": "2026-12-16",
             "end": "2026-12-19"
           },
-          "totalCostUsd": 13.801715865,
+          "totalCostUsd": 19.287672423,
+          "total": {
+            "costUsd": 19.287672423,
+            "actualTotalCost": {
+              "units": 19,
+              "nanos": 287672423,
+              "currencyCode": "USD",
+              "usd": 19.287672423
+            },
+            "baselineCost": {
+              "units": 522,
+              "nanos": 230117400,
+              "currencyCode": "USD",
+              "usd": 522.2301174
+            },
+            "estimatedSavings": {
+              "units": 502,
+              "nanos": 942444977,
+              "currencyCode": "USD",
+              "usd": 502.942444977
+            },
+            "estimatedSavingsFraction": 0.9630667175630802,
+            "cacheHitRateFraction": 0.8119409607224842,
+            "inputTokens": 15649685,
+            "cacheReadInputTokens": 67567187,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 22305897
+          },
           "byModel": [
             {
               "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 10.473519215,
-              "inputTokens": 10175061,
-              "outputTokens": 14677660
+              "costUsd": 15.562921919,
+              "actualTotalCost": {
+                "units": 15,
+                "nanos": 562921919,
+                "currencyCode": "USD",
+                "usd": 15.562921919
+              },
+              "baselineCost": {
+                "units": 508,
+                "nanos": 726652400,
+                "currencyCode": "USD",
+                "usd": 508.7266524
+              },
+              "estimatedSavings": {
+                "units": 493,
+                "nanos": 163730481,
+                "currencyCode": "USD",
+                "usd": 493.163730481
+              },
+              "estimatedSavingsFraction": 0.9694080861586878,
+              "cacheHitRateFraction": 0.7607308535685332,
+              "inputTokens": 14713843,
+              "cacheReadInputTokens": 46781102,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 22025753
             },
             {
               "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 3.32813455,
-              "inputTokens": 512798,
-              "outputTokens": 140514
+              "costUsd": 1.15727717,
+              "actualTotalCost": {
+                "units": 1,
+                "nanos": 157277170,
+                "currencyCode": "USD",
+                "usd": 1.15727717
+              },
+              "baselineCost": {
+                "units": 3,
+                "nanos": 501740600,
+                "currencyCode": "USD",
+                "usd": 3.5017405999999998
+              },
+              "estimatedSavings": {
+                "units": 2,
+                "nanos": 344463430,
+                "currencyCode": "USD",
+                "usd": 2.3444634300000002
+              },
+              "estimatedSavingsFraction": 0.669513735540548,
+              "cacheHitRateFraction": 0.6080810697057014,
+              "inputTokens": 423682,
+              "cacheReadInputTokens": 657363,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 83777
             },
             {
               "model": "accounts/fireworks/models/glm-5p3-flash",
               "costUsd": 0.0000621,
+              "actualTotalCost": {
+                "units": 0,
+                "nanos": 62100,
+                "currencyCode": "USD",
+                "usd": 0.0000621
+              },
+              "baselineCost": {
+                "units": 0,
+                "nanos": 2016000,
+                "currencyCode": "USD",
+                "usd": 0.002016
+              },
+              "estimatedSavings": {
+                "units": 0,
+                "nanos": 1953900,
+                "currencyCode": "USD",
+                "usd": 0.0019539
+              },
+              "estimatedSavingsFraction": 0.9691964285714286,
+              "cacheHitRateFraction": 0,
               "inputTokens": 234,
+              "cacheReadInputTokens": 0,
+              "cacheWriteInputTokens": 0,
               "outputTokens": 54
+            },
+            {
+              "model": "accounts/fireworks/models/glm-5p3",
+              "costUsd": 2.40788144,
+              "actualTotalCost": {
+                "units": 2,
+                "nanos": 407881440,
+                "currencyCode": "USD",
+                "usd": 2.40788144
+              },
+              "baselineCost": {
+                "units": 3,
+                "nanos": 705796800,
+                "currencyCode": "USD",
+                "usd": 3.7057968
+              },
+              "estimatedSavings": {
+                "units": 1,
+                "nanos": 297915360,
+                "currencyCode": "USD",
+                "usd": 1.29791536
+              },
+              "estimatedSavingsFraction": 0.35023921441132444,
+              "cacheHitRateFraction": 0.9759719304228047,
+              "inputTokens": 171368,
+              "cacheReadInputTokens": 6960624,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 81410
+            },
+            {
+              "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+              "costUsd": 0.159529794,
+              "actualTotalCost": {
+                "units": 0,
+                "nanos": 159529794,
+                "currencyCode": "USD",
+                "usd": 0.159529794
+              },
+              "baselineCost": {
+                "units": 6,
+                "nanos": 293911600,
+                "currencyCode": "USD",
+                "usd": 6.2939116
+              },
+              "estimatedSavings": {
+                "units": 6,
+                "nanos": 134381806,
+                "currencyCode": "USD",
+                "usd": 6.134381806
+              },
+              "estimatedSavingsFraction": 0.9746533151180579,
+              "cacheHitRateFraction": 0.9747896459869879,
+              "inputTokens": 340558,
+              "cacheReadInputTokens": 13168098,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 114903
             }
           ],
-          "rawTotalSize": 3
+          "rawTotalSize": 5,
+          "basis": {
+            "baselineModelId": "claude-opus-5-5",
+            "baselineProvider": "PROVIDER_ANTHROPIC",
+            "priceVersionIds": [
+              "global-public-list-20261208T180000Z-r44-991689ae1532"
+            ]
+          }
         },
         "delta": 0
       }

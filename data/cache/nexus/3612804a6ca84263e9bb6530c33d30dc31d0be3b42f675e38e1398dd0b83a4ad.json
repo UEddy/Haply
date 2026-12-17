@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"A good problem to have\",\"currentPhrase\":\"we are not comfortable with that\",\"reason\":\"",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 861,
+    "completionTokens": 400,
+    "totalTokens": 1261,
+    "cost": 0.000653865,
+    "finishReason": "length"
+  }
+}

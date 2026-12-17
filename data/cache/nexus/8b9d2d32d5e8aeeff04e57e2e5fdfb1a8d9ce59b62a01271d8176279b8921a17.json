@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"highest priority\",\"currentPhrase\":\"number one priority is dealing with the backlog\",\"reason\":\"The earlier statement makes protecting taxpayer information the highest priority, while the current statement makes dealing with the tax-return backlog the number one priority, replacing the earlier priority characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 636,
+    "completionTokens": 518,
+    "totalTokens": 1154,
+    "cost": 0.0008295449999999999,
+    "finishReason": "stop"
+  }
+}

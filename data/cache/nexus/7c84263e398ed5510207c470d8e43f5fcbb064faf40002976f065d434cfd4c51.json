@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"does not seem likely\",\"currentPhrase\":\"did result\",\"reason\":\"The earlier line expected that very large, persistent increases were",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 630,
+    "completionTokens": 400,
+    "totalTokens": 1030,
+    "cost": 0.0006525,
+    "finishReason": "length"
+  }
+}
