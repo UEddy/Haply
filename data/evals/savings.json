@@ -1,5 +1,8 @@
 {
-  "generatedAt": "2026-12-17T23:25:21.488Z",
+  "generatedAt": "2026-12-17T23:34:16.637Z",
+  "queriedAt": "2026-12-17T23:34:16.637Z",
+  "unchangedSincePrevious": true,
+  "previousQueriedAt": "2026-12-17T23:25:21.488Z",
   "range": {
     "start": "2026-12-14",
     "end": "2026-12-18"

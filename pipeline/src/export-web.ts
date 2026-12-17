@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalTopic, ensureTopicMap } from "./topics";
+import { cleanModelDashes } from "./dashes";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const dataDir = resolve(root, "data");
@@ -35,6 +36,10 @@ interface ReplayEvent {
   judge: null | {
     primaryChangedId: string | null;
     primaryConsistentId: string | null;
+  };
+  check?: null | {
+    cached?: boolean;
+    ttftMs?: number | null;
   };
   outcome: string;
   outcomeLabel: string | null;
@@ -309,7 +314,14 @@ async function main(): Promise<void> {
               sentenceId: latest.sentenceId ?? null,
             }
           : null,
-        followUp: formatFollowUpForWeb(c.followUp, c.prior.date),
+        followUp: formatFollowUpForWeb(
+          cleanModelDashes(c.followUp, [
+            c.prior.text,
+            c.current.text,
+            ...(latest ? [latest.text] : []),
+          ]),
+          c.prior.date,
+        ),
         model: c.servedBy,
         msToCard: c.msToCard,
         appearAt: e.tEnd + c.msToCard / 1000,
@@ -332,6 +344,7 @@ async function main(): Promise<void> {
     runCount?: number;
     spread?: {
       p50MsToCard?: { min: number | null; max: number | null };
+      p95MsToCard?: { min: number | null; max: number | null };
       positionChangedCards?: { min: number | null; max: number | null };
     };
   }
@@ -339,11 +352,13 @@ async function main(): Promise<void> {
   let runSpread: {
     runCount: number;
     p50MsToCard: { min: number; max: number };
+    p95MsToCard: { min: number; max: number } | null;
     positionChangedCards: { min: number; max: number };
   } | null = null;
   if (existsSync(runSpreadPath)) {
     const raw = readJson<RunSpreadFile>(runSpreadPath);
     const p50 = raw.spread?.p50MsToCard;
+    const p95 = raw.spread?.p95MsToCard;
     const changed = raw.spread?.positionChangedCards;
     if (
       typeof raw.runCount === "number" &&
@@ -355,11 +370,36 @@ async function main(): Promise<void> {
       runSpread = {
         runCount: raw.runCount,
         p50MsToCard: { min: p50.min, max: p50.max },
+        p95MsToCard:
+          typeof p95?.min === "number" && typeof p95?.max === "number"
+            ? { min: p95.min, max: p95.max }
+            : null,
         positionChangedCards: { min: changed.min, max: changed.max },
       };
     }
   }
   const m = replay.metrics;
+  const percentile = (sorted: number[], p: number): number | null => {
+    if (sorted.length === 0) return null;
+    const idx = Math.min(sorted.length - 1, Math.max(0, Math.ceil(p * sorted.length) - 1));
+    return sorted[idx];
+  };
+  const checkTtftValues = replay.events
+    .filter((e) => e.check && !e.check.cached && typeof e.check.ttftMs === "number")
+    .map((e) => e.check!.ttftMs as number)
+    .sort((a, b) => a - b);
+  const checkTtft = {
+    p50: percentile(checkTtftValues, 0.5),
+    p95: percentile(checkTtftValues, 0.95),
+  };
+  const stageTtftMs =
+    m.stageTtftMs || checkTtft.p50 !== null
+      ? {
+          screen: m.stageTtftMs?.screen ?? { p50: null, p95: null },
+          judge: m.stageTtftMs?.judge ?? { p50: null, p95: null },
+          check: checkTtft,
+        }
+      : null;
   const metrics = {
     sentencesScreened: m.sentencesScreened,
     escalatedCount: m.escalatedCount,
@@ -377,7 +417,7 @@ async function main(): Promise<void> {
     shareCardsBeatAnswerWork: m.shareCardsBeatAnswerWork ?? null,
     cardsTimedCount: m.cardsTimedCount ?? null,
     stageMs: m.stageMs ?? null,
-    stageTtftMs: m.stageTtftMs ?? null,
+    stageTtftMs,
     stageCompletionTokensMedian: m.stageCompletionTokensMedian ?? null,
     runSpread: runSpread,
     anyQueueWait: m.anyQueueWait ?? null,
@@ -390,6 +430,9 @@ async function main(): Promise<void> {
 
   interface SavingsFile {
     generatedAt?: string;
+    queriedAt?: string;
+    unchangedSincePrevious?: boolean;
+    previousQueriedAt?: string | null;
     range?: { start: string; end: string };
     basis?: unknown;
     total?: unknown;
@@ -397,6 +440,9 @@ async function main(): Promise<void> {
   const savingsPath = resolve(dataDir, "evals", "savings.json");
   let accountSavings: {
     generatedAt?: string;
+    queriedAt?: string;
+    unchangedSincePrevious?: boolean;
+    previousQueriedAt?: string | null;
     range: { start: string; end: string } | null;
     basis: unknown;
     total: unknown;
@@ -405,6 +451,13 @@ async function main(): Promise<void> {
     const savings = readJson<SavingsFile>(savingsPath);
     accountSavings = {
       generatedAt: savings.generatedAt,
+      queriedAt: savings.queriedAt,
+      ...(savings.unchangedSincePrevious === true
+        ? {
+            unchangedSincePrevious: true,
+            previousQueriedAt: savings.previousQueriedAt ?? null,
+          }
+        : {}),
       range: savings.range ?? null,
       basis: savings.basis ?? null,
       total: savings.total ?? null,

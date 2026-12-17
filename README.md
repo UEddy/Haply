@@ -40,7 +40,7 @@ Every number here comes from [`data/evals/report.md`](data/evals/report.md).
 - Time to card: p50 5.7 s, p95 12.7 s (including queue; the same work-only figures because no call waited for a semaphore slot). 52 of 79 cards appeared before the answer ended on the clock scaled to the hearing video length (9972.14 s).
 - Cost: 397 Nexus calls. The API's `usage.cost` came to $0.84, about $0.30 per hour of hearing video and $0.011 per card.
 - Models: Nexus Auto served 394 calls with `deepseek-v4p1-flash-1214-ultrafast` and 3 with `glm-5p3`.
-- Spread across three uncached runs: p50 time to card 5.2 s to 5.7 s, 77 to 79 cards, and 11 to 13 "Position changed" cards (median 12).
+- Spread across three uncached runs: p50 time to card 5.2 s to 5.7 s, p95 12.2 s to 22.2 s, 77 to 79 cards, and 11 to 13 "Position changed" cards (median 12).
 
 **Real reversals.** Four pairs, labelled by hand, with both statements under oath. Haply caught 2 of 4 (A and D). For B and C it showed a "Position changed" card against a different earlier sentence than the labelled one, so those don't count.
 

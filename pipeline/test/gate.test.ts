@@ -6,6 +6,7 @@ function makeCorpus(opts: {
   packageId: string;
   date: string;
   speaker: string;
+  committee?: string;
   sentences: { id: string; text: string; page: number }[];
 }): Corpus {
   const turnId = `${opts.packageId}-t0001`;
@@ -30,7 +31,7 @@ function makeCorpus(opts: {
   return {
     packageId: opts.packageId,
     shrg: null,
-    committee: "Senate Banking",
+    committee: opts.committee ?? "Senate Banking",
     title: "Test hearing",
     date: opts.date,
     pdfUrl: `https://www.govinfo.gov/content/pkg/${opts.packageId}/pdf/${opts.packageId}.pdf`,
@@ -209,6 +210,53 @@ describe("gateCard", () => {
     if (res.ok) {
       expect(res.card.followUp).toBe(
         'On 2021-07-15, you told this committee: "And we think that those things are clearly temporary." Today you said: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." What changed?',
+      );
+    }
+  });
+
+  it("says you testified in the fallback when the earlier hearing was before a different committee", () => {
+    const otherCommitteeCorpus = makeCorpus({
+      packageId: "CHRG-117shrg48918",
+      date: "2021-07-15",
+      speaker: "powell",
+      committee: "House Financial Services",
+      sentences: [
+        {
+          id: "prior-s1",
+          text: "And we think that those things are clearly temporary.",
+          page: 42,
+        },
+      ],
+    });
+    const res = gateCard({
+      ...baseArgs,
+      priorCorpus: otherCommitteeCorpus,
+      corporaByPackage: new Map([
+        [otherCommitteeCorpus.packageId, otherCommitteeCorpus],
+        [consistentCorpus.packageId, consistentCorpus],
+      ]),
+      judge: judge({ followUp: "What changed since then?" }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUp).toBe(
+        'On 2021-07-15, you testified: "And we think that those things are clearly temporary." Today you said: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." What changed?',
+      );
+    }
+  });
+
+  it("cleans model dashes in the follow-up but keeps a quoted verbatim sentence unchanged", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          "On 2021-07-15 you said, 'And we think that those things are clearly temporary.' Prices rose 5–7 percent—what changed?",
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUp).toBe(
+        "On 2021-07-15 you said, 'And we think that those things are clearly temporary.' Prices rose 5-7 percent, what changed?",
       );
     }
   });

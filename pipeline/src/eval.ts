@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { findVerbatim, type Corpus, type Sentence, type Turn } from "./verify";
+import { countDashesOutsideVerbatim } from "./dashes";
 import {
   callLog,
   NEXUS_AUTO_MODEL,
@@ -669,6 +670,19 @@ async function main(): Promise<void> {
       })
     : null;
 
+  const savingsPath = resolve(evalsDir, "savings.json");
+  const savingsSnapshot = existsSync(savingsPath)
+    ? (JSON.parse(readFileSync(savingsPath, "utf8")) as {
+        generatedAt?: string;
+        queriedAt?: string;
+        unchangedSincePrevious?: boolean;
+        previousQueriedAt?: string | null;
+        range?: { start: string; end: string };
+        totalCostUsd?: number | null;
+        total?: { actualTotalCost?: { usd?: number | null } | null } | null;
+      })
+    : null;
+
   const probeStreamPath = resolve(evalsDir, "probe-stream.json");
   const probeStream = existsSync(probeStreamPath)
     ? (JSON.parse(readFileSync(probeStreamPath, "utf8")) as {
@@ -1207,6 +1221,81 @@ async function main(): Promise<void> {
   };
   const freshPath = resolve(replaysDir, "CHRG-117shrg52248-powell-fresh.json");
   const freshFile = loadReplayFile("CHRG-117shrg52248-powell-fresh.json");
+  const checkTtftValues = (freshFile?.events ?? [])
+    .filter((e) => e.check && !e.check.cached && typeof e.check.ttftMs === "number")
+    .map((e) => e.check!.ttftMs as number)
+    .sort((a, b) => a - b);
+  const checkTtft = {
+    p50: percentile(checkTtftValues, 0.5),
+    p95: percentile(checkTtftValues, 0.95),
+    count: checkTtftValues.length,
+  };
+  const webReplayPath = resolve(root, "web/public/data/replay.json");
+  const dashCountOf = (value: string): number => {
+    let n = 0;
+    for (const ch of value) if (ch === "—" || ch === "–") n++;
+    return n;
+  };
+  const walkDashes = (value: unknown): number => {
+    if (typeof value === "string") return dashCountOf(value);
+    if (Array.isArray(value)) return value.reduce((sum: number, v) => sum + walkDashes(v), 0);
+    if (value && typeof value === "object") {
+      return Object.values(value as Record<string, unknown>).reduce(
+        (sum: number, v) => sum + walkDashes(v),
+        0,
+      );
+    }
+    return 0;
+  };
+  let webReplayDashes: {
+    outsideTranscriptText: number;
+    followUpOutsideQuotes: number;
+    otherNonTranscript: number;
+    verbatimQuoteDashes: number;
+    transcriptText: number;
+  } | null = null;
+  if (existsSync(webReplayPath)) {
+    const webReplay = JSON.parse(readFileSync(webReplayPath, "utf8")) as {
+      cards?: {
+        followUp?: string;
+        current?: { text?: string };
+        prior?: { text?: string };
+        latestConsistent?: { text?: string } | null;
+      }[];
+      events?: { text?: string }[];
+      transcript?: { text?: string }[];
+    };
+    const transcriptText =
+      (webReplay.transcript ?? []).reduce((n, s) => n + dashCountOf(s.text ?? ""), 0) +
+      (webReplay.events ?? []).reduce((n, e) => n + dashCountOf(e.text ?? ""), 0) +
+      (webReplay.cards ?? []).reduce(
+        (n, c) =>
+          n +
+          dashCountOf(c.current?.text ?? "") +
+          dashCountOf(c.prior?.text ?? "") +
+          dashCountOf(c.latestConsistent?.text ?? ""),
+        0,
+      );
+    let followUpAll = 0;
+    let followUpOutsideQuotes = 0;
+    for (const c of webReplay.cards ?? []) {
+      const followUp = c.followUp ?? "";
+      followUpAll += dashCountOf(followUp);
+      followUpOutsideQuotes += countDashesOutsideVerbatim(followUp, [
+        c.prior?.text ?? "",
+        c.current?.text ?? "",
+        c.latestConsistent?.text ?? "",
+      ]);
+    }
+    const otherNonTranscript = walkDashes(webReplay) - transcriptText - followUpAll;
+    webReplayDashes = {
+      outsideTranscriptText: followUpOutsideQuotes + otherNonTranscript,
+      followUpOutsideQuotes,
+      otherNonTranscript,
+      verbatimQuoteDashes: followUpAll - followUpOutsideQuotes,
+      transcriptText,
+    };
+  }
   const freshRunFiles: { label: string; file: ReplayFile | null }[] = [
     { label: "Run 1", file: freshFile },
     { label: "Run 2", file: loadReplayFile("CHRG-117shrg52248-powell-fresh-run2.json") },
@@ -1342,6 +1431,16 @@ async function main(): Promise<void> {
   lines.push(`Generated: ${results.generatedAt}`);
   lines.push(`Model requested on every call: \`${NEXUS_AUTO_MODEL}\``);
   lines.push(`Cached calls in this run: ${cachedCalls} of ${calls}`);
+  if (calls > 0 && cachedCalls === calls) {
+    lines.push(
+      "Task 005d made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.",
+    );
+  }
+  if (webReplayDashes) {
+    lines.push(
+      `Em and en dashes in \`web/public/data/replay.json\` outside transcript text: ${webReplayDashes.outsideTranscriptText} (model-written dashes remaining in follow-ups outside verbatim quotes: ${webReplayDashes.followUpOutsideQuotes}; other non-transcript strings: ${webReplayDashes.otherNonTranscript}). ${webReplayDashes.verbatimQuoteDashes} dashes remain inside follow-ups within verbatim transcript quotes, kept character for character, and transcript-text fields keep ${webReplayDashes.transcriptText}.`,
+    );
+  }
   if (capHit) {
     lines.push("");
     lines.push(
@@ -1510,7 +1609,7 @@ async function main(): Promise<void> {
   lines.push("## Comparison: task 004, task 004b, task 004c, task 004d, task 004e, task 005, this run");
   lines.push("");
   lines.push(
-    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005b values come from `data/evals/results.json` as it stood before this run. This run (005c) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
+    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005c values come from `data/evals/results.json` as it stood before this run. This run (005d) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
   );
   lines.push("");
   lines.push(
@@ -1521,7 +1620,7 @@ async function main(): Promise<void> {
     `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005b) | This run (005c) |");
+  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005c) | This run (005d) |");
   lines.push("|---|---|---|---|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
@@ -1595,8 +1694,8 @@ async function main(): Promise<void> {
     `| Sum of usage.cost (eval, all sessions + synthetic) | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 | 0.10271478499999999 | 0.21002528999999995 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
   );
   lines.push("");
-  // Plain comparison against task 005b.
-  const b005b = {
+  // Plain comparison against task 005c.
+  const b005c = {
     p50: previousRun?.freshReplay?.metrics?.p50MsToCard ?? 5258,
     p95: previousRun?.freshReplay?.metrics?.p95MsToCard ?? 12813,
     cards: previousRun?.freshReplay?.metrics?.cardsTotal ?? 81,
@@ -1613,7 +1712,7 @@ async function main(): Promise<void> {
   const curCards = freshFile ? runMetricsOf(freshFile).cards : null;
   const curChanged = freshFile ? freshChanged.length : null;
   const cmpText = (name: string, prev: number | null, cur: number | null, higherIsWorse: boolean): string => {
-    if (prev === null || cur === null) return `${name}: 005b ${prev ?? "null"} to ${cur ?? "null"}`;
+    if (prev === null || cur === null) return `${name}: 005c ${prev ?? "null"} to ${cur ?? "null"}`;
     if (cur === prev) return `${name}: unchanged at ${cur}`;
     const worse = higherIsWorse ? cur > prev : cur < prev;
     return `${name}: ${prev} to ${cur} (${worse ? "regression" : "improvement"}, ${cur > prev ? "+" : ""}${cur - prev})`;
@@ -1623,15 +1722,15 @@ async function main(): Promise<void> {
   );
   lines.push("");
   lines.push(
-    `Compared plainly with task 005b (p50 ${b005b.p50} ms, p95 ${b005b.p95} ms, ${b005b.cards} cards, ${b005b.changed} Position changed, catches ${b005b.catchCaught} of ${b005b.catchTotal}, synthetic ${b005b.synthCorrect} of ${b005b.synthTotal}, controls ${b005b.controlPowell} and ${b005b.controlYellen}): ${[
-      cmpText("p50 ms to card", b005b.p50, reportP50, true),
-      cmpText("p95 ms to card", b005b.p95, reportP95, true),
-      cmpText("cards on the Nov 30 fresh run 1", b005b.cards, curCards, true),
-      cmpText("Position changed cards on the Nov 30 fresh run 1", b005b.changed, curChanged, true),
-      cmpText("catches", b005b.catchCaught, results.catchRate.caught, false),
-      cmpText("synthetic correct", b005b.synthCorrect, results.synthetic.correct, false),
-      cmpText("control-powell-48918 Position changed cards", b005b.controlPowell, curPowellControl, true),
-      cmpText("control-yellen-52157 Position changed cards", b005b.controlYellen, curYellenControl, true),
+    `Compared plainly with task 005c (p50 ${b005c.p50} ms, p95 ${b005c.p95} ms, ${b005c.cards} cards, ${b005c.changed} Position changed, catches ${b005c.catchCaught} of ${b005c.catchTotal}, synthetic ${b005c.synthCorrect} of ${b005c.synthTotal}, controls ${b005c.controlPowell} and ${b005c.controlYellen}): ${[
+      cmpText("p50 ms to card", b005c.p50, reportP50, true),
+      cmpText("p95 ms to card", b005c.p95, reportP95, true),
+      cmpText("cards on the Nov 30 fresh run 1", b005c.cards, curCards, true),
+      cmpText("Position changed cards on the Nov 30 fresh run 1", b005c.changed, curChanged, true),
+      cmpText("catches", b005c.catchCaught, results.catchRate.caught, false),
+      cmpText("synthetic correct", b005c.synthCorrect, results.synthetic.correct, false),
+      cmpText("control-powell-48918 Position changed cards", b005c.controlPowell, curPowellControl, true),
+      cmpText("control-yellen-52157 Position changed cards", b005c.controlYellen, curYellenControl, true),
     ].join("; ")}. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.`,
   );
   lines.push("");
@@ -1763,7 +1862,11 @@ async function main(): Promise<void> {
         ? reportStageTtft?.screen
         : stage === "judge"
           ? reportStageTtft?.judge
-          : null;
+          : stage === "check"
+            ? reportStageTtft
+              ? { p50: checkTtft.p50, p95: checkTtft.p95 }
+              : null
+            : null;
     const tokens =
       stage === "screen"
         ? reportStageCompletion?.screen
@@ -1785,6 +1888,10 @@ async function main(): Promise<void> {
     reportStageTtft
       ? "TTFT is the time from the request start to the first streaming chunk that carries content or reasoning text, measured on uncached calls of the fresh replay. Median completion tokens is the median of the parsed attempt's completion tokens for that stage."
       : "TTFT was not measured because streaming was not adopted.",
+  );
+  lines.push("");
+  lines.push(
+    `Check stage TTFT is computed from the \`ttftMs\` already stored on the ${checkTtft.count} check records of fresh run 1: p50 ${rms(checkTtft.p50)} ms, p95 ${rms(checkTtft.p95)} ms.`,
   );
   lines.push("");
   lines.push("## Streaming probe");
@@ -1845,6 +1952,28 @@ async function main(): Promise<void> {
   lines.push(
     `- Replay usageSavings before: ${freshMetrics?.usageSavings?.before?.totalCostUsd ?? "null"}, after: ${freshMetrics?.usageSavings?.after?.totalCostUsd ?? "null"}, delta: ${freshMetrics?.usageSavings?.delta ?? "null"} (the before and after totals did not move within one run).`,
   );
+  lines.push("");
+  lines.push("## Account savings freshness");
+  lines.push("");
+  if (!savingsSnapshot) {
+    lines.push("- No savings.json was found.");
+  } else {
+    const readAt = savingsSnapshot.queriedAt ?? savingsSnapshot.generatedAt ?? "not recorded";
+    lines.push(`- Figure read at: ${readAt}`);
+    if (savingsSnapshot.range) {
+      lines.push(`- Range: ${savingsSnapshot.range.start} to ${savingsSnapshot.range.end}`);
+    }
+    lines.push(
+      `- Actual total cost: ${savingsSnapshot.totalCostUsd ?? savingsSnapshot.total?.actualTotalCost?.usd ?? "null"}`,
+    );
+    if (savingsSnapshot.unchangedSincePrevious === true) {
+      lines.push(
+        `- The figure has not moved since the previous read${savingsSnapshot.previousQueriedAt ? ` at ${savingsSnapshot.previousQueriedAt}` : ""}; the Usage Savings API can lag.`,
+      );
+    } else if (savingsSnapshot.previousQueriedAt) {
+      lines.push(`- Previous read: ${savingsSnapshot.previousQueriedAt}`);
+    }
+  }
   lines.push("");
   lines.push("## Per-session summary (eval replays from cache)");
   lines.push("");

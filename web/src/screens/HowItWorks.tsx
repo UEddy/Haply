@@ -41,6 +41,12 @@ function formatUsd(n: number): string {
   return n >= 1 ? `$${n.toFixed(2)}` : `$${n.toFixed(4)}`;
 }
 
+function formatTimestamp(iso: string): string {
+  const date = formatDate(iso.slice(0, 10));
+  const time = iso.length >= 16 ? iso.slice(11, 16) : "";
+  return time ? `${date}, ${time} UTC` : date;
+}
+
 function formatBasis(basis: unknown): string | null {
   if (typeof basis === "string" && basis.trim().length > 0) return basis;
   if (!basis || typeof basis !== "object" || Array.isArray(basis)) return null;
@@ -156,7 +162,11 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           {runSpread ? (
             <span className="metric-sub mono">
               three uncached runs: p50 {formatMs(runSpread.p50MsToCard.min)} to{" "}
-              {formatMs(runSpread.p50MsToCard.max)}; Position changed{" "}
+              {formatMs(runSpread.p50MsToCard.max)}
+              {runSpread.p95MsToCard
+                ? `, p95 ${formatMs(runSpread.p95MsToCard.min)} to ${formatMs(runSpread.p95MsToCard.max)}`
+                : ""}
+              ; Position changed{" "}
               {formatNumber(runSpread.positionChangedCards.min)} to{" "}
               {formatNumber(runSpread.positionChangedCards.max)} cards
             </span>
@@ -346,7 +356,9 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                       ? m.stageTtftMs?.screen
                       : stage === "judge"
                         ? m.stageTtftMs?.judge
-                        : null;
+                        : stage === "check"
+                          ? m.stageTtftMs?.check ?? null
+                          : null;
                   const tokens =
                     stage === "screen"
                       ? m.stageCompletionTokensMedian?.screen
@@ -374,7 +386,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                         )}
                       </td>
                       <td className="mono">
-                        {stage === "screen" || stage === "judge" ? (
+                        {hasModelStage ? (
                           ttft && ttft.p50 !== null ? (
                             formatMs(ttft.p50)
                           ) : (
@@ -385,7 +397,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                         )}
                       </td>
                       <td className="mono">
-                        {stage === "screen" || stage === "judge" ? (
+                        {hasModelStage ? (
                           ttft && ttft.p95 !== null ? (
                             formatMs(ttft.p95)
                           ) : (
@@ -448,6 +460,20 @@ export function HowItWorks({ data }: { data: ReplayData }) {
             {savings?.range ? `, ${savings.range.start} to ${savings.range.end}` : ""}
             {savings?.basis ? `, ${formatBasis(savings.basis) ?? "basis not described"}` : ""}
           </span>
+          {savings?.queriedAt ? (
+            <span className="metric-sub mono">
+              read {formatTimestamp(savings.queriedAt)}
+            </span>
+          ) : null}
+          {savings?.unchangedSincePrevious ? (
+            <span className="metric-sub mono">
+              not moved since the previous read
+              {savings.previousQueriedAt
+                ? ` on ${formatTimestamp(savings.previousQueriedAt)}`
+                : ""}
+              ; the savings API can lag
+            </span>
+          ) : null}
         </div>
       </section>
     </div>

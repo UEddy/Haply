@@ -1,3 +1,4 @@
+import { cleanModelDashes } from "./dashes";
 import { findVerbatim, type Corpus } from "./verify";
 
 export type Relation = "consistent" | "changed" | "unrelated";
@@ -163,11 +164,20 @@ function ensureChangedFollowUp(
   followUp: string,
   prior: ResolvedPrior,
   currentSentenceText: string,
+  currentCommittee: string,
 ): string {
   const text = prior.sentence.text;
   const date = prior.corpus.date;
   if (followUp.includes(text) && followUp.includes(date)) return followUp;
-  return `On ${date}, you told this committee: "${text}" Today you said: "${currentSentenceText}" What changed?`;
+  const addressed =
+    prior.corpus.committee === currentCommittee
+      ? "you told this committee"
+      : "you testified";
+  return `On ${date}, ${addressed}: "${text}" Today you said: "${currentSentenceText}" What changed?`;
+}
+
+function cleanedFollowUp(followUp: string, verbatimSentences: string[]): string {
+  return cleanModelDashes(followUp, verbatimSentences.filter((s) => typeof s === "string"));
 }
 
 export function gateCard(args: GateArgs): GateResult {
@@ -213,7 +223,19 @@ export function gateCard(args: GateArgs): GateResult {
           },
           prior,
           latestConsistent: latest ? toCardPrior(latest) : null,
-          followUp: ensureChangedFollowUp(judge.followUp, resolved.value, currentSentence.text),
+          followUp: cleanedFollowUp(
+            ensureChangedFollowUp(
+              judge.followUp,
+              resolved.value,
+              currentSentence.text,
+              currentCorpus.committee,
+            ),
+            [
+              resolved.value.sentence.text,
+              currentSentence.text,
+              ...(latest ? [latest.sentence.text] : []),
+            ],
+          ),
           servedBy,
           msToCard,
         },
@@ -237,7 +259,10 @@ export function gateCard(args: GateArgs): GateResult {
           },
           prior: toCardPrior(resolved.value),
           latestConsistent: null,
-          followUp: judge.followUp,
+          followUp: cleanedFollowUp(judge.followUp, [
+            resolved.value.sentence.text,
+            currentSentence.text,
+          ]),
           servedBy,
           msToCard,
         },

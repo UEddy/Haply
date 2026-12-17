@@ -92,6 +92,7 @@ export interface StageTtft {
 export interface RunSpread {
   runCount: number;
   p50MsToCard: { min: number; max: number };
+  p95MsToCard: { min: number; max: number } | null;
   positionChangedCards: { min: number; max: number };
 }
 
@@ -112,7 +113,7 @@ export interface Metrics {
   shareCardsBeatAnswerWork: number | null;
   cardsTimedCount: number | null;
   stageMs: Record<string, StageTiming> | null;
-  stageTtftMs: { screen: StageTtft; judge: StageTtft } | null;
+  stageTtftMs: { screen: StageTtft; judge: StageTtft; check?: StageTtft | null } | null;
   stageCompletionTokensMedian: {
     screen: number | null;
     judge: number | null;
@@ -149,6 +150,9 @@ export interface AccountSavingsTotal {
 
 export interface AccountSavings {
   generatedAt?: string;
+  queriedAt?: string;
+  unchangedSincePrevious?: boolean;
+  previousQueriedAt?: string | null;
   range: { start: string; end: string } | null;
   basis: unknown;
   total: AccountSavingsTotal | null;

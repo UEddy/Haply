@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { queryUsageSavings } from "./nexus";
@@ -21,8 +21,36 @@ async function main(): Promise<void> {
     groupBy: ["MODEL"],
     timeDimension: "DAY",
   });
+  const outPath = resolve(evalsDir, "savings.json");
+  interface PreviousSavings {
+    generatedAt?: string;
+    queriedAt?: string;
+    totalCostUsd?: number | null;
+    total?: { actualTotalCost?: { usd?: number | null } | null } | null;
+  }
+  let previous: PreviousSavings | null = null;
+  if (existsSync(outPath)) {
+    try {
+      previous = JSON.parse(readFileSync(outPath, "utf8")) as PreviousSavings;
+    } catch {
+      previous = null;
+    }
+  }
+  const queriedAt = new Date().toISOString();
+  const previousTotal =
+    previous?.total?.actualTotalCost?.usd ?? previous?.totalCostUsd ?? null;
+  const unchanged =
+    snapshot.totalCostUsd !== null &&
+    snapshot.totalCostUsd !== undefined &&
+    previousTotal !== null &&
+    snapshot.totalCostUsd === previousTotal;
+  const previousQueriedAt = previous?.queriedAt ?? previous?.generatedAt ?? null;
   const out = {
-    generatedAt: new Date().toISOString(),
+    generatedAt: queriedAt,
+    queriedAt,
+    ...(unchanged
+      ? { unchangedSincePrevious: true, previousQueriedAt }
+      : {}),
     range: snapshot.range,
     basis: snapshot.basis,
     ok: snapshot.ok,
@@ -33,7 +61,6 @@ async function main(): Promise<void> {
     byModel: snapshot.byModel,
     rawTotalSize: snapshot.rawTotalSize,
   };
-  const outPath = resolve(evalsDir, "savings.json");
   writeFileSync(outPath, JSON.stringify(out, null, 2) + "\n");
   console.log(
     `[savings] wrote ${outPath} ok=${out.ok} range=${out.range.start}..${out.range.end} total=${out.total?.actualTotalCost?.usd ?? "null"} baseline=${out.total?.baselineCost?.usd ?? "null"} savings=${out.total?.estimatedSavings?.usd ?? "null"} basis=${JSON.stringify(out.basis)}`,
