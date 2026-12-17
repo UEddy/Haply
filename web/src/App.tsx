@@ -31,7 +31,7 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    let alive = !0;
+    let alive = true;
     loadAppData().then(
       (d) => {
         if (alive) setData(d);
@@ -41,7 +41,7 @@ export function App() {
       },
     );
     return () => {
-      alive = !1;
+      alive = false;
     };
   }, []);
 

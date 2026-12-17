@@ -7,7 +7,7 @@ import { chromium } from "playwright";
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "../..");
 const dist = resolve(root, "web/dist");
-const outDir = resolve(root, ".agent/screens/003");
+const outDir = resolve(root, ".agent/screens/003b");
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -80,7 +80,7 @@ async function main() {
     await page.goto(`${url}/#/record`);
     await page.locator(".record-screen").waitFor({ state: "visible" });
     const linkedMark = page
-      .locator('button.record-mark.is-linked[aria-label*="2021-07-15, page 24"]')
+      .locator('button.record-mark.is-linked[aria-label*="Jul 15, 2021, page 24"]')
       .first();
     await linkedMark.waitFor({ state: "visible" });
     await linkedMark.hover();
@@ -117,7 +117,7 @@ async function main() {
     console.error("Page errors:", errors);
     process.exitCode = 1;
   } else {
-    console.log("Screenshots written to .agent/screens/003");
+    console.log("Screenshots written to .agent/screens/003b");
   }
 }
 

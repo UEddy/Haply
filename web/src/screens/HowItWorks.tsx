@@ -1,5 +1,5 @@
 import type { ReplayData } from "../types";
-import { formatNumber, formatPercent } from "../format";
+import { formatDate, formatNumber, formatPercent } from "../format";
 import { ArrowIcon } from "../components/Icons";
 import { Seal, sealTone } from "../components/Seal";
 
@@ -66,7 +66,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
                 <p className="pipeline-body">{step.body}</p>
               </div>
               {i < STEPS.length - 1 ? (
-                <span className="pipeline-arrow" aria-hidden={!0}>
+                <span className="pipeline-arrow" aria-hidden={true}>
                   <ArrowIcon />
                 </span>
               ) : null}
@@ -74,7 +74,7 @@ export function HowItWorks({ data }: { data: ReplayData }) {
           ))}
         </div>
         <figcaption className="pipeline-caption mono">
-          Replay hearing {data.hearing.packageId}, {data.hearing.date}
+          Replay hearing {data.hearing.packageId}, {formatDate(data.hearing.date)}
         </figcaption>
       </figure>
 

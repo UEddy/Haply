@@ -110,7 +110,6 @@ export interface HearingRow {
 
 export interface Position {
   topic: string;
-  claim: string;
   date: string;
   page: number;
   text: string;

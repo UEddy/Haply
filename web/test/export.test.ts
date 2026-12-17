@@ -84,6 +84,7 @@ describe("web data export", () => {
         expect(matches!.some((m) => m.page === part.page)).toBe(true);
       }
       expect(p.sentenceId).not.toBe("");
+      expect(p).not.toHaveProperty("claim");
     }
   });
 
@@ -113,19 +114,255 @@ function walk(dir: string): string[] {
   return out;
 }
 
+interface CopyChunk {
+  index: number;
+  text: string;
+}
+
+function lineAt(source: string, index: number): number {
+  let line = 1;
+  for (let i = 0; i < index; i++) if (source[i] === "\n") line++;
+  return line;
+}
+
+// Extracts user-facing copy from TSX: JSX text, string literals and the static
+// parts of template literals. Identifiers, keywords, comments and boolean
+// literals are skipped. Quoted transcript text comes from the data at runtime,
+// so it never appears in web/src.
+function extractCopy(source: string): CopyChunk[] {
+  const out: CopyChunk[] = [];
+  let i = 0;
+  let prevToken = "";
+  const n = source.length;
+
+  const isIdentStart = (ch: string): boolean => /[A-Za-z_$]/.test(ch);
+  const isIdentPart = (ch: string): boolean => /[A-Za-z0-9_$]/.test(ch);
+
+  function readString(quote: string): void {
+    const start = i;
+    i++;
+    let value = "";
+    while (i < n) {
+      const ch = source[i];
+      if (ch === "\\") {
+        value += source[i + 1] ?? "";
+        i += 2;
+        continue;
+      }
+      if (ch === quote) {
+        i++;
+        break;
+      }
+      value += ch;
+      i++;
+    }
+    out.push({ index: start, text: value });
+  }
+
+  function readTemplate(): void {
+    const start = i;
+    i++;
+    let chunk = "";
+    while (i < n) {
+      const ch = source[i];
+      if (ch === "\\") {
+        chunk += source[i + 1] ?? "";
+        i += 2;
+        continue;
+      }
+      if (ch === "`") {
+        i++;
+        break;
+      }
+      if (ch === "$" && source[i + 1] === "{") {
+        if (chunk.trim()) out.push({ index: start, text: chunk });
+        chunk = "";
+        i += 2;
+        scanCode(true);
+        continue;
+      }
+      chunk += ch;
+      i++;
+    }
+    if (chunk.trim()) out.push({ index: start, text: chunk });
+  }
+
+  function isJsxStart(): boolean {
+    const next = source[i + 1];
+    if (next === undefined) return false;
+    if (!(isIdentStart(next) || next === ">")) return false;
+    if (prevToken === "") return true;
+    return [
+      "(",
+      "{",
+      "[",
+      ",",
+      "=",
+      ":",
+      "?",
+      ">",
+      ";",
+      "!",
+      "&",
+      "|",
+      "return",
+      "case",
+      "yield",
+      "await",
+      "default",
+    ].includes(prevToken);
+  }
+
+  function parseJsxElement(): void {
+    i++;
+    if (source[i] === ">") {
+      i++;
+      scanJsxChildren();
+      return;
+    }
+    while (i < n && (isIdentPart(source[i]) || source[i] === "." || source[i] === "-" || source[i] === ":")) {
+      i++;
+    }
+    while (i < n) {
+      const ch = source[i];
+      if (/\s/.test(ch)) {
+        i++;
+        continue;
+      }
+      if (ch === "/" && source[i + 1] === ">") {
+        i += 2;
+        return;
+      }
+      if (ch === ">") {
+        i++;
+        scanJsxChildren();
+        return;
+      }
+      if (ch === "{") {
+        i++;
+        scanCode(true);
+        continue;
+      }
+      if (ch === '"' || ch === "'") {
+        readString(ch);
+        continue;
+      }
+      i++;
+    }
+  }
+
+  function scanJsxChildren(): void {
+    while (i < n) {
+      const ch = source[i];
+      if (ch === "{") {
+        i++;
+        scanCode(true);
+        continue;
+      }
+      if (ch === "<") {
+        if (source[i + 1] === "/") {
+          i += 2;
+          while (i < n && source[i] !== ">") i++;
+          if (source[i] === ">") i++;
+          return;
+        }
+        parseJsxElement();
+        continue;
+      }
+      const start = i;
+      while (i < n && source[i] !== "<" && source[i] !== "{") i++;
+      const text = source.slice(start, i);
+      if (text.trim()) out.push({ index: start, text });
+    }
+  }
+
+  function scanCode(stopAtBrace: boolean): void {
+    let depth = 0;
+    while (i < n) {
+      const ch = source[i];
+      if (/\s/.test(ch)) {
+        i++;
+        continue;
+      }
+      if (ch === "/" && source[i + 1] === "/") {
+        while (i < n && source[i] !== "\n") i++;
+        continue;
+      }
+      if (ch === "/" && source[i + 1] === "*") {
+        i += 2;
+        while (i < n && !(source[i] === "*" && source[i + 1] === "/")) i++;
+        i += 2;
+        continue;
+      }
+      if (ch === '"' || ch === "'") {
+        readString(ch);
+        prevToken = ch;
+        continue;
+      }
+      if (ch === "`") {
+        readTemplate();
+        prevToken = "`";
+        continue;
+      }
+      if (ch === "{") {
+        depth++;
+        prevToken = ch;
+        i++;
+        continue;
+      }
+      if (ch === "}") {
+        if (stopAtBrace && depth === 0) {
+          i++;
+          return;
+        }
+        depth--;
+        prevToken = ch;
+        i++;
+        continue;
+      }
+      if (ch === "<" && isJsxStart()) {
+        parseJsxElement();
+        prevToken = ">";
+        continue;
+      }
+      if (isIdentStart(ch)) {
+        const start = i;
+        while (i < n && isIdentPart(source[i])) i++;
+        prevToken = source.slice(start, i);
+        continue;
+      }
+      if (/[0-9]/.test(ch)) {
+        while (i < n && /[0-9A-Za-z_.]/.test(source[i])) i++;
+        prevToken = "0";
+        continue;
+      }
+      prevToken = ch;
+      i++;
+    }
+  }
+
+  scanCode(false);
+  return out;
+}
+
 describe("UI source scan", () => {
   const files = walk(resolve(root, "web/src"));
+  const banned = /\b(true|false|lie|liar|misleading|contradiction)\b/i;
 
-  it("contains no banned words", () => {
-    const banned = /\b(true|false|lie|liar|misleading|contradiction)\b/i;
+  it("contains no banned words in user-facing copy", () => {
     const hits: string[] = [];
     for (const file of files) {
-      const text = readFileSync(file, "utf8");
-      const lines = text.split("\n");
-      lines.forEach((line, i) => {
-        if (banned.test(line)) hits.push(`${file}:${i + 1}: ${line.trim()}`);
-      });
+      const source = readFileSync(file, "utf8");
+      for (const chunk of extractCopy(source)) {
+        if (banned.test(chunk.text)) {
+          hits.push(
+            `${file}:${lineAt(source, chunk.index)}: ${chunk.text.trim().slice(0, 80)}`,
+          );
+        }
+      }
     }
+    const html = readFileSync(resolve(root, "web/dist/index.html"), "utf8");
+    if (banned.test(html)) hits.push("web/dist/index.html");
     expect(hits).toEqual([]);
   });
 

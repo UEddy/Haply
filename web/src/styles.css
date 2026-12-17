@@ -951,13 +951,6 @@ button {
   line-height: 1.25;
 }
 
-.detail-claim {
-  margin: 0 0 11px;
-  font-size: 12px;
-  line-height: 1.4;
-  color: var(--paper-muted);
-}
-
 .detail-quote {
   margin: 0 0 12px;
   padding-left: 10px;
@@ -1038,6 +1031,25 @@ button {
 
 .record-body {
   position: relative;
+}
+
+.record-toggle {
+  margin: 14px 0 0 auto;
+  display: block;
+  padding: 6px 10px;
+  background: transparent;
+  border: 1px solid var(--ink-line);
+  border-radius: 2px;
+  color: var(--paper-soft);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.record-toggle:hover,
+.record-toggle:focus-visible {
+  border-color: var(--paper-soft);
 }
 
 .record-grid {

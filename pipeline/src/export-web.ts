@@ -103,7 +103,6 @@ interface PositionEntry {
   date: string;
   positions: {
     topic: string;
-    claim: string;
     sentenceIds: string[];
     sentences: { id: string; text: string; page: number }[];
     text: string;
@@ -243,7 +242,6 @@ function main(): void {
 
   const positions: {
     topic: string;
-    claim: string;
     date: string;
     page: number;
     text: string;
@@ -256,7 +254,6 @@ function main(): void {
     for (const pos of entry.positions) {
       const row: {
         topic: string;
-        claim: string;
         date: string;
         page: number;
         text: string;
@@ -266,7 +263,6 @@ function main(): void {
         packageId: string;
       } = {
         topic: pos.topic,
-        claim: pos.claim,
         date: entry.date,
         page: pos.page,
         text: pos.text,

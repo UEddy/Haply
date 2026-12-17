@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CardData, ReplayData, TranscriptSentence } from "../types";
-import { formatClock, speakerLabelWithPeriod } from "../format";
+import { formatClock, formatDate, speakerLabelWithPeriod } from "../format";
 import { CardBody } from "../components/CardBody";
 import { ChevronIcon, PauseIcon, PlayIcon } from "../components/Icons";
 import { Seal, sealTone } from "../components/Seal";
@@ -41,7 +41,7 @@ export function Replay({ data }: { data: ReplayData }) {
   const duration = transcript.length > 0 ? transcript[transcript.length - 1].tEnd : 0;
 
   const [clock, setClock] = useState(0);
-  const [playing, setPlaying] = useState(!1);
+  const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
   const [expanded, setExpanded] = useState<Record<number, boolean>>({});
 
@@ -95,7 +95,7 @@ export function Replay({ data }: { data: ReplayData }) {
   }, [playing, duration]);
 
   useEffect(() => {
-    if (playing && clock >= duration) setPlaying(!1);
+    if (playing && clock >= duration) setPlaying(false);
   }, [playing, clock, duration]);
 
   useEffect(() => {
@@ -118,7 +118,7 @@ export function Replay({ data }: { data: ReplayData }) {
 
   const jumpToCard = useCallback(
     (card: CardData) => {
-      setPlaying(!1);
+      setPlaying(false);
       setClock(Math.min(duration, card.appearAt + 0.05));
     },
     [duration],
@@ -129,7 +129,7 @@ export function Replay({ data }: { data: ReplayData }) {
     const sentence = transcript.find((s) => s.id === demoCard.sentenceId);
     if (!sentence) return;
     setClock(sentence.tStart);
-    setPlaying(!0);
+    setPlaying(true);
   }, [demoCard, transcript]);
 
   const togglePlay = () => {
@@ -148,10 +148,10 @@ export function Replay({ data }: { data: ReplayData }) {
           <div>
             <h1 className="hearing-title">{data.hearing.hearingName}</h1>
             <p className="hearing-sub">
-              <span className="mono">{data.hearing.date}</span>
-              <span className="dot-sep" aria-hidden={!0}>/</span>
+              <span className="mono">{formatDate(data.hearing.date)}</span>
+              <span className="dot-sep" aria-hidden={true}>/</span>
               <span>{data.hearing.committee}</span>
-              <span className="dot-sep" aria-hidden={!0}>/</span>
+              <span className="dot-sep" aria-hidden={true}>/</span>
               <span className="mono">S. Hrg. {data.hearing.shrg}</span>
               <span className="folio folio-head">
                 {`p. ${visible[visible.length - 1]?.page ?? transcript[0]?.page ?? 1}`}
@@ -280,7 +280,7 @@ export function Replay({ data }: { data: ReplayData }) {
                 </article>
               );
             }
-            const isOpen = expanded[card.index] === !0;
+            const isOpen = expanded[card.index] === true;
             return (
               <article key={card.index} className={isOpen ? "card card-record is-open" : "card card-record"}>
                 <button
@@ -291,7 +291,7 @@ export function Replay({ data }: { data: ReplayData }) {
                 >
                   <Seal label={card.label} tone={tone} small />
                   <span className="record-row-meta mono">
-                    {card.prior.date}
+                    {formatDate(card.prior.date)}
                     <span className="record-row-page">p. {card.current.page}</span>
                   </span>
                   <ChevronIcon open={isOpen} />

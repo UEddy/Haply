@@ -10,10 +10,10 @@ export function sealTone(label: string): "changed" | "record" | "none" {
   return "none";
 }
 
-export function Seal({ label, tone, small = !1 }: SealProps) {
+export function Seal({ label, tone, small = false }: SealProps) {
   return (
     <span className={`seal seal-${tone}${small ? " seal-small" : ""}`}>
-      <span className="seal-ring" aria-hidden={!0} />
+      <span className="seal-ring" aria-hidden={true} />
       {label}
     </span>
   );

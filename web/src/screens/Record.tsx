@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import type { CardData, HearingRow, Position } from "../types";
-import { sentenceIdsOf } from "../format";
+import { formatDate, sentenceIdsOf } from "../format";
 import { Seal } from "../components/Seal";
 
 interface RecordProps {
@@ -25,6 +25,7 @@ interface LinkLine {
 const PLOT_MIN = 24;
 const PLOT_SPAN = 952;
 const ROW_H = 28;
+const TOP_TOPIC_COUNT = 12;
 
 function dateMs(date: string): number {
   return new Date(`${date}T00:00:00Z`).getTime();
@@ -36,10 +37,17 @@ function shortName(title: string): string {
 
 export function Record({ positions, hearings, cards }: RecordProps) {
   const [active, setActive] = useState<Active | null>(null);
+  const [showAllTopics, setShowAllTopics] = useState(false);
 
   const hearingName = useMemo(() => {
     const map = new Map<string, string>();
     for (const h of hearings) map.set(h.packageId, shortName(h.title));
+    return map;
+  }, [hearings]);
+
+  const hearingCommittee = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const h of hearings) map.set(h.packageId, h.committee);
     return map;
   }, [hearings]);
 
@@ -107,8 +115,21 @@ export function Record({ positions, hearings, cards }: RecordProps) {
     return set;
   }, [cards]);
 
+  const topTopics = useMemo(
+    () => new Set(rows.slice(0, TOP_TOPIC_COUNT).map((r) => r.topic)),
+    [rows],
+  );
+  const visibleRows = showAllTopics
+    ? rows
+    : rows.filter((r) => topTopics.has(r.topic) || linksByTopic.has(r.topic));
+  const hasMoreTopics = rows.some(
+    (r) => !topTopics.has(r.topic) && !linksByTopic.has(r.topic),
+  );
+
   const activeHearingName = (packageId: string): string =>
     hearingName.get(packageId) ?? packageId;
+  const activeHearingCommittee = (packageId: string): string | null =>
+    hearingCommittee.get(packageId) ?? null;
 
   return (
     <div className="record-screen">
@@ -134,11 +155,21 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                 {active.linked ? <Seal label="Position changed" tone="changed" small /> : null}
               </div>
               <h2 className="detail-topic">{active.position.topic}</h2>
-              <p className="detail-claim">{active.position.claim}</p>
-              <blockquote className="detail-quote">{active.position.text}</blockquote>
+              {active.position.sentences && active.position.sentences.length > 0 ? (
+                active.position.sentences.map((s) => (
+                  <blockquote key={s.id} className="detail-quote">
+                    {s.text}
+                  </blockquote>
+                ))
+              ) : (
+                <blockquote className="detail-quote">{active.position.text}</blockquote>
+              )}
               <div className="detail-meta mono">
-                <span>{active.position.date}</span>
+                <span>{formatDate(active.position.date)}</span>
                 <span>{activeHearingName(active.position.packageId)}</span>
+                {activeHearingCommittee(active.position.packageId) ? (
+                  <span>{activeHearingCommittee(active.position.packageId)}</span>
+                ) : null}
                 <span className="folio folio-paper">p. {active.position.page}</span>
               </div>
             </div>
@@ -150,7 +181,7 @@ export function Record({ positions, hearings, cards }: RecordProps) {
               </div>
               <blockquote className="detail-quote">{active.card.current.text}</blockquote>
               <div className="detail-meta mono">
-                <span>{active.card.current.date}</span>
+                <span>{formatDate(active.card.current.date)}</span>
                 <span>{active.card.current.hearingName}</span>
                 <span className="folio folio-paper">p. {active.card.current.page}</span>
               </div>
@@ -169,14 +200,14 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                     className="axis-tick mono"
                     style={{ left: `${xForDate(d) / 10}%` }}
                   >
-                    {d}
+                    {formatDate(d)}
                   </span>
                 ))}
               </div>
             </div>
 
             <div className="record-body">
-              <div className="record-grid" aria-hidden={!0}>
+              <div className="record-grid" aria-hidden={true}>
                 {dates.map((d) => (
                   <span
                     key={d}
@@ -185,7 +216,7 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                   />
                 ))}
               </div>
-              {rows.map((row) => {
+              {visibleRows.map((row) => {
                 const topicLinks = linksByTopic.get(row.topic) ?? [];
                 const datesInRow = [...new Set(row.positions.map((p) => p.date))];
                 let rowHeight = ROW_H;
@@ -233,7 +264,7 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                           className="record-lines"
                           viewBox={`0 0 1000 ${rowHeight}`}
                           preserveAspectRatio="none"
-                          aria-hidden={!0}
+                          aria-hidden={true}
                         >
                           {topicLinks.map((l, i) => {
                             const from = bySentence.get(l.priorSentenceId);
@@ -274,7 +305,7 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                             onFocus={() =>
                               setActive({ kind: "position", position: p, linked })
                             }
-                            aria-label={`${p.topic}, ${p.date}, page ${p.page}: ${p.text}`}
+                            aria-label={`${p.topic}, ${formatDate(p.date)}, page ${p.page}: ${p.text}`}
                           />
                         );
                       })}
@@ -291,7 +322,7 @@ export function Record({ positions, hearings, cards }: RecordProps) {
                             style={{ left: `${x / 10}%`, top: `${mark.y}px` }}
                             onMouseEnter={() => setActive({ kind: "current", card: mark.card })}
                             onFocus={() => setActive({ kind: "current", card: mark.card })}
-                            aria-label={`Position changed, current statement, ${mark.card.current.date}, page ${mark.card.current.page}: ${mark.card.current.text}`}
+                            aria-label={`Position changed, current statement, ${formatDate(mark.card.current.date)}, page ${mark.card.current.page}: ${mark.card.current.text}`}
                           />
                         );
                       })}
@@ -301,6 +332,15 @@ export function Record({ positions, hearings, cards }: RecordProps) {
               })}
             </div>
           </div>
+          {hasMoreTopics ? (
+            <button
+              type="button"
+              className="record-toggle mono"
+              onClick={() => setShowAllTopics((v) => !v)}
+            >
+              {showAllTopics ? "Show fewer topics" : `Show all topics (${rows.length})`}
+            </button>
+          ) : null}
         </div>
       </div>
     </div>

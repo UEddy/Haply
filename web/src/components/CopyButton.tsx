@@ -6,7 +6,7 @@ interface CopyButtonProps {
 }
 
 export function CopyButton({ text }: CopyButtonProps) {
-  const [copied, setCopied] = useState(!1);
+  const [copied, setCopied] = useState(false);
   const timer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -17,9 +17,9 @@ export function CopyButton({ text }: CopyButtonProps) {
 
   const copy = () => {
     const done = () => {
-      setCopied(!0);
+      setCopied(true);
       if (timer.current !== null) window.clearTimeout(timer.current);
-      timer.current = window.setTimeout(() => setCopied(!1), 1600);
+      timer.current = window.setTimeout(() => setCopied(false), 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, () => undefined);

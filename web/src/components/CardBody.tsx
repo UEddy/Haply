@@ -1,5 +1,5 @@
 import type { CardData } from "../types";
-import { formatMs } from "../format";
+import { formatDate, formatMs } from "../format";
 import { CopyButton } from "./CopyButton";
 import { ExternalIcon } from "./Icons";
 
@@ -9,7 +9,7 @@ export function CardBody({ card }: { card: CardData }) {
     <div className="card-body">
       <section className="quote-block quote-prior" aria-label="Earlier sworn statement">
         <div className="quote-meta">
-          <span className="meta-date">{prior.date}</span>
+          <span className="meta-date">{formatDate(prior.date)}</span>
           <span className="meta-hearing">{prior.hearingName}</span>
           {prior.committee ? <span className="meta-committee">{prior.committee}</span> : null}
           <span className="folio folio-paper">p. {prior.page}</span>
@@ -26,15 +26,15 @@ export function CardBody({ card }: { card: CardData }) {
         </a>
       </section>
 
-      <div className="quote-link" aria-hidden={!0}>
+      <div className="quote-link" aria-hidden={true}>
         <span className="quote-link-rule" />
-        <span className="quote-link-tag">Today</span>
+        <span className="quote-link-tag">This hearing</span>
         <span className="quote-link-rule" />
       </div>
 
       <section className="quote-block quote-current" aria-label="Current statement">
         <div className="quote-meta">
-          <span className="meta-date">{current.date}</span>
+          <span className="meta-date">{formatDate(current.date)}</span>
           <span className="meta-hearing">{current.hearingName}</span>
           <span className="folio folio-paper">p. {current.page}</span>
         </div>
