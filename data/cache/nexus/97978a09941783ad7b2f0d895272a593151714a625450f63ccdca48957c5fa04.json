@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00278\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00145\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00275\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00268\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00517\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00823\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00602\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01139\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00821\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00278\", \"reason\": \"Powell's current claim of long-standing uncertainty around forecasts matches his March 2021 acknowledgment of uncertainty around projections; no candidate conflicts with it.\", \"followUp\": \"On 2021-03-24 you said \\\"There are a bunch of other things that go into it, and, of course, there is a good amount of uncertainty around that.\\\" — given that uncertainty, what specific forecast errors from the past 6 months have you corrected in your model?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1833,
+    "completionTokens": 452,
+    "totalTokens": 2285,
+    "cost": 0.00435778,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00841\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00579\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00392\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00534\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01015\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00874\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00169\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00913\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00169\", \"reason\": \"The current claim that long-running global forces are producing lower sustained interest rates aligns with Powell's earlier reference to a low interest rate environment, while the other candidates address different subjects.\", \"followUp\": \"You said on 2021-02-23 that we are in \\\"the current low interest rate environment in which our main policy tool is likely to be more frequently constrained by the lower bound\\\" — do these long-running global forces mean rates will stay low enough to constrain policy even after the pandemic effects fade?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2037,
+    "completionTokens": 510,
+    "totalTokens": 2547,
+    "cost": 0.005095799999999999,
+    "finishReason": "stop"
+  }
+}

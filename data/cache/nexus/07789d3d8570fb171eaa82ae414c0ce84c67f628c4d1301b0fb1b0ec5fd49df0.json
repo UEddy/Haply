@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00540\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00297\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00919\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00424\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00988\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00975\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01064\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00253\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00132\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00424\", \"primaryConsistentId\": \"CHRG-117shrg52157-s00297\", \"reason\": \"Powell now describes elevated inflation pressures, walking away from his March claim that long-run low-inflation dynamics were intact, while his September statement that supply-side restrictions had not improved aligns with continued elevated inflation pressures.\", \"followUp\": \"On 2021-03-24 you said 'Long term, we think that the inflation dynamics that we have seen around the world for a quarter of a century are essentially intact and, you know, we have got a world that is short of demand, with very low inflation' — what changed in your assessment of those long-term inflation dynamics?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1922,
+    "completionTokens": 801,
+    "totalTokens": 2723,
+    "cost": 0.00612742,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00400\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00194\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00137\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00206\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00127\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00841\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00661\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01073\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00177\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00233\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00194\", \"reason\": \"The current sentence repeats Powell's earlier claim that fiscal and monetary policy support demand, now adding strong household and business balance sheets, matching his prior sworn statements.\", \"followUp\": \"On 2021-03-24 you testified that \\\"This is due in significant part to the unprecedented fiscal and monetary policy actions I mentioned, which provided essential support to households, businesses, and communities.\\\" — do you still believe that support remains appropriate as inflation persists?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1977,
+    "completionTokens": 444,
+    "totalTokens": 2421,
+    "cost": 0.00460056,
+    "finishReason": "stop"
+  }
+}

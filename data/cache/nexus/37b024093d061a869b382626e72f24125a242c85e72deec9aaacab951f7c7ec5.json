@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s01191\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00987\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00184\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00397\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00538\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00834\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00367\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s01191\", \"primaryConsistentId\": \"CHRG-117shrg44741-s00437\", \"reason\": \"Powell now says price increases have spread broadly and inflation risk has increased, walking back his July statement that broad price increases were not observed and his expectation that elevated inflation would moderate.\", \"followUp\": \"Chair Powell, on 2021-07-15 you told this committee, \\\"We do not really see price pressures, prices moving up broadly across the economy at this point, but we are watching carefully for that.\\\" What changed between July and now, and why did the broadening you were watching for occur despite your expectation that elevated inflation would moderate?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2244,
+    "completionTokens": 685,
+    "totalTokens": 2929,
+    "cost": 0.0061556,
+    "finishReason": "stop"
+  }
+}

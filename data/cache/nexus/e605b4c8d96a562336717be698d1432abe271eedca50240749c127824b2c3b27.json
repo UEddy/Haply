@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence says continued purchases were meant to support the economy through lower longer-term rates, matching the earlier statement that purchases eased financial conditions and supported the economy; the others are only topically related or about different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2101,
+    "completionTokens": 4800,
+    "totalTokens": 6901,
+    "cost": 0.007263164999999999,
+    "finishReason": "length"
+  }
+}

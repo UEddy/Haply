@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00874\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00876\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00703\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00289\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00874\",\"reason\":\"The current sentence continues Powell's earlier account that QE purchases hold down longer-term rates, which enable financing and mortgage rates, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, 'I think that our purchases of Treasuries and MBS are what is holding down and also holding interest rates low.' How does that earlier description of the rate effect of QE fit with your current statement that lower longer-term rates enable companies to finance operations and mortgage rates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1907,
+    "completionTokens": 4107,
+    "totalTokens": 6014,
+    "cost": 0.00622221,
+    "finishReason": "stop"
+  }
+}

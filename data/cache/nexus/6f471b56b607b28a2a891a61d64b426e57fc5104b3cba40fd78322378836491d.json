@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"continue to add accommodation\",\"currentPhrase\":\"wrapping up the taper\",\"reason\":\"Earlier he planned to keep adding accommodation until well into the middle of next year; now he says it is appropriate to consider ending asset purchases sooner.\"}",
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"until well into the middle of next year\",\"currentPhrase\":\"perhaps a few months sooner\",\"reason\":\"The earlier statement expected continued accommodation until well into mid-2022, while the current statement says it may be appropriate to finish tapering purchases a few months sooner.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 786,
-    "completionTokens": 482,
-    "totalTokens": 1268,
-    "cost": 0.00077667,
+    "completionTokens": 540,
+    "totalTokens": 1326,
+    "cost": 0.00086367,
     "finishReason": "stop"
   }
 }

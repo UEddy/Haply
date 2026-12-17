@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"report\",\"relation\":\"new_conditions\",\"earlierPhrase\":\"has slowed\",\"currentPhrase\":\"most recent data\",\"reason\":\"The earlier last line reports then-current labor market conditions, while the current last line reports newer data showing rapid improvement in many labor market indicators; because the earlier line is a report rather than a view or expectation, this is new conditions rather than a revision.\"}",
+    "content": "{\"earlierKind\":\"report\",\"relation\":\"new_conditions\",\"earlierPhrase\":\"has slowed\",\"currentPhrase\":\"rapid improvement\",\"reason\":\"The earlier line reported then-current labor-market conditions; the current line reports newer data showing rapid improvement in many labor-market indicators, without revising an earlier view.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 724,
-    "completionTokens": 868,
-    "totalTokens": 1592,
-    "cost": 0.001355205,
+    "completionTokens": 546,
+    "totalTokens": 1270,
+    "cost": 0.0008722049999999999,
     "finishReason": "stop"
   }
 }

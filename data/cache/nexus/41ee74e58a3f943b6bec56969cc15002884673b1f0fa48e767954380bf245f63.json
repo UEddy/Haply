@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00141\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00190\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00572\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00969\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00269\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00195\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00132\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00272\", \"primaryConsistentId\": null, \"reason\": \"Earlier Powell said rising participation was holding the unemployment rate up, whereas now he describes participation as a lagging indicator that follows big improvements in the unemployment rate, reversing the relationship.\", \"followUp\": \"In March you said 'the reason that unemployment does not go down further given the level of growth is really just that we see participation expanding' (2021-03-24), but today you say participation follows big improvements in the unemployment rate — which characterization of the relationship between participation and unemployment do you now stand by?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1850,
+    "completionTokens": 542,
+    "totalTokens": 2392,
+    "cost": 0.00488702,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00366\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00231\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00802\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00366\",\"reason\":\"The current no-precedent statement matches Powell's July 2021 statement that there is no prior example of reopening a $20 trillion economy with fiscal and monetary support.\",\"followUp\":\"On 2021-07-15 you said, \\\"We do not have, you know, another example of the last time we reopened a $20 trillion economy with lots of fiscal and monetary support.\\\" Today you say there is no precedent really for it. What specifically about the current inflation episode remains without precedent, and what would change that assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2130,
+    "completionTokens": 2241,
+    "totalTokens": 4371,
+    "cost": 0.004104389999999999,
+    "finishReason": "stop"
+  }
+}

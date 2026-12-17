@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00748\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00763\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00256\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00732\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00748\",\"reason\":\"The current sentence repeats the earlier point that childcare differences are one factor in cross-country female labor force participation comparisons.\",\"followUp\":\"On 2021-07-15 you said, \\\"And one of the differences economic researchers point to—there is a lot of research on this—is just a different approach on childcare.\\\" What specific childcare policies do researchers identify as statistically significant in explaining the U.S. female labor force participation gap?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2061,
+    "completionTokens": 950,
+    "totalTokens": 3011,
+    "cost": 0.0021978749999999997,
+    "finishReason": "stop"
+  }
+}

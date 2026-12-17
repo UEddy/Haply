@@ -612,30 +612,51 @@ export async function processSentence(args: {
   topics: string[];
   replayDate: string;
   fresh?: boolean;
+  noScreen?: boolean;
 }): Promise<ProcessedSentence> {
   const started = Date.now();
   let screen: ScreenResult | null = null;
   let lastScreenErr: unknown = null;
   let screenFailure: string | undefined;
   let screenFailed = false;
-  for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
-    try {
-      screen = await screenSentence({
-        speaker: args.speaker,
-        sentenceText: args.sentence.text,
-        contextSentences: args.contextSentences,
-        question: args.question,
-        topics: args.topics,
-        tag:
-          attempt === 0
-            ? `screen:${args.sentence.id}`
-            : `screen:${args.sentence.id}:retry-${attempt}`,
-        fresh: args.fresh,
-      });
-    } catch (err) {
-      if (err instanceof UsageCapError) throw err;
-      lastScreenErr = err;
-      if (attempt < 2) await new Promise((r) => setTimeout(r, 1500));
+  if (args.noScreen) {
+    screen = {
+      positional: true,
+      topics: args.topics,
+      record: {
+        tag: `screen:${args.sentence.id}:no-screen`,
+        modelRequested: NEXUS_AUTO_MODEL,
+        modelServed: "",
+        promptTokens: 0,
+        completionTokens: 0,
+        totalTokens: 0,
+        ms: 0,
+        ttftMs: null,
+        cost: 0,
+        finishReason: null,
+        cached: false,
+      },
+    };
+  } else {
+    for (let attempt = 0; attempt < 3 && screen === null; attempt++) {
+      try {
+        screen = await screenSentence({
+          speaker: args.speaker,
+          sentenceText: args.sentence.text,
+          contextSentences: args.contextSentences,
+          question: args.question,
+          topics: args.topics,
+          tag:
+            attempt === 0
+              ? `screen:${args.sentence.id}`
+              : `screen:${args.sentence.id}:retry-${attempt}`,
+          fresh: args.fresh,
+        });
+      } catch (err) {
+        if (err instanceof UsageCapError) throw err;
+        lastScreenErr = err;
+        if (attempt < 2) await new Promise((r) => setTimeout(r, 1500));
+      }
     }
   }
   if (screen === null) {
@@ -680,7 +701,7 @@ export async function processSentence(args: {
       positions: args.positions,
       speaker: args.speaker,
       replayDate: args.replayDate,
-      topics: screen.topics,
+      topics: args.noScreen ? args.topics : screen.topics,
       queryText,
     });
     candidates = retrieved.candidates;

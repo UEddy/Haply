@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00506\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01206\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00196\",\"reason\":\"The current sentence acknowledges economic progress, consistent with Powell's earlier statement welcoming progress while noting many Americans were still hurting; the other candidates concern different subjects or compatible but distinct points.\",\"followUp\":\"On 2021-03-24, you said, 'We welcome this progress, but we will not lose sight of the millions of Americans who are still hurting, including lower-wage workers in the services sector, African Americans, Hispanics, and other minority groups that have been especially hard hit.' How does that assessment inform your statement today that you are not at all thinking you have not made progress on the economy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2058,
+    "completionTokens": 3333,
+    "totalTokens": 5391,
+    "cost": 0.00506271,
+    "finishReason": "stop"
+  }
+}

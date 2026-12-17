@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01156\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00269\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00602\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00709\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00189\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01153\",\"reason\":\"The current sentence aligns with Powell’s earlier statement that sustaining public trust is the essence of the Fed’s work; the other candidates concern different subjects.\",\"followUp\":\"On 2021-09-28, you said, “Our need to sustain the public’s trust is the essence of our work.” How does that commitment shape the Fed’s current public mission?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1696,
+    "completionTokens": 2070,
+    "totalTokens": 3766,
+    "cost": 0.0037409999999999995,
+    "finishReason": "stop"
+  }
+}

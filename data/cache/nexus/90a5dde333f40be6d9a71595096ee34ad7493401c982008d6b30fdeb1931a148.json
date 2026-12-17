@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s01142\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00841\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00223\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01039\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00396\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00222\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00824\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00281\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00153\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s01142\", \"reason\": \"Powell again says the taper/asset-purchase issue will be discussed at a meeting in a couple of weeks, matching his July 2021 statement.\", \"followUp\": \"In July you said \\\"We are having a second meeting that will address that topic directly in a couple of weeks\\\" (2021-07-15); now that you plan to discuss wrapping up the taper sooner, what specific pace of reduction will you propose at the upcoming meeting?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2103,
+    "completionTokens": 464,
+    "totalTokens": 2567,
+    "cost": 0.0048946,
+    "finishReason": "stop"
+  }
+}

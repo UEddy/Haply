@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00908\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00637\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00638\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00223\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00185\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00579\",\"reason\":\"The current sentence reaffirms the rate-hike test, consistent with Powell's earlier statement that the test for raising rates is separate and higher; the other candidates concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"We have set a separate test for raising interest rates, which is a higher test.\\\" Does that separate higher test still require all three conditions you described in February before the Fed raises rates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1561,
+    "completionTokens": 1756,
+    "totalTokens": 3317,
+    "cost": 0.0026931150000000003,
+    "finishReason": "stop"
+  }
+}

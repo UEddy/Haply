@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00396\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00187\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00153\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00187\",\"reason\":\"The current sentence continues Powell's September characterization of labor-market improvement, updating it with October data; the other candidates concern different periods, metrics, or subjects.\",\"followUp\":\"On 2021-09-28 you said, \\\"As with overall economic activity, conditions in the labor market have continued to improve.\\\" With October job growth at 531,000 and unemployment at 4.6 percent, do you still characterize the labor market as continuing to improve, and how do you view the summer slowdown?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2094,
+    "completionTokens": 4244,
+    "totalTokens": 6338,
+    "cost": 0.0064294800000000004,
+    "finishReason": "stop"
+  }
+}

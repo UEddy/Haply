@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00138\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00921\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00975\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00665\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00988\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00138\", \"primaryConsistentId\": \"CHRG-117shrg52157-s00195\", \"reason\": \"Powell now describes rapid labor market improvement, walking away from his February statement that improvement had slowed, while his inflation characterization remains consistent with earlier testimony.\", \"followUp\": \"In February you testified that \\\"As with overall economic activity, the pace of improvement in the labor market has slowed\\\" (2021-02-23); what changed between then and now that led you to describe a rapid improvement in labor market indicators?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2187,
+    "completionTokens": 799,
+    "totalTokens": 2986,
+    "cost": 0.00648962,
+    "finishReason": "stop"
+  }
+}

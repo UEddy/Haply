@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s01174\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00895\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01018\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00200\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01188\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00798\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01240\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00814\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00309\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00522\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s01174\", \"reason\": \"Powell's current statement that caregiving responsibilities and possible school closures keep people from returning to work matches his July 2021 testimony that caretaking, child care, and school closures are factors holding back labor force participation.\", \"followUp\": \"In July you said \\\"If you include broadly caretaking, it is a big factor\\\" (2021-07-15); since then, has caregiving become a bigger or smaller obstacle to participation, and what would it take for those workers to return?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1747,
+    "completionTokens": 444,
+    "totalTokens": 2191,
+    "cost": 0.00431162,
+    "finishReason": "stop"
+  }
+}

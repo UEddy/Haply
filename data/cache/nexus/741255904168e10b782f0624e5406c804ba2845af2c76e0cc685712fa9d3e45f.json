@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00533\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00331\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00212\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01237\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00536\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00882\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00648\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00536\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00204\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00137\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00533\", \"reason\": \"Powell's current emphasis on ensuring diverse candidates succeed in hiring processes aligns with his earlier statement that the institution benefits from diverse perspectives.\", \"followUp\": \"On 2021-03-24 you said \\\"I was just going to say we clearly benefit from diverse perspectives.\\\" Can you describe concrete steps the Fed is taking to ensure diverse candidates actually win these hiring processes, not just get identified?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1732,
+    "completionTokens": 415,
+    "totalTokens": 2147,
+    "cost": 0.00416302,
+    "finishReason": "stop"
+  }
+}

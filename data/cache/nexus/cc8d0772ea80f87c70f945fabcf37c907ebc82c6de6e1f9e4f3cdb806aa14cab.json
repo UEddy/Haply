@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01030\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01030\",\"reason\":\"The current refusal to comment on fiscal policy aligns with Powell's earlier statement that the Fed does not comment on whether fiscal actions are good or bad; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"So I am just going to have to—whatever you do, we take it into account in our policies, but we do not—we do not come out and then comment on whether we think this is a good idea or bad idea.\\\" Does that same practice explain your refusal to comment today on whether deficits and debt will affect inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1818,
+    "completionTokens": 5175,
+    "totalTokens": 6993,
+    "cost": 0.008444249999999999,
+    "finishReason": "stop"
+  }
+}

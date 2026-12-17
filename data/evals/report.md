@@ -361,3 +361,56 @@ Latency and answer-timing below come from one uncached run of the Nov 30, 2021 r
   Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
   `msToCard`: 21697
   Follow-up: "On 2021-03-24 you said, 'We expect that they will be transitory or temporary.' How do you reconcile that with your statement today that inflationary pressures are now being sustained well into next year?"
+
+## Screen vs every sentence to the judge (Nov 30, 2021)
+
+Comparison of the screened fresh run (`data/replays/CHRG-117shrg52248-powell-fresh.json`) against the no-screen fresh run (`data/replays/CHRG-117shrg52248-powell-noscreen-fresh.json`), both for CHRG-117shrg52248 (powell, Nov 30, 2021). The no-screen run completed all 215 sentences with no HTTP 402.
+
+| Metric | Screened run | No-screen run |
+|---|---|---|
+| Run date | 2026-12-17 (generated 2026-12-17T13:24:51.000Z) | 2026-12-17 (generated 2026-12-17T22:11:55.573Z) |
+| Calls | 484 (0 cached) | 356 (0 cached) |
+| Prompt tokens | 543993 | 648794 |
+| Completion tokens | 693706 | 732340 |
+| Total tokens | 1237699 | 1381134 |
+| Sum of `usage.cost` | 1.1518751100000002 | 1.3844828200000003 |
+| Sentences sent to the judge | 126 (125 returned a judge result; s00544 judge call failed to parse) | 215 |
+| p50 ms to card | 10057 | 6882 |
+| p95 ms to card | 22806 | 17247 |
+| Cards that appeared before the answer ended out of cards timed | 45 of 71 | 68 of 93 |
+| Cards by label | Consistent with the record: 58; Position changed: 13 | Consistent with the record: 83; Position changed: 10 |
+| Models served with counts | deepseek-v4p1-flash-1214-ultrafast (481), glm-5p3 (3) | deepseek-v4p1-flash-1214-ultrafast (325), glm-5p3 (31) |
+
+Ratio of no-screen to screened: calls 0.736 (356/484), total tokens 1.116 (1381134/1237699), `usage.cost` 1.202 (1.3844828200000003/1.1518751100000002).
+
+The no-screen run used the full canonical topic list (23 topics) for retrieval because there is no screen to supply topics.
+
+### Position changed cards in only one of the two runs
+
+The card for "I think it is probably a good time to retire that word and try to explain more clearly what we mean." against "So—and we think that those things are clearly temporary." does not appear in the no-screen run (`msToCard` null); in the screened run it is present with `msToCard` 6277. In the no-screen run that sentence was sent to the judge, which returned no primary changed id.
+
+Only in the screened run (6 cards):
+
+- Current: "As I mentioned earlier, since the last meeting, we have seen basically elevated inflation pressures, we have seen very strong labor market data without any improvement in labor supply, and we have seen strong spending data too." (CHRG-117shrg52248-s00547)
+  Prior: "We saw that what a really strong labor market does is it pulls those people in and also pulls people in who are on the sidelines or keeps people from leaving."
+- Current: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." (CHRG-117shrg52248-s00267)
+  Prior: "So—and we think that those things are clearly temporary."
+- Current: "I do think that the threat of persistently higher inflation has grown." (CHRG-117shrg52248-s00371)
+  Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent."
+- Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248-s00189)
+  Prior: "We expect that they will be transitory or temporary."
+- Current: "And also we have said that we do see these inflationary pressures as now being sustained well into next year." (CHRG-117shrg52248-s01025)
+  Prior: "We expect that they will be transitory or temporary."
+- Current: "You asked about the taper, so yes." (CHRG-117shrg52248-s00546)
+  Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year."
+
+Only in the no-screen run (3 cards):
+
+- Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248-s00189)
+  Prior: "Inflation is elevated and will likely remain so in coming months before moderating."
+- Current: "So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things." (CHRG-117shrg52248-s00544)
+  Prior: "But I think this is not a problem for this time, as near as I can figure, and if it does turn out to be, then we do have the tools we need."
+- Current: "It is not really a supply chain issue, mostly, but some of it is." (CHRG-117shrg52248-s01171)
+  Prior: "It is certainly one of the major factors."
+
+CHRG-117shrg52248-s00189 appears in both runs but against different prior quotes, so its two cards are each listed as appearing in only one run.

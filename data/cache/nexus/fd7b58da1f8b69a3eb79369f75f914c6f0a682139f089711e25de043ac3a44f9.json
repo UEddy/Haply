@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"relation\": \"revised\", \"earlierPhrase\": \"we see participation expanding\", \"currentPhrase\": \"labor force participation is a lagging indicator\", \"reason\": \"Earlier the speaker expected participation to expand as unemployment fell (limiting further unemployment declines); now the speaker characterizes participation as lagging behind unemployment improvements, a different characterization of how participation moves relative to unemployment.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 472,
+    "completionTokens": 193,
+    "totalTokens": 665,
+    "cost": 0.00149632,
+    "finishReason": "stop"
+  }
+}

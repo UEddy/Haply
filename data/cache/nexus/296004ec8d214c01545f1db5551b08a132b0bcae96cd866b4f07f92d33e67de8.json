@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01019\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01087\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00934\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00789\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00690\",\"reason\":\"The current sentence is consistent with earlier statements that certain investments can raise productive capacity; no candidate contradicts it.\",\"followUp\":\"On 2021-02-23 you said, \\\"Again, I do not want to comment on any—I am not entirely sure if what you mentioned is in the current proposal, but I would say that the kinds of investment in people that enable them to be more effective in the labor force and policies that enable people to take part in the labor force, those are big things that can increase the productive capacity of our economy over time.\\\" Today you say there are forms of investment that create more capacity; which specific investments in people and labor-force participation are you referring to now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1996,
+    "completionTokens": 2914,
+    "totalTokens": 4910,
+    "cost": 0.004433745,
+    "finishReason": "stop"
+  }
+}

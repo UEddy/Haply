@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00190\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00127\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00177\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00184\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00191\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00190\", \"reason\": \"The current remark about the surprising fall in participation aligns with his earlier observation that labor force participation remained at low rates, while other candidates address different subjects.\", \"followUp\": \"You said on 2021-09-28 that \\\"participation in the labor market has not moved up from the low rates that have prevailed for most of the past year\\\" — what specifically surprises you about the causes of that participation decline, and what policies do you believe would rectify them?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1743,
+    "completionTokens": 467,
+    "totalTokens": 2210,
+    "cost": 0.00440722,
+    "finishReason": "stop"
+  }
+}

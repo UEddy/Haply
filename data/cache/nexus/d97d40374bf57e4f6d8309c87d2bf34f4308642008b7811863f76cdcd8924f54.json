@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00844\",\"reason\":\"The current sentence echoes Powell's earlier July 15 statement that strong demand was running into supply bottlenecks; no candidate contradicts it.\",\"followUp\":\"On 2021-07-15 you said, \\\"And what we see on the supply side is the supply side just cannot keep up with this demand and all these bottlenecks.\\\" Today you say demand hit a hard supply constraint—what specifically changed in your assessment of how long those constraints will persist?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2251,
+    "completionTokens": 4576,
+    "totalTokens": 6827,
+    "cost": 0.006928289999999999,
+    "finishReason": "stop"
+  }
+}

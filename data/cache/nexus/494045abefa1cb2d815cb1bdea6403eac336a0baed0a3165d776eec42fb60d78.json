@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00478\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00659\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00228\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00233\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00935\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00528\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00365\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01091\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01156\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00365\", \"reason\": \"Powell's current claim of learning how to model a pandemic is consistent with his earlier acknowledgment that the pandemic inflation episode was unique and the Fed was humble and working to understand it.\", \"followUp\": \"In July you said \\\"This particular inflation is just unique in history\\\" (2021-07-15); what specifically have you now learned about modeling a pandemic economy that gives you confidence inflation will diminish?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2048,
+    "completionTokens": 514,
+    "totalTokens": 2562,
+    "cost": 0.00504102,
+    "finishReason": "stop"
+  }
+}

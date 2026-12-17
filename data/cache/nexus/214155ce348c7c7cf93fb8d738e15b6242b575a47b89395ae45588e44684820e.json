@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00833\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01064\",\"relation\":\"unrelated\"},",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2140,
+    "completionTokens": 4800,
+    "totalTokens": 6940,
+    "cost": 0.007263825,
+    "finishReason": "length"
+  }
+}

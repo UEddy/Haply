@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01054\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00295\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00309\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00958\",\"reason\":\"The current cyber-risk statement aligns with earlier statements that cyber risk is the foremost systemic concern; the other candidates concern different topics or aspects.\",\"followUp\":\"On 2021-09-28 you said, \\\"When I think about systemic risks to the financial system I always think about cyber risks, really more than anything else.\\\" Today you emphasized cyber risk is difficult to quantify and hard to have a playbook—do you still consider cyber risk the foremost systemic risk?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2027,
+    "completionTokens": 3929,
+    "totalTokens": 5956,
+    "cost": 0.006647744999999999,
+    "finishReason": "stop"
+  }
+}

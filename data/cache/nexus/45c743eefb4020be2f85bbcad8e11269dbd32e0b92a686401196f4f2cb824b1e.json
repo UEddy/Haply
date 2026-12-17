@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00836\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01063\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00958\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01089\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00201\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00697\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01066\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00199\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01077\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00201\", \"reason\": \"Powell's current statement that the new variant is 'for now, a risk' matches his earlier sworn statement that the economy's path depends on the virus and risks to the outlook remain.\", \"followUp\": \"On 2021-09-28 you said 'The path of the economy continues to depend on the course of the virus, and risks to the outlook remain' — does the new variant change your assessment of the pace of tapering or rate hikes?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2004,
+    "completionTokens": 442,
+    "totalTokens": 2446,
+    "cost": 0.0047504,
+    "finishReason": "stop"
+  }
+}

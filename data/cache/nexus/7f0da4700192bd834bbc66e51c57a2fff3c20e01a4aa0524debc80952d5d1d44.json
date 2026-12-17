@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00607\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00664\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00607\",\"primaryConsistentId\":\"s00128\",\"reason\":\"The current 5 percent GDP projection is consistent with earlier statements of fastest growth in decades, but it revises the February 6 to 7 percent range downward.\",\"followUp\":\"On 2021-02-23 you said, \\\"In the range of 6 to 7 percent.\\\" You now say GDP appears on track to grow about 5 percent in 2021—what changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1858,
+    "completionTokens": 5166,
+    "totalTokens": 7024,
+    "cost": 0.00781071,
+    "finishReason": "stop"
+  }
+}

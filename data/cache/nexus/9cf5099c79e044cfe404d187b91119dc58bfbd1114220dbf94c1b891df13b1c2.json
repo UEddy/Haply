@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00191\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00132\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00875\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01177\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00202\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00188\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00187\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00137\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00187\", \"reason\": \"The current sentence repeats verbatim Powell's September 2021 characterization that labor market conditions have continued to improve, and similar statements in March and July 2021 are consistent; the February 2021 statement about a slowed pace is an ordinary data update, not a conflict.\", \"followUp\": \"In September you said \\\"As with overall economic activity, conditions in the labor market have continued to improve\\\" (2021-09-28); what specific labor market indicators have improved most since then, and does the pace of improvement remain consistent with your earlier expectations?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1738,
+    "completionTokens": 543,
+    "totalTokens": 2281,
+    "cost": 0.004822399999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00297\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00367\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00844\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00350\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00988\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00480\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00405\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00300\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00403\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01068\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00480\", \"primaryConsistentId\": \"CHRG-117shrg48918-s00844\", \"reason\": \"Powell now admits the Fed missed inflation due to unpredictable supply-side problems, consistent with his July attribution of inflation to supply bottlenecks but a change from his February claim that inflation was not a problem.\", \"followUp\": \"In February you said \\\"I think this is not a problem for this time, as near as I can figure, and if it does turn out to be, then we do have the tools we need\\\" (2021-02-23)—given that you now admit the Fed missed inflation, why should the public trust the Fed's current tools and forecasts?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2037,
+    "completionTokens": 708,
+    "totalTokens": 2745,
+    "cost": 0.00574926,
+    "finishReason": "stop"
+  }
+}

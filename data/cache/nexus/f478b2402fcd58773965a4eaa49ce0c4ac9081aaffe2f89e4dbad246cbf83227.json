@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"relation\":\"new_conditions\",\"earlierPhrase\":\"people coming back into the labor market\",\"currentPhrase\":\"reluctant to go back to work\",\"reason\":\"The earlier line reports people returning to the labor market at that time, while the current line reports newer survey conditions showing reluctance to return; it does not revise an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 533,
+    "completionTokens": 502,
+    "totalTokens": 1035,
+    "cost": 0.000952875,
+    "finishReason": "stop"
+  }
+}

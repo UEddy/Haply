@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00396\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00315\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00837\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00417\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00477\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00167\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00393\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00160\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00205\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00343\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00315\", \"reason\": \"Powell's current statement that inflation had been below 2 percent for many years directly matches his February 2021 testimony that inflation averaged less than 2 percent for more than 25 years.\", \"followUp\": \"On 2021-02-23 you said \\\"We have averaged less than 2 percent inflation for more than the last 25 years\\\"; does the recent run above 2 percent now mean inflation averages 2 percent over the past few years, and how does that affect your flexible average inflation targeting framework?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2182,
+    "completionTokens": 465,
+    "totalTokens": 2647,
+    "cost": 0.00479528,
+    "finishReason": "stop"
+  }
+}

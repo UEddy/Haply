@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"relation\":\"new_conditions\",\"earlierPhrase\":\"do not really see price pressures\",\"currentPhrase\":\"inflationary pressures that are high\",\"reason\":\"The earlier last line reports conditions at that time, while the current last line reports newer conditions of high inflationary pressures without departing from an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 631,
+    "completionTokens": 593,
+    "totalTokens": 1224,
+    "cost": 0.00094164,
+    "finishReason": "stop"
+  }
+}

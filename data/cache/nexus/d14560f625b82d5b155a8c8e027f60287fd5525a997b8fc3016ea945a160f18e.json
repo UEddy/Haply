@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00419\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00249\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00312\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00314\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00131\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00399\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg52157-s00195\", \"primaryConsistentId\": \"CHRG-117shrg44741-s00437\", \"reason\": \"Powell now says inflationary factors will linger well into next year, stepping away from his earlier expectation that elevated inflation would last only 'coming months before moderating.'\", \"followUp\": \"On 2021-09-28 you said 'Inflation is elevated and will likely remain so in coming months before moderating' — why should this committee now believe your new timeline that inflationary factors will linger well into next year, when your earlier forecasts of moderation have repeatedly proven too optimistic?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2104,
+    "completionTokens": 646,
+    "totalTokens": 2750,
+    "cost": 0.005667159999999999,
+    "finishReason": "stop"
+  }
+}

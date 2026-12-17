@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"relation\":\"revised\",\"earlierPhrase\":\"not met\",\"currentPhrase\":\"met now\",\"reason\":\"The earlier statement said the test had not yet been met, while the current statement says it",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 652,
+    "completionTokens": 400,
+    "totalTokens": 1052,
+    "cost": 0.0008445,
+    "finishReason": "length"
+  }
+}

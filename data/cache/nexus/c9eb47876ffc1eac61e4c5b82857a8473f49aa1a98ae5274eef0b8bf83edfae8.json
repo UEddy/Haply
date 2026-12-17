@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00874\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00288\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00169\",\"reason\":\"The current sentence restates the lower-bound constraint on the interest-rate tool that Powell described earlier; the other candidates concern different policy tests, tools, inequality, or labor-supply topics.\",\"followUp\":\"On 2021-02-23 you said, \\\"Well-anchored inflation expectations enhance our ability to meet both our employment and inflation goals, particularly in the current low interest rate environment in which our main policy tool is likely to be more frequently constrained by the lower bound.\\\" How does that lower-bound constraint affect your comparison of asset purchases with conventional rate cuts today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1751,
+    "completionTokens": 4142,
+    "totalTokens": 5893,
+    "cost": 0.00627354,
+    "finishReason": "stop"
+  }
+}

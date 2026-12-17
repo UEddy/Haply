@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00202\",\"reason\":\"The current sentence echoes Powell's earlier statements that the Delta surge slowed recovery and household spending, while the other candidates concern different periods or topics.\",\"followUp\":\"On 2021-09-28 you said, \\\"The Delta variant has led to a surge in cases, causing human suffering and slowing the recovery.\\\" Today you describe the Delta slowdown as temporary—what evidence shows the recovery has moved past that slowdown?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1813,
+    "completionTokens": 2590,
+    "totalTokens": 4403,
+    "cost": 0.003946005,
+    "finishReason": "stop"
+  }
+}

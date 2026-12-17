@@ -9,6 +9,7 @@ import {
   resetCallLog,
   sumCallTokens,
   usageRangeAround,
+  UsageCapError,
   type CallRecord,
   type UsageSavingsSnapshot,
 } from "./nexus";
@@ -29,21 +30,25 @@ export interface ReplayArgs {
   hearing: string;
   speaker: string;
   fresh?: boolean;
+  noScreen?: boolean;
 }
 
 function parseArgs(argv: string[]): ReplayArgs {
   let hearing = "";
   let speaker = "";
   let fresh = false;
+  let noScreen = false;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
     else if (a === "--speaker") speaker = argv[++i] ?? "";
     else if (a === "--fresh") fresh = true;
+    else if (a === "--no-screen") noScreen = true;
   }
   if (!hearing) throw new Error("Missing --hearing");
   if (!speaker) throw new Error("Missing --speaker");
-  return { hearing, speaker: speaker.toLowerCase(), fresh };
+  if (noScreen && !fresh) throw new Error("--no-screen can only be used together with --fresh");
+  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen };
 }
 
 function wordCount(text: string): number {
@@ -243,6 +248,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       topics,
       replayDate: corpus.date,
       fresh: args.fresh,
+      noScreen: args.noScreen,
     });
 
     const screen = processed.screen;
@@ -350,11 +356,21 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     results[index] = event;
   };
 
+  const capState: { error: UsageCapError | null } = { error: null };
   const workers = Array.from({ length: 8 }, async () => {
     while (true) {
+      if (capState.error) return;
       const idx = nextIdx++;
       if (idx >= witnessSentences.length) return;
-      await processOne(idx, witnessSentences[idx]);
+      try {
+        await processOne(idx, witnessSentences[idx]);
+      } catch (err) {
+        if (args.noScreen && err instanceof UsageCapError) {
+          capState.error = err;
+          return;
+        }
+        throw err;
+      }
       completed++;
       if (completed % 25 === 0) {
         console.log(`[replay] processed ${completed}/${witnessSentences.length}`);
@@ -362,6 +378,12 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     }
   });
   await Promise.all(workers);
+  const usageCap: UsageCapError | null = capState.error;
+  if (usageCap) {
+    console.warn(
+      `[replay] usage cap reached (HTTP ${usageCap.status}); writing partial results (${completed}/${witnessSentences.length} sentences finished)`,
+    );
+  }
 
   const events = results.filter((e): e is SentenceEvent => e !== null);
   const stats = sumCallTokens(callLog);
@@ -465,6 +487,13 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     },
     speaker: args.speaker,
     fresh: args.fresh === true,
+    ...(args.noScreen ? { noScreen: true } : {}),
+    ...(usageCap
+      ? {
+          partial: true,
+          partialNote: `Nexus usage cap reached (HTTP ${usageCap.status}); ${completed} of ${witnessSentences.length} sentences finished.`,
+        }
+      : {}),
     generatedAt: new Date().toISOString(),
     models: {
       requested: NEXUS_AUTO_MODEL,
@@ -482,7 +511,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     metrics,
   };
 
-  const suffix = args.fresh ? "fresh" : "auto";
+  const suffix = args.noScreen ? "noscreen-fresh" : args.fresh ? "fresh" : "auto";
   const outPath = resolve(replaysDir, `${corpus.packageId}-${args.speaker}-${suffix}.json`);
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
 

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00250\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01144\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00280\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00588\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00506\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00475\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01150\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00441\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00277\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00441\", \"primaryConsistentId\": \"CHRG-117shrg44741-s00437\", \"reason\": \"Powell now expects inflation pressures to linger well into next year, walking back his February claim that pandemic-related inflation effects would not be large or persistent, while remaining broadly consistent with his February expectation of volatile inflation over the next year.\", \"followUp\": \"In February you said, \\\"I do not think that those effects should either be large or persistent\\\" (2021-02-23); what changed between then and now that makes you expect inflation pressures to linger well into the middle of next year?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2171,
+    "completionTokens": 555,
+    "totalTokens": 2726,
+    "cost": 0.00539362,
+    "finishReason": "stop"
+  }
+}

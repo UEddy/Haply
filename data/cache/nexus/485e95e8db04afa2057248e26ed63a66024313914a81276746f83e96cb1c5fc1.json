@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00915\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00786\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01007\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00910\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00905\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00227\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00690\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00912\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00498\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00910\", \"reason\": \"Powell's current statement that participation recovery will take longer aligns with his earlier view that participation recovery lags and may still occur, just more slowly.\", \"followUp\": \"In July you said \\\"Labor force participation tends to lag—recovery tends to lag, you know, unemployment recovery\\\" (2021-07-15); given today's testimony that it will take even longer, what specific policy or economic conditions do you now believe are necessary for participation to return?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2072,
+    "completionTokens": 578,
+    "totalTokens": 2650,
+    "cost": 0.005443999999999999,
+    "finishReason": "stop"
+  }
+}

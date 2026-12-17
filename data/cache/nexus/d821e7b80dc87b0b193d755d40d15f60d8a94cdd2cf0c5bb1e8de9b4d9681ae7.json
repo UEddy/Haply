@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01063\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00862\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00371\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00892\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00799\",\"reason\":\"The current sentence echoes Powell's earlier view that the pandemic is the main obstacle to people returning to work, and no candidate contradicts it.\",\"followUp\":\"On 2021-02-23 you said, \\\"So, clearly, the number one thing we can do to get them back to work is to get the pandemic behind us, and that is not something we can work on here at the Fed, but that is the top thing.\\\" Do you still see getting the pandemic behind us as the top thing needed to get people back to work, given the survey concerns you cited today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1985,
+    "completionTokens": 3558,
+    "totalTokens": 5543,
+    "cost": 0.005399295,
+    "finishReason": "stop"
+  }
+}

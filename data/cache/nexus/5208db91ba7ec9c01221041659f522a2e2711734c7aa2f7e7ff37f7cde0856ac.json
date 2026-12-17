@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01178\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00919\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00988\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01178\",\"primaryConsistentId\":null,\"reason\":\"The current sentence acknowledges that the expected labor-supply boost from school reopening did not materialize, against the earlier expectation that reopening should help.\",\"followUp\":\"On 2021-07-15 you said, \\\"It is also schools reopening in the fall, which should help as well.\\\" Now that schools have reopened and labor supply has not increased as expected, what explains the gap?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1960,
+    "completionTokens": 4695,
+    "totalTokens": 6655,
+    "cost": 0.0071049749999999995,
+    "finishReason": "stop"
+  }
+}
