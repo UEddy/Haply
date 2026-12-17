@@ -39,10 +39,15 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
+        env:
+          CLIPS: ${{ inputs.clips }}
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install --quiet "yt-dlp==2026.12.12"
-          [[ -n "${{ inputs.clips }}" ]] || pip install --quiet "faster-whisper==1.2.1" && python3 -c "import faster_whisper"
+          if [[ -z "$CLIPS" ]]; then
+            pip install --quiet "faster-whisper==1.2.1"
+            python3 -c "import faster_whisper"
+          fi
       - name: Fetch
         env:
           URL: ${{ inputs.url }}
