@@ -50,6 +50,7 @@ export interface CardData {
   prior: CardPrior;
   latestConsistent?: CardLatestConsistent | null;
   followUp: string;
+  followUpSource?: "model" | "template";
   model: string;
   msToCard: number;
   appearAt: number;
@@ -151,6 +152,7 @@ export interface AccountSavingsTotal {
 export interface AccountSavings {
   generatedAt?: string;
   queriedAt?: string;
+  unchangedSince?: string;
   unchangedSincePrevious?: boolean;
   previousQueriedAt?: string | null;
   range: { start: string; end: string } | null;

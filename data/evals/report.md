@@ -1,9 +1,9 @@
 # Eval report
 
-Generated: 2026-12-17T23:35:11.805Z
+Generated: 2026-12-17T23:41:27.843Z
 Model requested on every call: `auto`
 Cached calls in this run: 3272 of 3272
-Task 005d made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.
+Task 005e made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.
 Em and en dashes in `web/public/data/replay.json` outside transcript text: 0 (model-written dashes remaining in follow-ups outside verbatim quotes: 0; other non-transcript strings: 0). 11 dashes remain inside follow-ups within verbatim transcript quotes, kept character for character, and transcript-text fields keep 161.
 
 ## Escalation rate on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)
@@ -198,19 +198,19 @@ Count: 12
 
 ## Comparison: task 004, task 004b, task 004c, task 004d, task 004e, task 005, this run
 
-Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005c values come from `data/evals/results.json` as it stood before this run. This run (005d) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.
+Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005d values come from `data/evals/results.json` as it stood before this run. This run (005e) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.
 
 The relation check wording has now been revised three times (task 004d, task 004e and task 005) after seeing results on these same cases, so the eval cases are no longer held out.
 
 p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on 2026-12-17. Latency is not estimated for cached calls.
 
-| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005c) | This run (005d) |
+| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005d) | This run (005e) |
 |---|---|---|---|---|---|---|---|---|
 | Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) |
 | Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 | 22 of 24 | 22 of 24 | 21 of 24 | 21 of 24 |
 | Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 | 5 | 5 | 6 | 6 |
 | Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 8 | 15 | 0 | 18 | 16 | 12 | 11 | 12 |
+| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 8 | 15 | 0 | 18 | 16 | 12 | 12 | 12 |
 | Escalation rate, Nov 30, 2021 replay (fresh run 1) | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 126 of 215 sentences (58.6%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) |
 | p50 ms to card (fresh run 1) | 2547 | 8807 | 9086 | null | 10387 | 9330 | 5658 | 5658 |
 | p95 ms to card (fresh run 1) | 7332 | 17082 | 21603 | null | 24615 | 28896 | 12725 | 12725 |
@@ -222,12 +222,14 @@ p50 ms to card, p95 ms to card, the share of cards that appeared before the answ
 
 In this eval all 3272 calls were served from the call cache, so the eval-wide token and `usage.cost` totals are 0 by design; fresh run 1 made 397 uncached calls with 877176 tokens and `usage.cost` 0.8433711099999996, as shown in the Web replay section.
 
-Compared plainly with task 005c (p50 5658 ms, p95 12725 ms, 79 cards, 12 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: unchanged at 5658; p95 ms to card: unchanged at 12725; cards on the Nov 30 fresh run 1: unchanged at 79; Position changed cards on the Nov 30 fresh run 1: unchanged at 12; catches: unchanged at 2; synthetic correct: unchanged at 21; control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
+The Position changed cards row for the Nov 30, 2021 replay counts fresh run 1 (12 cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts 11 Position changed cards because it comes from the cached eval replays, not fresh run 1.
+
+Compared plainly with task 005d (p50 5658 ms, p95 12725 ms, 79 cards, 12 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: unchanged at 5658; p95 ms to card: unchanged at 12725; cards on the Nov 30 fresh run 1: unchanged at 79; Position changed cards on the Nov 30 fresh run 1: unchanged at 12; catches: unchanged at 2; synthetic correct: unchanged at 21; control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
 
 ## Comparison with previous run
 
-Previous run generated: 2026-12-17T23:26:01.999Z
-This run generated: 2026-12-17T23:35:11.805Z
+Previous run generated: 2026-12-17T23:35:11.805Z
+This run generated: 2026-12-17T23:41:27.843Z
 
 | Metric | Previous | This run |
 |---|---|---|
@@ -339,7 +341,7 @@ Streaming adopted for every `chat` call: all 8 requests returned 200, every one 
 - Figure read at: 2026-12-17T23:34:16.637Z
 - Range: 2026-12-14 to 2026-12-18
 - Actual total cost: 19.287672423
-- The figure has not moved since the previous read at 2026-12-17T23:25:21.488Z; the Usage Savings API can lag.
+- The figure is unchanged since 2026-12-17T23:25:21.488Z; the Usage Savings API can lag.
 
 ## Per-session summary (eval replays from cache)
 
@@ -410,7 +412,7 @@ Not adopted for the judge and the check: primaryChangedId matched in only 9 of 1
 - Current: "Recent data suggest that the post-September decline in cases corresponded to a pickup in economic growth, and GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117shrg52248, 2021-11-30, page 7)
   Prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
   `msToCard`: 8255; `msToCardWork`: 8255; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
-  Follow-up: "On 2021-02-23 you said, "In the range of 6 to 7 percent." Today you say GDP appears on track to grow about 5 percent in 2021—what changed in your assessment?"
+  Follow-up: "On 2021-02-23 you said, "In the range of 6 to 7 percent." Today you say GDP appears on track to grow about 5 percent in 2021. What changed in your assessment?"
 - Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248, 2021-11-30, page 8)
   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
   `msToCard`: 21650; `msToCardWork`: 21650; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
@@ -418,7 +420,7 @@ Not adopted for the judge and the check: primaryChangedId matched in only 9 of 1
 - Current: "So I think the word ‘‘transitory’’ has different meanings to different people." (CHRG-117shrg52248, 2021-11-30, page 11)
   Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
   `msToCard`: 12452; `msToCardWork`: 12452; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
-  Follow-up: "On 2021-03-24 you said, "We expect that they will be transitory or temporary." On 2021-11-30 you said the word "transitory" has different meanings to different people—which meaning did you intend in March, and are you retiring that characterization?"
+  Follow-up: "On 2021-03-24 you said, "We expect that they will be transitory or temporary." On 2021-11-30 you said the word "transitory" has different meanings to different people. Which meaning did you intend in March, and are you retiring that characterization?"
 - Current: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." (CHRG-117shrg52248, 2021-11-30, page 11)
   Prior: "So—and we think that those things are clearly temporary." (CHRG-117shrg48918, 2021-07-15, page 24)
   `msToCard`: 7031; `msToCardWork`: 7031; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
@@ -430,7 +432,7 @@ Not adopted for the judge and the check: primaryChangedId matched in only 9 of 1
 - Current: "We are not going right back to the same economy." (CHRG-117shrg52248, 2021-11-30, page 12)
   Prior: "I was answering the question about the precrisis trend, which is what we are trying to get back to." (CHRG-117shrg44741, 2021-02-23, page 23)
   `msToCard`: 8324; `msToCardWork`: 8324; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
-  Follow-up: "On 2021-02-23 you said, "I was answering the question about the precrisis trend, which is what we are trying to get back to." Today you say we are not going right back to the same economy—are you abandoning the goal of returning to the pre-crisis trend, or are you distinguishing the trend from the composition of the economy?"
+  Follow-up: "On 2021-02-23 you said, "I was answering the question about the precrisis trend, which is what we are trying to get back to." Today you say we are not going right back to the same economy. Are you abandoning the goal of returning to the pre-crisis trend, or are you distinguishing the trend from the composition of the economy?"
 - Current: "I do think that the threat of persistently higher inflation has grown." (CHRG-117shrg52248, 2021-11-30, page 14)
   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
   `msToCard`: 7883; `msToCardWork`: 7883; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
@@ -442,7 +444,7 @@ Not adopted for the judge and the check: primaryChangedId matched in only 9 of 1
 - Current: "Remember that every dollar of asset purchases actually adds accommodation to the economy, but at this point the economy is very strong and inflationary pressures are high, and it is therefore appropriate, in my view, to consider wrapping up the taper of our asset purchases, which we actually announced at the November meeting, perhaps a few months sooner." (CHRG-117shrg52248, 2021-11-30, page 15)
   Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
   `msToCard`: 7465; `msToCardWork`: 7465; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
-  Follow-up: "On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." Today you say it is appropriate to consider wrapping up the taper a few months sooner—what changed?"
+  Follow-up: "On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." Today you say it is appropriate to consider wrapping up the taper a few months sooner. What changed?"
 - Current: "So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things." (CHRG-117shrg52248, 2021-11-30, page 20)
   Prior: "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083, 2021-03-24, page 13)
   `msToCard`: 11676; `msToCardWork`: 11676; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
@@ -455,6 +457,15 @@ Not adopted for the judge and the check: primaryChangedId matched in only 9 of 1
   Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
   `msToCard`: 11269; `msToCardWork`: 11269; check: earlierKind=view, currentStatesView=true, wordingOnly=false, relation=revised
   Follow-up: "You said on 2021-03-24, "We expect that they will be transitory or temporary." Do you still stand by that characterization now that you say inflationary pressures are sustained well into next year?"
+
+### Follow-up check (6 of 79 cards switched to the template)
+
+- CHRG-117shrg52248-s00190 (Consistent with the record): quote_not_on_card, date_not_on_card, consistent_asks_what_changed
+- CHRG-117shrg52248-s00222 (Consistent with the record): quote_not_on_card, date_not_on_card, consistent_asks_what_changed
+- CHRG-117shrg52248-s00548 (Consistent with the record): quote_not_on_card
+- CHRG-117shrg52248-s00951 (Consistent with the record): quote_not_on_card, date_not_on_card, consistent_asks_what_changed
+- CHRG-117shrg52248-s00956 (Consistent with the record): quote_not_on_card, date_not_on_card, consistent_asks_what_changed
+- CHRG-117shrg52248-s01171 (Consistent with the record): quote_not_on_card, date_not_on_card
 
 ### Cards that were Position changed in the previous fresh run and are not now
 

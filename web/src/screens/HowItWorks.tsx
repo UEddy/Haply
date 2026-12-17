@@ -81,6 +81,9 @@ export function HowItWorks({ data }: { data: ReplayData }) {
   const calls = m.tokens?.calls ?? null;
   const cards = m.cardsTotal ?? null;
   const savings = data.accountSavings ?? null;
+  const savingsUnchangedSince =
+    savings?.unchangedSince ??
+    (savings?.unchangedSincePrevious ? savings.previousQueriedAt ?? null : null);
   const savingsTotal = savings?.total ?? null;
   const videoClock = data.hearing.clock === "video-length";
   const noQueueWait = m.anyQueueWait === false;
@@ -465,13 +468,9 @@ export function HowItWorks({ data }: { data: ReplayData }) {
               read {formatTimestamp(savings.queriedAt)}
             </span>
           ) : null}
-          {savings?.unchangedSincePrevious ? (
+          {savingsUnchangedSince ? (
             <span className="metric-sub mono">
-              not moved since the previous read
-              {savings.previousQueriedAt
-                ? ` on ${formatTimestamp(savings.previousQueriedAt)}`
-                : ""}
-              ; the savings API can lag
+              unchanged since {formatTimestamp(savingsUnchangedSince)}; the savings API can lag
             </span>
           ) : null}
         </div>

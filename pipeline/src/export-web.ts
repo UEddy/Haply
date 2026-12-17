@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalTopic, ensureTopicMap } from "./topics";
-import { cleanModelDashes } from "./dashes";
+import { resolveFollowUp, type FollowUpSource } from "./gate";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const dataDir = resolve(root, "data");
@@ -63,6 +63,7 @@ interface ReplayEvent {
       sentenceId?: string;
     };
     followUp: string;
+    followUpSource?: FollowUpSource;
     servedBy: string;
     msToCard: number;
   };
@@ -263,6 +264,11 @@ async function main(): Promise<void> {
     if (e.card && e.cardIndex !== null) eventByCardIndex.set(e.cardIndex, e);
   }
 
+  const templateSwitches: {
+    sentenceId: string;
+    label: string;
+    rules: string[];
+  }[] = [];
   const cards = [...eventByCardIndex.keys()]
     .sort((a, b) => a - b)
     .map((index) => {
@@ -277,6 +283,28 @@ async function main(): Promise<void> {
           : e.judge?.primaryConsistentId ?? null);
       const latest = c.latestConsistent ?? null;
       const latestHearing = latest ? hearingMeta(latest.hearing) : null;
+      const followUpOutcome = resolveFollowUp({
+        label: c.label,
+        prior: {
+          text: c.prior.text,
+          date: c.prior.date,
+          committee: priorHearing?.committee ?? null,
+        },
+        current: {
+          text: c.current.text,
+          date: c.current.date,
+          committee: currentHearing?.committee ?? null,
+        },
+        latestConsistentText: latest ? latest.text : null,
+        modelFollowUp: c.followUp,
+      });
+      if (followUpOutcome.followUpSource === "template") {
+        templateSwitches.push({
+          sentenceId: e.sentenceId,
+          label: c.label,
+          rules: followUpOutcome.failedRules,
+        });
+      }
       return {
         index,
         label: c.label,
@@ -314,14 +342,8 @@ async function main(): Promise<void> {
               sentenceId: latest.sentenceId ?? null,
             }
           : null,
-        followUp: formatFollowUpForWeb(
-          cleanModelDashes(c.followUp, [
-            c.prior.text,
-            c.current.text,
-            ...(latest ? [latest.text] : []),
-          ]),
-          c.prior.date,
-        ),
+        followUp: formatFollowUpForWeb(followUpOutcome.followUp, c.prior.date),
+        followUpSource: followUpOutcome.followUpSource,
         model: c.servedBy,
         msToCard: c.msToCard,
         appearAt: e.tEnd + c.msToCard / 1000,
@@ -431,6 +453,7 @@ async function main(): Promise<void> {
   interface SavingsFile {
     generatedAt?: string;
     queriedAt?: string;
+    unchangedSince?: string;
     unchangedSincePrevious?: boolean;
     previousQueriedAt?: string | null;
     range?: { start: string; end: string };
@@ -441,6 +464,7 @@ async function main(): Promise<void> {
   let accountSavings: {
     generatedAt?: string;
     queriedAt?: string;
+    unchangedSince?: string;
     unchangedSincePrevious?: boolean;
     previousQueriedAt?: string | null;
     range: { start: string; end: string } | null;
@@ -449,9 +473,15 @@ async function main(): Promise<void> {
   } | null = null;
   if (existsSync(savingsPath)) {
     const savings = readJson<SavingsFile>(savingsPath);
+    const unchangedSince =
+      savings.unchangedSince ??
+      (savings.unchangedSincePrevious === true
+        ? savings.previousQueriedAt ?? savings.queriedAt ?? savings.generatedAt
+        : savings.queriedAt ?? savings.generatedAt);
     accountSavings = {
       generatedAt: savings.generatedAt,
       queriedAt: savings.queriedAt,
+      ...(unchangedSince ? { unchangedSince } : {}),
       ...(savings.unchangedSincePrevious === true
         ? {
             unchangedSincePrevious: true,
@@ -531,6 +561,12 @@ async function main(): Promise<void> {
   console.log(
     `[export-web] events ${events.length}, cards ${cards.length}, transcript ${transcript.length}, positions ${positions.length}, hearings ${exportHearings.length}`,
   );
+  console.log(
+    `[export-web] follow-ups switched to template: ${templateSwitches.length} of ${cards.length}`,
+  );
+  for (const s of templateSwitches) {
+    console.log(`[export-web]   ${s.sentenceId} (${s.label}): ${s.rules.join(", ")}`);
+  }
 }
 
 const isMain =

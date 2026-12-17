@@ -25,6 +25,7 @@ async function main(): Promise<void> {
   interface PreviousSavings {
     generatedAt?: string;
     queriedAt?: string;
+    unchangedSince?: string;
     totalCostUsd?: number | null;
     total?: { actualTotalCost?: { usd?: number | null } | null } | null;
   }
@@ -45,9 +46,13 @@ async function main(): Promise<void> {
     previousTotal !== null &&
     snapshot.totalCostUsd === previousTotal;
   const previousQueriedAt = previous?.queriedAt ?? previous?.generatedAt ?? null;
+  const unchangedSince = unchanged
+    ? previous?.unchangedSince ?? previousQueriedAt ?? queriedAt
+    : queriedAt;
   const out = {
     generatedAt: queriedAt,
     queriedAt,
+    unchangedSince,
     ...(unchanged
       ? { unchangedSincePrevious: true, previousQueriedAt }
       : {}),

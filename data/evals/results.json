@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:35:11.805Z",
+  "generatedAt": "2026-12-17T23:41:27.843Z",
   "modelRequested": "auto",
   "pairs": [
     {
@@ -378,7 +378,7 @@
             "hearing": "CHRG-117shrg47083"
           },
           "priorSentenceId": "CHRG-117shrg47083-s00272",
-          "msToCard": 26,
+          "msToCard": 21,
           "beatsTheAnswer": true
         },
         {
@@ -396,7 +396,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00441",
-          "msToCard": 28,
+          "msToCard": 24,
           "beatsTheAnswer": true
         },
         {
@@ -414,7 +414,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00440",
-          "msToCard": 30,
+          "msToCard": 25,
           "beatsTheAnswer": true
         },
         {
@@ -432,7 +432,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00640",
-          "msToCard": 17,
+          "msToCard": 14,
           "beatsTheAnswer": false
         },
         {
@@ -450,7 +450,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00310",
-          "msToCard": 30,
+          "msToCard": 25,
           "beatsTheAnswer": true
         },
         {
@@ -468,7 +468,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00572",
-          "msToCard": 25,
+          "msToCard": 21,
           "beatsTheAnswer": true
         }
       ]
@@ -613,8 +613,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 11,
-        "msToCard": 11
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-r02",
@@ -744,8 +744,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 11,
-        "msToCard": 11
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-r03",
@@ -1002,8 +1002,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 10,
-        "msToCard": 10
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-r05",
@@ -1126,8 +1126,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 11,
-        "msToCard": 11
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-r06",
@@ -1258,8 +1258,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-r07",
@@ -1391,8 +1391,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 10,
-        "msToCard": 10
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-r08",
@@ -1524,8 +1524,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 7,
-        "msToCard": 7
+        "msTotal": 6,
+        "msToCard": 6
       },
       {
         "id": "syn-c01",
@@ -1642,8 +1642,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 11,
-        "msToCard": 11
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-c02",
@@ -1777,8 +1777,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 12,
-        "msToCard": 12
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-c03",
@@ -1895,8 +1895,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-c04",
@@ -2023,8 +2023,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 7,
+        "msToCard": 7
       },
       {
         "id": "syn-c05",
@@ -2137,8 +2137,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 10,
-        "msToCard": 10
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-c06",
@@ -2256,8 +2256,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 7,
+        "msToCard": 7
       },
       {
         "id": "syn-c07",
@@ -2377,8 +2377,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 8,
-        "msToCard": 8
+        "msTotal": 7,
+        "msToCard": 7
       },
       {
         "id": "syn-c08",
@@ -2512,8 +2512,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 12,
-        "msToCard": 12
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-u01",
@@ -2630,8 +2630,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-u02",
@@ -2909,8 +2909,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 5.838162999999895,
-            "p95": 6.742453999999952
+            "median": 4.717017000000169,
+            "p95": 6.655488999999989
           },
           "judge": {
             "median": 0,
@@ -2921,16 +2921,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.064015000000154,
-            "p95": 1.923230999999987
+            "median": 0.9480349999998907,
+            "p95": 2.6309369999999035
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 28.258731000000125,
-            "p95": 56.58562499999971
+            "median": 25.783750000000055,
+            "p95": 47.736459999999965
           }
         },
         "stageTtftMs": {
@@ -3402,8 +3402,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 6.83076600000004,
-            "p95": 7.569410000000062
+            "median": 5.6193740000003345,
+            "p95": 7.570034000000305
           },
           "judge": {
             "median": 0,
@@ -3414,16 +3414,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.407959000000119,
-            "p95": 2.134172999999919
+            "median": 1.2583239999999023,
+            "p95": 2.748109999999997
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 36.11236800000006,
-            "p95": 54.016173000000435
+            "median": 31.993128999999954,
+            "p95": 48.054739000000154
           }
         },
         "stageTtftMs": {
@@ -3895,8 +3895,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 5.4991399999998976,
-            "p95": 6.227372999999716
+            "median": 4.487707999999657,
+            "p95": 5.939027000000351
           },
           "judge": {
             "median": 0,
@@ -3907,16 +3907,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.1895230000000083,
-            "p95": 1.8263959999994768
+            "median": 1.1877299999996467,
+            "p95": 2.5430069999993066
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 28.1570270000002,
-            "p95": 43.61978100000033
+            "median": 26.21661200000017,
+            "p95": 38.952040000000125
           }
         },
         "stageTtftMs": {
@@ -4388,8 +4388,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 3.088082000000213,
-            "p95": 3.716828999999052
+            "median": 2.4547560000000885,
+            "p95": 3.677787999999964
           },
           "judge": {
             "median": 0,
@@ -4400,16 +4400,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.464748000000327,
-            "p95": 1.903874999999971
+            "median": 1.2237119999999777,
+            "p95": 2.4225790000000416
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 17.856503000000885,
-            "p95": 27.517619000000195
+            "median": 14.996777999999722,
+            "p95": 22.308868000000075
           }
         },
         "stageTtftMs": {
@@ -4882,8 +4882,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 3.1997300000002724,
-            "p95": 3.920635000000402
+            "median": 2.5655299999998533,
+            "p95": 4.176837999999407
           },
           "judge": {
             "median": 0,
@@ -4894,16 +4894,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.0943950000000768,
-            "p95": 1.7513999999991938
+            "median": 1.0800099999996746,
+            "p95": 2.9980909999994765
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 13.991470999999365,
-            "p95": 23.64824100000078
+            "median": 12.634754999999132,
+            "p95": 21.43450799999846
           }
         },
         "stageTtftMs": {
@@ -5407,7 +5407,7 @@
     }
   },
   "previousRun": {
-    "generatedAt": "2026-12-17T23:26:01.999Z",
+    "generatedAt": "2026-12-17T23:35:11.805Z",
     "catchRate": {
       "caught": 2,
       "total": 4
@@ -5415,8 +5415,8 @@
     "escalation": {
       "before": {
         "sentencesScreened": 215,
-        "escalatedCount": 132,
-        "escalationRate": 0.6139534883720931
+        "escalatedCount": 131,
+        "escalationRate": 0.6093023255813953
       },
       "after": {
         "sentencesScreened": 215,
@@ -5456,7 +5456,7 @@
               "hearing": "CHRG-117shrg47083"
             },
             "priorSentenceId": "CHRG-117shrg47083-s00272",
-            "msToCard": 31,
+            "msToCard": 26,
             "beatsTheAnswer": true
           },
           {
@@ -5474,7 +5474,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00441",
-            "msToCard": 32,
+            "msToCard": 28,
             "beatsTheAnswer": true
           },
           {
@@ -5492,7 +5492,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00440",
-            "msToCard": 34,
+            "msToCard": 30,
             "beatsTheAnswer": true
           },
           {
@@ -5510,7 +5510,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00640",
-            "msToCard": 21,
+            "msToCard": 17,
             "beatsTheAnswer": false
           },
           {
@@ -5528,7 +5528,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00310",
-            "msToCard": 34,
+            "msToCard": 30,
             "beatsTheAnswer": true
           },
           {
@@ -5546,7 +5546,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00572",
-            "msToCard": 31,
+            "msToCard": 25,
             "beatsTheAnswer": true
           }
         ]
@@ -26614,12 +26614,12 @@
         },
         "priorRunMetrics": {
           "sentencesScreened": 215,
-          "escalatedCount": 132,
-          "escalationRate": 0.6139534883720931,
-          "cardsTotal": 81,
+          "escalatedCount": 131,
+          "escalationRate": 0.6093023255813953,
+          "cardsTotal": 78,
           "cardsByLabel": {
-            "Consistent with the record": 69,
-            "Position changed": 12
+            "Consistent with the record": 67,
+            "Position changed": 11
           },
           "noPriorStatementCount": 2,
           "screenFailures": 0,
@@ -26639,8 +26639,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 6.160975000000008,
-              "p95": 8.396126999999979
+              "median": 5.838162999999895,
+              "p95": 6.742453999999952
             },
             "judge": {
               "median": 0,
@@ -26651,17 +26651,32 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.1338239999997768,
-              "p95": 2.77509299999997
+              "median": 1.064015000000154,
+              "p95": 1.923230999999987
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 32.36191800000006,
-              "p95": 63.67630999999983
+              "median": 28.258731000000125,
+              "p95": 56.58562499999971
             }
+          },
+          "stageTtftMs": {
+            "screen": {
+              "p50": null,
+              "p95": null
+            },
+            "judge": {
+              "p50": null,
+              "p95": null
+            }
+          },
+          "stageCompletionTokensMedian": {
+            "screen": null,
+            "judge": null,
+            "check": null
           },
           "anyQueueWait": false,
           "totalCost": 0,
@@ -26670,8 +26685,8 @@
           "costPerHearingHour": 0,
           "costPerCard": 0,
           "modelsServed": {
-            "deepseek-v4p1-flash-1214-ultrafast": 383,
-            "glm-5p3": 8
+            "deepseek-v4p1-flash-1214-ultrafast": 376,
+            "glm-5p3": 3
           },
           "modelsRequested": {
             "auto": "auto"
@@ -26680,8 +26695,8 @@
             "promptTokens": 0,
             "completionTokens": 0,
             "totalTokens": 0,
-            "calls": 391,
-            "cachedCalls": 391,
+            "calls": 379,
+            "cachedCalls": 379,
             "uncachedCalls": 0
           },
           "usageSavings": {
@@ -27117,36 +27132,51 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 7.484190999999555,
-              "p95": 9.84715499999993
+              "median": 6.83076600000004,
+              "p95": 7.569410000000062
             },
             "judge": {
-              "median": 2159,
-              "p95": 5465
+              "median": 0,
+              "p95": 0
             },
             "check": {
               "median": 0,
-              "p95": 3050
+              "p95": 0
             },
             "gate": {
-              "median": 1.5648719999880996,
-              "p95": 2.942465000000084
+              "median": 1.407959000000119,
+              "p95": 2.134172999999919
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 0.5368049999960931,
-              "p95": 1.6626160000014352
+              "median": 36.11236800000006,
+              "p95": 54.016173000000435
             }
           },
+          "stageTtftMs": {
+            "screen": {
+              "p50": null,
+              "p95": null
+            },
+            "judge": {
+              "p50": null,
+              "p95": null
+            }
+          },
+          "stageCompletionTokensMedian": {
+            "screen": null,
+            "judge": null,
+            "check": null
+          },
           "anyQueueWait": false,
-          "totalCost": 1.1781154450000002,
-          "perCallCostSum": 1.1781154450000002,
+          "totalCost": 0,
+          "perCallCostSum": 0,
           "simulatedDurationSeconds": 10442.399999999992,
-          "costPerHearingHour": 0.40615333658929015,
-          "costPerCard": 0.007906815067114095,
+          "costPerHearingHour": 0,
+          "costPerCard": 0,
           "modelsServed": {
             "deepseek-v4p1-flash-1214-ultrafast": 907,
             "glm-5p3": 7
@@ -27155,12 +27185,12 @@
             "auto": "auto"
           },
           "tokens": {
-            "promptTokens": 515407,
-            "completionTokens": 636829,
-            "totalTokens": 1152236,
+            "promptTokens": 0,
+            "completionTokens": 0,
+            "totalTokens": 0,
             "calls": 914,
-            "cachedCalls": 647,
-            "uncachedCalls": 267
+            "cachedCalls": 914,
+            "uncachedCalls": 0
           },
           "usageSavings": {
             "before": {
@@ -27595,36 +27625,51 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 6.024449000004097,
-              "p95": 8.16367100001662
+              "median": 5.4991399999998976,
+              "p95": 6.227372999999716
             },
             "judge": {
-              "median": 2319,
-              "p95": 5785
+              "median": 0,
+              "p95": 0
             },
             "check": {
               "median": 0,
-              "p95": 1040
+              "p95": 0
             },
             "gate": {
-              "median": 1.4503740000072867,
-              "p95": 2.9146860000037123
+              "median": 1.1895230000000083,
+              "p95": 1.8263959999994768
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 0.3957819999923231,
-              "p95": 13.844092999992426
+              "median": 28.1570270000002,
+              "p95": 43.61978100000033
             }
           },
+          "stageTtftMs": {
+            "screen": {
+              "p50": null,
+              "p95": null
+            },
+            "judge": {
+              "p50": null,
+              "p95": null
+            }
+          },
+          "stageCompletionTokensMedian": {
+            "screen": null,
+            "judge": null,
+            "check": null
+          },
           "anyQueueWait": false,
-          "totalCost": 0.8517852150000003,
-          "perCallCostSum": 0.8517852150000003,
+          "totalCost": 0,
+          "perCallCostSum": 0,
           "simulatedDurationSeconds": 23791.999999999967,
-          "costPerHearingHour": 0.1288847837088099,
-          "costPerCard": 0.008872762656250003,
+          "costPerHearingHour": 0,
+          "costPerCard": 0,
           "modelsServed": {
             "deepseek-v4p1-flash-1214-ultrafast": 693,
             "glm-5p3": 5
@@ -27633,12 +27678,12 @@
             "auto": "auto"
           },
           "tokens": {
-            "promptTokens": 395542,
-            "completionTokens": 458072,
-            "totalTokens": 853614,
+            "promptTokens": 0,
+            "completionTokens": 0,
+            "totalTokens": 0,
             "calls": 698,
-            "cachedCalls": 498,
-            "uncachedCalls": 200
+            "cachedCalls": 698,
+            "uncachedCalls": 0
           },
           "usageSavings": {
             "before": {
@@ -28073,36 +28118,51 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 3.397489000024507,
-              "p95": 5.173691999982111
+              "median": 3.088082000000213,
+              "p95": 3.716828999999052
             },
             "judge": {
-              "median": 2453,
-              "p95": 6801
+              "median": 0,
+              "p95": 0
             },
             "check": {
               "median": 0,
-              "p95": 5053
+              "p95": 0
             },
             "gate": {
-              "median": 1.6893289999861736,
-              "p95": 2.390769999998156
+              "median": 1.464748000000327,
+              "p95": 1.903874999999971
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 0.4967770000221208,
-              "p95": 3.523771999985911
+              "median": 17.856503000000885,
+              "p95": 27.517619000000195
             }
           },
+          "stageTtftMs": {
+            "screen": {
+              "p50": null,
+              "p95": null
+            },
+            "judge": {
+              "p50": null,
+              "p95": null
+            }
+          },
+          "stageCompletionTokensMedian": {
+            "screen": null,
+            "judge": null,
+            "check": null
+          },
           "anyQueueWait": false,
-          "totalCost": 1.1351116749999999,
-          "perCallCostSum": 1.1351116749999999,
+          "totalCost": 0,
+          "perCallCostSum": 0,
           "simulatedDurationSeconds": 12386.399999999989,
-          "costPerHearingHour": 0.32991038800620065,
-          "costPerCard": 0.008799315310077518,
+          "costPerHearingHour": 0,
+          "costPerCard": 0,
           "modelsServed": {
             "deepseek-v4p1-flash-1214-ultrafast": 777,
             "glm-5p3": 6
@@ -28111,12 +28171,12 @@
             "auto": "auto"
           },
           "tokens": {
-            "promptTokens": 475030,
-            "completionTokens": 624600,
-            "totalTokens": 1099630,
+            "promptTokens": 0,
+            "completionTokens": 0,
+            "totalTokens": 0,
             "calls": 783,
-            "cachedCalls": 526,
-            "uncachedCalls": 257
+            "cachedCalls": 783,
+            "uncachedCalls": 0
           },
           "usageSavings": {
             "before": {
@@ -28552,36 +28612,51 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 3.5119960000156425,
-              "p95": 4.004201000032481
+              "median": 3.1997300000002724,
+              "p95": 3.920635000000402
             },
             "judge": {
-              "median": 2197,
-              "p95": 5188
+              "median": 0,
+              "p95": 0
             },
             "check": {
               "median": 0,
-              "p95": 1474
+              "p95": 0
             },
             "gate": {
-              "median": 1.323517000011634,
-              "p95": 1.777801999996882
+              "median": 1.0943950000000768,
+              "p95": 1.7513999999991938
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 0.4517409999971278,
-              "p95": 20.12262300006114
+              "median": 13.991470999999365,
+              "p95": 23.64824100000078
             }
           },
+          "stageTtftMs": {
+            "screen": {
+              "p50": null,
+              "p95": null
+            },
+            "judge": {
+              "p50": null,
+              "p95": null
+            }
+          },
+          "stageCompletionTokensMedian": {
+            "screen": null,
+            "judge": null,
+            "check": null
+          },
           "anyQueueWait": false,
-          "totalCost": 0.525070525,
-          "perCallCostSum": 0.525070525,
+          "totalCost": 0,
+          "perCallCostSum": 0,
           "simulatedDurationSeconds": 10402.400000000016,
-          "costPerHearingHour": 0.1817132479043295,
-          "costPerCard": 0.009052940086206896,
+          "costPerHearingHour": 0,
+          "costPerCard": 0,
           "modelsServed": {
             "deepseek-v4p1-flash-1214-ultrafast": 440,
             "glm-5p3-flash": 1,
@@ -28591,12 +28666,12 @@
             "auto": "auto"
           },
           "tokens": {
-            "promptTokens": 259501,
-            "completionTokens": 285154,
-            "totalTokens": 544655,
+            "promptTokens": 0,
+            "completionTokens": 0,
+            "totalTokens": 0,
             "calls": 443,
-            "cachedCalls": 302,
-            "uncachedCalls": 141
+            "cachedCalls": 443,
+            "uncachedCalls": 0
           },
           "usageSavings": {
             "before": {

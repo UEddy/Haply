@@ -4,12 +4,23 @@
 const EM_DASH = "—";
 const EN_DASH = "–";
 
+const QUESTION_WORD =
+  /^(?:what|how|why|when|where|which|who|do|does|did|is|are|was|were|will|would|can|could|should|have|has)\b/i;
+
 function replaceDashes(segment: string): string {
   return segment
     // A dash between digits becomes a plain hyphen.
     .replace(/(\d)\s*[—–]\s*(\d)/g, "$1-$2")
-    // A dash with spaces or none around it between two words becomes ", ".
-    .replace(/(\S)\s*[—–]\s*(\S)/g, (_match, before: string, after: string) => `${before}, ${after}`);
+    // A dash with spaces or none around it between two words becomes ", ",
+    // or ". " with a capitalised next word when the text after it starts a question.
+    .replace(
+      /(\S)\s*[—–]\s*(\S)/g,
+      (match: string, before: string, after: string, offset: number, whole: string) => {
+        const rest = after + whole.slice(offset + match.length);
+        if (QUESTION_WORD.test(rest)) return `${before}. ${after.toUpperCase()}`;
+        return `${before}, ${after}`;
+      },
+    );
 }
 
 function protectedSpans(text: string, verbatim: string[]): [number, number][] {

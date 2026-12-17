@@ -256,7 +256,7 @@ describe("gateCard", () => {
     expect(res.ok).toBe(true);
     if (res.ok) {
       expect(res.card.followUp).toBe(
-        "On 2021-07-15 you said, 'And we think that those things are clearly temporary.' Prices rose 5-7 percent, what changed?",
+        "On 2021-07-15 you said, 'And we think that those things are clearly temporary.' Prices rose 5-7 percent. What changed?",
       );
     }
   });
@@ -389,5 +389,127 @@ describe("gateCard", () => {
     });
     expect(res.ok).toBe(false);
     if (!res.ok) expect(res.reason).toBe("no_primary_id");
+  });
+
+  it("marks a valid model follow-up with followUpSource model", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          "On 2021-07-15 you said, 'And we think that those things are clearly temporary.' What changed?",
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) expect(res.card.followUpSource).toBe("model");
+  });
+
+  it("replaces a changed follow-up that quotes a sentence not on the card", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          'On 2021-07-15 you said, "And we think that those things are clearly temporary." Earlier you said, "This sentence is definitely not anywhere on the card." What changed?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("template");
+      expect(res.card.followUp).toBe(
+        'On 2021-07-15, you told this committee: "And we think that those things are clearly temporary." Today you said: "I think it is probably a good time to retire that word and try to explain more clearly what we mean." What changed?',
+      );
+    }
+  });
+
+  it("replaces a follow-up that names Sep 28, 2021 on a Jul 15, 2021 prior", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          'On Sep 28, 2021 you said, "And we think that those things are clearly temporary." What changed?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("template");
+      expect(res.card.followUp).toContain("On 2021-07-15,");
+      expect(res.card.followUp).not.toContain("Sep 28");
+    }
+  });
+
+  it("replaces a consistent follow-up that asks what changed with the consistent template", () => {
+    const res = gateCard({
+      ...baseArgs,
+      candidates: [consistentCandidate()],
+      judge: judge({
+        relations: [{ priorSentenceId: "consistent-s1", relation: "consistent" }],
+        primaryChangedId: null,
+        primaryConsistentId: "consistent-s1",
+        reason: "Same position.",
+        followUp:
+          'On 2021-09-28 you said, "We do believe that it will." What changed in your assessment?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("template");
+      expect(res.card.followUp).toBe(
+        'On 2021-09-28, you told this committee: "We do believe that it will." Does that still hold today, and what would change it?',
+      );
+    }
+  });
+
+  it("replaces a consistent follow-up that quotes a sentence not on the card", () => {
+    const res = gateCard({
+      ...baseArgs,
+      candidates: [consistentCandidate()],
+      judge: judge({
+        relations: [{ priorSentenceId: "consistent-s1", relation: "consistent" }],
+        primaryChangedId: null,
+        primaryConsistentId: "consistent-s1",
+        reason: "Same position.",
+        followUp:
+          'On 2021-09-28 you said, "A quote that is not on the card at all." Is that still your view?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("template");
+      expect(res.card.followUp).toBe(
+        'On 2021-09-28, you told this committee: "We do believe that it will." Does that still hold today, and what would change it?',
+      );
+    }
+  });
+
+  it("uses you testified in the consistent template for a different committee", () => {
+    const otherCommitteeCorpus = makeCorpus({
+      packageId: "CHRG-117shrg52157",
+      date: "2021-09-28",
+      speaker: "powell",
+      committee: "House Financial Services",
+      sentences: [
+        { id: "consistent-s1", text: "We do believe that it will.", page: 11 },
+      ],
+    });
+    const res = gateCard({
+      ...baseArgs,
+      candidates: [consistentCandidate()],
+      priorCorpus: otherCommitteeCorpus,
+      corporaByPackage: new Map([[otherCommitteeCorpus.packageId, otherCommitteeCorpus]]),
+      judge: judge({
+        relations: [{ priorSentenceId: "consistent-s1", relation: "consistent" }],
+        primaryChangedId: null,
+        primaryConsistentId: "consistent-s1",
+        reason: "Same position.",
+        followUp:
+          'On 2021-09-28 you said, "We do believe that it will." What changed?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("template");
+      expect(res.card.followUp).toBe(
+        'On 2021-09-28, you testified: "We do believe that it will." Does that still hold today, and what would change it?',
+      );
+    }
   });
 });

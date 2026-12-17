@@ -35,7 +35,28 @@ describe("cleanModelDashes", () => {
     const quote = `So${EM}and we think that those things are clearly temporary.`;
     const followUp = `On 2021-07-15 you said, '${quote}' Prices rose 5${EN}7 percent${EM}what changed?`;
     expect(cleanModelDashes(followUp, [quote])).toBe(
-      `On 2021-07-15 you said, '${quote}' Prices rose 5-7 percent, what changed?`,
+      `On 2021-07-15 you said, '${quote}' Prices rose 5-7 percent. What changed?`,
+    );
+  });
+
+  it("ends the sentence and capitalises when the text after a dash starts a question", () => {
+    expect(cleanModelDashes(`We are done${EM}how should we proceed?`, [])).toBe(
+      "We are done. How should we proceed?",
+    );
+    expect(cleanModelDashes(`You said no ${EN} why was that?`, [])).toBe(
+      "You said no. Why was that?",
+    );
+    expect(cleanModelDashes(`He left${EM}Do you know where?`, [])).toBe(
+      "He left. Do you know where?",
+    );
+    expect(cleanModelDashes(`The test${EM}has it been met?`, [])).toBe(
+      "The test. Has it been met?",
+    );
+    expect(cleanModelDashes(`It passed${EM}what changed in your assessment?`, [])).toBe(
+      "It passed. What changed in your assessment?",
+    );
+    expect(cleanModelDashes(`It passed${EM}whatever happened next`, [])).toBe(
+      "It passed, whatever happened next",
     );
   });
 
@@ -43,7 +64,7 @@ describe("cleanModelDashes", () => {
     const quote = `prices${EM}and wages`;
     const text = `You said "${quote}" and later "${quote}"${EM}why?`;
     expect(cleanModelDashes(text, [quote])).toBe(
-      `You said "${quote}" and later "${quote}", why?`,
+      `You said "${quote}" and later "${quote}". Why?`,
     );
     expect(cleanModelDashes("No dashes here.", [quote])).toBe("No dashes here.");
   });

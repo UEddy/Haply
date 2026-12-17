@@ -16,6 +16,7 @@ import { buildTopicList, loadFlatPositions, processSentence } from "./match";
 import { runReplay } from "./replay";
 import { ensureTopicMap } from "./topics";
 import type { Card, JudgeResult, PriorCandidate } from "./gate";
+import { resolveFollowUp } from "./gate";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const corpusDir = resolve(root, "data/corpus");
@@ -675,6 +676,7 @@ async function main(): Promise<void> {
     ? (JSON.parse(readFileSync(savingsPath, "utf8")) as {
         generatedAt?: string;
         queriedAt?: string;
+        unchangedSince?: string;
         unchangedSincePrevious?: boolean;
         previousQueriedAt?: string | null;
         range?: { start: string; end: string };
@@ -1433,7 +1435,7 @@ async function main(): Promise<void> {
   lines.push(`Cached calls in this run: ${cachedCalls} of ${calls}`);
   if (calls > 0 && cachedCalls === calls) {
     lines.push(
-      "Task 005d made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.",
+      "Task 005e made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.",
     );
   }
   if (webReplayDashes) {
@@ -1609,7 +1611,7 @@ async function main(): Promise<void> {
   lines.push("## Comparison: task 004, task 004b, task 004c, task 004d, task 004e, task 005, this run");
   lines.push("");
   lines.push(
-    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005c values come from `data/evals/results.json` as it stood before this run. This run (005d) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
+    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005d values come from `data/evals/results.json` as it stood before this run. This run (005e) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
   );
   lines.push("");
   lines.push(
@@ -1620,7 +1622,7 @@ async function main(): Promise<void> {
     `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005c) | This run (005d) |");
+  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005d) | This run (005e) |");
   lines.push("|---|---|---|---|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
@@ -1643,9 +1645,11 @@ async function main(): Promise<void> {
     (x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell",
   );
   const prevNov30Changed =
-    prevNov30?.cardsByLabel?.["Position changed"] !== undefined
-      ? String(prevNov30.cardsByLabel["Position changed"])
-      : "null";
+    previousRun?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] !== undefined
+      ? String(previousRun.freshReplay.metrics.cardsByLabel["Position changed"])
+      : prevNov30?.cardsByLabel?.["Position changed"] !== undefined
+        ? String(prevNov30.cardsByLabel["Position changed"])
+        : "null";
   const prevFreshMetrics = previousRun?.freshReplay?.metrics ?? null;
   const prevTokens = previousRun?.metrics?.tokens ?? null;
   const curSynth = syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`;
@@ -1722,7 +1726,11 @@ async function main(): Promise<void> {
   );
   lines.push("");
   lines.push(
-    `Compared plainly with task 005c (p50 ${b005c.p50} ms, p95 ${b005c.p95} ms, ${b005c.cards} cards, ${b005c.changed} Position changed, catches ${b005c.catchCaught} of ${b005c.catchTotal}, synthetic ${b005c.synthCorrect} of ${b005c.synthTotal}, controls ${b005c.controlPowell} and ${b005c.controlYellen}): ${[
+    `The Position changed cards row for the Nov 30, 2021 replay counts fresh run 1 (${curChanged ?? "null"} cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts ${prevNov30?.cardsByLabel?.["Position changed"] ?? "null"} Position changed cards because it comes from the cached eval replays, not fresh run 1.`,
+  );
+  lines.push("");
+  lines.push(
+    `Compared plainly with task 005d (p50 ${b005c.p50} ms, p95 ${b005c.p95} ms, ${b005c.cards} cards, ${b005c.changed} Position changed, catches ${b005c.catchCaught} of ${b005c.catchTotal}, synthetic ${b005c.synthCorrect} of ${b005c.synthTotal}, controls ${b005c.controlPowell} and ${b005c.controlYellen}): ${[
       cmpText("p50 ms to card", b005c.p50, reportP50, true),
       cmpText("p95 ms to card", b005c.p95, reportP95, true),
       cmpText("cards on the Nov 30 fresh run 1", b005c.cards, curCards, true),
@@ -1966,9 +1974,17 @@ async function main(): Promise<void> {
     lines.push(
       `- Actual total cost: ${savingsSnapshot.totalCostUsd ?? savingsSnapshot.total?.actualTotalCost?.usd ?? "null"}`,
     );
-    if (savingsSnapshot.unchangedSincePrevious === true) {
+    const unchangedSince =
+      savingsSnapshot.unchangedSince ??
+      (savingsSnapshot.unchangedSincePrevious === true
+        ? savingsSnapshot.previousQueriedAt ??
+          savingsSnapshot.queriedAt ??
+          savingsSnapshot.generatedAt ??
+          null
+        : null);
+    if (unchangedSince) {
       lines.push(
-        `- The figure has not moved since the previous read${savingsSnapshot.previousQueriedAt ? ` at ${savingsSnapshot.previousQueriedAt}` : ""}; the Usage Savings API can lag.`,
+        `- The figure is unchanged since ${unchangedSince}; the Usage Savings API can lag.`,
       );
     } else if (savingsSnapshot.previousQueriedAt) {
       lines.push(`- Previous read: ${savingsSnapshot.previousQueriedAt}`);
@@ -2130,6 +2146,24 @@ async function main(): Promise<void> {
     lines.push("");
     lines.push(`### Position changed cards (${freshChanged.length})`);
     lines.push("");
+    const reportFollowUp = (e: ReplayEvent): string => {
+      const c = e.card!;
+      return resolveFollowUp({
+        label: c.label,
+        prior: {
+          text: c.prior.text,
+          date: c.prior.date,
+          committee: corporaByPackage.get(c.prior.hearing)?.committee ?? null,
+        },
+        current: {
+          text: c.current.text,
+          date: c.current.date,
+          committee: corporaByPackage.get(c.current.hearing)?.committee ?? null,
+        },
+        latestConsistentText: c.latestConsistent?.text ?? null,
+        modelFollowUp: c.followUp,
+      }).followUp;
+    };
     for (const e of freshChanged) {
       const c = e.card!;
       lines.push(
@@ -2144,7 +2178,50 @@ async function main(): Promise<void> {
       lines.push(
         `  \`msToCard\`: ${rms(e.msToCard)}; \`msToCardWork\`: ${rms(e.msToCardWork ?? e.msToCard)}; ${checkBits}`,
       );
-      lines.push(`  Follow-up: "${c.followUp}"`);
+      lines.push(`  Follow-up: "${reportFollowUp(e)}"`);
+    }
+    const followUpSwitches: {
+      sentenceId: string;
+      label: string;
+      rules: string[];
+    }[] = [];
+    const freshCardEvents = freshEvents.filter((e) => e.card !== null);
+    for (const e of freshCardEvents) {
+      const c = e.card!;
+      const outcome = resolveFollowUp({
+        label: c.label,
+        prior: {
+          text: c.prior.text,
+          date: c.prior.date,
+          committee: corporaByPackage.get(c.prior.hearing)?.committee ?? null,
+        },
+        current: {
+          text: c.current.text,
+          date: c.current.date,
+          committee: corporaByPackage.get(c.current.hearing)?.committee ?? null,
+        },
+        latestConsistentText: c.latestConsistent?.text ?? null,
+        modelFollowUp: c.followUp,
+      });
+      if (outcome.followUpSource === "template") {
+        followUpSwitches.push({
+          sentenceId: e.sentenceId,
+          label: c.label,
+          rules: outcome.failedRules,
+        });
+      }
+    }
+    lines.push("");
+    lines.push(
+      `### Follow-up check (${followUpSwitches.length} of ${freshCardEvents.length} cards switched to the template)`,
+    );
+    lines.push("");
+    if (followUpSwitches.length === 0) {
+      lines.push("- None.");
+    } else {
+      for (const s of followUpSwitches) {
+        lines.push(`- ${s.sentenceId} (${s.label}): ${s.rules.join(", ")}`);
+      }
     }
     if (previousFreshFile) {
       const oldChanged = previousFreshFile.events.filter(
