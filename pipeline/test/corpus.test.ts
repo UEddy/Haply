@@ -1,8 +1,9 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { findVerbatim, type Corpus } from "../src/verify";
+import { QUOTE_CASES } from "../src/quotes";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -14,64 +15,7 @@ function loadCorpus(packageId: string): Corpus {
 
 const norm = (s: string) => s.replace(/\s+/g, " ").trim();
 
-const cases: Array<{
-  n: number;
-  packageId: string;
-  date: string;
-  speaker: string;
-  quote: string;
-  page: number;
-}> = [
-  {
-    n: 1,
-    packageId: "CHRG-117shrg48918",
-    date: "2021-07-15",
-    speaker: "powell",
-    quote: "we think that those things are clearly temporary",
-    page: 24,
-  },
-  {
-    n: 2,
-    packageId: "CHRG-117shrg52248",
-    date: "2021-11-30",
-    speaker: "powell",
-    quote: "it is probably a good time to retire that word",
-    page: 11,
-  },
-  {
-    n: 3,
-    packageId: "CHRG-117shrg47083",
-    date: "2021-03-24",
-    speaker: "powell",
-    quote: "We expect that they will be transitory or temporary.",
-    page: 16,
-  },
-  {
-    n: 4,
-    packageId: "CHRG-117shrg44741",
-    date: "2021-02-23",
-    speaker: "powell",
-    quote:
-      "I really do not expect that we will be in a situation where inflation rises to troubling levels.",
-    page: 18,
-  },
-  {
-    n: 5,
-    packageId: "CHRG-117shrg55794",
-    date: "2022-06-22",
-    speaker: "powell",
-    quote: "Inflation has obviously surprised to the upside over the past year",
-    page: 7,
-  },
-  {
-    n: 6,
-    packageId: "CHRG-117shrg51633",
-    date: "2021-06-16",
-    speaker: "yellen",
-    quote: "this bout is temporary",
-    page: 16,
-  },
-];
+const cases = QUOTE_CASES;
 
 describe("sworn-record corpus", () => {
   for (const c of cases) {
@@ -128,6 +72,38 @@ describe("sworn-record corpus", () => {
         const turn = turns.get(s.turnId)!;
         expect(turn.text.slice(s.start, s.end)).toBe(s.text);
       }
+    }
+  });
+
+  it("no spoken or written-answer turn starts with a question marker", () => {
+    for (const file of readdirSync(resolve(root, "data/corpus"))) {
+      if (!file.endsWith(".json")) continue;
+      const corpus: Corpus = JSON.parse(
+        readFileSync(resolve(root, "data/corpus", file), "utf8"),
+      );
+      for (const turn of corpus.turns) {
+        if (turn.kind !== "spoken" && turn.kind !== "written-answer") continue;
+        expect(
+          /^(?:Q\.|Question\.)/.test(turn.text.trim()),
+          `${corpus.packageId} ${turn.id} starts with a question marker`,
+        ).toBe(false);
+      }
+    }
+  });
+
+  it("every hearing with a written-questions section has written-question turns", () => {
+    const withWrittenQuestions = [
+      "CHRG-117shrg44741",
+      "CHRG-117shrg47083",
+      "CHRG-117shrg48918",
+      "CHRG-117shrg51633",
+      "CHRG-117shrg52248",
+      "CHRG-117shrg55411",
+    ];
+    for (const packageId of withWrittenQuestions) {
+      const corpus = loadCorpus(packageId);
+      const questions = corpus.turns.filter((t) => t.kind === "written-question");
+      expect(questions.length, `${packageId} has no written-question turns`).toBeGreaterThan(0);
     }
   });
 });

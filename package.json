@@ -8,6 +8,7 @@
   ],
   "scripts": {
     "corpus": "npm run fetch -w pipeline && npm run parse -w pipeline && npm run summary -w pipeline",
-    "test": "npm test -w pipeline"
+    "test": "npm test -w pipeline",
+    "audit": "npm run audit -w pipeline"
   }
 }

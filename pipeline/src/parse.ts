@@ -501,6 +501,37 @@ function findKnownSpeakerInHeading(
   return null;
 }
 
+function resolveNamedPerson(raw: string, knownIds: Set<string>): string | null {
+  const stripped = raw
+    .replace(/\b(?:HON|SENATOR|CHAIRMAN|CHAIRWOMAN|CHAIR|RANKING\s+MEMBER|MR|MRS|MS|DR)\.?/gi, " ")
+    .trim();
+  const tokens = (stripped.match(/[A-Za-z]+/g) ?? []).filter((t) => t.length > 1);
+  if (tokens.length === 0) return null;
+  for (let k = 1; k <= tokens.length; k++) {
+    const candidate = canonicalId(tokens.slice(tokens.length - k).join(" "));
+    if (KNOWN_SURNAMES[candidate]) return KNOWN_SURNAMES[candidate];
+    if (knownIds.has(candidate)) return candidate;
+  }
+  return canonicalId(tokens[tokens.length - 1]) || null;
+}
+
+function writtenHeadingStyle(trimmed: string): "banking" | "finance" | null {
+  if (/^RESPONSES TO WRITTEN QUESTIONS\b/i.test(trimmed)) return "banking";
+  if (/^QUESTIONS? SUBMITTED BY\b/i.test(trimmed)) return "finance";
+  return null;
+}
+
+interface WrittenLine {
+  text: string;
+  page: number;
+}
+
+interface WrittenSection {
+  style: "banking" | "finance";
+  headingLines: string[];
+  content: WrittenLine[];
+}
+
 export function parsePdf(
   pdfPath: string,
   hearing: ManifestHearing,
@@ -565,9 +596,14 @@ export function parsePdf(
   let kind: Turn["kind"] = "spoken";
   let currentSpoken: TurnBuilder | null = null;
   let currentPrepared: TurnBuilder | null = null;
+  let currentWritten: WrittenSection | null = null;
   let headingMode: "spoken" | "prepared" | null = null;
   const knownIds = new Set<string>();
   const witnessIds = new Set<string>();
+  const financeWitnessMatch = raw.match(
+    /QUESTIONS SUBMITTED FOR THE RECORD TO HON\.\s+([^\n]+)/i,
+  );
+  const financeWitnessRaw = financeWitnessMatch ? financeWitnessMatch[1].trim() : "";
 
   const flushSpoken = () => {
     if (currentSpoken) {
@@ -602,6 +638,126 @@ export function parsePdf(
     }
   };
 
+  const flushWritten = () => {
+    if (!currentWritten) return;
+    const ws = currentWritten;
+    currentWritten = null;
+    const headingText = ws.headingLines.join(" ").replace(/\s+/g, " ").trim();
+
+    let senatorRaw = "";
+    let witnessRaw = "";
+    if (ws.style === "banking") {
+      const rest = headingText.replace(/^RESPONSES TO WRITTEN QUESTIONS(?:\s+OF)?\s*/i, "");
+      const fromMatch = rest.match(/^(.*?)\s+FROM\s+(.+)$/i);
+      if (fromMatch) {
+        senatorRaw = fromMatch[1].trim();
+        witnessRaw = fromMatch[2].trim();
+      } else {
+        senatorRaw = rest.trim();
+      }
+    } else {
+      senatorRaw = headingText
+        .replace(/^QUESTIONS?\s+SUBMITTED\s+BY\s*/i, "")
+        .replace(/^HON\.?\s*/i, "")
+        .trim();
+      witnessRaw = financeWitnessRaw;
+    }
+
+    const senatorId = resolveNamedPerson(senatorRaw, knownIds) ?? "unknown";
+    let witnessId = resolveNamedPerson(witnessRaw, knownIds);
+    if (!witnessId && witnessIds.size === 1) witnessId = [...witnessIds][0];
+    if (!witnessId) witnessId = "unknown";
+    const senatorRole = /CHAIRMAN|CHAIRWOMAN/i.test(senatorRaw)
+      ? "Chairman"
+      : senatorRaw
+        ? "Senator"
+        : "Member";
+    const witnessRole = ALIAS_ROLES[witnessId] ?? "Record material";
+
+    interface Segment {
+      type: "question" | "answer";
+      number?: number;
+      lines: WrittenLine[];
+    }
+    const preamble: WrittenLine[] = [];
+    const segments: Segment[] = [];
+    let valid = true;
+    for (const cl of ws.content) {
+      let marker: { type: "question" | "answer"; number?: number; rest: string } | null = null;
+      if (ws.style === "banking") {
+        const m = cl.text.match(/^(Q|A)\.(\d+)\.\s*(.*)$/);
+        if (m) {
+          marker = {
+            type: m[1] === "Q" ? "question" : "answer",
+            number: Number(m[2]),
+            rest: m[3] ?? "",
+          };
+        }
+      } else {
+        const m = cl.text.match(/^(Question|Answer)\.\s*(.*)$/);
+        if (m) {
+          marker = {
+            type: m[1] === "Question" ? "question" : "answer",
+            rest: m[2] ?? "",
+          };
+        }
+      }
+      if (marker) {
+        const expected = segments.length % 2 === 0 ? "question" : "answer";
+        if (marker.type !== expected) valid = false;
+        segments.push({
+          type: marker.type,
+          number: marker.number,
+          lines: marker.rest ? [{ text: marker.rest, page: cl.page }] : [],
+        });
+      } else if (segments.length === 0) {
+        preamble.push(cl);
+      } else {
+        segments[segments.length - 1].lines.push(cl);
+      }
+    }
+    if (segments.length === 0 || segments[segments.length - 1].type !== "answer") {
+      valid = false;
+    }
+    if (valid) {
+      for (let i = 0; i < segments.length; i += 2) {
+        const q = segments[i];
+        const a = segments[i + 1];
+        if (q.number !== undefined && a.number !== undefined && q.number !== a.number) {
+          valid = false;
+          break;
+        }
+      }
+    }
+
+    if (valid) {
+      let first = true;
+      for (const seg of segments) {
+        const isQuestion = seg.type === "question";
+        const b = newBuilder(
+          isQuestion
+            ? senatorRaw || "Written question"
+            : witnessRaw || "Written answer",
+          isQuestion ? senatorId : witnessId,
+          isQuestion ? senatorRole : witnessRole,
+          isQuestion ? "written-question" : "written-answer",
+        );
+        const lines = first ? [...preamble, ...seg.lines] : seg.lines;
+        first = false;
+        for (const l of lines) appendLine(b, l.text, l.page, hyphenSet);
+        if (b.text.length > 0) builders.push(b);
+      }
+      knownIds.add(senatorId);
+      knownIds.add(witnessId);
+      return;
+    }
+
+    // A section whose markers do not split cleanly stays as one prepared turn.
+    const fallback = newBuilder(headingText, witnessId, witnessRole, "prepared");
+    for (const l of ws.content) appendLine(fallback, l.text, l.page, hyphenSet);
+    if (fallback.text.length > 0) builders.push(fallback);
+  };
+
   for (let pi = transcriptStart; pi < cleaned.length; pi++) {
     const p = cleaned[pi];
     for (const line of p.lines) {
@@ -611,12 +767,39 @@ export function parsePdf(
       if (isPreparedHeading(trimmed)) {
         flushSpoken();
         flushPrepared();
+        flushWritten();
         kind = "prepared";
         headingMode = "prepared";
+        const style = writtenHeadingStyle(trimmed);
+        if (style) {
+          currentWritten = {
+            style,
+            headingLines: [trimmed],
+            content: [],
+          };
+          continue;
+        }
         const speaker = findKnownSpeakerInHeading(trimmed, knownIds) ?? "unknown";
         const role = ALIAS_ROLES[speaker] ?? "Record material";
         currentPrepared = newBuilder(trimmed, speaker, role, "prepared");
         currentPrepared.headingLines.push(trimmed);
+        continue;
+      }
+
+      if (currentWritten) {
+        const ws = currentWritten;
+        if (
+          ws.style === "banking" &&
+          ws.content.length === 0 &&
+          ws.headingLines.length < 3 &&
+          !/\bFROM\s+/i.test(ws.headingLines.join(" ")) &&
+          /\bFROM\s+[A-Z]/i.test(trimmed) &&
+          isHeadingLike(trimmed)
+        ) {
+          ws.headingLines.push(trimmed);
+          continue;
+        }
+        ws.content.push({ text: trimmed, page: p.page });
         continue;
       }
 
@@ -660,6 +843,7 @@ export function parsePdf(
   }
   flushSpoken();
   flushPrepared();
+  flushWritten();
 
   const turns: Turn[] = [];
   const sentences: Sentence[] = [];

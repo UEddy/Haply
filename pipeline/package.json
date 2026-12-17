@@ -7,7 +7,8 @@
     "fetch": "tsx src/fetch.ts",
     "parse": "tsx src/parse.ts",
     "summary": "tsx src/summary.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "audit": "tsx src/audit.ts"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
