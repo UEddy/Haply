@@ -18,13 +18,14 @@ const codingModels = [
   { model: "glm-5p3", messages: 23 },
 ];
 
-const mainDefaults: MainProps = { draft: true, clip: null, clipStart: 2, recording: null, codingModels };
+// cold.mp4 is cut at render time by .github/workflows/video.yml; "I think it's probably" starts 0.46 s in.
+const mainDefaults: MainProps = { draft: true, clip: "clips/cold.mp4", clipStart: 0.46, recording: null, codingModels };
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Haply" component={Main} durationInFrames={MAIN_LEN} defaultProps={mainDefaults} {...size} />
     <Folder name="Scenes">
-      <Composition id="ColdOpen" component={ColdOpen} durationInFrames={COLD_LEN} defaultProps={{ clip: null, clipStart: 2 }} {...size} />
+      <Composition id="ColdOpen" component={ColdOpen} durationInFrames={COLD_LEN} defaultProps={{ clip: "clips/cold.mp4", clipStart: 0.46 }} {...size} />
       <Composition id="Problem" component={Problem} durationInFrames={PROBLEM_LEN} {...size} />
       <Composition id="Built" component={Built} durationInFrames={BUILT_LEN} {...size} />
       <Composition

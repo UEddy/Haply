@@ -4,9 +4,9 @@ import { AbsoluteFill, staticFile } from "remotion";
 import { C, mono, s } from "../theme";
 import { Slip } from "../ui/Slip";
 
-export const COLD_LEN = s(10);
+export const COLD_LEN = s(8);
 
-// The first 10 seconds: Powell, in the Senate's own footage, retires the word; the slip lands beside him.
+// The first 8 seconds: Powell, in the Senate's own footage, retires the word; the slip lands beside him.
 // clipStart is where "retire that word" begins inside the clip (seconds), found from the transcription run.
 export const ColdOpen: React.FC<{ clip: string | null; clipStart: number }> = ({ clip, clipStart }) => (
   <AbsoluteFill style={{ background: C.ink }}>
@@ -21,7 +21,7 @@ export const ColdOpen: React.FC<{ clip: string | null; clipStart: number }> = ({
       Video: U.S. Senate Committee on Banking, Housing, and Urban Affairs. Nov 30, 2021.
     </div>
     <div style={{ position: "absolute", right: 80, top: 110 }}>
-      <Slip start={s(clipStart + 2.5)} width={720} />
+      <Slip start={s(clipStart + 2.2)} width={720} />
     </div>
   </AbsoluteFill>
 );

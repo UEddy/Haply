@@ -4,7 +4,7 @@ Read it in your own voice (the rules ban AI voiceovers; any language is allowed)
 Numbers in {braces} get filled in from the final eval report before you record.
 Lines in [brackets] are what is on screen, not spoken.
 
-## 0:00 Cold open (about 10 s)
+## 0:00 Cold open (about 8 s)
 [Senate Banking video, Nov 30, 2021. Powell: "I think it is probably a good time to retire that word." The Haply card slides in beside him with his Jul 15, 2021 words, "clearly temporary", page 24.]
 [No voice from you here; Powell's own audio plays.]
 

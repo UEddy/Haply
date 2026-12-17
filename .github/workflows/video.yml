@@ -35,7 +35,20 @@ jobs:
           node-version: 22
       - name: Install
         working-directory: video
-        run: npm ci
+        run: |
+          npm ci
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install --quiet "yt-dlp==2026.12.12"
+      - name: Fetch the Senate clip
+        working-directory: video
+        run: |
+          # Nov 30, 2021 Senate Banking hearing, the committee's own video (U.S. government work).
+          # 2955.4 s to 2962.6 s is Powell: "I think it's probably a good time to retire that word..."
+          # (timestamps from the media workflow's transcription run 50027643803).
+          mkdir -p public/clips
+          yt-dlp -f "best[height<=720]/best" --download-sections "*2955.4-2962.6" --force-keyframes-at-cuts \
+            -o "public/clips/cold.%(ext)s" "https://www.senate.gov/isvp/?comm=banking&type=live&filename=banking113021"
+          ffprobe -hide_banner public/clips/cold.mp4 2>&1 | tail -4
       - name: Stills
         if: ${{ inputs.stills != '' }}
         working-directory: video
