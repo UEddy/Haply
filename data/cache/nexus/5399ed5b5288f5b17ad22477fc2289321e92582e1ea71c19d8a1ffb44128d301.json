@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00575\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00289\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns the Fed's inability to affect supply-side conditions; none of the earlier statements makes the same claim or conflicts with it.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2044,
+    "completionTokens": 1919,
+    "totalTokens": 3963,
+    "cost": 0.003645,
+    "finishReason": "stop"
+  }
+}

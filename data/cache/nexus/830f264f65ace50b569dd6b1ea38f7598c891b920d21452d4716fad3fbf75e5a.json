@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00776\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00775\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00954\",\"reason\":\"The current statement repeats Yellen's earlier claim that paid leave and affordable child care distinguish the U.S. from countries with higher women's labor force participation.\",\"followUp\":\"On 2021-03-24, you testified, \\\"What stands out is paid leave and affordable child care as to things that distinguish the United States from those countries.\\\" How does that earlier assessment inform your statement today that lack of public support for childcare and paid family leave is one reason U.S. women's labor force participation fell short?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2228,
+    "completionTokens": 1770,
+    "totalTokens": 3998,
+    "cost": 0.0034904999999999997,
+    "finishReason": "stop"
+  }
+}

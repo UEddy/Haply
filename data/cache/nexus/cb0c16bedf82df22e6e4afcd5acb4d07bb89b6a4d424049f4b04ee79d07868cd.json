@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00297\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00690\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00297\",\"reason\":\"The current statement is consistent with Powell's earlier statement that immigration accounted for a significant part of workforce growth; the other candidates are only loosely related or about different labor-market issues.\",\"followUp\":\"On 2021-07-15 you said, 'And you know, in recent years, immigration has been a significant part of—counted for a significant part of growth in the workforce.' How does that bear on your statement today that lower immigration is definitely part of the story of the labor shortage?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1961,
+    "completionTokens": 1965,
+    "totalTokens": 3926,
+    "cost": 0.003682875,
+    "finishReason": "stop"
+  }
+}

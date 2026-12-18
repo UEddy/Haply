@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00373\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00199\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00222\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00420\",\"primaryConsistentId\":\"CHRG-117shrg52248-s00373\",\"reason\":\"The current sentence matches Powell's Nov. 30 statement that the risk of more persistent inflation has risen, but conflicts with his earlier expectation that inflation effects would not be persistent.\",\"followUp\":\"On 2021-03-24 you said, 'We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.' Given today's statement that the risks of higher inflation have moved up more persistent, what changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1883,
+    "completionTokens": 5241,
+    "totalTokens": 7124,
+    "cost": 0.008567625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"small business relief\", \"diversity and inclusion\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 534,
+    "completionTokens": 392,
+    "totalTokens": 926,
+    "cost": 0.00076326,
+    "finishReason": "stop"
+  }
+}

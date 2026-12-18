@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"wage growth\",\n    \"claim\": \"Wages are rising significantly, especially at the lower end, and he welcomes wage growth as a source of rising incomes.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00190\", \"CHRG-117hhrg46301-s00191\", \"CHRG-117hhrg46301-s00192\", \"CHRG-117hhrg46301-s00193\"]\n  },\n  {\n    \"topic\": \"wage inflation risk\",\n    \"claim\": \"Current wage growth is not rising at a troubling rate that would tend to spark higher inflation, but it is being watched carefully.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00194\"]\n  },\n  {\n    \"topic\": \"economic recovery\",\n    \"claim\": \"The U.S. recovery is the strongest and most advanced among the largest economies, partly due to stronger fiscal support.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00195\", \"CHRG-117hhrg46301-s00196\", \"CHRG-117hhrg46301-s00197\"]\n  },\n  {\n    \"topic\": \"inflation drivers\",\n    \"claim\": \"The inflation being observed remains clearly connected to pandemic-related factors.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00198\"]\n  },\n  {\n    \"topic\": \"inflation risk\",\n    \"claim\": \"Inflation has spread more broadly in the economy, and the risk of persistent higher inflation has clearly risen.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00199\"]\n  },\n  {\n    \"topic\": \"monetary policy\",\n    \"claim\": \"Policy has adapted to the increased inflation risk and will continue to adapt.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00200\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 601,
+    "completionTokens": 812,
+    "totalTokens": 1413,
+    "cost": 0.0014433749999999998,
+    "finishReason": "stop"
+  }
+}

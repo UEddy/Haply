@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"specific guidance participation\",\n    \"claim\": \"The Federal Reserve does not expect to join the specific guidance at this time, though it expects to do so eventually.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00672\",\n      \"CHRG-117hhrg46301-s00675\"\n    ]\n  },\n  {\n    \"topic\": \"occ coordination\",\n    \"claim\": \"The Federal Reserve is closely tracking the matter and is in discussions with the OCC.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00673\"\n    ]\n  },\n  {\n    \"topic\": \"interagency guidance\",\n    \"claim\": \"The Federal Reserve intends to provide guidance and supports consistent or ideally identical guidance across agencies.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00674\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 341,
+    "completionTokens": 647,
+    "totalTokens": 988,
+    "cost": 0.001098375,
+    "finishReason": "stop"
+  }
+}

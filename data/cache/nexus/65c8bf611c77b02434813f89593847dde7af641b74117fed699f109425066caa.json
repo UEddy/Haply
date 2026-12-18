@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"fragile\",\"currentPhrase\":\"strong\",\"reason\":\"The earlier statement characterizes the recovery as fragile, while the current statement characterizes it as strong and remarkable, revising the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 786,
+    "completionTokens": 582,
+    "totalTokens": 1368,
+    "cost": 0.00116775,
+    "finishReason": "stop"
+  }
+}

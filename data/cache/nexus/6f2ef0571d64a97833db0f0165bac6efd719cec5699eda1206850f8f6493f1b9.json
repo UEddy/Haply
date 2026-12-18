@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00176\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01028\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01029\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00176\",\"reason\":\"The current sentence is consistent with Powell's 2021-11-30 statement that fiscal policy continues to support aggregate demand, while adding that the stimulus is declining and will become a headwind next year; the other candidates concern different aspects or earlier periods.\",\"followUp\":\"On 2021-11-30 you said, 'Fiscal and monetary policy and the healthy financial positions of households and businesses continue to support aggregate demand.' How does that square with your statement today that the stimulative aspect of fiscal policy is declining and will turn into a headwind next year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1872,
+    "completionTokens": 7035,
+    "totalTokens": 8907,
+    "cost": 0.011254499999999999,
+    "finishReason": "stop"
+  }
+}

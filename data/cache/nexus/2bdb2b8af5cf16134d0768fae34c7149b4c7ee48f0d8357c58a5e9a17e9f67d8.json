@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"global inflation drivers\",\n    \"claim\": \"A common factor behind inflation worldwide is the reopening of the economy.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00475\"]\n  },\n  {\n    \"topic\": \"supply-side constraints\",\n    \"claim\": \"COVID continues to impose supply-side constraints, so demand runs up against hard constraints in a way unusual for market economies.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00476\"]\n  },\n  {\n    \"topic\": \"global inflation\",\n    \"claim\": \"High inflation is being seen everywhere.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00476\"]\n  },\n  {\n    \"topic\": \"cross-country inflation variation\",\n    \"claim\": \"Many inflation features seen in the United States are also present elsewhere, but countries experience them to different degrees.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00477\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 348,
+    "completionTokens": 593,
+    "totalTokens": 941,
+    "cost": 0.00102,
+    "finishReason": "stop"
+  }
+}

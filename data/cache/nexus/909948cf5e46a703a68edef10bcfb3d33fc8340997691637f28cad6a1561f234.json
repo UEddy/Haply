@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00379\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00188\",\"reason\":\"The current sentence repeats Powell's 2021-11-30 expectation that forecasters see inflation falling as supply-demand imbalances abate, with no clear conflict with earlier statements.\",\"followUp\":\"On 2021-11-30 you said, 'Most forecasters, including at the Fed, continue to expect that inflation will move down significantly over the next year as supply and demand imbalances abate.' What specifically leads you to expect supply chains to untangle and inflation to come down, and what would change that view?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2170,
+    "completionTokens": 4717,
+    "totalTokens": 6887,
+    "cost": 0.007889249999999999,
+    "finishReason": "stop"
+  }
+}

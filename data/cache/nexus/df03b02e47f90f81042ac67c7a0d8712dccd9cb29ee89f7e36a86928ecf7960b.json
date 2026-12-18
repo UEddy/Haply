@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"climate financial risk\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 478,
+    "completionTokens": 312,
+    "totalTokens": 790,
+    "cost": 0.00064725,
+    "finishReason": "stop"
+  }
+}

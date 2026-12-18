@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00511\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00340\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00511\",\"reason\":\"The current expectation that inflation will peak and begin to decline in 2022 aligns with Powell's earlier own/baseline expectations that inflation would decline over the next year; the other candidates concern different topics or different forecasters.\",\"followUp\":\"On 2021-12-01 you said, 'Our forecast—and that of many, I would say almost all forecasters—does expect that inflation will be coming down meaningfully in the second half of next year.' How does that compare with your expectation today that inflation will peak and begin to come down this year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1890,
+    "completionTokens": 4388,
+    "totalTokens": 6278,
+    "cost": 0.0072907499999999995,
+    "finishReason": "stop"
+  }
+}

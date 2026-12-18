@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"debt monetization\",\n    \"claim\": \"The Federal Reserve does not intend to monetize debt by purchasing and holding it.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00715\", \"CHRG-117hhrg47131-s00717\"]\n  },\n  {\n    \"topic\": \"balance sheet reduction\",\n    \"claim\": \"The Federal Reserve is about to begin shrinking its balance sheet and will return it to its pre-pandemic size relative to the economy.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00716\"]\n  },\n  {\n    \"topic\": \"asset purchase purpose\",\n    \"claim\": \"The Federal Reserve purchases longer-term securities to lower longer-term interest rates and support economic activity.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00718\"]\n  },\n  {\n    \"topic\": \"inflation source\",\n    \"claim\": \"The Federal Reserve does not view its securities purchases as the source of inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00719\"]\n  },\n  {\n    \"topic\": \"inflation policy commitment\",\n    \"claim\": \"Inflation is far too high, and the Federal Reserve is committed to using its tools to bring it down.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00719\"]\n  },\n  {\n    \"topic\": \"inflation causes\",\n    \"claim\": \"Inflation is driven by very high demand, especially in goods, from pandemic-related spending shifts and by unforeseen supply constraints including supply chains and labor.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00720\"]\n  },\n  {\n    \"topic\": \"inflation characterization\",\n    \"claim\": \"Current inflation is different from past inflation episodes, and the Federal Reserve will address it.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00721\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 526,
+    "completionTokens": 2079,
+    "totalTokens": 2605,
+    "cost": 0.0033157499999999997,
+    "finishReason": "stop"
+  }
+}

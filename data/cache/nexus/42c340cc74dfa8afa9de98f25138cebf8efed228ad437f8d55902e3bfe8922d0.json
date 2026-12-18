@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00348\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00824\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00854\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01180\",\"reason\":\"The current sentence echoes Candidate 1's claim that infrastructure investment will raise supply-side capacity and lower inflationary pressures over time; the other candidates address different subjects.\",\"followUp\":\"On 2021-11-30, you said, 'I think over time the infrastructure bill will increase the efficiency of our economy, modernize our ports, our rails, improve our roads and bridges, and enhance the potential output of the economy, raise our ability to supply goods and services efficiently, and in that sense over time will lower inflationary pressures.' How does that assessment inform your current claim that the plan will improve the supply side and mitigate ongoing inflationary pressures?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2383,
+    "completionTokens": 1546,
+    "totalTokens": 3929,
+    "cost": 0.0031685249999999997,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00178\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00138\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00191\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00132\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01177\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00140\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00975\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01064\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00547\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00178\", \"reason\": \"The current sentence repeats verbatim Powell's most recent prior characterization that labor market conditions have continued to improve, with no conflict with any earlier statement.\", \"followUp\": \"On 2021-11-30 you stated, \\\"As with overall economic activity, conditions in the labor market have continued to improve\\\" — given the Delta variant's earlier slowdown, what specific evidence now convinces you that this improvement is durable and not vulnerable to future variant-driven setbacks?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1906,
+    "completionTokens": 1034,
+    "totalTokens": 2940,
+    "cost": 0.00713706,
+    "finishReason": "stop"
+  }
+}

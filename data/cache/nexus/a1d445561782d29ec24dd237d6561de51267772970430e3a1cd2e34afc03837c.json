@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"inflation policy\", \"supply chains\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 395,
+    "completionTokens": 287,
+    "totalTokens": 682,
+    "cost": 0.0005786249999999999,
+    "finishReason": "stop"
+  }
+}

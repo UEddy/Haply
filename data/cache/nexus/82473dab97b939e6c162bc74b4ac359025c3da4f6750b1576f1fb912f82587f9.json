@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"bank capital and liquidity\",\n    \"claim\": \"U.S. banks have capital and liquidity levels at multi-decade highs, so a lack of capital is not currently a threat.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00327\", \"CHRG-117hhrg47131-s00328\"]\n  },\n  {\n    \"topic\": \"cybersecurity risk\",\n    \"claim\": \"Cybersecurity is a major issue for private financial institutions and receives substantial attention from them and regulators.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00330\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 382,
+    "completionTokens": 430,
+    "totalTokens": 812,
+    "cost": 0.0007882499999999999,
+    "finishReason": "stop"
+  }
+}

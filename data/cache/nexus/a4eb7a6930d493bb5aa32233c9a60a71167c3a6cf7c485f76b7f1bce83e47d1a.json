@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"community reinvestment act\",\n    \"claim\": \"Powell states that the issue is a focus of the Community Reinvestment Act and of the proposal the agency intends to strengthen.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00964\"]\n  },\n  {\n    \"topic\": \"cra assessments\",\n    \"claim\": \"Powell says community presence and service are important and are considered in CRA assessments.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00966\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 329,
+    "completionTokens": 1275,
+    "totalTokens": 1604,
+    "cost": 0.002035875,
+    "finishReason": "stop"
+  }
+}

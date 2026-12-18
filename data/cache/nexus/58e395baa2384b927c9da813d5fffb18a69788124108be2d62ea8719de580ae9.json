@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00404\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00681\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00476\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00272\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01212\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00297\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00310\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00405\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00399\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00251\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg48918-s00399\",\n  \"reason\": \"The current statement reiterates that housing prices reflect both supply constraints and demand, matching earlier housing-market statements; the other candidates concern different subjects.\",\n  \"followUp\": \"In your testimony on 2021-07-15, you said, \\\"And there—as I mentioned, there are a number of factors at work there, both demand and supply.\\\" Today you listed lot, material, and labor difficulties plus very high demand. Do you still see both demand and supply factors at work in housing prices?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2009,
+    "completionTokens": 3835,
+    "totalTokens": 5844,
+    "cost": 0.0065058749999999995,
+    "finishReason": "stop"
+  }
+}

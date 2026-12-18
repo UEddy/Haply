@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"privacy and payment tracking\",\n    \"claim\": \"A balance must be struck between privacy and the ability of law enforcement and national security to track payments.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01382\"]\n  },\n  {\n    \"topic\": \"cryptocurrency enforcement\",\n    \"claim\": \"Cryptocurrencies should not be tolerated to the extent they enable evasion of law enforcement and national security concerns.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01383\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 343,
+    "completionTokens": 346,
+    "totalTokens": 689,
+    "cost": 0.000647625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00215\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01028\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00924\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00652\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00639\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00920\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00628\",\"reason\":\"The current refusal to comment on particular aspects of a specific bill matches Powell's earlier statement that it is not appropriate for the Fed to play a role in fiscal discussions about particular provisions in particular laws.\",\"followUp\":\"On 2021-02-23, you said: 'As I have said since the December press conference, I think, on every public occasion when I have been asked about it, I have said that it is not appropriate for the Fed to be playing a role in these fiscal discussions about particular provisions in particular laws.' Does your refusal today to comment on particular aspects of this bill reflect that same principle?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1957,
+    "completionTokens": 3865,
+    "totalTokens": 5822,
+    "cost": 0.006531375,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"time horizon\",\n    \"claim\": \"Considers the prior point correct primarily over a medium- to longer-term horizon.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00158\"]\n  },\n  {\n    \"topic\": \"inflation and monetary policy\",\n    \"claim\": \"The Fed conducts monetary policy and views inflation as largely a monetary phenomenon.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00159\"]\n  },\n  {\n    \"topic\": \"fed tools\",\n    \"claim\": \"The Fed's tools can be used to address inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00160\"]\n  },\n  {\n    \"topic\": \"productive capacity\",\n    \"claim\": \"Expanding U.S. productive capacity over time would in principle raise potential output and make the economy less constrained.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00161\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 340,
+    "completionTokens": 779,
+    "totalTokens": 1119,
+    "cost": 0.001296,
+    "finishReason": "stop"
+  }
+}

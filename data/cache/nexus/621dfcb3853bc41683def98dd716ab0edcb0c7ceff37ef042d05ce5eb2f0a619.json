@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"offsetting economic effects\",\n    \"claim\": \"The factors under discussion would have offsetting effects.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01506\"]\n  },\n  {\n    \"topic\": \"inflation and wages\",\n    \"claim\": \"Inflation rising faster than wages could increase poverty, but this is not currently occurring for workers at the lowest end because they have received the largest aggregate wage increases.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01507\"]\n  },\n  {\n    \"topic\": \"poverty\",\n    \"claim\": \"People returning to work would reduce poverty.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01507\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 315,
+    "completionTokens": 774,
+    "totalTokens": 1089,
+    "cost": 0.0012791249999999999,
+    "finishReason": "stop"
+  }
+}

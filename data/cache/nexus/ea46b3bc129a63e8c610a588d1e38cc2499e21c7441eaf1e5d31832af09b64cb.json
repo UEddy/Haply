@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00166\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00522\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00365\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00849\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00589\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00166\",\"reason\":\"The current sentence repeats Yellen's 2021-11-30 sentence verbatim; the other candidates address different fiscal claims.\",\"followUp\":\"On 2021-11-30, you said, 'In fact, the offsets in these bills mean they actually reduce annual deficits over time.' Which specific offsets in these bills produce those annual deficit reductions, and over what period?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2167,
+    "completionTokens": 4424,
+    "totalTokens": 6591,
+    "cost": 0.00740085,
+    "finishReason": "stop"
+  }
+}

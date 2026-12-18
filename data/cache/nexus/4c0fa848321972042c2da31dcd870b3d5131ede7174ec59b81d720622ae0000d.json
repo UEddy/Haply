@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00820\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00748\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01074\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00374\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00389\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s01074\", \"reason\": \"Powell's current statement that the Fed 'does its jobs' while staying out of fiscal policy matches his July testimony defining the Fed's jobs as maximum employment and price stability.\", \"followUp\": \"On 2021-07-15 you testified that 'Our jobs are maximum employment and price stability, and also financial stability, but we have got a long way to go.' Can you explain specifically how the Fed is executing those jobs to address the supply-chain-driven inflation you have repeatedly cited?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1886,
+    "completionTokens": 703,
+    "totalTokens": 2589,
+    "cost": 0.00565266,
+    "finishReason": "stop"
+  }
+}

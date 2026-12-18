@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"current conditions\",\"claim\":\"The situation under discussion is still ongoing.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00380\"]},{\"topic\":\"monetary policy focus\",\"claim\":\"The main focus is not retrospective review but conducting policy to restore price stability while sustaining the expansion.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00381\",\"CHRG-117hhrg47131-s00382\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 284,
+    "completionTokens": 798,
+    "totalTokens": 1082,
+    "cost": 0.0013035,
+    "finishReason": "stop"
+  }
+}

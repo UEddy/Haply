@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00180\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00180\",\"reason\":\"The current sentence repeats the 2021-11-30 sentence almost verbatim; the other candidates concern different dates or aspects of the labor market and do not conflict.\",\"followUp\":\"On 2021-11-30 you said, 'Nonetheless, October saw job growth of 531,000, and the unemployment rate fell to 4.6 percent, indicating a rebound in the pace of labor market improvement.' What evidence supports that the rebound in the pace of labor market improvement will continue?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2122,
+    "completionTokens": 3143,
+    "totalTokens": 5265,
+    "cost": 0.0055102499999999995,
+    "finishReason": "stop"
+  }
+}

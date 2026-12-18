@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00797\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00338\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00900\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00900\",\"reason\":\"The current sentence expresses hope for inflation relief from multiple factors, consistent with Powell's earlier forecast that supply-chain untangling and supply-side improvement would bring inflation down; the other candidates concern different subjects or different inflation claims.\",\"followUp\":\"On 2021-12-01 you said, 'Most forecasters see strong growth, but they also see the supply chains getting untangled, and they see the economy, the supply side rising to meet strong demand, and we see inflation coming down.' Today you say you hope we are getting help on the inflation front from a bunch of things. Which factors are now providing that help, and how does that compare with the supply-chain and supply-side improvement you described then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1915,
+    "completionTokens": 3326,
+    "totalTokens": 5241,
+    "cost": 0.005695364999999999,
+    "finishReason": "stop"
+  }
+}

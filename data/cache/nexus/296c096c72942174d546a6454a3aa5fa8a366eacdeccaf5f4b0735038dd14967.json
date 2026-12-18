@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"bank merger review\",\n    \"claim\": \"Congress has established statutory rules for evaluating bank acquisitions and mergers, and the Fed is continuing to implement a well-developed framework for that work.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00454\",\n      \"CHRG-117hhrg47131-s00455\"\n    ]\n  },\n  {\n    \"topic\": \"changes to bank merger review\",\n    \"claim\": \"Any changes to the framework would come through legislation or new Fed personnel, neither of which is currently present.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00456\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 315,
+    "completionTokens": 405,
+    "totalTokens": 720,
+    "cost": 0.0007256249999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00266\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00302\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00575\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01068\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00266\",\"reason\":\"The current sentence restates Powell's 2021-11-30 clarification that 'transitory' means no permanent inflation mark, not necessarily short-lived; the other candidates are unrelated or at most consistent on inflation persistence.\",\"followUp\":\"On 2021-11-30, you said, \\\"We tend to use it to mean that it will not leave a permanent mark in the form of higher inflation.\\\" Given that you now say the episode may be lengthy, how will you distinguish a lengthy transitory episode from persistent inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1922,
+    "completionTokens": 5745,
+    "totalTokens": 7667,
+    "cost": 0.00933825,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00561\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00811\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00624\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00476\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s00463\",\"primaryConsistentId\":\"CHRG-117shrg52248-s00589\",\"reason\":\"Yellen still says Build Back Better is more than fully paid for, consistent with Candidate 5, but she now acknowledges CBO scored a $367 billion deficit and relies on OTA's IRS-revenue estimate, walking back earlier claims that CBO itself found the plan fully paid or non-worsening.\",\"followUp\":\"On 2021-11-30 you said, \\\"And that is what CBO found, that the fiscal plans that the Biden administration have put forth in infrastructure and Build Back Better will not worsen the debt or deficit path.\\\" Today you agreed CBO scored a $367 billion deficit over 10 years; how do you reconcile those statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1927,
+    "completionTokens": 8056,
+    "totalTokens": 9983,
+    "cost": 0.012806624999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not that high\",\"currentPhrase\":\"too high\",\"reason\":\"The earlier statement characterized the inflation forecasts as not that high, while the current statement judges inflation to be too high, departing from that characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 833,
+    "completionTokens": 575,
+    "totalTokens": 1408,
+    "cost": 0.001174875,
+    "finishReason": "stop"
+  }
+}

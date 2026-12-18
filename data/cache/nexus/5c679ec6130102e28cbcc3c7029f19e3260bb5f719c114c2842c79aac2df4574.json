@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00478\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00389\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00526\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00424\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00394\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01169\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00811\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00691\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00834\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00478\", \"reason\": \"Powell's current confidence that the Fed is in a good place to get inflation under control echoes his earlier sworn assertion that the Fed knows how to keep inflation under control, while the other candidates address different subjects.\", \"followUp\": \"In February 2021 you testified that \\\"the centrality of keeping inflation under control, and we know how to do that\\\" — given that inflation is now at 40-year highs, does the Fed still know how to do that, and what went wrong in the intervening year?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1992,
+    "completionTokens": 832,
+    "totalTokens": 2824,
+    "cost": 0.00636182,
+    "finishReason": "stop"
+  }
+}

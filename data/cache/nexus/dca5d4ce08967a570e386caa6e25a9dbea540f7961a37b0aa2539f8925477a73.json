@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00155\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00619\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00152\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00155\",\"reason\":\"The current sentence closely matches the earlier statement that the Fed will monitor incoming information and adjust policy as appropriate; the other candidates concern different specific policy points.\",\"followUp\":\"On 2021-07-15 you said, 'As always, in assessing the appropriate stance of monetary policy, we will continue to monitor the implications of incoming information for the economic outlook and would be prepared to adjust the stance of monetary policy as appropriate if we saw signs that the path of inflation or longer-term inflation expectations were moving materially and persistently beyond levels consistent with our goal.' Today you say the Committee will monitor incoming data and adjust as appropriate to manage risks to its goals. Will you confirm that the Committee remains prepared to adjust policy if inflation or longer-term inflation expectations move materially and persistently beyond goal-consistent levels?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1780,
+    "completionTokens": 5513,
+    "totalTokens": 7293,
+    "cost": 0.008936999999999999,
+    "finishReason": "stop"
+  }
+}

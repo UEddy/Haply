@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00704\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00182\",\"reason\":\"The current statement aligns with earlier descriptions of continued or strong economic growth, while the remaining candidates concern different subjects or forecasts.\",\"followUp\":\"On 2021-09-28 you said, 'Since we last met, the economy has continued to strengthen.' What indicators now lead you to describe the economy as very strong?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1681,
+    "completionTokens": 1665,
+    "totalTokens": 3346,
+    "cost": 0.0031278749999999996,
+    "finishReason": "stop"
+  }
+}

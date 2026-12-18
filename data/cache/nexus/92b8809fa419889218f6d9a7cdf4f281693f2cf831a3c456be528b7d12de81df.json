@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"cbo scoring of irs enforcement\",\"claim\":\"CBO's score did not include any revenue from additional IRS enforcement, and CBO made this clear in its written report and footnotes.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00821\",\"CHRG-117hhrg46301-s00822\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 276,
+    "completionTokens": 336,
+    "totalTokens": 612,
+    "cost": 0.0006075,
+    "finishReason": "stop"
+  }
+}

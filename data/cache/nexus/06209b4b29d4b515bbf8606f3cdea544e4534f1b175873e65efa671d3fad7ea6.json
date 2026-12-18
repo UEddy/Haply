@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00163\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00561\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00479\",\"reason\":\"The current sentence aligns with the earlier claim that critical investments would increase growth and fairness, and with the long-term GDP claim; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said, 'And in the interest rate environment that we are in now and have been in before the pandemic, we have had an opportunity to finance critical investments that will make our economy grow more quickly and be more productive and fairer and have the ability to pay for them.' How does that earlier growth-and-fairness rationale relate to your current statement that Build Back Better focuses on long-term issues holding back growth and inequality?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2106,
+    "completionTokens": 8396,
+    "totalTokens": 10502,
+    "cost": 0.01338375,
+    "finishReason": "stop"
+  }
+}

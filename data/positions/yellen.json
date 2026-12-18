@@ -1,11 +1,12 @@
 {
   "speaker": "yellen",
-  "generatedAt": "2026-12-17T08:02:14.328Z",
+  "generatedAt": "2026-12-18T06:03:57.592Z",
   "model": {
-    "requested": "accounts/fireworks/models/deepseek-v4p1-flash",
+    "requested": "auto",
     "servedCounts": {
-      "deepseek-v4p1-flash-1214-ultrafast": 356,
-      "glm-5p3": 1
+      "deepseek-v4p1-flash-1214-ultrafast": 415,
+      "glm-5p3": 1,
+      "glm-5p3-flash": 1
     }
   },
   "entries": {
@@ -16366,6 +16367,2583 @@
           ],
           "text": "It pays for itself through a long-overdue reformation of the tax code that will make it fairer, without touching the vast majority of Americans, those who earn less than $400,000 a year. There are some tough tradeoffs in fiscal policy, but a fairer tax code for a structurally sound economy is not one of them.",
           "page": 6
+        }
+      ]
+    },
+    "4964a1ed5aac277540cad185": {
+      "hash": "4964a1ed5aac277540cad185",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0021",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "fiscal stimulus",
+          "claim": "Acknowledges that there was a sizable fiscal stimulus.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00238"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00238",
+              "text": "I think it is fair to say that we had a sizable fiscal stimulus.",
+              "page": 10
+            }
+          ],
+          "text": "I think it is fair to say that we had a sizable fiscal stimulus.",
+          "page": 10
+        },
+        {
+          "topic": "economic risk",
+          "claim": "Characterizes a shortage of jobs and a prolonged downturn that could scar many people as the most significant risk facing the American economy.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00239"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00239",
+              "text": "We were very concerned that the most significant risk facing the American economy was a shortage of jobs and a prolonged downturn that would scar many people, particularly the most—",
+              "page": 10
+            }
+          ],
+          "text": "We were very concerned that the most significant risk facing the American economy was a shortage of jobs and a prolonged downturn that would scar many people, particularly the most—",
+          "page": 10
+        }
+      ]
+    },
+    "1f402bc5a689f8d1fcde095d": {
+      "hash": "1f402bc5a689f8d1fcde095d",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0023",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "4c5402c13fcc0e1245083ed6": {
+      "hash": "4c5402c13fcc0e1245083ed6",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0016",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "labor market tightness",
+          "claim": "A historically high quit rate indicates a tight labor market in which workers are confident about finding other jobs, as reflected in surveys showing plentiful jobs.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00213",
+            "CHRG-117hhrg46301-s00214"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00213",
+              "text": "The quit rate, when it is high, and as you mentioned, it is the highest it has been in the history of this series, it signifies a tight labor market, one where workers are leaving their jobs because they feel confident about their ability to get another job, or are getting outside offers and feel good about the labor market.",
+              "page": 9
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00214",
+              "text": "And that is what we have and we see it reflected in surveys of workers who feel that jobs are plentiful.",
+              "page": 9
+            }
+          ],
+          "text": "The quit rate, when it is high, and as you mentioned, it is the highest it has been in the history of this series, it signifies a tight labor market, one where workers are leaving their jobs because they feel confident about their ability to get another job, or are getting outside offers and feel good about the labor market. And that is what we have and we see it reflected in surveys of workers who feel that jobs are plentiful.",
+          "page": 9
+        },
+        {
+          "topic": "hiring conditions",
+          "claim": "Businesses widely report difficulty hiring workers amid an unusual economic shock.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00215"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00215",
+              "text": "And, of course, businesses almost universally complain now about the difficulty of hiring workers, but this is a very unusual shock that has hit the economy.",
+              "page": 9
+            }
+          ],
+          "text": "And, of course, businesses almost universally complain now about the difficulty of hiring workers, but this is a very unusual shock that has hit the economy.",
+          "page": 9
+        },
+        {
+          "topic": "labor force participation",
+          "claim": "Labor force participation has declined for many workers and has not returned to normal levels.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00216"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00216",
+              "text": "And at the same time, we see that for a large number of workers, their participation in the labor force has declined, and it hasn’t yet gotten back up to normal levels.",
+              "page": 9
+            }
+          ],
+          "text": "And at the same time, we see that for a large number of workers, their participation in the labor force has declined, and it hasn’t yet gotten back up to normal levels.",
+          "page": 9
+        },
+        {
+          "topic": "participation decline causes",
+          "claim": "Early retirements and pandemic deaths have contributed to the decline in labor force participation.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00217"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00217",
+              "text": "In some cases, it is because there were early retirements, and, of course, the pandemic did result in, unfortunately, a large death toll.",
+              "page": 9
+            }
+          ],
+          "text": "In some cases, it is because there were early retirements, and, of course, the pandemic did result in, unfortunately, a large death toll.",
+          "page": 9
+        },
+        {
+          "topic": "worker health concerns",
+          "claim": "Many workers, especially low-income workers, remain out of the labor force because they are not confident about the health risks of face-to-face jobs.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00218"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00218",
+              "text": "But I think there are still many people, especially low-income workers, who don’t feel confident about the health consequences of working, especially in face-to-face type jobs, and so those people are still out of the labor force.",
+              "page": 9
+            }
+          ],
+          "text": "But I think there are still many people, especially low-income workers, who don’t feel confident about the health consequences of working, especially in face-to-face type jobs, and so those people are still out of the labor force.",
+          "page": 9
+        },
+        {
+          "topic": "labor supply outlook",
+          "claim": "Greater control over the pandemic should increase the supply of workers as people return to work.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00219"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00219",
+              "text": "And I think as we get greater control over the pandemic, the supply of workers will increase as those people come back to work.",
+              "page": 9
+            }
+          ],
+          "text": "And I think as we get greater control over the pandemic, the supply of workers will increase as those people come back to work.",
+          "page": 9
+        }
+      ]
+    },
+    "70cd373bd3da9c7281330dc1": {
+      "hash": "70cd373bd3da9c7281330dc1",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0025",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "risk",
+          "claim": "The official states that they addressed a very significant risk.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00245"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00245",
+              "text": "We addressed what was very significant risk, and as Chair Powell just mentioned, the United States—",
+              "page": 10
+            }
+          ],
+          "text": "We addressed what was very significant risk, and as Chair Powell just mentioned, the United States—",
+          "page": 10
+        }
+      ]
+    },
+    "576c644cc0af6a7b46ece617": {
+      "hash": "576c644cc0af6a7b46ece617",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0027",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "66ae0f66a6582ccc0455be8b": {
+      "hash": "66ae0f66a6582ccc0455be8b",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0029",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "fcd40b8cc43dd6ffae767f8b": {
+      "hash": "fcd40b8cc43dd6ffae767f8b",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0033",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "a2ff0580ac24f193abd366be": {
+      "hash": "a2ff0580ac24f193abd366be",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0031",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "certainty under circumstances",
+          "claim": "The official states that it was extremely difficult under the circumstances to have any certainty.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00254"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00254",
+              "text": "I think it was extremely hard under the circumstances to have any certainty—",
+              "page": 10
+            }
+          ],
+          "text": "I think it was extremely hard under the circumstances to have any certainty—",
+          "page": 10
+        }
+      ]
+    },
+    "d96d3c08abee88f614b5b318": {
+      "hash": "d96d3c08abee88f614b5b318",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0035",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "4988d44ae40e4a24ed1c620a": {
+      "hash": "4988d44ae40e4a24ed1c620a",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0037",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "american rescue plan and demand",
+          "claim": "The American Rescue Plan put money in people's pockets, helped them meet expenses, and contributed to strong demand in the U.S. economy.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00264"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00264",
+              "text": "Inflation is a matter of demand and supply, and it is certainly true that the American Rescue Plan put money in people’s pockets, helped them meet expenses that they had, and contributed to strong demand in the U.S. economy.",
+              "page": 10
+            }
+          ],
+          "text": "Inflation is a matter of demand and supply, and it is certainly true that the American Rescue Plan put money in people’s pockets, helped them meet expenses that they had, and contributed to strong demand in the U.S. economy.",
+          "page": 10
+        },
+        {
+          "topic": "american rescue plan and inflation",
+          "claim": "The American Rescue Plan is at most a small contributor to the amount of inflation observed.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00265"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00265",
+              "text": "But if you look at the amount of inflation that we have and its causes, that is, at most, a small contributor.",
+              "page": 10
+            }
+          ],
+          "text": "But if you look at the amount of inflation that we have and its causes, that is, at most, a small contributor.",
+          "page": 10
+        },
+        {
+          "topic": "pandemic-related inflation factors",
+          "claim": "Pandemic-driven supply chain problems, the shift of demand from services to goods, and long-lasting effects on labor supply are very important factors behind inflation.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00266",
+            "CHRG-117hhrg46301-s00267"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00266",
+              "text": "The pandemic and what it has done to supply chains diverting demand away from services and massively onto goods has resulted in supply chain problems, and the impact we have seen that has now been long-lasting on labor supply due to the pandemic.",
+              "page": 10
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00267",
+              "text": "I would say those are very important factors.",
+              "page": 10
+            }
+          ],
+          "text": "The pandemic and what it has done to supply chains diverting demand away from services and massively onto goods has resulted in supply chain problems, and the impact we have seen that has now been long-lasting on labor supply due to the pandemic. I would say those are very important factors.",
+          "page": 10
+        }
+      ]
+    },
+    "4621302f5555a9c521844f21": {
+      "hash": "4621302f5555a9c521844f21",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0039",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "recovery plan effects",
+          "claim": "The Recovery Plan increased demand, helped put most households in a stronger financial position, and supported their spending.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00270"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00270",
+              "text": "The Recovery Plan did boost demand, and that is one reason that most households are in a favorable financial position, much better than they otherwise would have been, and it has enabled their spending.",
+              "page": 10
+            }
+          ],
+          "text": "The Recovery Plan did boost demand, and that is one reason that most households are in a favorable financial position, much better than they otherwise would have been, and it has enabled their spending.",
+          "page": 10
+        },
+        {
+          "topic": "supply chain and inflation",
+          "claim": "Pandemic-driven spending concentrated on goods rather than services contributed substantially to supply chain problems and rising prices.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00271"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00271",
+              "text": "But the fact that the spending because of the pandemic has been so focused on goods as opposed to services has contributed massively to the supply chain problems that are boosting prices.",
+              "page": 11
+            }
+          ],
+          "text": "But the fact that the spending because of the pandemic has been so focused on goods as opposed to services has contributed massively to the supply chain problems that are boosting prices.",
+          "page": 11
+        }
+      ]
+    },
+    "522e9cabf08ae9283c259d9d": {
+      "hash": "522e9cabf08ae9283c259d9d",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0049",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "build back better economic goals",
+          "claim": "Build Back Better targets long-term economic problems that restrain growth and contribute to inequality.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00302"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00302",
+              "text": "Build Back Better is really focused on addressing long-term issues in our economy that have been holding back economic growth and contributing to economic inequality.",
+              "page": 11
+            }
+          ],
+          "text": "Build Back Better is really focused on addressing long-term issues in our economy that have been holding back economic growth and contributing to economic inequality.",
+          "page": 11
+        },
+        {
+          "topic": "childcare and family provisions",
+          "claim": "Build Back Better includes universal early childhood education for 3- and 4-year-olds, childcare subsidies, and a continuation of the child tax credit to support families and reduce hardship.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00303"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00303",
+              "text": "An important aspect of Build Back Better is what it does for children and households with children: 2 years of universal early childhood education for 3- and 4-year-olds and subsidies for childcare to make quality childcare affordable for the great majority of households, along with a continuation, at least for a year, of the child tax credit that has made it possible for so many families to support the needs of their children, keep roofs over their heads, and diminish food insecurity.",
+              "page": 11
+            }
+          ],
+          "text": "An important aspect of Build Back Better is what it does for children and households with children: 2 years of universal early childhood education for 3- and 4-year-olds and subsidies for childcare to make quality childcare affordable for the great majority of households, along with a continuation, at least for a year, of the child tax credit that has made it possible for so many families to support the needs of their children, keep roofs over their heads, and diminish food insecurity.",
+          "page": 11
+        },
+        {
+          "topic": "labor force participation",
+          "claim": "The childcare provisions and other parts of the program should increase labor force participation, especially among women, whose participation has lagged other developed countries.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00304"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00304",
+              "text": "And these childcare provisions as well as other parts of the program should serve to boost labor force participation, particularly of women, where we have lagged behind most other developed countries.",
+              "page": 12
+            }
+          ],
+          "text": "And these childcare provisions as well as other parts of the program should serve to boost labor force participation, particularly of women, where we have lagged behind most other developed countries.",
+          "page": 12
+        },
+        {
+          "topic": "childcare and paid family leave",
+          "claim": "Research indicates that inadequate childcare and paid family leave are important contributors to lower labor force participation.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00305"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00305",
+              "text": "And research suggests that our failure to provide adequate childcare and paid family leave is an important contributor.",
+              "page": 12
+            }
+          ],
+          "text": "And research suggests that our failure to provide adequate childcare and paid family leave is an important contributor.",
+          "page": 12
+        }
+      ]
+    },
+    "d891478ff785b5fb08bca27e": {
+      "hash": "d891478ff785b5fb08bca27e",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0051",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "437c7f0548e9e469f1b1d000": {
+      "hash": "437c7f0548e9e469f1b1d000",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0067",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "build back better deficit score",
+          "claim": "CBO scored Build Back Better as resulting in $367 billion in deficits over 10 years, not in a single year.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00359",
+            "CHRG-117hhrg46301-s00360"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00359",
+              "text": "They did score Build Back Better as resulting in $367 billion in deficits over 10 years.",
+              "page": 13
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00360",
+              "text": "Not in a year, but over 10 years.",
+              "page": 13
+            }
+          ],
+          "text": "They did score Build Back Better as resulting in $367 billion in deficits over 10 years. Not in a year, but over 10 years.",
+          "page": 13
+        }
+      ]
+    },
+    "cadac797a0b5e6965942ab49": {
+      "hash": "cadac797a0b5e6965942ab49",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0069",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "budget score and tax enforcement revenue",
+          "claim": "The score does not include revenue that would come from enhanced resources for tax enforcement.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00363"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00363",
+              "text": "However, that score, they made clear, does not include the revenue that will come from enhancement of resources for tax enforcement.",
+              "page": 14
+            }
+          ],
+          "text": "However, that score, they made clear, does not include the revenue that will come from enhancement of resources for tax enforcement.",
+          "page": 14
+        }
+      ]
+    },
+    "42cdf1aa6be1c694adbdf7c5": {
+      "hash": "42cdf1aa6be1c694adbdf7c5",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0079",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "paycheck protection program priority",
+          "claim": "In the more recent Paycheck Protection Program, priority access was given to Community Development Financial Institutions and Minority Depository Institutions to better support minority areas.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00392"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00392",
+              "text": "In the more recent Payroll Protection Program, priority was given to Community Development Financial Institutions (CDFIs) and Minority Depository Institutions (MDIs) to have access to those funds in order to provide better support to minority areas.",
+              "page": 15
+            }
+          ],
+          "text": "In the more recent Payroll Protection Program, priority was given to Community Development Financial Institutions (CDFIs) and Minority Depository Institutions (MDIs) to have access to those funds in order to provide better support to minority areas.",
+          "page": 15
+        },
+        {
+          "topic": "cdfi and mdi outreach",
+          "claim": "Congress has provided substantial resources to CDFIs and MDIs, which have demonstrated a strong ability to reach businesses in underserved areas.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00393"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00393",
+              "text": "And going forward, Congress has provided considerable resources to CDFIs and MDIs, and what we have found is that these institutions have great ability to reach businesses in underserved areas.",
+              "page": 15
+            }
+          ],
+          "text": "And going forward, Congress has provided considerable resources to CDFIs and MDIs, and what we have found is that these institutions have great ability to reach businesses in underserved areas.",
+          "page": 15
+        },
+        {
+          "topic": "treasury cdfi program and state small business credit initiative",
+          "claim": "Treasury's CDFI program is focused on ensuring support is delivered, and CDFIs and MDIs are expected to play a significant role in the State Small Business Credit Initiative.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00394"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00394",
+              "text": "So, the CDFI program that we run in Treasury is very focused on making sure that support gets out, and we expect these institutions to play a significant role in the State Small Business Credit Initiative for which we recently issued guidelines.",
+              "page": 15
+            }
+          ],
+          "text": "So, the CDFI program that we run in Treasury is very focused on making sure that support gets out, and we expect these institutions to play a significant role in the State Small Business Credit Initiative for which we recently issued guidelines.",
+          "page": 15
+        }
+      ]
+    },
+    "55e476770c65f714e19521f4": {
+      "hash": "55e476770c65f714e19521f4",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0091",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "rescue plan funding",
+          "claim": "The Rescue Plan was not paid for.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00438"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00438",
+              "text": "The Rescue Plan was not paid for.",
+              "page": 16
+            }
+          ],
+          "text": "The Rescue Plan was not paid for.",
+          "page": 16
+        }
+      ]
+    },
+    "a7323de90ca38fe7d25aac70": {
+      "hash": "a7323de90ca38fe7d25aac70",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0089",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "build back better financing",
+          "claim": "The Build Back Better Plan currently under consideration is paid for.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00435"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00435",
+              "text": "Well, the Build Back Better Plan that is under consideration now is paid for.",
+              "page": 16
+            }
+          ],
+          "text": "Well, the Build Back Better Plan that is under consideration now is paid for.",
+          "page": 16
+        }
+      ]
+    },
+    "9005f00a8115398c2df14cab": {
+      "hash": "9005f00a8115398c2df14cab",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0077",
+      "modelRequested": "auto",
+      "modelServed": "glm-5p3-flash",
+      "positions": [
+        {
+          "topic": "childcare and paid leave",
+          "claim": "Lack of public support for childcare and paid family leave has kept U.S. women's labor force participation below that of other developed countries.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00379"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00379",
+              "text": "As I mentioned previously, one of the reasons, that even before the pandemic, women’s labor force participation in the United States fell short of that in many developed countries is the lack of public support for childcare and paid family leave.",
+              "page": 14
+            }
+          ],
+          "text": "As I mentioned previously, one of the reasons, that even before the pandemic, women’s labor force participation in the United States fell short of that in many developed countries is the lack of public support for childcare and paid family leave.",
+          "page": 14
+        },
+        {
+          "topic": "pandemic childcare impact",
+          "claim": "The pandemic worsened childcare problems as facilities closed and health concerns kept childcare workers home.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00380",
+            "CHRG-117hhrg46301-s00381"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00380",
+              "text": "And during the pandemic, this became so much worse because of the issues in childcare and schools not being open.",
+              "page": 14
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00381",
+              "text": "But many childcare facilities closed, and for people who work in childcare that involves face-to-face contact, health concerns have held people back from going to work there.",
+              "page": 14
+            }
+          ],
+          "text": "And during the pandemic, this became so much worse because of the issues in childcare and schools not being open. But many childcare facilities closed, and for people who work in childcare that involves face-to-face contact, health concerns have held people back from going to work there.",
+          "page": 14
+        },
+        {
+          "topic": "build back better childcare",
+          "claim": "Build Back Better will subsidize childcare to make it affordable for almost all families and provide universal pre-K for 3- and 4-year-olds.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00382"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00382",
+              "text": "So, Build Back Better will subsidize childcare so that it is affordable for almost all American families and provide 2 years of universal pre-K for 3- and 4-year-olds.",
+              "page": 14
+            }
+          ],
+          "text": "So, Build Back Better will subsidize childcare so that it is affordable for almost all American families and provide 2 years of universal pre-K for 3- and 4-year-olds.",
+          "page": 14
+        },
+        {
+          "topic": "labor supply effects",
+          "claim": "Treasury research shows these childcare policies will boost labor supply, particularly women's, and CBO agrees they will likely positively affect employment.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00383",
+            "CHRG-117hhrg46301-s00384"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00383",
+              "text": "And research that Treasury recently summarized in a working paper shows that this will boost labor supply, particularly that of women.",
+              "page": 14
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00384",
+              "text": "And more recently, the Congressional Budget Office also published a paper that opines that this is likely to have positive impacts on employment.",
+              "page": 14
+            }
+          ],
+          "text": "And research that Treasury recently summarized in a working paper shows that this will boost labor supply, particularly that of women. And more recently, the Congressional Budget Office also published a paper that opines that this is likely to have positive impacts on employment.",
+          "page": 14
+        }
+      ]
+    },
+    "80341263ac3283135447acca": {
+      "hash": "80341263ac3283135447acca",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0008",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "infrastructure",
+          "claim": "The economy has long needed updated roads, ports, and broadband, and the bipartisan infrastructure package passed on November 5 is the largest in U.S. history.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00109"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00109",
+              "text": "Our economy has needed updated roads, ports, and broadband networks for many years now, and I am very grateful that on the night of November 5th, members of both parties came together to pass the largest infrastructure package in American history.",
+              "page": 5
+            }
+          ],
+          "text": "Our economy has needed updated roads, ports, and broadband networks for many years now, and I am very grateful that on the night of November 5th, members of both parties came together to pass the largest infrastructure package in American history.",
+          "page": 5
+        },
+        {
+          "topic": "jobs report",
+          "claim": "The November 5 jobs report showed 531,000 jobs added and was favorable economic data.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00110"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00110",
+              "text": "November 5th, it turned out, was a particularly consequential day, because earlier that morning, we received a very favorable jobs report: 531,000 jobs added.",
+              "page": 5
+            }
+          ],
+          "text": "November 5th, it turned out, was a particularly consequential day, because earlier that morning, we received a very favorable jobs report: 531,000 jobs added.",
+          "page": 5
+        },
+        {
+          "topic": "economic recovery",
+          "claim": "Mounting evidence indicates the economic recovery is on track, though one data point should not be overinterpreted.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00111"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00111",
+              "text": "It is never wise to make too much of one piece of economic data, but in this case, it was an addition to a mounting body of evidence that points to a clear conclusion: Our economic recovery is on track.",
+              "page": 5
+            }
+          ],
+          "text": "It is never wise to make too much of one piece of economic data, but in this case, it was an addition to a mounting body of evidence that points to a clear conclusion: Our economic recovery is on track.",
+          "page": 5
+        },
+        {
+          "topic": "job growth",
+          "claim": "The economy has averaged about half a million new jobs per month since January.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00112"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00112",
+              "text": "We are averaging half-a-million new jobs per month since January.",
+              "page": 5
+            }
+          ],
+          "text": "We are averaging half-a-million new jobs per month since January.",
+          "page": 5
+        },
+        {
+          "topic": "gdp",
+          "claim": "Gross domestic product now exceeds pre-pandemic levels.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00113"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00113",
+              "text": "Gross domestic product (GDP) now exceeds its pre-pandemic levels.",
+              "page": 5
+            }
+          ],
+          "text": "Gross domestic product (GDP) now exceeds its pre-pandemic levels.",
+          "page": 5
+        },
+        {
+          "topic": "unemployment",
+          "claim": "Unemployment is at its lowest level since the pandemic began, and the economy is on pace to reach full employment two years faster than CBO estimated.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00114"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00114",
+              "text": "Our unemployment rate is at its lowest level since the start of the pandemic, and our economy it on pace to reach full employment 2 years faster than the Congressional Budget Office (CBO) had estimated.",
+              "page": 5
+            }
+          ],
+          "text": "Our unemployment rate is at its lowest level since the start of the pandemic, and our economy it on pace to reach full employment 2 years faster than the Congressional Budget Office (CBO) had estimated.",
+          "page": 5
+        },
+        {
+          "topic": "pandemic recovery",
+          "claim": "Economic recovery progress cannot be separated from progress against the pandemic, and more data on the Omicron variant are awaited.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00115"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00115",
+              "text": "Of course, the progress of our economic recovery can’t be separated from our progress against the pandemic, and I know that we are following the news about the Omicron variant.",
+              "page": 5
+            }
+          ],
+          "text": "Of course, the progress of our economic recovery can’t be separated from our progress against the pandemic, and I know that we are following the news about the Omicron variant.",
+          "page": 5
+        },
+        {
+          "topic": "vaccination",
+          "claim": "Vaccination is the best protection against the virus, and people should get vaccinated and boosted.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00116",
+            "CHRG-117hhrg46301-s00117"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00116",
+              "text": "As the President said, we are still waiting for more data, but what remains true is that our best protection against the virus is the vaccine.",
+              "page": 5
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00117",
+              "text": "People should get vaccinated and boosted.",
+              "page": 5
+            }
+          ],
+          "text": "As the President said, we are still waiting for more data, but what remains true is that our best protection against the virus is the vaccine. People should get vaccinated and boosted.",
+          "page": 5
+        },
+        {
+          "topic": "recovery confidence",
+          "claim": "The recovery remains strong and is remarkable in context.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00118"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00118",
+              "text": "At this point, I am confident that our recovery remains strong, and is even quite remarkable when put in context.",
+              "page": 5
+            }
+          ],
+          "text": "At this point, I am confident that our recovery remains strong, and is even quite remarkable when put in context.",
+          "page": 5
+        },
+        {
+          "topic": "recession risk",
+          "claim": "Last winter the economy risked a prolonged recession, and without relief millions more would lack jobs or housing.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00119",
+            "CHRG-117hhrg46301-s00120"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00119",
+              "text": "We should not forget that last winter, there was a risk that our economy was going to slip into a prolonged recession.",
+              "page": 5
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00120",
+              "text": "And there is an alternate reality where right now, millions more people cannot find a job or are losing the roofs over their heads.",
+              "page": 5
+            }
+          ],
+          "text": "We should not forget that last winter, there was a risk that our economy was going to slip into a prolonged recession. And there is an alternate reality where right now, millions more people cannot find a job or are losing the roofs over their heads.",
+          "page": 5
+        },
+        {
+          "topic": "relief legislation",
+          "claim": "Bold relief measures enacted during the crisis—the CARES Act, Consolidated Appropriations Act, and American Rescue Plan—separated the economy from a worse counterfactual.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00121"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00121",
+              "text": "It is clear that what has separated us from that counterfactual are the bold relief measures Congress has enacted during the crisis: the CARES Act; the Consolidated Appropriations Act; and the American Rescue Plan.",
+              "page": 5
+            }
+          ],
+          "text": "It is clear that what has separated us from that counterfactual are the bold relief measures Congress has enacted during the crisis: the CARES Act; the Consolidated Appropriations Act; and the American Rescue Plan.",
+          "page": 5
+        },
+        {
+          "topic": "relief implementation",
+          "claim": "Effective implementation, not just passage, of relief laws has made the difference.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00122"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00122",
+              "text": "And it is not just the passage of these laws that has made the difference, but their effective implementation.",
+              "page": 5
+            }
+          ],
+          "text": "And it is not just the passage of these laws that has made the difference, but their effective implementation.",
+          "page": 5
+        },
+        {
+          "topic": "child tax credit",
+          "claim": "The expanded child tax credit has sent about $77 billion monthly since July to families of more than 61 million children.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00125"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00125",
+              "text": "First, the American Rescue Plan’s expanded child tax credit has been sent out every month since July, putting about $77 billion in the pockets of families of more than 61 million children.",
+              "page": 5
+            }
+          ],
+          "text": "First, the American Rescue Plan’s expanded child tax credit has been sent out every month since July, putting about $77 billion in the pockets of families of more than 61 million children.",
+          "page": 5
+        },
+        {
+          "topic": "family spending",
+          "claim": "Families are using child tax credit funds for essential needs such as food.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00126"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00126",
+              "text": "Families are using these funds for essential needs, like food.",
+              "page": 6
+            }
+          ],
+          "text": "Families are using these funds for essential needs, like food.",
+          "page": 6
+        },
+        {
+          "topic": "food insecurity",
+          "claim": "Census Bureau data show food insecurity among families with children fell 24 percent after the July payments, an economic and moral victory.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00127"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00127",
+              "text": "And, in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.",
+              "page": 6
+            }
+          ],
+          "text": "And, in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.",
+          "page": 6
+        },
+        {
+          "topic": "rental assistance",
+          "claim": "The Emergency Rental Assistance Program expanded to over 2 million households and helped keep eviction rates below pre-pandemic levels.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00128",
+            "CHRG-117hhrg46301-s00129"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00128",
+              "text": "Meanwhile, the Emergency Rental Assistance Program has significantly expanded, providing much-needed assistance to over 2 million households.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00129",
+              "text": "This assistance has helped keep eviction rates below pre-pandemic levels.",
+              "page": 6
+            }
+          ],
+          "text": "Meanwhile, the Emergency Rental Assistance Program has significantly expanded, providing much-needed assistance to over 2 million households. This assistance has helped keep eviction rates below pre-pandemic levels.",
+          "page": 6
+        },
+        {
+          "topic": "small business credit",
+          "claim": "Treasury released guidelines for the $10 billion State Small Business Credit Initiative to provide targeted lending and investments that help small businesses grow and create jobs.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00130"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00130",
+              "text": "This month, we also released guidelines for the $10 billion State Small Business Credit Initiative (SSBCI), which will provide targeted lending and investments that will help small businesses grow and create well-paying jobs.",
+              "page": 6
+            }
+          ],
+          "text": "This month, we also released guidelines for the $10 billion State Small Business Credit Initiative (SSBCI), which will provide targeted lending and investments that will help small businesses grow and create well-paying jobs.",
+          "page": 6
+        },
+        {
+          "topic": "debt limit",
+          "claim": "Congress must address the debt limit because America must pay its bills on time and in full.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00133",
+            "CHRG-117hhrg46301-s00134",
+            "CHRG-117hhrg46301-s00135"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00133",
+              "text": "The first is the debt limit.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00134",
+              "text": "I cannot overstate how critical it is that Congress address this issue.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00135",
+              "text": "America must pay its bills on time and in full.",
+              "page": 6
+            }
+          ],
+          "text": "The first is the debt limit. I cannot overstate how critical it is that Congress address this issue. America must pay its bills on time and in full.",
+          "page": 6
+        },
+        {
+          "topic": "debt limit consequences",
+          "claim": "Failure to address the debt limit would eviscerate the recovery, cause financial pain from missed critical payments, and likely lead to a deep recession.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00136",
+            "CHRG-117hhrg46301-s00137"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00136",
+              "text": "If we do not, we will eviscerate our current recovery.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00137",
+              "text": "In a matter of days, the majority of Americans would suffer financial pain as critical payments, like Social Security checks and military paychecks, would not reach their bank accounts, and that would likely be followed by a deep recession.",
+              "page": 6
+            }
+          ],
+          "text": "If we do not, we will eviscerate our current recovery. In a matter of days, the majority of Americans would suffer financial pain as critical payments, like Social Security checks and military paychecks, would not reach their bank accounts, and that would likely be followed by a deep recession.",
+          "page": 6
+        },
+        {
+          "topic": "build back better",
+          "claim": "The House should be applauded for passing Build Back Better, the Senate should follow, and the legislation is the right economic decision.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00138",
+            "CHRG-117hhrg46301-s00139",
+            "CHRG-117hhrg46301-s00140"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00138",
+              "text": "The second action involves the Build Back Better legislation.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00139",
+              "text": "I applaud the House for passing the bill, and I am hopeful that the Senate will soon follow.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00140",
+              "text": "Build Back Better is the right economic decision for many reasons.",
+              "page": 6
+            }
+          ],
+          "text": "The second action involves the Build Back Better legislation. I applaud the House for passing the bill, and I am hopeful that the Senate will soon follow. Build Back Better is the right economic decision for many reasons.",
+          "page": 6
+        },
+        {
+          "topic": "childcare",
+          "claim": "Build Back Better would end the childcare crisis and allow parents to return to work.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00141"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00141",
+              "text": "It will, for example, end the childcare crisis in this country, letting parents return to work.",
+              "page": 6
+            }
+          ],
+          "text": "It will, for example, end the childcare crisis in this country, letting parents return to work.",
+          "page": 6
+        },
+        {
+          "topic": "build back better fiscal impact",
+          "claim": "Build Back Better investments are expected to raise long-term GDP without increasing the debt or deficit, and its offsets reduce annual deficits over time.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00142",
+            "CHRG-117hhrg46301-s00143"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00142",
+              "text": "We expect that these investments will lead to a GDP increase over the long term, without increasing the national debt or deficit by a dollar.",
+              "page": 6
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00143",
+              "text": "In fact, the offsets in these bills mean they actually reduce annual deficits over time.",
+              "page": 6
+            }
+          ],
+          "text": "We expect that these investments will lead to a GDP increase over the long term, without increasing the national debt or deficit by a dollar. In fact, the offsets in these bills mean they actually reduce annual deficits over time.",
+          "page": 6
+        },
+        {
+          "topic": "post-pandemic prosperity",
+          "claim": "Build Back Better provides an opportunity to ensure America thrives in a post-pandemic world.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00145"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00145",
+              "text": "Now, with this bill, we have the chance to ensure that America thrives in a post-pandemic world.",
+              "page": 6
+            }
+          ],
+          "text": "Now, with this bill, we have the chance to ensure that America thrives in a post-pandemic world.",
+          "page": 6
+        }
+      ]
+    },
+    "78299be4f3257637d40dea5c": {
+      "hash": "78299be4f3257637d40dea5c",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0093",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "pandemic relief justification",
+          "claim": "Passing the relief measure was justified because inaction risked permanent financial harm to vulnerable workers and prolonged unemployment from weak demand.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00441",
+            "CHRG-117hhrg46301-s00442"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00441",
+              "text": "There was a very good reason to pass that.",
+              "page": 16
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00442",
+              "text": "We faced a major risk in terms of seeing our workforce, particularly the most vulnerable members of the American society, scarred permanently, losing homes, being unable to put food on their tables, take care of their children, and being permanently financially harmed, as well as there was a shortage of demand in the economy that could have resulted in long-lasting joblessness and high unemployment.",
+              "page": 16
+            }
+          ],
+          "text": "There was a very good reason to pass that. We faced a major risk in terms of seeing our workforce, particularly the most vulnerable members of the American society, scarred permanently, losing homes, being unable to put food on their tables, take care of their children, and being permanently financially harmed, as well as there was a shortage of demand in the economy that could have resulted in long-lasting joblessness and high unemployment.",
+          "page": 16
+        },
+        {
+          "topic": "pandemic relief effectiveness",
+          "claim": "The enacted plan targeted those economic risks and has been successful.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00443"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00443",
+              "text": "And the plan that was enacted into law was focused on dealing with that, and it has been successful with the—",
+              "page": 16
+            }
+          ],
+          "text": "And the plan that was enacted into law was focused on dealing with that, and it has been successful with the—",
+          "page": 16
+        }
+      ]
+    },
+    "e641246e967f545f4e861a2e": {
+      "hash": "e641246e967f545f4e861a2e",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0095",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "inflation factors",
+          "claim": "The action boosted demand, and demand is one of several factors contributing to inflation.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00446"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00446",
+              "text": "It did boost demand, and that is one of several factors that are involved in inflation.",
+              "page": 16
+            }
+          ],
+          "text": "It did boost demand, and that is one of several factors that are involved in inflation.",
+          "page": 16
+        },
+        {
+          "topic": "pandemic and supply conditions",
+          "claim": "The pandemic, supply chain problems, and the pandemic's negative effect on labor supply are relevant conditions that would alter the outcome if absent.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00447"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00447",
+              "text": "But absent the pandemic and the supply chain problems we have had, and the negative impact the pandemic has had on the supply of labor—",
+              "page": 16
+            }
+          ],
+          "text": "But absent the pandemic and the supply chain problems we have had, and the negative impact the pandemic has had on the supply of labor—",
+          "page": 16
+        }
+      ]
+    },
+    "4cd0dd7ccb7b5fe32ab5f381": {
+      "hash": "4cd0dd7ccb7b5fe32ab5f381",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0106",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "final rule status",
+          "claim": "The agency is in the final stages of producing the final rule, which is under review after thousands of comments.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00486",
+            "CHRG-117hhrg46301-s00487",
+            "CHRG-117hhrg46301-s00488"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00486",
+              "text": "We are in the final stages of producing the final rule.",
+              "page": 18
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00487",
+              "text": "It is undergoing review.",
+              "page": 18
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00488",
+              "text": "We had thousands of comments and have tried to respond.",
+              "page": 18
+            }
+          ],
+          "text": "We are in the final stages of producing the final rule. It is undergoing review. We had thousands of comments and have tried to respond.",
+          "page": 18
+        },
+        {
+          "topic": "interim rule applicability",
+          "claim": "The interim rule remains applicable and can be relied upon until the final rule is issued, which is expected shortly.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00489"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00489",
+              "text": "Until that rule comes out, and we expect it to come out shortly, the interim rule applies and can be relied upon.",
+              "page": 18
+            }
+          ],
+          "text": "Until that rule comes out, and we expect it to come out shortly, the interim rule applies and can be relied upon.",
+          "page": 18
+        }
+      ]
+    },
+    "d48483389ea333a6dc85abaa": {
+      "hash": "d48483389ea333a6dc85abaa",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0129",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "cost of living",
+          "claim": "The policy would reduce the cost of living, particularly for retirees struggling with prescription drug costs and for many others.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00555"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00555",
+              "text": "Yes, it would certainly cut the cost of living, especially for retirees who have been struggling with the cost of prescription drugs, but many others as well.",
+              "page": 20
+            }
+          ],
+          "text": "Yes, it would certainly cut the cost of living, especially for retirees who have been struggling with the cost of prescription drugs, but many others as well.",
+          "page": 20
+        }
+      ]
+    },
+    "3144703bafdf17140929c1e2": {
+      "hash": "3144703bafdf17140929c1e2",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0109",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "cbo deficit score",
+          "claim": "The official agrees with CBO's analysis scoring a $367 billion deficit over 10 years, while noting that CBO excluded revenue from an $80 billion IRS investment.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00500"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00500",
+              "text": "We would agree with the CBO analysis that led to a score of a $367 billion deficit over 10 years, but CBO was explicit that their analysis did not include revenue that would result from an $80 billion investment over 10 years in the IRS.",
+              "page": 18
+            }
+          ],
+          "text": "We would agree with the CBO analysis that led to a score of a $367 billion deficit over 10 years, but CBO was explicit that their analysis did not include revenue that would result from an $80 billion investment over 10 years in the IRS.",
+          "page": 18
+        },
+        {
+          "topic": "irs investment revenue estimate",
+          "claim": "The Office of Tax Analysis estimates that the $80 billion IRS investment will yield $400 billion in revenue.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00501"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00501",
+              "text": "And the Office of Tax Analysis issued a paper with our own estimate based on our data and information that we have from the IRS about the likely payoff from that, and we estimate that at $400 billion.",
+              "page": 19
+            }
+          ],
+          "text": "And the Office of Tax Analysis issued a paper with our own estimate based on our data and information that we have from the IRS about the likely payoff from that, and we estimate that at $400 billion.",
+          "page": 19
+        },
+        {
+          "topic": "deficit financing",
+          "claim": "Combining the CBO score with the estimated IRS revenue means the proposal is more than fully paid for.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00502"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00502",
+              "text": "So, when we put together those two pieces of information, it is more than fully paid for.",
+              "page": 19
+            }
+          ],
+          "text": "So, when we put together those two pieces of information, it is more than fully paid for.",
+          "page": 19
+        }
+      ]
+    },
+    "3bdd69c9056b26961c2153a6": {
+      "hash": "3bdd69c9056b26961c2153a6",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0127",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "child investments",
+          "claim": "Investments in children would promote higher labor force participation and yield significant long-term benefits by helping children become more successful and better prepared for the economy.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00551",
+            "CHRG-117hhrg46301-s00552"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00551",
+              "text": "Yes, I believe it would.",
+              "page": 20
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00552",
+              "text": "It would promote higher labor force participation, and these investments in children would have a significant payoff, making them more successful and better-prepared to succeed in our economy.",
+              "page": 20
+            }
+          ],
+          "text": "Yes, I believe it would. It would promote higher labor force participation, and these investments in children would have a significant payoff, making them more successful and better-prepared to succeed in our economy.",
+          "page": 20
+        }
+      ]
+    },
+    "1de3b9469a6a0f423e1e940d": {
+      "hash": "1de3b9469a6a0f423e1e940d",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0131",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "housing affordability",
+          "claim": "The official states that this has been a significant problem for decades, making it especially difficult for lower-income families to manage in expensive parts of the country.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00558"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00558",
+              "text": "Yes, I think that has been a very significant problem for decades and has made it exceptionally difficult, especially for lower-income families to manage in expensive parts of the country.",
+              "page": 21
+            }
+          ],
+          "text": "Yes, I think that has been a very significant problem for decades and has made it exceptionally difficult, especially for lower-income families to manage in expensive parts of the country.",
+          "page": 21
+        }
+      ]
+    },
+    "be5c781c68bef0d4232d275b": {
+      "hash": "be5c781c68bef0d4232d275b",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0133",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "child tax credit and food insecurity",
+          "claim": "In the months after child tax credit payments began, substantially fewer families reported food insecurity.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00562"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00562",
+              "text": "In the months after the child tax credit has been paid out we have seen a substantial decrease in the number of families reporting food insecurity.",
+              "page": 21
+            }
+          ],
+          "text": "In the months after the child tax credit has been paid out we have seen a substantial decrease in the number of families reporting food insecurity.",
+          "page": 21
+        }
+      ]
+    },
+    "bd0a7544e93a946f508eccbc": {
+      "hash": "bd0a7544e93a946f508eccbc",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0143",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "supply impacts",
+          "claim": "The referenced action did not have substantial effects on supply.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00594"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00594",
+              "text": "It did not have substantial impacts on supply.",
+              "page": 22
+            }
+          ],
+          "text": "It did not have substantial impacts on supply.",
+          "page": 22
+        }
+      ]
+    },
+    "3c56c63a651debf2bc9fdb39": {
+      "hash": "3c56c63a651debf2bc9fdb39",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0135",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "inflation causes",
+          "claim": "The main causes of inflation reflect the pandemic's impact on the economy.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00573"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00573",
+              "text": "To my mind, the real causes of inflation reflect the impact the pandemic has had on the economy.",
+              "page": 21
+            }
+          ],
+          "text": "To my mind, the real causes of inflation reflect the impact the pandemic has had on the economy.",
+          "page": 21
+        },
+        {
+          "topic": "income support programs",
+          "claim": "Income-support programs sustained demand, supported rapid economic growth, and helped reduce unemployment toward more normal levels.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00574"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00574",
+              "text": "The programs that have supported income have kept demand at a solid pace and enabled our economy to grow the fastest of any economy, to bring down unemployment toward more normal levels.",
+              "page": 21
+            }
+          ],
+          "text": "The programs that have supported income have kept demand at a solid pace and enabled our economy to grow the fastest of any economy, to bring down unemployment toward more normal levels.",
+          "page": 21
+        },
+        {
+          "topic": "demand shift",
+          "claim": "The pandemic caused demand to shift substantially from services toward goods.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00575"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00575",
+              "text": "But because of the pandemic, demand shifted massively, away from services and toward goods.",
+              "page": 21
+            }
+          ],
+          "text": "But because of the pandemic, demand shifted massively, away from services and toward goods.",
+          "page": 21
+        },
+        {
+          "topic": "supply chain bottlenecks",
+          "claim": "Strong demand for goods produced severe supply-chain bottlenecks, port and transportation disruptions, and semiconductor shortages that sharply raised new and used vehicle prices.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00576"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00576",
+              "text": "That huge demand for goods has resulted in massive supply chain bottlenecks that have crippled our ports and our transportation system and caused a shortage of semiconductors that have led to huge increases in the price of new and used vehicles.",
+              "page": 21
+            }
+          ],
+          "text": "That huge demand for goods has resulted in massive supply chain bottlenecks that have crippled our ports and our transportation system and caused a shortage of semiconductors that have led to huge increases in the price of new and used vehicles.",
+          "page": 21
+        },
+        {
+          "topic": "labor force participation",
+          "claim": "Many workers have not returned to the labor force because of health concerns about face-to-face jobs and likely childcare concerns.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00577"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00577",
+              "text": "And because of the pandemic, a substantial number of workers have not returned to the labor force, I believe because they are concerned about the health consequences of working in face-to-face type jobs and probably also because of childcare concerns.",
+              "page": 21
+            }
+          ],
+          "text": "And because of the pandemic, a substantial number of workers have not returned to the labor force, I believe because they are concerned about the health consequences of working in face-to-face type jobs and probably also because of childcare concerns.",
+          "page": 21
+        }
+      ]
+    },
+    "fc2bb0b35d5cf0d07a01b5a6": {
+      "hash": "fc2bb0b35d5cf0d07a01b5a6",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0141",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "aggregate demand",
+          "claim": "Demand has been strong.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00591"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00591",
+              "text": "The demand has been strong.",
+              "page": 22
+            }
+          ],
+          "text": "The demand has been strong.",
+          "page": 22
+        },
+        {
+          "topic": "demand composition",
+          "claim": "Demand has shifted from services toward goods, creating major problems beyond the aggregate level of demand.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00592"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00592",
+              "text": "Demand has also shifted away from services and toward goods, which has created huge problems, more than the aggregate level of demand.",
+              "page": 22
+            }
+          ],
+          "text": "Demand has also shifted away from services and toward goods, which has created huge problems, more than the aggregate level of demand.",
+          "page": 22
+        }
+      ]
+    },
+    "236c0e9aac0431561cfdec52": {
+      "hash": "236c0e9aac0431561cfdec52",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0184",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "irs audit focus",
+          "claim": "Anticipates fewer audits of taxpayers with incomes below $400,000 and says IRS resources will focus audits on high-income Americans, complex partnerships, and corporations with opaque income and historically low audit rates.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00718",
+            "CHRG-117hhrg46301-s00719"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00718",
+              "text": "I would anticipate that many fewer Americans with incomes below $400,000 will be audited, that the IRS will have the resources to direct their audits in those places where we have every reason to believe that taxpayers are not paying what is due, that is, high-income Americans and complex partnerships and corporations where the sources of income are opaque and the audit rates have dropped to historically low levels.",
+              "page": 25
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00719",
+              "text": "The auditing will be focused in those areas.",
+              "page": 25
+            }
+          ],
+          "text": "I would anticipate that many fewer Americans with incomes below $400,000 will be audited, that the IRS will have the resources to direct their audits in those places where we have every reason to believe that taxpayers are not paying what is due, that is, high-income Americans and complex partnerships and corporations where the sources of income are opaque and the audit rates have dropped to historically low levels. The auditing will be focused in those areas.",
+          "page": 25
+        },
+        {
+          "topic": "tax gap",
+          "claim": "Says those high-income and complex-entity areas account for a $7 trillion tax gap over the next decade.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00720"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00720",
+              "text": "Those areas are what account for a $7 trillion tax gap over the next decade.",
+              "page": 26
+            }
+          ],
+          "text": "Those areas are what account for a $7 trillion tax gap over the next decade.",
+          "page": 26
+        }
+      ]
+    },
+    "7bf241ac7946ba40bb89be5d": {
+      "hash": "7bf241ac7946ba40bb89be5d",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0195",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "tax compliance with third-party reporting",
+          "claim": "Compliance rates for income streams with third-party reporting to the IRS, such as wages and salaries, are around 95% to 98%, with income reported and taxes paid as due.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00771"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00771",
+              "text": "The rates of compliance for income streams that have third-party reporting to the IRS, like wages and salaries, 95, 97, 98, something like that, percentage of income is reported and taxes are paid as due.",
+              "page": 27
+            }
+          ],
+          "text": "The rates of compliance for income streams that have third-party reporting to the IRS, like wages and salaries, 95, 97, 98, something like that, percentage of income is reported and taxes are paid as due.",
+          "page": 27
+        }
+      ]
+    },
+    "be6116f14280de771c1671c0": {
+      "hash": "be6116f14280de771c1671c0",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0186",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "irs audit staffing",
+          "claim": "The IRS auditing staff and the skill level of its auditing force have declined substantially.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00722",
+            "CHRG-117hhrg46301-s00723"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00722",
+              "text": "The auditing staff of the IRS has declined.",
+              "page": 26
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00723",
+              "text": "The skill level of the auditing force has declined substantially.",
+              "page": 26
+            }
+          ],
+          "text": "The auditing staff of the IRS has declined. The skill level of the auditing force has declined substantially.",
+          "page": 26
+        },
+        {
+          "topic": "irs hiring",
+          "claim": "It is critical to hire people with expertise to conduct complex audits, and hiring will also improve customer service.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00724",
+            "CHRG-117hhrg46301-s00725"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00724",
+              "text": "It is critical to hire people who have the expertise to conduct these complex audits.",
+              "page": 26
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00725",
+              "text": "But the hiring will also improve customer service.",
+              "page": 26
+            }
+          ],
+          "text": "It is critical to hire people who have the expertise to conduct these complex audits. But the hiring will also improve customer service.",
+          "page": 26
+        },
+        {
+          "topic": "irs customer service",
+          "claim": "IRS customer service has fallen to unacceptably low levels.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00726"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00726",
+              "text": "The customer service at the IRS has fallen to unacceptably low levels.",
+              "page": 26
+            }
+          ],
+          "text": "The customer service at the IRS has fallen to unacceptably low levels.",
+          "page": 26
+        }
+      ]
+    },
+    "e98c4679edde0ce8f6f735ca": {
+      "hash": "e98c4679edde0ce8f6f735ca",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0188",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "american rescue plan spending timing",
+          "claim": "American Rescue Plan spending of $1.9 trillion was largely concentrated in 2021.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00736"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00736",
+              "text": "The spending from the American Rescue Plan, which was $1.9 trillion, was largely concentrated this year.",
+              "page": 26
+            }
+          ],
+          "text": "The spending from the American Rescue Plan, which was $1.9 trillion, was largely concentrated this year.",
+          "page": 26
+        },
+        {
+          "topic": "build back better time horizon",
+          "claim": "Build Back Better is a decade-long plan rather than a single-year measure.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00734",
+            "CHRG-117hhrg46301-s00735",
+            "CHRG-117hhrg46301-s00737"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00734",
+              "text": "First of all, we are talking about a decade.",
+              "page": 26
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00735",
+              "text": "We are not talking about a single year.",
+              "page": 26
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00737",
+              "text": "Build Back Better is a decade-long plan.",
+              "page": 26
+            }
+          ],
+          "text": "First of all, we are talking about a decade. We are not talking about a single year. Build Back Better is a decade-long plan.",
+          "page": 26
+        },
+        {
+          "topic": "build back better scale and financing",
+          "claim": "Build Back Better is small relative to the economy and GDP over a decade and is paid for.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00738"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00738",
+              "text": "It is a small plan relate to the total size of the economy and GDP over a decade, and it is paid for.",
+              "page": 26
+            }
+          ],
+          "text": "It is a small plan relate to the total size of the economy and GDP over a decade, and it is paid for.",
+          "page": 26
+        },
+        {
+          "topic": "deficit impact",
+          "claim": "Build Back Better does not increase deficits over the next decade under CBO and Treasury estimates and includes investments that will continue reducing deficits beyond that.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00739"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00739",
+              "text": "So, it does not involve an increase in deficits according to a combination of CBO and Treasury reckoning over the next decade, and beyond that, it puts in place investments that will continue to bring down deficits.",
+              "page": 26
+            }
+          ],
+          "text": "So, it does not involve an increase in deficits according to a combination of CBO and Treasury reckoning over the next decade, and beyond that, it puts in place investments that will continue to bring down deficits.",
+          "page": 26
+        },
+        {
+          "topic": "inflation and supply side",
+          "claim": "Build Back Better will improve the supply side of the economy, which should help mitigate inflationary pressures in the long run.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00740"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00740",
+              "text": "And finally, I would say it will improve the supply side of the economy, which is, in the long run, a factor that will tend to mitigate ongoing inflationary pressures.",
+              "page": 26
+            }
+          ],
+          "text": "And finally, I would say it will improve the supply side of the economy, which is, in the long run, a factor that will tend to mitigate ongoing inflationary pressures.",
+          "page": 26
+        }
+      ]
+    },
+    "f8711de0435c4abfe98d4e19": {
+      "hash": "f8711de0435c4abfe98d4e19",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0197",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "tax enforcement information gaps",
+          "claim": "Opaque non-wage income and complex partnership or corporate income leave the IRS dependent on taxpayer honesty and without additional information sources.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00773",
+            "CHRG-117hhrg46301-s00774",
+            "CHRG-117hhrg46301-s00775",
+            "CHRG-117hhrg46301-s00776"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00773",
+              "text": "That is not where the problem is; the problem is opaque sources of income, when individuals earn income that isn’t wage and salary income, the IRS doesn’t know about it.",
+              "page": 27
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00774",
+              "text": "They have to rely on the honesty of the taxpayer to report what they have earned.",
+              "page": 27
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00775",
+              "text": "They don’t have additional sources of information.",
+              "page": 27
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00776",
+              "text": "And for complex partnerships and for companies, similarly, the sources of income and amounts are opaque.",
+              "page": 27
+            }
+          ],
+          "text": "That is not where the problem is; the problem is opaque sources of income, when individuals earn income that isn’t wage and salary income, the IRS doesn’t know about it. They have to rely on the honesty of the taxpayer to report what they have earned. They don’t have additional sources of information. And for complex partnerships and for companies, similarly, the sources of income and amounts are opaque.",
+          "page": 27
+        },
+        {
+          "topic": "audit rates",
+          "claim": "Audit rates have fallen to extremely low levels over the past decade.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00778"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00778",
+              "text": "But audit rates have dropped to unbelievably low levels over the last decade.",
+              "page": 27
+            }
+          ],
+          "text": "But audit rates have dropped to unbelievably low levels over the last decade.",
+          "page": 27
+        },
+        {
+          "topic": "audit deterrence",
+          "claim": "Higher audit rates would likely encourage more honest tax reporting.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00777"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00777",
+              "text": "And if we had high auditing rates, that would probably promote more honest reporting.",
+              "page": 27
+            }
+          ],
+          "text": "And if we had high auditing rates, that would probably promote more honest reporting.",
+          "page": 27
+        },
+        {
+          "topic": "irs auditing investment",
+          "claim": "Investing in IRS auditing capacity would directly increase tax collections and improve reporting honesty by raising the odds of audit.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00779"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00779",
+              "text": "And so, the investment in the IRS to enhance its auditing capacity, not only will that directly enable greater tax collections but a lot of research shows that it will improve honesty in reporting in the first place when the odds of being audited rise.",
+              "page": 27
+            }
+          ],
+          "text": "And so, the investment in the IRS to enhance its auditing capacity, not only will that directly enable greater tax collections but a lot of research shows that it will improve honesty in reporting in the first place when the odds of being audited rise.",
+          "page": 27
+        }
+      ]
+    },
+    "4e27f0639c3e991eebe552e2": {
+      "hash": "4e27f0639c3e991eebe552e2",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0208",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "e6fb89784ce404554d68e314": {
+      "hash": "e6fb89784ce404554d68e314",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0206",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "cbo analysis",
+          "claim": "The official says they respect CBO and agree with its analysis of the portions of the bill that CBO scored.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00810"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00810",
+              "text": "We respect the CBO and agree with the CBO analysis of those portions of the bill that CBO scored.",
+              "page": 28
+            }
+          ],
+          "text": "We respect the CBO and agree with the CBO analysis of those portions of the bill that CBO scored.",
+          "page": 28
+        },
+        {
+          "topic": "cbo deficit projection",
+          "claim": "The official states that CBO projected the bill would produce a $367 billion aggregate deficit over the next decade.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00811"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00811",
+              "text": "CBO reported that over the next decade, the aggregate deficit resulting from the bill would be $367 billion.",
+              "page": 28
+            }
+          ],
+          "text": "CBO reported that over the next decade, the aggregate deficit resulting from the bill would be $367 billion.",
+          "page": 28
+        }
+      ]
+    },
+    "6f7ce01a0a6fabc093fef19e": {
+      "hash": "6f7ce01a0a6fabc093fef19e",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0210",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "6b80ffaf6d2dbccfb74fa772": {
+      "hash": "6b80ffaf6d2dbccfb74fa772",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0214",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "a27d354acd677b5c9a485f92": {
+      "hash": "a27d354acd677b5c9a485f92",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0212",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "edced68acf5e178fd875552c": {
+      "hash": "edced68acf5e178fd875552c",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0216",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "cbo scoring of irs enforcement",
+          "claim": "CBO's score did not include any revenue from additional IRS enforcement, and CBO made this clear in its written report and footnotes.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00821",
+            "CHRG-117hhrg46301-s00822"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00821",
+              "text": "Congress has to look at the footnotes in the CBO report as well, and CBO made clear that their score did not include any revenue from additional IRS enforcement.",
+              "page": 29
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00822",
+              "text": "They made that completely clear in their written report.",
+              "page": 29
+            }
+          ],
+          "text": "Congress has to look at the footnotes in the CBO report as well, and CBO made clear that their score did not include any revenue from additional IRS enforcement. They made that completely clear in their written report.",
+          "page": 29
+        }
+      ]
+    },
+    "517bc32d0c03d9eeb2f1be3a": {
+      "hash": "517bc32d0c03d9eeb2f1be3a",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0220",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "c6ba8e5b20682cf3a4d9fa1d": {
+      "hash": "c6ba8e5b20682cf3a4d9fa1d",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0218",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "taxpayer behavior assumptions",
+          "claim": "The referenced estimate's methodology assumes very little change in taxpayer behavior.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00824"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00824",
+              "text": "And they have an estimate of what that would be, but they have also stated previously that their methodology assumes very little shift in the behavior of taxpayers.",
+              "page": 29
+            }
+          ],
+          "text": "And they have an estimate of what that would be, but they have also stated previously that their methodology assumes very little shift in the behavior of taxpayers.",
+          "page": 29
+        },
+        {
+          "topic": "irs resources revenue estimate",
+          "claim": "Treasury estimates that additional IRS resources will generate $400 billion over 10 years.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00826"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00826",
+              "text": "Our estimate, Treasury’s estimate, is it will generate $400 billion over 10 years.",
+              "page": 29
+            }
+          ],
+          "text": "Our estimate, Treasury’s estimate, is it will generate $400 billion over 10 years.",
+          "page": 29
+        },
+        {
+          "topic": "combined fiscal impact",
+          "claim": "Combining Treasury's $400 billion estimate with CBO's $367 billion deficit estimate produces a positive net result.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00827"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00827",
+              "text": "And if you combine that with CBO’s estimate of the remainder, which is a deficit of 367, those two things come out in positive territory.",
+              "page": 29
+            }
+          ],
+          "text": "And if you combine that with CBO’s estimate of the remainder, which is a deficit of 367, those two things come out in positive territory.",
+          "page": 29
+        }
+      ]
+    },
+    "54f2a3fe40102215b9f247bb": {
+      "hash": "54f2a3fe40102215b9f247bb",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0224",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "fsoc mission",
+          "claim": "FSOC is responsible for identifying threats to U.S. financial stability and coordinating regulatory agencies to address them.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00850"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00850",
+              "text": "FSOC’s mission and responsibility is to identify threats to the financial stability of the United States and to coordinate across regulatory agencies to make sure that they are addressed.",
+              "page": 30
+            }
+          ],
+          "text": "FSOC’s mission and responsibility is to identify threats to the financial stability of the United States and to coordinate across regulatory agencies to make sure that they are addressed.",
+          "page": 30
+        },
+        {
+          "topic": "climate policy",
+          "claim": "Treasury and the Administration are pursuing economic, tax, and spending policies to address climate change.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00851"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00851",
+              "text": "Treasury is also involved with the Administration in trying to put in place policies—economic policies, tax policies, spending policies—that will address climate change itself and, of course, very substantial policies are included in Build Back Better, and the infrastructure plan also contains policies that address climate change and are oriented toward trying to meet our commitment to the 1.5 target.",
+              "page": 30
+            }
+          ],
+          "text": "Treasury is also involved with the Administration in trying to put in place policies—economic policies, tax policies, spending policies—that will address climate change itself and, of course, very substantial policies are included in Build Back Better, and the infrastructure plan also contains policies that address climate change and are oriented toward trying to meet our commitment to the 1.5 target.",
+          "page": 30
+        },
+        {
+          "topic": "build back better and infrastructure",
+          "claim": "Build Back Better and the infrastructure plan include substantial climate policies aimed at meeting the 1.5-degree target.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00851"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00851",
+              "text": "Treasury is also involved with the Administration in trying to put in place policies—economic policies, tax policies, spending policies—that will address climate change itself and, of course, very substantial policies are included in Build Back Better, and the infrastructure plan also contains policies that address climate change and are oriented toward trying to meet our commitment to the 1.5 target.",
+              "page": 30
+            }
+          ],
+          "text": "Treasury is also involved with the Administration in trying to put in place policies—economic policies, tax policies, spending policies—that will address climate change itself and, of course, very substantial policies are included in Build Back Better, and the infrastructure plan also contains policies that address climate change and are oriented toward trying to meet our commitment to the 1.5 target.",
+          "page": 30
+        }
+      ]
+    },
+    "5f401f35271c3c64b604dea8": {
+      "hash": "5f401f35271c3c64b604dea8",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0230",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "financial regulator authority",
+          "claim": "The FSOC and Fed are tasked with safety and soundness and lack authority to require financial institutions to adopt lending policies supporting the Paris commitment.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00866"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00866",
+              "text": "As Chair Powell indicated, the FSOC’s mission and the Fed’s mission is safety and soundness of financial institutions, and we don’t have authority to tell institutions that they must pursue lending policies that support the Paris commitment.",
+              "page": 30
+            }
+          ],
+          "text": "As Chair Powell indicated, the FSOC’s mission and the Fed’s mission is safety and soundness of financial institutions, and we don’t have authority to tell institutions that they must pursue lending policies that support the Paris commitment.",
+          "page": 30
+        },
+        {
+          "topic": "paris-aligned lending commitments",
+          "claim": "Major global financial institutions voluntarily committed at Glasgow to align their lending with the Paris commitments, and Treasury will closely monitor their performance.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00867"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00867",
+              "text": "But it is very noticeable that at Glasgow, all of the major global financial institutions voluntarily committed to align their lending with the Paris commitments, and certainly, Treasury will be monitoring very closely their performance, and we are heartened to see these important commitments.",
+              "page": 31
+            }
+          ],
+          "text": "But it is very noticeable that at Glasgow, all of the major global financial institutions voluntarily committed to align their lending with the Paris commitments, and certainly, Treasury will be monitoring very closely their performance, and we are heartened to see these important commitments.",
+          "page": 31
+        }
+      ]
+    },
+    "c6fbfdfc4dcd099dbb4886ae": {
+      "hash": "c6fbfdfc4dcd099dbb4886ae",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0242",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "d728c0d768d2d7583ffca30b": {
+      "hash": "d728c0d768d2d7583ffca30b",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0240",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "financial stability oversight",
+          "claim": "FSOC focuses on financial stability, while regulators such as the Federal Reserve focus on institutional safety and soundness by ensuring adequate capital to manage risk.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00908"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00908",
+              "text": "As Chair of FSOC, I would say our focus is on financial stability, and the regulators, like the Federal Reserve, are focused on safety and soundness of institutions, and that means making sure they hold adequate capital to manage the risk.",
+              "page": 32
+            }
+          ],
+          "text": "As Chair of FSOC, I would say our focus is on financial stability, and the regulators, like the Federal Reserve, are focused on safety and soundness of institutions, and that means making sure they hold adequate capital to manage the risk.",
+          "page": 32
+        }
+      ]
+    },
+    "e4428ba812ac00ca83353b67": {
+      "hash": "e4428ba812ac00ca83353b67",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0246",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "child tax credit delivery",
+          "claim": "The agency has been trying to speed delivery of child tax payments to individuals who did not file returns in 2019 or 2020.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00929"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00929",
+              "text": "But we have been trying to speed the delivery, for example, of the child tax payments to individuals who didn’t file a return in either 2019 or 2020.",
+              "page": 33
+            }
+          ],
+          "text": "But we have been trying to speed the delivery, for example, of the child tax payments to individuals who didn’t file a return in either 2019 or 2020.",
+          "page": 33
+        },
+        {
+          "topic": "itin outreach",
+          "claim": "Many ITIN holders may fall into the nonfiler category, and outreach has aimed to make application tools available for those payments.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00930"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00930",
+              "text": "Many ITINs may be in that category, and it has been an objective of our outreach to make sure that there are tools available to apply for those payments.",
+              "page": 33
+            }
+          ],
+          "text": "Many ITINs may be in that category, and it has been an objective of our outreach to make sure that there are tools available to apply for those payments.",
+          "page": 33
+        },
+        {
+          "topic": "mobile application access",
+          "claim": "An application is available on mobile devices in Spanish to help eligible individuals receive the payments they are entitled to.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00931"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00931",
+              "text": "We made an application available on mobile devices that is in Spanish as well, to try to make sure that they receive the payments they are entitled to, but I would be glad to get back to you with more detail on this.",
+              "page": 33
+            }
+          ],
+          "text": "We made an application available on mobile devices that is in Spanish as well, to try to make sure that they receive the payments they are entitled to, but I would be glad to get back to you with more detail on this.",
+          "page": 33
+        }
+      ]
+    },
+    "611ba62a761bcf5156f18e53": {
+      "hash": "611ba62a761bcf5156f18e53",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0248",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "payment eligibility outreach",
+          "claim": "Extensive outreach with Congress aims to raise awareness, especially in low-income and minority communities, of eligibility for payments including child tax payments, and to ensure families know how to apply.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00937",
+            "CHRG-117hhrg46301-s00938"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00937",
+              "text": "I would just say that we have tried, through an extensive outreach program, and working with Members of Congress as well, to make sure that there is awareness, especially in low-income and minority communities of eligibility for these payments, especially the child tax payments.",
+              "page": 33
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00938",
+              "text": "And it is a question of getting the world out and making sure that families know how to apply.",
+              "page": 33
+            }
+          ],
+          "text": "I would just say that we have tried, through an extensive outreach program, and working with Members of Congress as well, to make sure that there is awareness, especially in low-income and minority communities of eligibility for these payments, especially the child tax payments. And it is a question of getting the world out and making sure that families know how to apply.",
+          "page": 33
+        }
+      ]
+    },
+    "489db07ea9311646dadfca71": {
+      "hash": "489db07ea9311646dadfca71",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0256",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "legal compliance",
+          "claim": "The official states that the affirmative condition applies when parties fail to follow the law.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00960"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00960",
+              "text": "Yes, if they don’t follow the law.",
+              "page": 34
+            }
+          ],
+          "text": "Yes, if they don’t follow the law.",
+          "page": 34
+        }
+      ]
+    },
+    "f498478f2d36ffb132cab962": {
+      "hash": "f498478f2d36ffb132cab962",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0262",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "63e94176ad0aba83d882630c": {
+      "hash": "63e94176ad0aba83d882630c",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0260",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "congressional oversight",
+          "claim": "Congressional oversight is important, and Congress and its committees should partner with the executive branch in serving the American people.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00969"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00969",
+              "text": "I believe that congressional oversight is very important, and that Congress and committees should be partners with us in serving the American people.",
+              "page": 34
+            }
+          ],
+          "text": "I believe that congressional oversight is very important, and that Congress and committees should be partners with us in serving the American people.",
+          "page": 34
+        }
+      ]
+    },
+    "a49b841d198d011ea88d360f": {
+      "hash": "a49b841d198d011ea88d360f",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0250",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "benefits outreach",
+          "claim": "The IRS has an extensive outreach program, and the official has asked Members of Congress to help publicize benefit availability in their districts.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00940",
+            "CHRG-117hhrg46301-s00941"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00940",
+              "text": "We have asked Members of Congress to help us get the word out.",
+              "page": 33
+            },
+            {
+              "id": "CHRG-117hhrg46301-s00941",
+              "text": "The IRS has had an extensive outreach program, but certainly Members of Congress can help publicize the availability of these benefits in their districts.",
+              "page": 33
+            }
+          ],
+          "text": "We have asked Members of Congress to help us get the word out. The IRS has had an extensive outreach program, but certainly Members of Congress can help publicize the availability of these benefits in their districts.",
+          "page": 33
+        }
+      ]
+    },
+    "be684b2523c05fba00496878": {
+      "hash": "be684b2523c05fba00496878",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0264",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "7bb494ac4022cb3ede74ce31": {
+      "hash": "7bb494ac4022cb3ede74ce31",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0266",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "1aa8b73344c7f4ab69b2dea8": {
+      "hash": "1aa8b73344c7f4ab69b2dea8",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0268",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "04d4cd649da0be310a5bd215": {
+      "hash": "04d4cd649da0be310a5bd215",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0272",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "agency responsibility",
+          "claim": "The Small Business Administration is the agency responsible.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00990"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00990",
+              "text": "It is the Small Business Administration that has responsibility—",
+              "page": 35
+            }
+          ],
+          "text": "It is the Small Business Administration that has responsibility—",
+          "page": 35
+        }
+      ]
+    },
+    "848da5c28ceb5d380d51c358": {
+      "hash": "848da5c28ceb5d380d51c358",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0274",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": []
+    },
+    "dffb1d271455201c6fee71bf": {
+      "hash": "dffb1d271455201c6fee71bf",
+      "packageId": "CHRG-117hhrg46301",
+      "date": "2021-12-01",
+      "hearing": "CHRG-117hhrg46301",
+      "turnId": "CHRG-117hhrg46301-t0270",
+      "modelRequested": "auto",
+      "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+      "positions": [
+        {
+          "topic": "treasury role in paycheck protection program",
+          "claim": "During the Biden Administration, the Treasury has had essentially no role in the Paycheck Protection Program.",
+          "sentenceIds": [
+            "CHRG-117hhrg46301-s00987"
+          ],
+          "sentences": [
+            {
+              "id": "CHRG-117hhrg46301-s00987",
+              "text": "—the Treasury has had, during the Biden Administration, essentially no role in the Paycheck Protection Program.",
+              "page": 35
+            }
+          ],
+          "text": "—the Treasury has had, during the Biden Administration, essentially no role in the Paycheck Protection Program.",
+          "page": 35
         }
       ]
     }

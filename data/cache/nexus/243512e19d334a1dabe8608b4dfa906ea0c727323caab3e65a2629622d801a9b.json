@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"believe that it will\",\"currentPhrase\":\"didn’t happen\",\"reason\":\"The earlier line expected supply blockages to ease; the current line says the expected relief and labor supply did not materialize, so the earlier expectation did not hold.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 766,
+    "completionTokens": 686,
+    "totalTokens": 1452,
+    "cost": 0.00131625,
+    "finishReason": "stop"
+  }
+}

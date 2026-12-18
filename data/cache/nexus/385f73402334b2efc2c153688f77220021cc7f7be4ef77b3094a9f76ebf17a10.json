@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00744\",\"reason\":\"The current sentence is consistent with Yellen's earlier concern about permanent scarring, while the remaining candidates concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"Well, I am worried about the long- term unemployed and think we should be focusing importantly on what we need to do to make sure that they are not permanently scarred, yes.\\\" How does that concern inform your current statement about the risk of permanent scarring?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1880,
+    "completionTokens": 2996,
+    "totalTokens": 4876,
+    "cost": 0.005199,
+    "finishReason": "stop"
+  }
+}

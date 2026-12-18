@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01160\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00444\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01160\",\"reason\":\"The current sentence matches Yellen's 2021-11-30 statement that demand had shifted from services toward goods; no candidate conflicts.\",\"followUp\":\"On 2021-11-30 you said, 'We have had a huge shift away from spending on services like going out to restaurants, traveling, staying in hotels, and a shift toward goods that need to be produced, many of which are imported.' Today you say that shift has created huge problems more than aggregate demand—how should Congress weigh that composition effect against aggregate demand in addressing inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2192,
+    "completionTokens": 4588,
+    "totalTokens": 6780,
+    "cost": 0.007704,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"fed role in sanctions\",\n    \"claim\": \"The Federal Reserve does not impose sanctions and is not a principal in developing them; sanctions are the Administration's responsibility, particularly Treasury's.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00228\",\n      \"CHRG-117hhrg47131-s00229\"\n    ]\n  },\n  {\n    \"topic\": \"fed technical support on sanctions\",\n    \"claim\": \"The Fed provides technical background support, but questions about sanctions and their effects are primarily for the Administration and the Treasury Secretary.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00230\"\n    ]\n  },\n  {\n    \"topic\": \"sanctions effects\",\n    \"claim\": \"The effects of the sanctions so far appear to have been significant.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00231\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 372,
+    "completionTokens": 694,
+    "totalTokens": 1066,
+    "cost": 0.0011805000000000001,
+    "finishReason": "stop"
+  }
+}

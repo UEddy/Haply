@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"child tax credit delivery\",\n    \"claim\": \"The agency has been trying to speed delivery of child tax payments to individuals who did not file returns in 2019 or 2020.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00929\"]\n  },\n  {\n    \"topic\": \"itin outreach\",\n    \"claim\": \"Many ITIN holders may fall into the nonfiler category, and outreach has aimed to make application tools available for those payments.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00930\"]\n  },\n  {\n    \"topic\": \"mobile application access\",\n    \"claim\": \"An application is available on mobile devices in Spanish to help eligible individuals receive the payments they are entitled to.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00931\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 394,
+    "completionTokens": 508,
+    "totalTokens": 902,
+    "cost": 0.00090975,
+    "finishReason": "stop"
+  }
+}

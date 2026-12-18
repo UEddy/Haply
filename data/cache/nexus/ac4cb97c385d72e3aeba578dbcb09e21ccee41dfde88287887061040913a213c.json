@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01112\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00827\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00596\",\"reason\":\"The current sentence matches Candidate 1's earlier statement that audit rates have diminished more than 80 percent over the last decade; the other candidates concern different tax-enforcement topics.\",\"followUp\":\"On 2021-06-16 you said, 'So, with proposed and substantial investments in the IRS to improve their ability to collect taxes from high-income earners and companies, where audit rates have diminished more than 80 percent over the last decade—and that is where the tax gap is that we propose collecting.' Can you quantify how low audit rates have fallen and what resources are needed to reverse that?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1908,
+    "completionTokens": 1815,
+    "totalTokens": 3723,
+    "cost": 0.003438,
+    "finishReason": "stop"
+  }
+}

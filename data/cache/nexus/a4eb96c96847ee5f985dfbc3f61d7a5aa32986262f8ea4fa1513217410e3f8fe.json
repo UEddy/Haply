@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"monetary policy objectives\",\n    \"claim\": \"The Federal Reserve conducts monetary policy to achieve domestic objectives of maximum employment and price stability and uses its tools for those purposes.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00610\"]\n  },\n  {\n    \"topic\": \"international perspectives\",\n    \"claim\": \"Foreign events are currently a major concern, and understanding European perspectives is especially helpful and an important channel for the Fed.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00611\", \"CHRG-117hhrg47131-s00612\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 430,
+    "completionTokens": 471,
+    "totalTokens": 901,
+    "cost": 0.00086775,
+    "finishReason": "stop"
+  }
+}

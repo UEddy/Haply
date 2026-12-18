@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"in keeping with the history of the last few decades\",\"currentPhrase\":\"nothing like anything we have experienced in decades\",\"reason\":\"The earlier line expected inflation to behave in keeping with recent decades, while the current line characterizes inflation as unlike anything experienced in decades.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 746,
+    "completionTokens": 401,
+    "totalTokens": 1147,
+    "cost": 0.0008812499999999999,
+    "finishReason": "stop"
+  }
+}

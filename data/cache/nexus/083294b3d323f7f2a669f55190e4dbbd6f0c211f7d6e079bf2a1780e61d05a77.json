@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"does expect that inflation will be coming down meaningfully in the second half of next year\",\"currentPhrase\":\"hasn’t actually come true\",\"reason\":\"The earlier statement forecasts a meaningful inflation decline; the current statement says that expectation has not come true, departing from it.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 771,
+    "completionTokens": 735,
+    "totalTokens": 1506,
+    "cost": 0.001391625,
+    "finishReason": "stop"
+  }
+}

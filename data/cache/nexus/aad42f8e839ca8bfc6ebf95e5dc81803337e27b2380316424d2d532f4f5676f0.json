@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00703\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00519\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00367\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00891\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01011\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01023\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00703\",\"reason\":\"The current sentence reiterates Powell's earlier humility about forecasting and inability to predict confidently, while the other candidates concern different topics.\",\"followUp\":\"On 2021-11-30 you said, \\\"We have to be humble about our ability to predict this or to really understand.\\\" Today you say you cannot call the turn with confidence—what evidence would change that?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2004,
+    "completionTokens": 1545,
+    "totalTokens": 3549,
+    "cost": 0.0030689999999999997,
+    "finishReason": "stop"
+  }
+}

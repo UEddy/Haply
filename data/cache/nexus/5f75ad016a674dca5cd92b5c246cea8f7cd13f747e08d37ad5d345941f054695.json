@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00352\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00704\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00195\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00193\",\"reason\":\"No earlier statement is contradicted; the closest consistent statement is the 2021-03-24 characterization of a faster-than-expected recovery.\",\"followUp\":\"On 2021-03-24 you said, \\\"The recovery has progressed more quickly than generally expected and looks to be strengthening.\\\" Given your statement today that the Fed pivoted pretty quickly but by then the economy was moving very, very fast, do you still stand by that characterization?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1748,
+    "completionTokens": 8421,
+    "totalTokens": 10169,
+    "cost": 0.013286999999999998,
+    "finishReason": "stop"
+  }
+}

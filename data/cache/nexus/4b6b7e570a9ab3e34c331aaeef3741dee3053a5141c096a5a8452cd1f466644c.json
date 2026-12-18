@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01115\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00740\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00320\",\"reason\":\"The current sentence reiterates that the Fed would develop a proposal through consultation and Congress would authorize it, matching the earlier authorizing-legislation statement.\",\"followUp\":\"On 2021-09-28 you said, \\\"It would be ideal if this were to be a product of broad consultation, ultimately authorizing legislation from Congress.\\\" Today you say you would come to Congress with a proposal and Congress would authorize. How will the Fed ensure broad consultation before that proposal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2090,
+    "completionTokens": 2533,
+    "totalTokens": 4623,
+    "cost": 0.0045207749999999994,
+    "finishReason": "stop"
+  }
+}

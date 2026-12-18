@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"monetary policy priorities\",\"claim\":\"The official is primarily concerned with inflation, price stability, and maximum employment in the United States.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s01013\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 233,
+    "completionTokens": 154,
+    "totalTokens": 387,
+    "cost": 0.000318375,
+    "finishReason": "stop"
+  }
+}

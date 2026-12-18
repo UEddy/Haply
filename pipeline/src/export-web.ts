@@ -192,14 +192,55 @@ function shortName(title: string): string {
   return title.replace(/^THE\s+/i, "");
 }
 
-async function main(): Promise<void> {
-  mkdirSync(outDir, { recursive: true });
+interface ReplaySpec {
+  id: string;
+  packageId: string;
+  speaker: string;
+  sourceFile: string;
+  outFile: string;
+  heldOut: boolean;
+}
 
-  const replayPath = resolve(
-    dataDir,
-    "replays",
-    `${REPLAY_ID}-${SPEAKER}-fresh.json`,
-  );
+const DEMO_REPLAY: ReplaySpec = {
+  id: "CHRG-117shrg52248-powell",
+  packageId: "CHRG-117shrg52248",
+  speaker: "powell",
+  sourceFile: "CHRG-117shrg52248-powell-fresh.json",
+  outFile: "replay.json",
+  heldOut: false,
+};
+
+const HELD_OUT_REPLAYS: ReplaySpec[] = [
+  {
+    id: "CHRG-117hhrg46301-powell",
+    packageId: "CHRG-117hhrg46301",
+    speaker: "powell",
+    sourceFile: "CHRG-117hhrg46301-powell-fresh.json",
+    outFile: "replay-CHRG-117hhrg46301-powell.json",
+    heldOut: true,
+  },
+  {
+    id: "CHRG-117hhrg46301-yellen",
+    packageId: "CHRG-117hhrg46301",
+    speaker: "yellen",
+    sourceFile: "CHRG-117hhrg46301-yellen-fresh.json",
+    outFile: "replay-CHRG-117hhrg46301-yellen.json",
+    heldOut: true,
+  },
+  {
+    id: "CHRG-117hhrg47131-powell",
+    packageId: "CHRG-117hhrg47131",
+    speaker: "powell",
+    sourceFile: "CHRG-117hhrg47131-powell-fresh.json",
+    outFile: "replay-CHRG-117hhrg47131-powell.json",
+    heldOut: true,
+  },
+];
+
+const HELD_OUT_NOTE = "Held-out hearing, not used in tuning";
+
+function loadFreshReplay(sourceFile: string): ReplayFile {
+  const replayPath = resolve(dataDir, "replays", sourceFile);
   if (!existsSync(replayPath)) {
     throw new Error(
       `Missing fresh replay file ${replayPath}. Run the replay with --fresh first; cached replays are not exported to web/.`,
@@ -218,27 +259,33 @@ async function main(): Promise<void> {
       `Refusing to export ${replayPath}: it contains cached calls (cachedCalls=${cachedCalls}, events with cached calls=${cachedEvents.length}). Re-run the replay with --fresh.`,
     );
   }
-  const hearings = readJson<HearingRow[]>(resolve(dataDir, "hearings.json"));
-  const positionsFile = readJson<PositionsFile>(
-    resolve(dataDir, "positions", `${SPEAKER}.json`),
-  );
-  const topicMap = await ensureTopicMap(SPEAKER);
+  return replay;
+}
 
-  const hearingByPackage = new Map(hearings.map((h) => [h.packageId, h]));
+interface ExportContext {
+  hearings: HearingRow[];
+  hearingByPackage: Map<string, HearingRow>;
+  runSpread: {
+    runCount: number;
+    p50MsToCard: { min: number; max: number };
+    p95MsToCard: { min: number; max: number } | null;
+    positionChangedCards: { min: number; max: number };
+  } | null;
+  accountSavings: {
+    generatedAt?: string;
+    queriedAt?: string;
+    unchangedSince?: string;
+    unchangedSincePrevious?: boolean;
+    previousQueriedAt?: string | null;
+    range: { start: string; end: string } | null;
+    basis: unknown;
+    total: unknown;
+  } | null;
+}
+
+function buildReplayPayload(replay: ReplayFile, ctx: ExportContext, isDemo: boolean) {
   const hearingMeta = (packageId: string): HearingRow | null =>
-    hearingByPackage.get(packageId) ?? null;
-
-  const exportHearings = hearings.map((h) => {
-    const row: Record<string, string> = {
-      packageId: h.packageId,
-      committee: h.committee,
-      date: h.date,
-      title: h.title,
-    };
-    if (h.shrg) row.shrg = h.shrg;
-    return row;
-  });
-
+    ctx.hearingByPackage.get(packageId) ?? null;
   const labelBySentence = new Map(
     replay.timeline.sentences.map((s) => [s.id, s.speakerLabel]),
   );
@@ -368,44 +415,6 @@ async function main(): Promise<void> {
       tEnd: s.tEnd,
     }));
 
-  interface RunSpreadFile {
-    runCount?: number;
-    spread?: {
-      p50MsToCard?: { min: number | null; max: number | null };
-      p95MsToCard?: { min: number | null; max: number | null };
-      positionChangedCards?: { min: number | null; max: number | null };
-    };
-  }
-  const runSpreadPath = resolve(dataDir, "evals", "run-spread.json");
-  let runSpread: {
-    runCount: number;
-    p50MsToCard: { min: number; max: number };
-    p95MsToCard: { min: number; max: number } | null;
-    positionChangedCards: { min: number; max: number };
-  } | null = null;
-  if (existsSync(runSpreadPath)) {
-    const raw = readJson<RunSpreadFile>(runSpreadPath);
-    const p50 = raw.spread?.p50MsToCard;
-    const p95 = raw.spread?.p95MsToCard;
-    const changed = raw.spread?.positionChangedCards;
-    if (
-      typeof raw.runCount === "number" &&
-      typeof p50?.min === "number" &&
-      typeof p50?.max === "number" &&
-      typeof changed?.min === "number" &&
-      typeof changed?.max === "number"
-    ) {
-      runSpread = {
-        runCount: raw.runCount,
-        p50MsToCard: { min: p50.min, max: p50.max },
-        p95MsToCard:
-          typeof p95?.min === "number" && typeof p95?.max === "number"
-            ? { min: p95.min, max: p95.max }
-            : null,
-        positionChangedCards: { min: changed.min, max: changed.max },
-      };
-    }
-  }
   const m = replay.metrics;
   const percentile = (sorted: number[], p: number): number | null => {
     if (sorted.length === 0) return null;
@@ -447,7 +456,7 @@ async function main(): Promise<void> {
     stageMs: m.stageMs ?? null,
     stageTtftMs,
     stageCompletionTokensMedian: m.stageCompletionTokensMedian ?? null,
-    runSpread: runSpread,
+    runSpread: isDemo ? ctx.runSpread : null,
     anyQueueWait: m.anyQueueWait ?? null,
     totalCost: m.totalCost ?? null,
     costPerHearingHour: m.costPerHearingHour ?? null,
@@ -455,6 +464,90 @@ async function main(): Promise<void> {
     tokens: m.tokens,
     modelsServed: m.modelsServed,
   };
+
+  return {
+    payload: {
+      hearing: {
+        packageId: replay.hearing.packageId,
+        shrg: replay.hearing.shrg,
+        committee: replay.hearing.committee,
+        date: replay.hearing.date,
+        title: replay.hearing.title,
+        hearingName: shortName(replay.hearing.title),
+        pdfUrl: replay.hearing.pdfUrl,
+        durationSeconds: replay.timeline.durationSeconds,
+        clock: replay.timeline.clock ?? "simulated-150wpm",
+        scaleFactor: replay.timeline.scaleFactor ?? 1,
+        clockSource: replay.timeline.source ?? null,
+      },
+      events,
+      cards,
+      transcript,
+      metrics,
+      accountSavings: ctx.accountSavings,
+    },
+    templateSwitches,
+  };
+}
+
+function speakerName(speaker: string): string {
+  return speaker.charAt(0).toUpperCase() + speaker.slice(1);
+}
+
+async function main(): Promise<void> {
+  mkdirSync(outDir, { recursive: true });
+
+  const hearings = readJson<HearingRow[]>(resolve(dataDir, "hearings.json"));
+  const hearingByPackage = new Map(hearings.map((h) => [h.packageId, h]));
+  const positionsFile = readJson<PositionsFile>(
+    resolve(dataDir, "positions", "powell.json"),
+  );
+  const topicMap = await ensureTopicMap("powell");
+
+  const exportHearings = hearings.map((h) => {
+    const row: Record<string, string> = {
+      packageId: h.packageId,
+      committee: h.committee,
+      date: h.date,
+      title: h.title,
+    };
+    if (h.shrg) row.shrg = h.shrg;
+    return row;
+  });
+
+  interface RunSpreadFile {
+    runCount?: number;
+    spread?: {
+      p50MsToCard?: { min: number | null; max: number | null };
+      p95MsToCard?: { min: number | null; max: number | null };
+      positionChangedCards?: { min: number | null; max: number | null };
+    };
+  }
+  const runSpreadPath = resolve(dataDir, "evals", "run-spread.json");
+  let runSpread: ExportContext["runSpread"] = null;
+  if (existsSync(runSpreadPath)) {
+    const raw = readJson<RunSpreadFile>(runSpreadPath);
+    const p50 = raw.spread?.p50MsToCard;
+    const p95 = raw.spread?.p95MsToCard;
+    const changed = raw.spread?.positionChangedCards;
+    if (
+      typeof raw.runCount === "number" &&
+      typeof p50?.min === "number" &&
+      typeof p50?.max === "number" &&
+      typeof changed?.min === "number" &&
+      typeof changed?.max === "number"
+    ) {
+      runSpread = {
+        runCount: raw.runCount,
+        p50MsToCard: { min: p50.min, max: p50.max },
+        p95MsToCard:
+          typeof p95?.min === "number" && typeof p95?.max === "number"
+            ? { min: p95.min, max: p95.max }
+            : null,
+        positionChangedCards: { min: changed.min, max: changed.max },
+      };
+    }
+  }
 
   interface SavingsFile {
     generatedAt?: string;
@@ -467,16 +560,7 @@ async function main(): Promise<void> {
     total?: unknown;
   }
   const savingsPath = resolve(dataDir, "evals", "savings.json");
-  let accountSavings: {
-    generatedAt?: string;
-    queriedAt?: string;
-    unchangedSince?: string;
-    unchangedSincePrevious?: boolean;
-    previousQueriedAt?: string | null;
-    range: { start: string; end: string } | null;
-    basis: unknown;
-    total: unknown;
-  } | null = null;
+  let accountSavings: ExportContext["accountSavings"] = null;
   if (existsSync(savingsPath)) {
     const savings = readJson<SavingsFile>(savingsPath);
     const unchangedSince =
@@ -499,6 +583,13 @@ async function main(): Promise<void> {
       total: savings.total ?? null,
     };
   }
+
+  const ctx: ExportContext = {
+    hearings,
+    hearingByPackage,
+    runSpread,
+    accountSavings,
+  };
 
   const positions: {
     topic: string;
@@ -541,38 +632,51 @@ async function main(): Promise<void> {
     writeFileSync(resolve(outDir, name), JSON.stringify(value));
   };
 
-  write("replay.json", {
-    hearing: {
-      packageId: replay.hearing.packageId,
-      shrg: replay.hearing.shrg,
-      committee: replay.hearing.committee,
+  const manifest: {
+    id: string;
+    file: string;
+    packageId: string;
+    speaker: string;
+    date: string;
+    label: string;
+    heldOut: boolean;
+    note?: string;
+  }[] = [];
+
+  const specs = [DEMO_REPLAY, ...HELD_OUT_REPLAYS];
+  for (const spec of specs) {
+    const replay = loadFreshReplay(spec.sourceFile);
+    const { payload, templateSwitches } = buildReplayPayload(replay, ctx, !spec.heldOut);
+    write(spec.outFile, payload);
+    const meta = hearingByPackage.get(spec.packageId) ?? replay.hearing;
+    const entry: (typeof manifest)[number] = {
+      id: spec.id,
+      file: spec.outFile,
+      packageId: spec.packageId,
+      speaker: spec.speaker,
       date: replay.hearing.date,
-      title: replay.hearing.title,
-      hearingName: shortName(replay.hearing.title),
-      pdfUrl: replay.hearing.pdfUrl,
-      durationSeconds: replay.timeline.durationSeconds,
-      clock: replay.timeline.clock ?? "simulated-150wpm",
-      scaleFactor: replay.timeline.scaleFactor ?? 1,
-      clockSource: replay.timeline.source ?? null,
-    },
-    events,
-    cards,
-    transcript,
-    metrics,
-    accountSavings,
-  });
+      label: `${formatWebDate(replay.hearing.date)}: ${meta.committee}, ${speakerName(spec.speaker)}`,
+      heldOut: spec.heldOut,
+    };
+    if (spec.heldOut) entry.note = HELD_OUT_NOTE;
+    manifest.push(entry);
+    console.log(
+      `[export-web] ${spec.outFile}: events ${payload.events.length}, cards ${payload.cards.length}, transcript ${payload.transcript.length}, clock ${payload.hearing.clock}`,
+    );
+    console.log(
+      `[export-web] follow-ups switched to template: ${templateSwitches.length} of ${payload.cards.length}`,
+    );
+    for (const s of templateSwitches) {
+      console.log(`[export-web]   ${s.sentenceId} (${s.label}): ${s.rules.join(", ")}`);
+    }
+  }
+  write("replays.json", manifest);
   write("hearings.json", exportHearings);
   write("positions.json", positions);
 
   console.log(
-    `[export-web] events ${events.length}, cards ${cards.length}, transcript ${transcript.length}, positions ${positions.length}, hearings ${exportHearings.length}`,
+    `[export-web] positions ${positions.length}, hearings ${exportHearings.length}, replays ${manifest.length}`,
   );
-  console.log(
-    `[export-web] follow-ups switched to template: ${templateSwitches.length} of ${cards.length}`,
-  );
-  for (const s of templateSwitches) {
-    console.log(`[export-web]   ${s.sentenceId} (${s.label}): ${s.rules.join(", ")}`);
-  }
 }
 
 const isMain =

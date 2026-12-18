@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"commodity prices\", \"claim\": \"Commodity prices are generally set on the world market by supply and demand.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01337\"]},\n  {\"topic\": \"interest rates\", \"claim\": \"The Fed intends to raise interest rates this year but will proceed carefully while Eastern Europe events are in a sensitive phase.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01338\"]},\n  {\"topic\": \"monetary policy\", \"claim\": \"The Fed will avoid adding uncertainty to the current environment.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01339\"]},\n  {\"topic\": \"inflation outlook\", \"claim\": \"Inflation is expected to come down over time through rate increases and supply-side improvements, and the Fed is prepared to move more aggressively if it does not.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01340\", \"CHRG-117hhrg47131-s01341\"]}\n]",
+    "modelServed": "glm-5p3-flash",
+    "promptTokens": 399,
+    "completionTokens": 229,
+    "totalTokens": 628,
+    "cost": 0.00017434999999999998,
+    "finishReason": "stop"
+  }
+}

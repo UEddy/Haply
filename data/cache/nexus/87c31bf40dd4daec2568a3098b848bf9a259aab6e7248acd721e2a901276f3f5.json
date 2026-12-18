@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00337\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00345\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00338\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg46301-s00337\",\"primaryConsistentId\":null,\"reason\":\"Powell now acknowledges the supply-side constraints were not as transitory as he had earlier characterized them, walking back his 2021-12-01 transitory definition.\",\"followUp\":\"On 2021-12-01 you said: The word, ‘‘transitory,’’ to some, as you suggest, has a sense of short-lived, a matter of months kind of thing, whereas we are using it in a specific way to say that transitory to us means that this episode, however lengthy, will not leave a persistent long-run string of high inflation behind it. Today you say the supply-side constraints were not as transitory as you had hoped and thought they would be resolved long ago. Which characterization should we rely on now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2081,
+    "completionTokens": 7359,
+    "totalTokens": 9440,
+    "cost": 0.011818875,
+    "finishReason": "stop"
+  }
+}

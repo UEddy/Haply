@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"us dollar soundness\",\n    \"claim\": \"Characterizes the U.S. dollar as sound money.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00812\"]\n  },\n  {\n    \"topic\": \"us dollar reserve currency\",\n    \"claim\": \"Displacing the U.S. dollar as the reserve currency in the near term would require an alternative that is a very attractive place to hold large amounts of reserves.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00814\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 310,
+    "completionTokens": 563,
+    "totalTokens": 873,
+    "cost": 0.00096075,
+    "finishReason": "stop"
+  }
+}

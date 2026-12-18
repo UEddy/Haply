@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"maintain the current target range for the Fed funds rate\",\"currentPhrase\":\"was set to raise our policy rate\",\"reason\":\"The earlier line expected keeping the target range unchanged until employment and inflation conditions were met, while the current line says the Committee was set to begin a series of rate increases this year, departing from that earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 868,
+    "completionTokens": 1070,
+    "totalTokens": 1938,
+    "cost": 0.0019305,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01205\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00444\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00499\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00455\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00951\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01205\",\"reason\":\"The current sentence echoes Yellen’s 2021-11-30 testimony that face-to-face workers remain concerned about COVID exposure; the other candidates concern different labor-market topics.\",\"followUp\":\"On 2021-11-30 you testified, “In some cases, even people who are fully vaccinated but who engage in face-to-face contact in their jobs are concerned about exposing themselves to COVID risks.” Today you said many low-income workers do not feel confident about the health consequences of face-to-face work and remain out of the labor force; what targeted support do you recommend for those workers?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2129,
+    "completionTokens": 2506,
+    "totalTokens": 4635,
+    "cost": 0.004511805,
+    "finishReason": "stop"
+  }
+}

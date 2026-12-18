@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01013\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00544\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00382\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00544\",\"reason\":\"The current statement repeats the earlier claim that demand was anticipated but the severity and unpredictability of supply-side problems were missed.\",\"followUp\":\"On 2021-11-30 you said, \\\"So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things.\\\" Today you say you did not understand how significant supply-side problems would be—which specific supply-side problems were most underestimated, and how does that affect your outlook?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2213,
+    "completionTokens": 2175,
+    "totalTokens": 4388,
+    "cost": 0.004092375,
+    "finishReason": "stop"
+  }
+}

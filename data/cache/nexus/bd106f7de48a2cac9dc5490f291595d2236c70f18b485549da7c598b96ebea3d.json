@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"transitory inflation\", \"claim\": \"The official defines transitory as meaning an inflation episode, however lengthy, will not leave persistent long-run high inflation behind it.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00337\"]},\n  {\"topic\": \"central bank communication\", \"claim\": \"The official says the institution's role depends on clear communication.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00338\"]},\n  {\"topic\": \"inflation terminology\", \"claim\": \"The official says ambiguous terms should be replaced with better explanations.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00339\"]},\n  {\"topic\": \"inflation outlook\", \"claim\": \"The official says most forecasters still overwhelmingly expect inflation to fall significantly in the second half of the next year.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00340\"]},\n  {\"topic\": \"inflation risks\", \"claim\": \"The official says risks of higher and more persistent inflation have increased.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00341\"]}\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 441,
+    "completionTokens": 601,
+    "totalTokens": 1042,
+    "cost": 0.001066875,
+    "finishReason": "stop"
+  }
+}

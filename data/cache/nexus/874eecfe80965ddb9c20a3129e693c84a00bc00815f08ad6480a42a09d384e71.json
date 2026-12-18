@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"will not worsen the debt or deficit path\",\"currentPhrase\":\"more than fully paid for\",\"reason\":\"The earlier last line reports CBO's finding that the plans would not worsen the debt or deficit path. The current last line states the speaker's own judgment that, after combining the CBO score with the OTA estimate, the plan is more than fully paid for, revising the earlier characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 816,
+    "completionTokens": 3786,
+    "totalTokens": 4602,
+    "cost": 0.005732895,
+    "finishReason": "stop"
+  }
+}

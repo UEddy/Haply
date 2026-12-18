@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00325\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00192\",\"reason\":\"The current sentence restates Powell's earlier commitment to use policy tools to restrain inflation while supporting a strong labor market and expansion, and no candidate conflicts with it.\",\"followUp\":\"On 2021-11-30, you said, \\\"We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched.\\\" With the Russian invasion of Ukraine adding inflationary pressure, how will you raise rates to restrain inflation without undermining the expansion and strong labor market you described?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1965,
+    "completionTokens": 4014,
+    "totalTokens": 5979,
+    "cost": 0.006757874999999999,
+    "finishReason": "stop"
+  }
+}

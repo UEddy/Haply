@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"financial system exposure to russia\",\n    \"claim\": \"The U.S. financial system and financial institutions have relatively little exposure to Russia, and even their largest exposures are not very large.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01331\"]\n  },\n  {\n    \"topic\": \"second-order exposure risk\",\n    \"claim\": \"Any risk would need to arise second-order through a foreign financial institution that has exposure to both Russia and U.S. banks.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01332\"]\n  },\n  {\n    \"topic\": \"risk assessment\",\n    \"claim\": \"This is not viewed as a primary risk, but it is being monitored.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01333\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 325,
+    "completionTokens": 502,
+    "totalTokens": 827,
+    "cost": 0.000874875,
+    "finishReason": "stop"
+  }
+}

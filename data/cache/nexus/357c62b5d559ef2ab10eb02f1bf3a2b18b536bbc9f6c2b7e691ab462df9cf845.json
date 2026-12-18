@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01115\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00742\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00277\",\"reason\":\"The current call for congressional action on digital finance, including cryptocurrencies, aligns with Powell's earlier preference for authorizing legislation from Congress, while the other candidates concern different digital-dollar, regulatory, or cyber issues.\",\"followUp\":\"In your 2021-07-15 testimony, you said, 'I have said publicly, and I think this is right, that we would want very broad support in society and in Congress, and ideally, that would take the form of authorizing legislation as opposed to a very careful reading of ambiguous law to support this.' Does your statement today that this underscores the need for congressional action on digital finance, including cryptocurrencies mean you are now asking Congress to pass authorizing legislation covering cryptocurrencies as well?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1968,
+    "completionTokens": 3808,
+    "totalTokens": 5776,
+    "cost": 0.00645,
+    "finishReason": "stop"
+  }
+}

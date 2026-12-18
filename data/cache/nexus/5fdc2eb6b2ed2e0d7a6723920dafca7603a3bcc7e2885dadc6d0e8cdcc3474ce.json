@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"digital currency policy review\", \"fed governance\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 584,
+    "completionTokens": 260,
+    "totalTokens": 844,
+    "cost": 0.000580335,
+    "finishReason": "stop"
+  }
+}

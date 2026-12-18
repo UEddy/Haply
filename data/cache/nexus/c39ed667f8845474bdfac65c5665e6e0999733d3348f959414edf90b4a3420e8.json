@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00472\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00687\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00548\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00302\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01157\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00424\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00261\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00489\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00822\", \"relation\": \"changed\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00426\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": \"CHRG-117shrg48918-s00822\",\n  \"primaryConsistentId\": \"CHRG-117shrg52248-s00489\",\n  \"reason\": \"Powell now calls inflation indisputably too high, reversing his earlier 'not that high' forecast while remaining consistent with his acknowledgment of currently high inflation.\",\n  \"followUp\": \"On 2021-07-15 you said, \\\"So those are higher than for the last 30 years, but they are not that high.\\\" Today you say inflation is indisputably too high—what changed in your assessment?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2162,
+    "completionTokens": 7464,
+    "totalTokens": 9626,
+    "cost": 0.01200675,
+    "finishReason": "stop"
+  }
+}

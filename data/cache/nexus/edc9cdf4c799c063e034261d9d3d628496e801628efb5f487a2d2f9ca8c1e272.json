@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"fsoc mission\",\n    \"claim\": \"FSOC is responsible for identifying threats to U.S. financial stability and coordinating regulatory agencies to address them.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00850\"]\n  },\n  {\n    \"topic\": \"climate policy\",\n    \"claim\": \"Treasury and the Administration are pursuing economic, tax, and spending policies to address climate change.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00851\"]\n  },\n  {\n    \"topic\": \"build back better and infrastructure\",\n    \"claim\": \"Build Back Better and the infrastructure plan include substantial climate policies aimed at meeting the 1.5-degree target.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00851\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 338,
+    "completionTokens": 618,
+    "totalTokens": 956,
+    "cost": 0.00105375,
+    "finishReason": "stop"
+  }
+}

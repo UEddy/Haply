@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00642\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00252\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01124\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00358\",\"reason\":\"The current statement continues Powell's earlier claim that raising rates slows demand and his demand/supply account of housing; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, 'Always, the tools we have are, you know, in monetary policy, is to raise interest rates, to tighten financial conditions more broadly, to slow demand down.' How do you expect that demand slowdown to show up in the housing market as mortgage rates rise?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1993,
+    "completionTokens": 4916,
+    "totalTokens": 6909,
+    "cost": 0.008121375,
+    "finishReason": "stop"
+  }
+}

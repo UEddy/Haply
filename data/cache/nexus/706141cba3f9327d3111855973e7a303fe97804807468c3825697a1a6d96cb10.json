@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time\",\"currentPhrase\":\"I expect the Fed funds rate to go up in 2 weeks\",\"reason\":\"The earlier line expected the Fed funds rate to remain at the current target range until labor-market and inflation conditions were met; the current line expects rate increases beginning in two weeks and continuing this year, revising the expected path and timing.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 721,
+    "completionTokens": 713,
+    "totalTokens": 1434,
+    "cost": 0.001339875,
+    "finishReason": "stop"
+  }
+}

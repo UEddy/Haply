@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"irs audit focus\",\n    \"claim\": \"Anticipates fewer audits of taxpayers with incomes below $400,000 and says IRS resources will focus audits on high-income Americans, complex partnerships, and corporations with opaque income and historically low audit rates.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00718\",\n      \"CHRG-117hhrg46301-s00719\"\n    ]\n  },\n  {\n    \"topic\": \"tax gap\",\n    \"claim\": \"Says those high-income and complex-entity areas account for a $7 trillion tax gap over the next decade.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00720\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 350,
+    "completionTokens": 608,
+    "totalTokens": 958,
+    "cost": 0.00104325,
+    "finishReason": "stop"
+  }
+}

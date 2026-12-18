@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01089\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00871\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00517\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00528\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01110\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01089\",\"reason\":\"The current sentence restates Powell's earlier focus on supervising regulated institutions to understand and manage climate-related financial risks, while the other candidates concern different aspects or are only topically related.\",\"followUp\":\"On 2021-07-15 you said, 'We are very focused on the risks that individual financial institutions are taking and working with them to make sure they understand the risks they are running and can manage them and address them in their business model.' Today you describe supervision and regulation as one important but insufficient way the Fed addresses climate—what is the other way, and how will you ensure large institutions manage those risks?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2245,
+    "completionTokens": 2560,
+    "totalTokens": 4805,
+    "cost": 0.004681874999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s01094\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00246\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00933\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00205\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00976\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01058\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00517\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01089\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00522\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00528\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00522\", \"reason\": \"The current sentence's claim that climate change affects financial stability and the broader economy and that the Fed does a lot of research matches Powell's earlier statements that climate is a financial stability concern and that the Fed can help with research and data collection.\", \"followUp\": \"In July you said \\\"the Fed can help with research and data collection, things like that\\\" at the 2021-07-15 hearing; can you describe what that research has produced so far and how it will translate into concrete supervisory action on climate-related financial risks?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2026,
+    "completionTokens": 788,
+    "totalTokens": 2814,
+    "cost": 0.00622266,
+    "finishReason": "stop"
+  }
+}

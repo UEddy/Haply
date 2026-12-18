@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"cyber amount\",\n    \"claim\": \"The official cannot provide a dollar figure but characterizes the amount as substantial.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01227\"]\n  },\n  {\n    \"topic\": \"cyber personnel\",\n    \"claim\": \"The Reserve Banks and the Board have strong cybersecurity staff.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01228\"]\n  },\n  {\n    \"topic\": \"cyber oversight\",\n    \"claim\": \"The Federal Reserve has maintained a highly elevated level of cyber oversight for several months as the event has increased.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01229\"]\n  },\n  {\n    \"topic\": \"cyber incidents\",\n    \"claim\": \"No troubling cyber incidents have been observed yet, but the institution remains on high alert.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01230\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 347,
+    "completionTokens": 1077,
+    "totalTokens": 1424,
+    "cost": 0.001745625,
+    "finishReason": "stop"
+  }
+}

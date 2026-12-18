@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"cbo analysis\",\n    \"claim\": \"The official says they respect CBO and agree with its analysis of the portions of the bill that CBO scored.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00810\"]\n  },\n  {\n    \"topic\": \"cbo deficit projection\",\n    \"claim\": \"The official states that CBO projected the bill would produce a $367 billion aggregate deficit over the next decade.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00811\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 277,
+    "completionTokens": 490,
+    "totalTokens": 767,
+    "cost": 0.000838875,
+    "finishReason": "stop"
+  }
+}

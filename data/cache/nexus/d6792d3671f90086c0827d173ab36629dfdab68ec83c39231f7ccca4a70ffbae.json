@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00680\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00530\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00661\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01089\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00517\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00247\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00529\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00664\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00529\",\"reason\":\"The current sentence matches Powell's earlier description of climate stress scenarios as a learning exercise for financial institutions and regulators, especially his 2021-07-15 statement about their purpose.\",\"followUp\":\"On 2021-07-15 you said, \\\"And what they are really trying to do is, with financial institutions, look at what the effect over a long period of time on their business and on their business model could be from, you know, reasonably plausible, you know, outcomes for the evolving climate.\\\" Today you describe the idea as allowing financial institutions and also regulators to better understand climate financial risks' implications for banks; how do you reconcile the added regulator role with that earlier description?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2157,
+    "completionTokens": 5681,
+    "totalTokens": 7838,
+    "cost": 0.009281865,
+    "finishReason": "stop"
+  }
+}

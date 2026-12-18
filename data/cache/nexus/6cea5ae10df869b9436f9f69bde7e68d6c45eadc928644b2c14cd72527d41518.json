@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00680\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01089\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00661\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00663\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00517\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00680\",\"reason\":\"The current sentence aligns with Powell's earlier statement that large financial institutions are themselves trying to understand climate implications; the other candidates concern cyber risk, disclosure, research, data, or early-stage work.\",\"followUp\":\"On 2021-12-01 you said, 'And by the way, they are doing the same thing we are doing, which is trying to understand the implications of climate change for their business model, for the things that they do.' Today you describe stress scenarios as assisting institutions that are doing these things themselves very actively; how do the scenarios add to what the largest institutions are already doing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2119,
+    "completionTokens": 2998,
+    "totalTokens": 5117,
+    "cost": 0.005291625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"supervisory dialogue\",\n    \"claim\": \"The Federal Reserve is already engaged in ongoing, deep dialogue with the largest financial institutions, where much of the current work is focused.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00678\", \"CHRG-117hhrg46301-s00679\"]\n  },\n  {\n    \"topic\": \"financial institution climate risk\",\n    \"claim\": \"Large financial institutions are themselves working to understand the implications of climate change for their business models and activities.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00680\"]\n  },\n  {\n    \"topic\": \"climate supervisory approach\",\n    \"claim\": \"The Federal Reserve is considering the appropriate supervisory approach and tools, including climate scenario analysis.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00681\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 373,
+    "completionTokens": 512,
+    "totalTokens": 885,
+    "cost": 0.000907875,
+    "finishReason": "stop"
+  }
+}

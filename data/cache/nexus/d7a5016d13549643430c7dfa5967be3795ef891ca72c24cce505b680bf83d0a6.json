@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"service-sector inflation\", \"claim\": \"Inflation in the service sector is also too high, though he cautions against overstating it.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00862\", \"CHRG-117hhrg47131-s00863\"]},\n  {\"topic\": \"goods inflation\", \"claim\": \"The major change has occurred in goods, which had negative or near-zero inflation for 25 years.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00864\"]},\n  {\"topic\": \"goods contribution to inflation\", \"claim\": \"Goods are a significant contributor to inflation, though he cannot quantify the contribution offhand.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00865\"]},\n  {\"topic\": \"energy contribution to inflation\", \"claim\": \"Energy is also a large contributor to inflation.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00866\"]}\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 385,
+    "completionTokens": 694,
+    "totalTokens": 1079,
+    "cost": 0.001185375,
+    "finishReason": "stop"
+  }
+}

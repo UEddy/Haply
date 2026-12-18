@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00248\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00871\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01094\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00517\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01089\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00248\",\"reason\":\"The current sentence continues Powell's earlier position that climate change is addressed within existing supervisory and financial stability mandates, not a new mandate.\",\"followUp\":\"On 2021-03-24 you said, \\\"We look at it only to the extent it is within those particular existing mandates.\\\" Today you say you will be incorporating climate change very much into those mandates—what specifically will that mean for supervision and financial stability?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2039,
+    "completionTokens": 7243,
+    "totalTokens": 9282,
+    "cost": 0.011629124999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"fiscal policy\", \"family support investments\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 521,
+    "completionTokens": 254,
+    "totalTokens": 775,
+    "cost": 0.000432315,
+    "finishReason": "stop"
+  }
+}

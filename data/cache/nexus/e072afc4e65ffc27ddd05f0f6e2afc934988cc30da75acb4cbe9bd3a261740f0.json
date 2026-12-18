@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00931\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00965\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01015\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00934\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00358\",\"reason\":\"The current plan to use tools and raise rates aligns with Powell's July 2021 statement that raising rates is a tool he will use when needed; the other earlier statements concern different cycles, mechanics, or general conditions and do not conflict.\",\"followUp\":\"On 2021-07-15 you said, \\\"Always, the tools we have are, you know, in monetary policy, is to raise interest rates, to tighten financial conditions more broadly, to slow demand down.\\\" How does your plan to raise rates and shrink the balance sheet over the course of this year fit with that commitment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2415,
+    "completionTokens": 5993,
+    "totalTokens": 8408,
+    "cost": 0.009895125,
+    "finishReason": "stop"
+  }
+}

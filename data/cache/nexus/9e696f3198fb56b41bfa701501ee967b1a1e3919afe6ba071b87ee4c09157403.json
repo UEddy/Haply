@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00893\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00233\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01078\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00127\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00176\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00185\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01073\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00349\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01063\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00392\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg46301-s00893\",\n  \"reason\": \"The current sentence matches Powell's 2021-12-01 forecast that fiscal stimulus would decline and become a headwind; the other candidates concern different times or aspects and do not conflict.\",\n  \"followUp\": \"On 2021-12-01 you said, \\\"And we actually see fiscal stimulus, that the stimulative aspect of fiscal policy is actually declining and will turn into a headwind next year.\\\" How does that compare with your statement today that the impetus to growth will be declining and negative from fiscal policy as it stands now?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1973,
+    "completionTokens": 3981,
+    "totalTokens": 5954,
+    "cost": 0.0067113749999999995,
+    "finishReason": "stop"
+  }
+}

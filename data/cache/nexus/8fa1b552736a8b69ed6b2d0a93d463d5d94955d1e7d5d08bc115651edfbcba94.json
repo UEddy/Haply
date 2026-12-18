@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"they are not that high\", \"currentPhrase\": \"Inflation is too high\", \"reason\": \"The earlier statement characterized inflation forecasts as not that high, while the current statement judges inflation as too high, a departure from the earlier characterization on the same point.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 759,
+    "completionTokens": 129,
+    "totalTokens": 888,
+    "cost": 0.0015902999999999998,
+    "finishReason": "stop"
+  }
+}

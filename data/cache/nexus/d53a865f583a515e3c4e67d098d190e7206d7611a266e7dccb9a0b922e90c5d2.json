@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"housing costs and inflation\",\n    \"claim\": \"Housing and housing services costs are a large component of inflation indices, especially for renters.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01482\"]\n  },\n  {\n    \"topic\": \"housing price outlook\",\n    \"claim\": \"Housing price increases should moderate substantially; prices do not need to decline, but very high increases are undesirable.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s01483\",\n      \"CHRG-117hhrg47131-s01484\",\n      \"CHRG-117hhrg47131-s01485\"\n    ]\n  },\n  {\n    \"topic\": \"housing supply constraints\",\n    \"claim\": \"Housing supply is constrained by difficulty finding lots and labor and by expensive materials.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01486\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 440,
+    "completionTokens": 422,
+    "totalTokens": 862,
+    "cost": 0.000798,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation outlook\",\n    \"claim\": \"The Committee expects inflation to peak and begin declining this year.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00213\"]\n  },\n  {\n    \"topic\": \"monetary policy response\",\n    \"claim\": \"If inflation is higher or more persistent than expected, the official is prepared to raise the federal funds rate by more than 25 basis points at one or more meetings.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00214\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 323,
+    "completionTokens": 262,
+    "totalTokens": 585,
+    "cost": 0.0005141249999999999,
+    "finishReason": "stop"
+  }
+}

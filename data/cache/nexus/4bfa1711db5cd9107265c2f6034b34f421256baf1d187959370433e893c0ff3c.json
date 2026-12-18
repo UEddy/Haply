@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00539\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00673\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00674\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00678\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00208\",\"reason\":\"The current answer affirms Fed support for a joint CRA NPR, consistent with Powell's July 2021 optimism about the interagency CRA effort; the other candidates concern different subjects.\",\"followUp\":\"On 2021-07-15, you said, \\\"And I am optimistic that we will come out with something that has broad support among the community of intended beneficiaries and, by the way, also among the financial institutions, and that it will be a good, solid updating after many years into the more technologically enabled era that will help all—help the intended beneficiaries quite a bit.\\\" Can you confirm whether the Fed now supports a joint CRA NPR with the OCC and FDIC, and when it will be released?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1910,
+    "completionTokens": 2057,
+    "totalTokens": 3967,
+    "cost": 0.0038017499999999996,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00425\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00175\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00126\",\"reason\":\"The current sentence restates the same commitment to the Fed's maximum-employment and price-stability goals expressed in the earlier statements, with no conflict.\",\"followUp\":\"On 2021-02-23, you said, \\\"At the Federal Reserve, we are strongly committed to achieving the monetary policy goals that Congress has given us: maximum employment and price stability.\\\" Do you reaffirm that commitment today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1634,
+    "completionTokens": 1933,
+    "totalTokens": 3567,
+    "cost": 0.003498285,
+    "finishReason": "stop"
+  }
+}

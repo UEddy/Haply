@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"supply-side constraints\",\n    \"claim\": \"Supply-side constraints proved less transitory than the official and others had expected, with resolution expected long ago.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s01113\",\n      \"CHRG-117hhrg47131-s01114\"\n    ]\n  },\n  {\n    \"topic\": \"forecasting mistake\",\n    \"claim\": \"Other mainstream economists and central banks made the same mistake in expecting supply-side constraints to be transitory.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s01113\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 301,
+    "completionTokens": 937,
+    "totalTokens": 1238,
+    "cost": 0.0015183749999999998,
+    "finishReason": "stop"
+  }
+}

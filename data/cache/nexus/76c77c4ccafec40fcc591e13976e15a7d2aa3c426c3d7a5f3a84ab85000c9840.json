@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"interagency jurisdiction\",\n    \"claim\": \"Those questions are handled by the National Security Council, the Defense Department, intelligence agencies, and the Treasury Department.\",\n    \"sentenceIds\": [\"s00917\"]\n  },\n  {\n    \"topic\": \"fed technical role\",\n    \"claim\": \"The Federal Reserve is interested in these issues and can contribute technical expertise.\",\n    \"sentenceIds\": [\"s00918\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 298,
+    "completionTokens": 664,
+    "totalTokens": 962,
+    "cost": 0.00110775,
+    "finishReason": "stop"
+  }
+}

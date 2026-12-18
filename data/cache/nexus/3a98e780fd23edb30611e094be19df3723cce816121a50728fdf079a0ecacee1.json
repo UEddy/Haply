@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"aggregate demand\",\n    \"claim\": \"Demand has been strong.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00591\"]\n  },\n  {\n    \"topic\": \"demand composition\",\n    \"claim\": \"Demand has shifted from services toward goods, creating major problems beyond the aggregate level of demand.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00592\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 263,
+    "completionTokens": 264,
+    "totalTokens": 527,
+    "cost": 0.000494625,
+    "finishReason": "stop"
+  }
+}

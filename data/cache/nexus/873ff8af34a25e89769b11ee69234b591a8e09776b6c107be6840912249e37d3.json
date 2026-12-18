@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"inflation\", \"economic inequality\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 370,
+    "completionTokens": 277,
+    "totalTokens": 647,
+    "cost": 0.00055425,
+    "finishReason": "stop"
+  }
+}

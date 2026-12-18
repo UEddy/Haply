@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01026\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00612\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00489\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01026\",\"reason\":\"The current statement matches Powell's November 30 forecast that inflation will subside in the second half of next year and that this view is widely held; the other candidates concern different periods or subjects.\",\"followUp\":\"On 2021-11-30, you said, \\\"We do expect them, though, to subside in the second half of next year, and by the way, that is very widely held in the forecasting community, which admittedly has much to be humble about.\\\" Today you say inflation will come down meaningfully in the second half of next year; what specific forecast path supports that timing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1873,
+    "completionTokens": 2685,
+    "totalTokens": 4558,
+    "cost": 0.004729875,
+    "finishReason": "stop"
+  }
+}

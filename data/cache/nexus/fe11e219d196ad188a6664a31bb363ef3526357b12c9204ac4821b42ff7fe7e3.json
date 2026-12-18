@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00364\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00450\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00436\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00165\",\"reason\":\"The current sentence closely matches Yellen's 2021-11-30 statement that the investments would raise long-term GDP without increasing the debt or deficit.\",\"followUp\":\"On 2021-11-30, you said, \\\"These investments, we expect, will lead to a GDP increase over the long term without increasing the national debt or deficit by a dollar.\\\" How do the Build Back Better investments achieve that?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1892,
+    "completionTokens": 3210,
+    "totalTokens": 5102,
+    "cost": 0.005476725,
+    "finishReason": "stop"
+  }
+}

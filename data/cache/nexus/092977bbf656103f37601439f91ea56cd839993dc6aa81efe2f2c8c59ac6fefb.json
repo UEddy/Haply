@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01117\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00849\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00714\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01118\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00463\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00165\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s00463\",\"primaryConsistentId\":\"CHRG-117shrg52248-s01117\",\"reason\":\"The current statement matches the earlier CBO-deficit/excluded-IRS-revenue statement but conflicts with the earlier claim that CBO found the plans would not worsen the deficit path.\",\"followUp\":\"On 2021-11-30 you said, \\\"And that is what CBO found, that the fiscal plans that the Biden administration have put forth in infrastructure and Build Back Better will not worsen the debt or deficit path.\\\" Today you agree with a CBO score of a $367 billion deficit over 10 years; how do you reconcile those statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1849,
+    "completionTokens": 13708,
+    "totalTokens": 15557,
+    "cost": 0.02123259,
+    "finishReason": "stop"
+  }
+}

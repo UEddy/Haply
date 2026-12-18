@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"climate stress scenarios\",\n    \"claim\": \"The Federal Reserve is building climate stress scenario capability but does not intend to use it to set capital levels as traditional stress tests do.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00727\"]\n  },\n  {\n    \"topic\": \"climate risk analysis\",\n    \"claim\": \"The purpose of climate stress scenarios is to help financial institutions and regulators understand how climate financial risks may affect banks.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00728\", \"CHRG-117hhrg47131-s00729\"]\n  },\n  {\n    \"topic\": \"bank lending authority\",\n    \"claim\": \"The Federal Reserve does not believe it is its role to tell banks which legal companies they may or may not lend to.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00730\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 394,
+    "completionTokens": 637,
+    "totalTokens": 1031,
+    "cost": 0.00110325,
+    "finishReason": "stop"
+  }
+}

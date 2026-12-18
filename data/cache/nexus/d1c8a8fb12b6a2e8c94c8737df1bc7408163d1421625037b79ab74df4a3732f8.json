@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"coastal insurance burden\",\"claim\":\"As private lenders withdraw from coastal areas, the government is more likely to absorb the cost than to force residents to relocate.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01072\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 312,
+    "completionTokens": 2114,
+    "totalTokens": 2426,
+    "cost": 0.0032879999999999997,
+    "finishReason": "stop"
+  }
+}

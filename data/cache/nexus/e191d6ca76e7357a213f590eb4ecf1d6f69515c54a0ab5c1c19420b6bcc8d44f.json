@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"tax compliance with third-party reporting\",\"claim\":\"Compliance rates for income streams with third-party reporting to the IRS, such as wages and salaries, are around 95% to 98%, with income reported and taxes paid as due.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00771\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 264,
+    "completionTokens": 155,
+    "totalTokens": 419,
+    "cost": 0.0003315,
+    "finishReason": "stop"
+  }
+}

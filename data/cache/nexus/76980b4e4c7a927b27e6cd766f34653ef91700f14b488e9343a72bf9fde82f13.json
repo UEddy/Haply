@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00828\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00621\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00422\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00561\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00621\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00597\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00596\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00209\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00907\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00627\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg51633-s00596\",\n  \"reason\": \"The current statement aligns with earlier statements that IRS resources should target high-income and opaque-income taxpayers and that audit rates there have fallen.\",\n  \"followUp\": \"On 2021-06-16, you said, \\\"So, with proposed and substantial investments in the IRS to improve their ability to collect taxes from high-income earners and companies, where audit rates have diminished more than 80 percent over the last decade—and that is where the tax gap is that we propose collecting.\\\" Can you confirm that the resources in Build Back Better would be directed to those high-income and opaque-income taxpayers rather than taxpayers earning below $400,000?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2122,
+    "completionTokens": 6278,
+    "totalTokens": 8400,
+    "cost": 0.01021275,
+    "finishReason": "stop"
+  }
+}

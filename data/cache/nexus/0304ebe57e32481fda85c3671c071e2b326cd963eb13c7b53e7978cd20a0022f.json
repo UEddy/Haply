@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00619\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01135\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg48918-s01143\",\"primaryConsistentId\":null,\"reason\":\"The strongest shift is Powell's July 2021 statement that remaining accommodative was appropriate for now versus today's statement that the near-zero fed funds rate is not appropriate going forward; no candidate makes the same substantive claim.\",\"followUp\":\"On 2021-07-15 you said, 'So—but for the time being, the other thing I would point out is there are still a lot of unemployed people out there that are—and we think it is appropriate for monetary policy to remain, you know, accommodative and supportive of economic activity for now.' How do you reconcile that with your statement today that the near-zero federal funds rate is not an appropriate level going forward?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2107,
+    "completionTokens": 8441,
+    "totalTokens": 10548,
+    "cost": 0.013451624999999998,
+    "finishReason": "stop"
+  }
+}

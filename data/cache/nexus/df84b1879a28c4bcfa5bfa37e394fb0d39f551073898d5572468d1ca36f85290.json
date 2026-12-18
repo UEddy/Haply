@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"risk\",\"claim\":\"The official states that they addressed a very significant risk.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00245\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 237,
+    "completionTokens": 453,
+    "totalTokens": 690,
+    "cost": 0.000768375,
+    "finishReason": "stop"
+  }
+}

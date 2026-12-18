@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00511\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00886\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00512\",\"reason\":\"The current sentence continues Yellen's earlier outreach-to-nonfilers position, while the other candidates concern different topics.\",\"followUp\":\"On 2021-06-16 you said, 'Special attention has gone to how to create awareness and make sure that the families that did not file a tax return this year or last year know about their eligibility for the Child Tax Credit, and to apply for it.' How is that outreach ensuring ITIN holders who may not have filed can access the tools to apply?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2118,
+    "completionTokens": 3193,
+    "totalTokens": 5311,
+    "cost": 0.005583749999999999,
+    "finishReason": "stop"
+  }
+}

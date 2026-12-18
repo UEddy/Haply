@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00423\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00827\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00596\",\"reason\":\"No earlier statement conflicts; the current claim aligns most closely with the 2021-06-16 statement that IRS audit investments improve tax collection.\",\"followUp\":\"On 2021-06-16 you said, \\\"So, with proposed and substantial investments in the IRS to improve their ability to collect taxes from high-income earners and companies, where audit rates have diminished more than 80 percent over the last decade—and that is where the tax gap is that we propose collecting.\\\" How does today’s research on higher audit odds improving honesty in reporting fit with that statement?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2040,
+    "completionTokens": 6548,
+    "totalTokens": 8588,
+    "cost": 0.010587,
+    "finishReason": "stop"
+  }
+}

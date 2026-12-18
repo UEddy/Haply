@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"appropriate for monetary policy to remain, you know, accommodative and supportive of economic activity for now\",\"currentPhrase\":\"not an appropriate level, we think, going forward\",\"reason\":\"The earlier line judged accommodative policy appropriate for now, while the current line judges the near-zero rate level inappropriate going forward, marking a changed stance.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 860,
+    "completionTokens": 869,
+    "totalTokens": 1729,
+    "cost": 0.0016259999999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not that high\",\"currentPhrase\":\"much higher\",\"reason\":\"The earlier line characterized the forecast inflation as not that high, while the current line characterizes actual inflation as much higher than in decades, departing from the earlier characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 762,
+    "completionTokens": 738,
+    "totalTokens": 1500,
+    "cost": 0.0013927499999999999,
+    "finishReason": "stop"
+  }
+}

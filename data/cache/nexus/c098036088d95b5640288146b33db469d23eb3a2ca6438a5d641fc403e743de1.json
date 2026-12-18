@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"economic uncertainty\",\n    \"claim\": \"The official says the relevant effect is not yet knowable and remains unknown.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00296\", \"CHRG-117hhrg47131-s00299\", \"CHRG-117hhrg47131-s00300\"]\n  },\n  {\n    \"topic\": \"scenario analysis\",\n    \"claim\": \"The Federal Reserve runs alternative scenarios and has already conducted some such analysis.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00297\"]\n  },\n  {\n    \"topic\": \"scenario effects\",\n    \"claim\": \"It is easy to identify cases in which the factor would have an effect.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00298\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 345,
+    "completionTokens": 514,
+    "totalTokens": 859,
+    "cost": 0.0009003749999999999,
+    "finishReason": "stop"
+  }
+}

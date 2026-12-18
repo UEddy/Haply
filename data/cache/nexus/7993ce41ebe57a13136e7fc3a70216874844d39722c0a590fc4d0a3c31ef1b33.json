@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00775\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00776\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01192\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00213\",\"reason\":\"The current sentence continues Yellen’s recent claim that Build Back Better’s childcare provisions will lower childcare costs, though it states the effect more broadly; the other candidates address different aspects of childcare or work requirements.\",\"followUp\":\"On 2021-11-30 you said, \\\"There are subsidies for quality childcare that will bring down the cost for the great majority of American families, universal pre-K for 3- and 4-year-olds, and a child tax credit.\\\" How does that package end the childcare crisis and let parents return to work?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2182,
+    "completionTokens": 3451,
+    "totalTokens": 5633,
+    "cost": 0.005946974999999999,
+    "finishReason": "stop"
+  }
+}

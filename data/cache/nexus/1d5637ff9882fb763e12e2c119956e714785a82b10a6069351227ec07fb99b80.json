@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"inflation rises to troubling levels\",\"currentPhrase\":\"bring inflation back down to levels of price stability\",\"reason\":\"The earlier line expected inflation not to rise to troubling levels, while the current line commits to bringing already-high inflation back down to price stability.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 803,
+    "completionTokens": 434,
+    "totalTokens": 1237,
+    "cost": 0.000952125,
+    "finishReason": "stop"
+  }
+}

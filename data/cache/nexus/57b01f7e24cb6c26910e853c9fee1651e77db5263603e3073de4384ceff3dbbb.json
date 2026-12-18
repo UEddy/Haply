@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00375\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00426\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00897\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01006\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00222\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01006\",\"reason\":\"No candidate conflicts; the current sentence echoes Powell's earlier statements that energy-price pass-through need not change underlying inflation and that the Fed would use its tools to prevent persistence.\",\"followUp\":\"On 2021-02-23 you said, 'It would not necessarily change the rate of underlying inflation.' How does that assessment apply to the current oil-price increase and the risk of repeated inflation increases?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1684,
+    "completionTokens": 3640,
+    "totalTokens": 5324,
+    "cost": 0.0060915,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00433\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00487\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00163\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00158\",\"reason\":\"The current sentence repeats Yellen's 2021-11-30 statement verbatim, while the other candidates address different aspects of debt-limit or fiscal policy.\",\"followUp\":\"On 2021-11-30 you said, \\\"America must pay its bills on time and in full.\\\" What specific consequences do you foresee if Congress does not act before the debt limit is reached?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2188,
+    "completionTokens": 1374,
+    "totalTokens": 3562,
+    "cost": 0.0028337249999999996,
+    "finishReason": "stop"
+  }
+}

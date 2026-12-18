@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00141\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00144\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00217\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00239\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00956\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00467\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01164\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00461\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00145\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00153\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg51633-s00239\", \"primaryConsistentId\": \"CHRG-117shrg52157-s00144\", \"reason\": \"Yellen now acknowledges the American Rescue Plan fed the demand side of inflation, whereas in June she attributed the inflation burst to reopening difficulties and bottlenecks, while her acknowledgments that the plan strengthened the economy remain consistent.\", \"followUp\": \"On June 16, 2021 you said 'the current burst of inflation we have seen reflects the difficulties of reopening an economy that has been shut down, that has seen huge swings in spending patterns, and is experiencing bottlenecks' — when did you come to believe that demand fueled by the American Rescue Plan was also a driver of inflation, and why didn't you say so then?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2258,
+    "completionTokens": 2085,
+    "totalTokens": 4343,
+    "cost": 0.01232608,
+    "finishReason": "stop"
+  }
+}

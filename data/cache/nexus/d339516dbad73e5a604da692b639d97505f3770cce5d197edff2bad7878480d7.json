@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01072\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01115\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01115\",\"reason\":\"The current remark about cryptocurrencies being speculation like gold aligns with Powell's earlier statement that cryptocurrencies failed as a payment mechanism; the other candidates concern stablecoins, CBDC, or asset prices.\",\"followUp\":\"On 2021-07-15 you said, 'But let me say, though, with cryptocurrencies it is not that they did not aspire to be a payment mechanism; it is that they have completely failed to become one except for people who desire anonymity, of course, for whatever reason.' Do you still see no payment role for cryptocurrencies beyond anonymity, and how does calling them speculation like gold fit that view?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1854,
+    "completionTokens": 1822,
+    "totalTokens": 3676,
+    "cost": 0.0034216349999999997,
+    "finishReason": "stop"
+  }
+}

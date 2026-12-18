@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00500\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00951\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00499\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01207\",\"reason\":\"No changed relation; the current sentence is consistent with earlier statements that Build Back Better care provisions promote labor force participation and that child investments improve children's success.\",\"followUp\":\"On 2021-11-30, you said, \\\"Over a medium to longer term, many of the provisions of Build Back Better, particularly those affecting childcare, the availability of elder care and care for the disabled, support for childcare, those things promote labor force participation.\\\" Do you still expect those provisions to promote higher labor force participation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2124,
+    "completionTokens": 2540,
+    "totalTokens": 4664,
+    "cost": 0.0046065,
+    "finishReason": "stop"
+  }
+}

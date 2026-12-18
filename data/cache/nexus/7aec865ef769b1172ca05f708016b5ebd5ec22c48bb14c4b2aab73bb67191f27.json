@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"market conditions\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 459,
+    "completionTokens": 91,
+    "totalTokens": 550,
+    "cost": 0.000308625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"we do not expect that the effects on inflation will be particularly large or persistent\",\"currentPhrase\":\"part of the reason why inflation is high now\",\"reason\":\"The earlier statement expected inflation effects from spending not to be particularly large or persistent, while the current statement acknowledges that policy actions were part of the reason inflation is high now.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 897,
+    "completionTokens": 685,
+    "totalTokens": 1582,
+    "cost": 0.001363875,
+    "finishReason": "stop"
+  }
+}

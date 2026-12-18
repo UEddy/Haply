@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01013\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00905\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00162\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00161\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00162\",\"reason\":\"No changed candidate; the current sentence reiterates the earlier demand-plus-supply-constraint account of inflation.\",\"followUp\":\"On 2021-12-01 you said, \\\"Supply chain problems have made it difficult for producers to meet strong demand, particularly for goods.\\\" Given that you now describe inflation as driven by very high demand and unforeseen supply constraints, what did the Fed fail to foresee before now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2386,
+    "completionTokens": 3656,
+    "totalTokens": 6042,
+    "cost": 0.006316275,
+    "finishReason": "stop"
+  }
+}

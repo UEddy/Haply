@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"we will keep our policy accommodative\",\"currentPhrase\":\"We just don’t know\",\"reason\":\"The earlier line committed to keeping policy accommodative, while the current line expresses uncertainty about whether rates may need to go above neutral, departing from that earlier stance.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 780,
+    "completionTokens": 1190,
+    "totalTokens": 1970,
+    "cost": 0.0020775,
+    "finishReason": "stop"
+  }
+}

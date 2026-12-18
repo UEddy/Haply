@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"stress scenario design\",\n    \"claim\": \"The stress scenarios currently being developed are not designed or intended for the referenced purpose.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01131\"]\n  },\n  {\n    \"topic\": \"stress scenario purpose\",\n    \"claim\": \"The stress scenarios are intended to help the Federal Reserve and financial institutions, especially larger ones already actively managing these risks, understand risk.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01132\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 278,
+    "completionTokens": 433,
+    "totalTokens": 711,
+    "cost": 0.00075375,
+    "finishReason": "stop"
+  }
+}

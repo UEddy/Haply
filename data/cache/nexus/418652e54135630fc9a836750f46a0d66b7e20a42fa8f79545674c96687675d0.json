@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00775\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00776\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00213\",\"reason\":\"The current sentence restates Yellen's earlier description of Build Back Better's childcare subsidies and two years of universal pre-K, with no conflict.\",\"followUp\":\"On 2021-11-30, you said, 'There are subsidies for quality childcare that will bring down the cost for the great majority of American families, universal pre-K for 3- and 4-year-olds, and a child tax credit.' Today you said Build Back Better will subsidize childcare so that it is affordable for almost all American families and provide 2 years of universal pre-K for 3- and 4-year-olds. How will the subsidies be structured to reach almost all families?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2208,
+    "completionTokens": 1806,
+    "totalTokens": 4014,
+    "cost": 0.003537,
+    "finishReason": "stop"
+  }
+}

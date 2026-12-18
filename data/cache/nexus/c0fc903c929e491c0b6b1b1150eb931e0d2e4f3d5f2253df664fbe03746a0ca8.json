@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00162\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s01171\",\"primaryConsistentId\":\"CHRG-117hhrg46301-s00476\",\"reason\":\"The current statement characterizes inflation as really about supply constraints and shortages, aligning with prior supply-constraint/inflation statements but conflicting with the earlier 'not really a supply chain issue' characterization.\",\"followUp\":\"On 2021-11-30 you said, 'It is not really a supply chain issue, mostly, but some of it is.' How do you reconcile that with your statement today that it is really about supply constraints and shortages?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2046,
+    "completionTokens": 4463,
+    "totalTokens": 6509,
+    "cost": 0.00746175,
+    "finishReason": "stop"
+  }
+}

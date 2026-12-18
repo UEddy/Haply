@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"market conditions\",\n    \"claim\": \"Global markets and dollar funding markets are functioning.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00897\", \"CHRG-117hhrg47131-s00898\"]\n  },\n  {\n    \"topic\": \"policy tools\",\n    \"claim\": \"The official has tools available to address emerging stresses but has not needed to deploy them.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00897\", \"CHRG-117hhrg47131-s00898\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 306,
+    "completionTokens": 320,
+    "totalTokens": 626,
+    "cost": 0.00059475,
+    "finishReason": "stop"
+  }
+}

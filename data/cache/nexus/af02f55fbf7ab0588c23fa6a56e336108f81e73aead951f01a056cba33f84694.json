@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00363\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01015\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00710\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00642\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00363\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that the Fed will raise rates when needed; the other candidates concern different aspects of monetary policy.\",\"followUp\":\"On 2021-07-15 you said, \\\"But that is what we do, and that is what we will do when and as we need to.\\\" You now say you intend to raise rates this year but will be careful during the sensitive phase in Eastern Europe—what specific conditions would cause the Fed to act?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1882,
+    "completionTokens": 3484,
+    "totalTokens": 5366,
+    "cost": 0.0059317499999999995,
+    "finishReason": "stop"
+  }
+}

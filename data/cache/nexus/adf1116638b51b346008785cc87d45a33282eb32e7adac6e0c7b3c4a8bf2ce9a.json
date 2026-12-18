@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01068\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00242\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01018\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01068\",\"reason\":\"The current remark about abundant liquidity aligns with Powell's earlier characterization of highly accommodative financial conditions; the other candidates concern collateral, broad financial conditions, or conditional concerns rather than liquidity.\",\"followUp\":\"On 2021-07-15, you said, \\\"You know, financial conditions are highly accommodative.\\\" How does that compare with your statement today that there is a great deal of liquidity out there?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1392,
+    "completionTokens": 2267,
+    "totalTokens": 3659,
+    "cost": 0.0039225,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s01011\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00976\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00933\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01058\",\"reason\":\"The current statement repeats the earlier cyber-incident assessment that no significant troubling incident has yet occurred while maintaining heightened vigilance.\",\"followUp\":\"On 2021-07-15 you said, \\\"And we have not had to face a significant cyberevent from a financial stability standpoint, and I hope we do not, but that is the thing I worry the most about.\\\" Today you say you haven’t seen any troubling incidents yet but remain on high alert—what specific cyber incidents or thresholds would cause you to update that assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1869,
+    "completionTokens": 1096,
+    "totalTokens": 2965,
+    "cost": 0.002334585,
+    "finishReason": "stop"
+  }
+}

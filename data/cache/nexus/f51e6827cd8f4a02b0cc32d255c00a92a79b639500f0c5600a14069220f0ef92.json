@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00326\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00175\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00197\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00192\",\"reason\":\"The current sentence reaffirms the same dual commitment to returning to price stability while supporting continued expansion, matching earlier statements; the inflation-pressure statement is a different subject.\",\"followUp\":\"On 2021-11-30 you said, \\\"We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched.\\\" How does your current plan to return to price stability while supporting continued expansion relate to that commitment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1761,
+    "completionTokens": 5344,
+    "totalTokens": 7105,
+    "cost": 0.00865506,
+    "finishReason": "stop"
+  }
+}

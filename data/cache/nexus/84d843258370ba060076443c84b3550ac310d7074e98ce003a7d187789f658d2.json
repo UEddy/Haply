@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00610\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00619\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00384\",\"reason\":\"The current statement is consistent with Powell's earlier March 2021 description of rates moving back up from extraordinarily low levels due to improved growth and inflation; the other candidates are only topically related or address different horizons or conditions.\",\"followUp\":\"On 2021-03-24 you said, \\\"So, in effect, there has been an underlying sense of an improve economic outlook, and that has to be part of why rates would move back up from the extraordinarily low levels they were at back up toward levels that we are more likely to see.\\\" How does that view inform the series of policy-rate increases you now expect this year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2066,
+    "completionTokens": 8134,
+    "totalTokens": 10200,
+    "cost": 0.01297575,
+    "finishReason": "stop"
+  }
+}

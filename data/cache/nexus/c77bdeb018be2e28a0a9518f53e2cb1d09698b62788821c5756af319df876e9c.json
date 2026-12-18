@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"balance those two goals when they are in tension\",\"currentPhrase\":\"can never be higher than the level that is consistent with price stability\",\"reason\":\"The earlier line characterizes the two goals as requiring balance when in tension, while the current line states a one-way constraint that maximum employment cannot exceed the price-stability-consistent level.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 595,
+    "completionTokens": 700,
+    "totalTokens": 1295,
+    "cost": 0.001273125,
+    "finishReason": "stop"
+  }
+}

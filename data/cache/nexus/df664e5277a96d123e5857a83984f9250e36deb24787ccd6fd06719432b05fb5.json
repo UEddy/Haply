@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"economic outlook\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 425,
+    "completionTokens": 188,
+    "totalTokens": 613,
+    "cost": 0.00044137499999999993,
+    "finishReason": "stop"
+  }
+}

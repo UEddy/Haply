@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"russian exposure risk\",\"claim\":\"Powell does not view the scenario as likely, citing banks' relatively modest direct exposure to Russia and existing liquidity tools.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00632\",\"CHRG-117hhrg47131-s00634\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 308,
+    "completionTokens": 403,
+    "totalTokens": 711,
+    "cost": 0.0007199999999999999,
+    "finishReason": "stop"
+  }
+}

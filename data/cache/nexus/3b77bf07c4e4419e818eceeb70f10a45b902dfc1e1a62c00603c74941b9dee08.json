@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00934\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00425\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00949\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00931\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00664\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00934\",\"reason\":\"The current sentence is compatible with Powell's earlier relative-size/shrinking observation; the other candidates concern different policy topics or tentative/prior-cycle balance-sheet plans.\",\"followUp\":\"On 2021-07-15 you said, \\\"In the meantime, it becomes smaller as a portion of the economy, and that is the same thing as shrinking in a way.\\\" How does that relative-size framing square with your statement today that you will return the balance sheet to its prior size relative to the economy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2056,
+    "completionTokens": 6553,
+    "totalTokens": 8609,
+    "cost": 0.010600499999999999,
+    "finishReason": "stop"
+  }
+}

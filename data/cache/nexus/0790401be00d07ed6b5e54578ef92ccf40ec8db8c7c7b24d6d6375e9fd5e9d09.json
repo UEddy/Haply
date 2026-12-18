@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"financial stability oversight\",\"claim\":\"FSOC focuses on financial stability, while regulators such as the Federal Reserve focus on institutional safety and soundness by ensuring adequate capital to manage risk.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00908\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 267,
+    "completionTokens": 243,
+    "totalTokens": 510,
+    "cost": 0.000464625,
+    "finishReason": "stop"
+  }
+}

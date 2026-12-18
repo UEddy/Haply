@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00971\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00501\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00441\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00334\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00147\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00441\",\"reason\":\"No candidate conflicts; the current sentence continues Yellen's earlier characterization of CDFIs as a key channel for getting support to businesses, most directly matching the 2021-11-30 statement.\",\"followUp\":\"On 2021-11-30 you said, \\\"It is going to make a tremendous difference to their ability to support businesses, particularly in minority areas.\\\" How will you measure whether CDFIs are playing the significant role in the State Small Business Credit Initiative that you now expect?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1916,
+    "completionTokens": 6843,
+    "totalTokens": 8759,
+    "cost": 0.010932285,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00382\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00221\",\"reason\":\"The current 'Yes' aligns with Powell's earlier statement tying higher prices to pandemic/reopening supply-demand imbalances; the other candidates address different inflation details, forecasts, or pandemic conditions.\",\"followUp\":\"On 2021-11-30, you said, 'Generally the higher prices we are seeing are related to the supply and demand’s imbalances that can be traced directly back to the pandemic and the reopening of the economy.' Today you agreed that global inflationary pressures are predominantly due to normalization from economies getting back on their feet; how do you distinguish 'predominantly' from the broader supply and demand imbalances you described?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1798,
+    "completionTokens": 4272,
+    "totalTokens": 6070,
+    "cost": 0.00708225,
+    "finishReason": "stop"
+  }
+}

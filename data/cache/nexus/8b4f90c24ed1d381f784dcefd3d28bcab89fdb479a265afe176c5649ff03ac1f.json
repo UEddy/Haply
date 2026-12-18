@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"final rule status\",\n    \"claim\": \"The agency is in the final stages of producing the final rule, which is under review after thousands of comments.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00486\",\n      \"CHRG-117hhrg46301-s00487\",\n      \"CHRG-117hhrg46301-s00488\"\n    ]\n  },\n  {\n    \"topic\": \"interim rule applicability\",\n    \"claim\": \"The interim rule remains applicable and can be relied upon until the final rule is issued, which is expected shortly.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00489\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 313,
+    "completionTokens": 478,
+    "totalTokens": 791,
+    "cost": 0.0008343749999999999,
+    "finishReason": "stop"
+  }
+}

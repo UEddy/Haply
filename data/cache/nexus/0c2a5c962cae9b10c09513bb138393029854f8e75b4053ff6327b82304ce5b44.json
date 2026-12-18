@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00156\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01218\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00892\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01175\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00748\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01212\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00156\",\"reason\":\"The current sentence echoes Powell's earlier statement that caregiving needs and virus fears kept some people out of the labor force; no candidate shows a changed position.\",\"followUp\":\"On 2021-12-01, you said, \\\"The delta variant contributed to slower job growth this summer as factors related to the pandemic, such as caregiving needs and fears of the virus, kept some people out of the labor force despite strong demand for workers.\\\" Today you say some people still want to come back but can't because of childcare or fear of COVID; how do you see those factors affecting labor force participation now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2140,
+    "completionTokens": 3549,
+    "totalTokens": 5689,
+    "cost": 0.006126,
+    "finishReason": "stop"
+  }
+}

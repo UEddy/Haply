@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"scenario planning\",\"claim\":\"The official states that they are actively working on scenarios.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01089\",\"CHRG-117hhrg47131-s01090\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 252,
+    "completionTokens": 1738,
+    "totalTokens": 1990,
+    "cost": 0.0027015,
+    "finishReason": "stop"
+  }
+}

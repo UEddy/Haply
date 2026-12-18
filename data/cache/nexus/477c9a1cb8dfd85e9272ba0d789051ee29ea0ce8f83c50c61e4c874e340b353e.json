@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00535\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00391\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00619\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00708\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00535\",\"primaryConsistentId\":\"CHRG-117hhrg46301-s00619\",\"reason\":\"The current statement says the Fed is removing accommodation, directly reversing earlier statements that policy should remain accommodative, while remaining compatible with the December 2021 taper statement.\",\"followUp\":\"On 2021-02-23 you said, \\\"Monetary policy is accommodative, and it needs to continue to be accommodative.\\\" Today you say you are removing accommodation; what changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1869,
+    "completionTokens": 6579,
+    "totalTokens": 8448,
+    "cost": 0.010569374999999999,
+    "finishReason": "stop"
+  }
+}

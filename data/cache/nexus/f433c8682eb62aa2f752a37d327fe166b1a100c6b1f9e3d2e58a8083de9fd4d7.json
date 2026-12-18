@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation level\",\n    \"claim\": \"Current inflation is unlike anything experienced in decades and much higher than anything seen in a long time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00374\", \"CHRG-117hhrg47131-s00375\"]\n  },\n  {\n    \"topic\": \"inflation source\",\n    \"claim\": \"Current inflation is different from past episodes and is originating in the goods sector.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00376\", \"CHRG-117hhrg47131-s00377\"]\n  },\n  {\n    \"topic\": \"goods sector disinflation\",\n    \"claim\": \"The goods sector has been a source of disinflation for a quarter of a century.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00378\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 356,
+    "completionTokens": 531,
+    "totalTokens": 887,
+    "cost": 0.00093,
+    "finishReason": "stop"
+  }
+}

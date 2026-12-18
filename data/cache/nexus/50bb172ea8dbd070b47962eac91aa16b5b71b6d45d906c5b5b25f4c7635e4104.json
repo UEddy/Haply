@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"supply impacts\",\"claim\":\"The referenced action did not have substantial effects on supply.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00594\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 227,
+    "completionTokens": 141,
+    "totalTokens": 368,
+    "cost": 0.000296625,
+    "finishReason": "stop"
+  }
+}

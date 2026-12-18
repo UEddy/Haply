@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00317\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00389\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00267\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00965\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00516\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00317\",\"reason\":\"The current sentence echoes Powell's earlier commitment to use the Fed's tools to deal with persistent unwanted inflation; the other candidates concern different subjects.\",\"followUp\":\"On 2021-02-23 you said, 'I will also say forecasters need to be humble and have a great deal to be humble about, frankly, so if it does turn out that unwanted inflation pressures arise and they are persistent, then we have the tools to deal with that, and we will.' Given that you now describe a different kind of inflation story that you will deal with, what specific tools are you prepared to use and on what timeline?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2282,
+    "completionTokens": 6949,
+    "totalTokens": 9231,
+    "cost": 0.010488389999999998,
+    "finishReason": "stop"
+  }
+}

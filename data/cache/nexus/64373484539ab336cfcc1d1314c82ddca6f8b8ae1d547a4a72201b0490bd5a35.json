@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00166\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00556\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00559\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00141\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00142\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00356\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00889\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s01005\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00872\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00261\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00376\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00510\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00511\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00166\", \"reason\": \"Yellen's current claim that effective implementation of the relief laws made the difference aligns with her March 2021 statement that Treasury was working to make those programs efficient and effective; other candidates address different subjects.\", \"followUp\": \"On 2021-03-24 you said \\\"Implementing all of it is more complicated than it sounds, and we are working closely with stakeholders to make sure that these programs are both efficient and effective\\\" — can you describe specifically how that implementation work translated into the outcomes you credit today?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1771,
+    "completionTokens": 700,
+    "totalTokens": 2471,
+    "cost": 0.00552178,
+    "finishReason": "stop"
+  }
+}

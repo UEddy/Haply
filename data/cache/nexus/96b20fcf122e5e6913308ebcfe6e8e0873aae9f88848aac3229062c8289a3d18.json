@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00501\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00737\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00961\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00539\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00499\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01240\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00206\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00214\",\"reason\":\"The current sentence continues Powell's earlier CRA timing position: no completion date, but progress is underway.\",\"followUp\":\"On 2021-07-15 you said, \\\"I cannot give you a finish date yet, but I think we are moving now.\\\" Today you say you are getting very close—what specific milestones remain before the joint CRA NPR is released?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2166,
+    "completionTokens": 3310,
+    "totalTokens": 5476,
+    "cost": 0.005738295,
+    "finishReason": "stop"
+  }
+}

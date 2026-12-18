@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"american rescue plan spending timing\",\n    \"claim\": \"American Rescue Plan spending of $1.9 trillion was largely concentrated in 2021.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00736\"]\n  },\n  {\n    \"topic\": \"build back better time horizon\",\n    \"claim\": \"Build Back Better is a decade-long plan rather than a single-year measure.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00734\", \"CHRG-117hhrg46301-s00735\", \"CHRG-117hhrg46301-s00737\"]\n  },\n  {\n    \"topic\": \"build back better scale and financing\",\n    \"claim\": \"Build Back Better is small relative to the economy and GDP over a decade and is paid for.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00738\"]\n  },\n  {\n    \"topic\": \"deficit impact\",\n    \"claim\": \"Build Back Better does not increase deficits over the next decade under CBO and Treasury estimates and includes investments that will continue reducing deficits beyond that.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00739\"]\n  },\n  {\n    \"topic\": \"inflation and supply side\",\n    \"claim\": \"Build Back Better will improve the supply side of the economy, which should help mitigate inflationary pressures in the long run.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00740\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 456,
+    "completionTokens": 1139,
+    "totalTokens": 1595,
+    "cost": 0.0018794999999999999,
+    "finishReason": "stop"
+  }
+}

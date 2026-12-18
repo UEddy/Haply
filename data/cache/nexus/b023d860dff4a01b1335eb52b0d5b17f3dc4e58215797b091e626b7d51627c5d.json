@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"taper market impact\",\n    \"claim\": \"The taper need not disrupt markets, is not expected to do so, and has not done so far.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00615\",\n      \"CHRG-117hhrg46301-s00616\",\n      \"CHRG-117hhrg46301-s00617\"\n    ]\n  },\n  {\n    \"topic\": \"taper communication\",\n    \"claim\": \"The taper has been telegraphed in advance.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00618\"\n    ]\n  },\n  {\n    \"topic\": \"monetary policy stance\",\n    \"claim\": \"Policy remains highly accommodative even after the taper is complete, and tapering is appropriate given the economy and recent data.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg46301-s00619\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 380,
+    "completionTokens": 579,
+    "totalTokens": 959,
+    "cost": 0.001011,
+    "finishReason": "stop"
+  }
+}

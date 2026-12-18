@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"treasury role in paycheck protection program\",\"claim\":\"During the Biden Administration, the Treasury has had essentially no role in the Paycheck Protection Program.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00987\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 239,
+    "completionTokens": 148,
+    "totalTokens": 387,
+    "cost": 0.000311625,
+    "finishReason": "stop"
+  }
+}

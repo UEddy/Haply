@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00347\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01026\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00688\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00349\",\"primaryConsistentId\":null,\"reason\":\"The current sentence disavows the earlier expectation of modest, temporary inflation, directly conflicting with the March 24 statement that modest price pressure would be temporary; the others are conditional, about expectations, or different forecasts.\",\"followUp\":\"On 2021-03-24, you said, \\\"The sense of it, though, really is that there will be a little bit slower growth and maybe some modest upward pressure on prices of those goods, but that should be something that is temporary.\\\" What specifically changed in your assessment, and which inflation drivers do you now view as persistent?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2153,
+    "completionTokens": 6160,
+    "totalTokens": 8313,
+    "cost": 0.010047375,
+    "finishReason": "stop"
+  }
+}

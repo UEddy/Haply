@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"build back better economic goals\",\n    \"claim\": \"Build Back Better targets long-term economic problems that restrain growth and contribute to inequality.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00302\"]\n  },\n  {\n    \"topic\": \"childcare and family provisions\",\n    \"claim\": \"Build Back Better includes universal early childhood education for 3- and 4-year-olds, childcare subsidies, and a continuation of the child tax credit to support families and reduce hardship.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00303\"]\n  },\n  {\n    \"topic\": \"labor force participation\",\n    \"claim\": \"The childcare provisions and other parts of the program should increase labor force participation, especially among women, whose participation has lagged other developed countries.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00304\"]\n  },\n  {\n    \"topic\": \"childcare and paid family leave\",\n    \"claim\": \"Research indicates that inadequate childcare and paid family leave are important contributors to lower labor force participation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00305\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 473,
+    "completionTokens": 518,
+    "totalTokens": 991,
+    "cost": 0.0009543749999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00140\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00236\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00855\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00140\",\"reason\":\"The current sentence nearly repeats Yellen's 2021-11-30 statement that recovery progress cannot be separated from pandemic progress; the other candidates address different aspects and do not conflict.\",\"followUp\":\"On 2021-11-30, you testified, \\\"Of course, the progress of our economic recovery cannot be separated from our progress against the pandemic, and I know that we are all following the news about the Omicron variant.\\\" How is the Omicron variant affecting your assessment of the recovery's progress?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2073,
+    "completionTokens": 1808,
+    "totalTokens": 3881,
+    "cost": 0.003489375,
+    "finishReason": "stop"
+  }
+}

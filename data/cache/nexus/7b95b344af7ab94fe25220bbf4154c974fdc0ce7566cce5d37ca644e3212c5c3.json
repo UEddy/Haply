@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00959\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00363\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00342\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00857\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00163\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00150\",\"reason\":\"The current statement echoes Yellen's earlier characterization of the expanded Child Tax Credit as already delivering a positive economic impact.\",\"followUp\":\"On 2021-11-30 you said, 'Families are using these funds for essential needs like food, and in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.' Do you stand by that assessment of the Child Tax Credit's economic effect?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2186,
+    "completionTokens": 3189,
+    "totalTokens": 5375,
+    "cost": 0.00560325,
+    "finishReason": "stop"
+  }
+}

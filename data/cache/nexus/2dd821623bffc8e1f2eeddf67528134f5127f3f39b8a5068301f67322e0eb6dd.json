@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00541\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00695\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00301\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00797\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00194\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00188\",\"reason\":\"The current sentence reiterates the expectation that inflation will decline, consistent with the earlier forecast, while adding a conditional readiness to act more aggressively.\",\"followUp\":\"On 2021-11-30 you said, 'Most forecasters, including at the Fed, continue to expect that inflation will move down significantly over the next year as supply and demand imbalances abate.' Given your statement today that you are prepared to move more aggressively if that does not happen, what specific indicators would tell you the expected decline is not occurring?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1890,
+    "completionTokens": 5127,
+    "totalTokens": 7017,
+    "cost": 0.008386755,
+    "finishReason": "stop"
+  }
+}

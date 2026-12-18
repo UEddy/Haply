@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00160\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00231\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00595\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00163\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00141\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00160\",\"reason\":\"The current sentence repeats Yellen's 2021-11-30 testimony verbatim; the other candidates concern different or narrower claims.\",\"followUp\":\"On 2021-11-30, you testified, 'In a matter of days, the majority of Americans would suffer financial pain as critical payments, like Social Security checks and military paychecks, would not reach their bank accounts, and that would likely be followed by a deep recession.' Is that still your assessment today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2232,
+    "completionTokens": 4052,
+    "totalTokens": 6284,
+    "cost": 0.006867225,
+    "finishReason": "stop"
+  }
+}

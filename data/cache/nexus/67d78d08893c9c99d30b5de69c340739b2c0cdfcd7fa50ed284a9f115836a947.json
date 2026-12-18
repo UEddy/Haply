@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00196\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00185\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00297\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52248-s01171\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00975\",\"reason\":\"The current sentence elevates supply chains to a significant cause, whereas the 2021-11-30 statement downplayed them as not mostly the issue; several earlier statements that supply bottlenecks are a major factor are consistent.\",\"followUp\":\"On 2021-11-30, you said: \\\"It is not really a supply chain issue, mostly, but some of it is.\\\" Today you say a significant part of inflation is due to longer-length supply chains from Asia. Which characterization do you stand by?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2131,
+    "completionTokens": 4133,
+    "totalTokens": 6264,
+    "cost": 0.006998625,
+    "finishReason": "stop"
+  }
+}

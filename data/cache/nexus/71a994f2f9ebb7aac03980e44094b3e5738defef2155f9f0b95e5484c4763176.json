@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00317\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00375\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00426\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00965\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00516\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00812\",\"reason\":\"The current sentence repeats Powell's earlier claim that the Fed's tools can address inflation; the remaining candidates are either consistent on that point or unrelated.\",\"followUp\":\"On 2021-07-15 you said, \\\"One way or the other, we are not going to be going into a period of high inflation for a long period of time because, of course, we have tools to address that.\\\" How does that earlier expectation square with your current statement that \\\"it is our tools that can be used to address inflation\\\"?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1802,
+    "completionTokens": 4668,
+    "totalTokens": 6470,
+    "cost": 0.00767775,
+    "finishReason": "stop"
+  }
+}

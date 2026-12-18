@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"that should be something that is temporary\",\"currentPhrase\":\"no longer my view\",\"reason\":\"The earlier statement expected only modest, temporary price pressure; the current statement withdraws that view without stating a replacement.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 784,
+    "completionTokens": 773,
+    "totalTokens": 1557,
+    "cost": 0.0014535,
+    "finishReason": "stop"
+  }
+}

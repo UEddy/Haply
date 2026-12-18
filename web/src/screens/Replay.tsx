@@ -152,7 +152,9 @@ export function Replay({ data }: { data: ReplayData }) {
               <span className="dot-sep" aria-hidden={true}>/</span>
               <span>{data.hearing.committee}</span>
               <span className="dot-sep" aria-hidden={true}>/</span>
-              <span className="mono">S. Hrg. {data.hearing.shrg}</span>
+              <span className="mono">
+                {data.hearing.shrg ? `S. Hrg. ${data.hearing.shrg}` : data.hearing.packageId}
+              </span>
               <span className="folio folio-head">
                 {`p. ${visible[visible.length - 1]?.page ?? transcript[0]?.page ?? 1}`}
               </span>
@@ -243,9 +245,11 @@ export function Replay({ data }: { data: ReplayData }) {
                 </button>
               ))}
             </div>
-            <button type="button" className="demo-btn" onClick={jumpToDemo}>
-              Jump to the demo moment
-            </button>
+            {demoCard ? (
+              <button type="button" className="demo-btn" onClick={jumpToDemo}>
+                Jump to the demo moment
+              </button>
+            ) : null}
           </div>
         </div>
       </section>
@@ -264,7 +268,9 @@ export function Replay({ data }: { data: ReplayData }) {
         <div className="rail-list" ref={railRef}>
           {visibleCards.length === 0 ? (
             <p className="rail-empty">
-              Cards appear as the witness speaks. Press play, or jump to the demo moment.
+              {demoCard
+                ? "Cards appear as the witness speaks. Press play, or jump to the demo moment."
+                : "Cards appear as the witness speaks. Press play."}
             </p>
           ) : null}
           {visibleCards.map((card) => {

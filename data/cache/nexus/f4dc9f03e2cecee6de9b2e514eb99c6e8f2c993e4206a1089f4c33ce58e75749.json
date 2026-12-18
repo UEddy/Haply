@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.\",\"currentPhrase\":\"the risk of persistent higher inflation has clearly risen\",\"reason\":\"The earlier statement expected inflation pressure not to be persistent, while the current statement says the risk of persistent higher inflation has risen.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 899,
+    "completionTokens": 526,
+    "totalTokens": 1425,
+    "cost": 0.001126125,
+    "finishReason": "stop"
+  }
+}

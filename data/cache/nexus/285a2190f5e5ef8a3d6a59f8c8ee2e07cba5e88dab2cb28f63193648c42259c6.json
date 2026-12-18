@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"dual mandate\",\n    \"claim\": \"Price stability and maximum employment are the Federal Reserve's two goals and must be balanced when they conflict, as they currently do.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00425\"]\n  },\n  {\n    \"topic\": \"inflation control\",\n    \"claim\": \"The Federal Reserve will use its tools to prevent current high inflation from becoming entrenched.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00426\"]\n  },\n  {\n    \"topic\": \"monetary aggregates\",\n    \"claim\": \"The strong historical relationship between monetary aggregates and growth or inflation ended about 40 years ago as the velocity of money became variable.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00427\", \"CHRG-117hhrg46301-s00428\"]\n  },\n  {\n    \"topic\": \"economic analysis\",\n    \"claim\": \"The Federal Reserve now focuses on real-economy supply-demand imbalances rather than monetary aggregates, though the older view was likely correct when written and the economy and financial system have since changed.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00429\", \"CHRG-117hhrg46301-s00430\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 494,
+    "completionTokens": 728,
+    "totalTokens": 1222,
+    "cost": 0.00127725,
+    "finishReason": "stop"
+  }
+}

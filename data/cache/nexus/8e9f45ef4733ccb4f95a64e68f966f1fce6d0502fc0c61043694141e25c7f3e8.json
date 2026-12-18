@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"scenario testing status\",\"claim\":\"The Federal Reserve is not yet conducting the scenario tests.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00733\"]},{\"topic\":\"scenario test purpose\",\"claim\":\"The scenario construct is intended to improve understanding, not to set capital or impose additional regulatory requirements.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00734\",\"CHRG-117hhrg47131-s00735\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 315,
+    "completionTokens": 615,
+    "totalTokens": 930,
+    "cost": 0.0010406249999999999,
+    "finishReason": "stop"
+  }
+}

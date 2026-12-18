@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation characterization\",\n    \"claim\": \"The official characterized inflation as akin to energy and supply-side shocks and said monetary policy initially looked through it as temporary.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00348\",\n      \"CHRG-117hhrg47131-s00349\",\n      \"CHRG-117hhrg47131-s00350\"\n    ]\n  },\n  {\n    \"topic\": \"supply-side expectations\",\n    \"claim\": \"The official expected supply-side relief and labor supply to return, but constraints did not ease and proved more persistent than expected.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00351\",\n      \"CHRG-117hhrg47131-s00352\",\n      \"CHRG-117hhrg47131-s00353\",\n      \"CHRG-117hhrg47131-s00354\",\n      \"CHRG-117hhrg47131-s00355\"\n    ]\n  },\n  {\n    \"topic\": \"policy pivot\",\n    \"claim\": \"The official believed policy could pivot quickly and said the pivot began in mid-2021 and became forceful at the end of the year.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00356\"\n    ]\n  },\n  {\n    \"topic\": \"economic recovery\",\n    \"claim\": \"The official said the economy healed rapidly in the second half of 2021, with record job growth, unemployment declines, and labor market tightening.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00357\",\n      \"CHRG-117hhrg47131-s00358\"\n    ]\n  },\n  {\n    \"topic\": \"monetary policy stance\",\n    \"claim\": \"The official said the current task is to move from highly accommodative settings to more appropriate settings given the hot labor market and inflation.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00359\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 732,
+    "completionTokens": 1071,
+    "totalTokens": 1803,
+    "cost": 0.0018809999999999999,
+    "finishReason": "stop"
+  }
+}

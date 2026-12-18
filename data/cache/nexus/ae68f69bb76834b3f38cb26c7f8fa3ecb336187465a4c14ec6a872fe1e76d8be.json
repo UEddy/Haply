@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00445\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01223\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01148\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00916\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00240\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00935\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01223\",\"reason\":\"The current sentence echoes Yellen’s earlier no-coercion point by stressing that financial institutions voluntarily committed to Paris-aligned lending; the other candidates address different subjects.\",\"followUp\":\"On 2021-09-28 you said, 'Well look, climate change is an existential threat and it is a very high priority of President Biden’s and of mine to address it, but no one is forcing banks or other financial institutions to make investments that they do not think are profitable and desirable.' Given your current statement that Treasury will monitor financial institutions’ voluntary Glasgow commitments, will Treasury refrain from pressuring banks to align lending with the Paris commitments?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1882,
+    "completionTokens": 4811,
+    "totalTokens": 6693,
+    "cost": 0.00792225,
+    "finishReason": "stop"
+  }
+}

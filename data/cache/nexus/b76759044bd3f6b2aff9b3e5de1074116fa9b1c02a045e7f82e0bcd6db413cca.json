@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00170\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00325\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00296\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00325\",\"reason\":\"The current sentence is consistent with earlier statements that a long expansion and price stability are needed for a strong labor market; no candidate contradicts it.\",\"followUp\":\"On 2021-11-30 you said, \\\"And we are probably on track to have that happen, and that means to get back to the kind of great labor market we had before the pandemic we are going to need a long expansion to get that.\\\" How does the long expansion you described then depend on the price stability you emphasized today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1928,
+    "completionTokens": 7111,
+    "totalTokens": 9039,
+    "cost": 0.011389499999999999,
+    "finishReason": "stop"
+  }
+}

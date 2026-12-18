@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"congressional oversight\",\"claim\":\"Congressional oversight is important, and Congress and its committees should partner with the executive branch in serving the American people.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00969\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 274,
+    "completionTokens": 234,
+    "totalTokens": 508,
+    "cost": 0.00045374999999999994,
+    "finishReason": "stop"
+  }
+}

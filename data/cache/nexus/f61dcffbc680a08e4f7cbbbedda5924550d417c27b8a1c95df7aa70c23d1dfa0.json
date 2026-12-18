@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00425\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00175\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg46301-s00425\",\"primaryConsistentId\":null,\"reason\":\"The current sentence makes maximum employment subject to a price-stability ceiling, whereas the closest earlier statement described the two goals as in tension and requiring balance.\",\"followUp\":\"On 2021-12-01 you said, \\\"Price stability is one of our two goals, the other being maximum employment, and we have to balance those two goals when they are in tension as they are right now.\\\" Today you say maximum employment can never be higher than the level consistent with price stability—how do you reconcile those two statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1573,
+    "completionTokens": 4301,
+    "totalTokens": 5874,
+    "cost": 0.007041375,
+    "finishReason": "stop"
+  }
+}

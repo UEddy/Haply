@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00161\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01008\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00634\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00891\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00206\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00165\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00891\",\"reason\":\"The current general statement that supply-and-demand laws work aligns with Powell's earlier supply-demand explanations of inflation; no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01 you said, 'What we are really looking at is so many things cause inflation, but really it is an imbalance between supply and demand.' How does that framework apply to expanding oil supply and energy inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1785,
+    "completionTokens": 6899,
+    "totalTokens": 8684,
+    "cost": 0.011017875,
+    "finishReason": "stop"
+  }
+}

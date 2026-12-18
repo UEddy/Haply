@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"alternative scenario modeling\",\"claim\":\"The Fed models about half a dozen alternative scenarios in detail with each Tealbook, and staff study them to help think about alternatives.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00924\",\"CHRG-117hhrg47131-s00925\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 318,
+    "completionTokens": 319,
+    "totalTokens": 637,
+    "cost": 0.00059775,
+    "finishReason": "stop"
+  }
+}

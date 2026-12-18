@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00196\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00167\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00193\",\"reason\":\"The current sentence refines the earlier lower-end wage-growth statement by specifying bottom-quartile nominal gains over inflation, and no earlier statement conflicts.\",\"followUp\":\"On 2021-12-01 you said, \\\"And particularly at the lower end of the wage spectrum, we are seeing wages move up.\\\" Does your statement today that only the bottom quartile's nominal wages have risen more than inflation mean the second, third, and fourth quartiles have not seen real wage gains?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1938,
+    "completionTokens": 5981,
+    "totalTokens": 7919,
+    "cost": 0.00969825,
+    "finishReason": "stop"
+  }
+}

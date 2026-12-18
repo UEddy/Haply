@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"event significance\",\n    \"claim\": \"The event appears to be a gamechanger that will remain relevant for a very long time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01357\"]\n  },\n  {\n    \"topic\": \"economic impact uncertainty\",\n    \"claim\": \"The event is not yet understood, and its actual effect on the U.S. economy remains unknown because future developments have not yet occurred.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01358\", \"CHRG-117hhrg47131-s01359\"]\n  },\n  {\n    \"topic\": \"duration of effects\",\n    \"claim\": \"It is not yet known whether the event's effects will be lasting.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01360\"]\n  },\n  {\n    \"topic\": \"assessment timing\",\n    \"claim\": \"It is too early to make definitive statements, but not too early to begin imagining and assessing the implications.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01363\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 445,
+    "completionTokens": 929,
+    "totalTokens": 1374,
+    "cost": 0.001560375,
+    "finishReason": "stop"
+  }
+}

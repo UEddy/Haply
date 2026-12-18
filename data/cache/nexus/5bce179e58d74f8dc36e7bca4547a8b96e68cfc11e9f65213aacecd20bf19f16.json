@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"community development\", \"financial regulation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 501,
+    "completionTokens": 292,
+    "totalTokens": 793,
+    "cost": 0.0006258749999999999,
+    "finishReason": "stop"
+  }
+}

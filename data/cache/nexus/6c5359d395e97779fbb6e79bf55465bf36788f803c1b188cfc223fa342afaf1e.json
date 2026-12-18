@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"housing demand and supply\",\n    \"claim\": \"Housing demand is strong amid low interest rates, with many buyers and insufficient new housing supply.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01488\"]\n  },\n  {\n    \"topic\": \"effects of interest rate increases on housing\",\n    \"claim\": \"Raising interest rates is expected to increase mortgage rates, slow home price growth, reduce demand, and help align housing demand and supply, with some effects already priced in.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01489\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 324,
+    "completionTokens": 427,
+    "totalTokens": 751,
+    "cost": 0.000762,
+    "finishReason": "stop"
+  }
+}

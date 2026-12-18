@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"regulatory burden\",\"claim\":\"Regulation should be calibrated to the right amount, and unnecessary resource spending can hold entities back.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01212\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 294,
+    "completionTokens": 369,
+    "totalTokens": 663,
+    "cost": 0.00066375,
+    "finishReason": "stop"
+  }
+}

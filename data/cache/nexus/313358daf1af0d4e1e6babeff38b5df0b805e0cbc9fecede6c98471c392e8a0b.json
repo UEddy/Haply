@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"childcare and paid leave\", \"claim\": \"Lack of public support for childcare and paid family leave has kept U.S. women's labor force participation below that of other developed countries.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00379\"]},\n  {\"topic\": \"pandemic childcare impact\", \"claim\": \"The pandemic worsened childcare problems as facilities closed and health concerns kept childcare workers home.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00380\", \"CHRG-117hhrg46301-s00381\"]},\n  {\"topic\": \"Build Back Better childcare\", \"claim\": \"Build Back Better will subsidize childcare to make it affordable for almost all families and provide universal pre-K for 3- and 4-year-olds.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00382\"]},\n  {\"topic\": \"labor supply effects\", \"claim\": \"Treasury research shows these childcare policies will boost labor supply, particularly women's, and CBO agrees they will likely positively affect employment.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00383\", \"CHRG-117hhrg46301-s00384\"]}\n]",
+    "modelServed": "glm-5p3-flash",
+    "promptTokens": 485,
+    "completionTokens": 272,
+    "totalTokens": 757,
+    "cost": 0.00020875,
+    "finishReason": "stop"
+  }
+}

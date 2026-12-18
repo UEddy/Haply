@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00875\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00893\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s01073\",\"reason\":\"The current statement echoes Powell's earlier view that support for specific groups, including housing needs, is a fiscal-policy rather than monetary-policy matter.\",\"followUp\":\"On 2021-02-23 you said, \\\"Well, I would just say again, without commenting on a particular bill, fiscal policy, if we are talking about targeting specific groups within society for support, that is the work of fiscal policy.\\\" Does that same division of responsibility apply to affordable and public housing today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1744,
+    "completionTokens": 1511,
+    "totalTokens": 3255,
+    "cost": 0.0029205,
+    "finishReason": "stop"
+  }
+}

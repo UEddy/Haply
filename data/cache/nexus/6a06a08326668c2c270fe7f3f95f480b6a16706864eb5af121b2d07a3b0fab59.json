@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01119\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00746\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00744\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00277\",\"reason\":\"The current statement aligns with earlier calls for authorizing legislation rather than relying on ambiguous existing law, and no candidate conflicts with it.\",\"followUp\":\"On 2021-07-15 you said: 'I have said publicly, and I think this is right, that we would want very broad support in society and in Congress, and ideally, that would take the form of authorizing legislation as opposed to a very careful reading of ambiguous law to support this.' Today you say the existing statute doesn't really contemplate a CBDC and ideally you would get authorizing legislation. How do you reconcile the two?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2199,
+    "completionTokens": 4351,
+    "totalTokens": 6550,
+    "cost": 0.007288649999999999,
+    "finishReason": "stop"
+  }
+}

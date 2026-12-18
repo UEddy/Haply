@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00309\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01158\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00851\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00152\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01217\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01159\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00690\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00155\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg44741-s01158\",\n  \"reason\": \"Powell's current affirmation that Fed monetary policy helped reduce unemployment aligns with his earlier statement that the Fed was providing support to return the economy to maximum employment.\",\n  \"followUp\": \"On 2021-02-23 you said, \\\"Honestly, we are focused on making sure that we are providing the support that the economy needs to get back to maximum employment and stable prices.\\\" Now that unemployment has fallen to around 4 percent, how much of that improvement do you attribute to monetary policy versus other factors like fiscal stimulus and reopening?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1792,
+    "completionTokens": 696,
+    "totalTokens": 2488,
+    "cost": 0.00548228,
+    "finishReason": "stop"
+  }
+}

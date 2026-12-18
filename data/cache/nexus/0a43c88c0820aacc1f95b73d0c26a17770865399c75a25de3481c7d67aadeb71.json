@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00356\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00883\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01019\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00356\",\"reason\":\"The current statement that the Fed lacks the capability/role to act is consistent with Powell's earlier statement that it is not up to the Fed to play a role.\",\"followUp\":\"On 2021-07-15 you said, \\\"It is really not up to us to play a role, as you know.\\\" Today you say you do not have the capability to do it—could you clarify what \\\"it\\\" refers to and whether you are describing a limit on the Fed's role or a practical lack of capability?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1901,
+    "completionTokens": 3262,
+    "totalTokens": 5163,
+    "cost": 0.005551485,
+    "finishReason": "stop"
+  }
+}

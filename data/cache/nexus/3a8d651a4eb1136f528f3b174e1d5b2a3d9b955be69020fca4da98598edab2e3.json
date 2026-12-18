@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00813\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00339\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01026\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01026\",\"reason\":\"The current sentence reaffirms the earlier supply-shock/transitory characterization, and no candidate is contradicted.\",\"followUp\":\"On 2021-11-30 you said, \\\"We do expect them, though, to subside in the second half of next year, and by the way, that is very widely held in the forecasting community, which admittedly has much to be humble about.\\\" Given your statement today that you looked at inflation as a supply shock that comes and goes, how do you reconcile that earlier expectation with the current inflation path?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1828,
+    "completionTokens": 5750,
+    "totalTokens": 7578,
+    "cost": 0.0093105,
+    "finishReason": "stop"
+  }
+}

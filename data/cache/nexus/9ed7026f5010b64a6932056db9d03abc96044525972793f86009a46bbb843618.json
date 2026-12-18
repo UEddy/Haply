@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"policy rules\",\"claim\":\"Committees do not use policy rules as a way of setting policy; they use them to inform their thinking.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01045\",\"CHRG-117hhrg47131-s01046\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 480,
+    "completionTokens": 984,
+    "totalTokens": 1464,
+    "cost": 0.001656,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00489\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00426\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00148\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00476\",\"reason\":\"The current service-sector inflation statement is consistent with Powell's earlier statement that high inflation was being seen everywhere; the other candidates concern different aspects or timeframes.\",\"followUp\":\"On 2021-12-01 you said, \\\"COVID continues to impose supply-side constraints, so whatever demands there are run up against hard constraints, which is unusual for market economies, and you are seeing high inflation everywhere.\\\" Today you say inflation is also too high in the service sector. How broad is service-sector inflation now, and what does that imply for your policy path?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1895,
+    "completionTokens": 4561,
+    "totalTokens": 6456,
+    "cost": 0.007552125,
+    "finishReason": "stop"
+  }
+}

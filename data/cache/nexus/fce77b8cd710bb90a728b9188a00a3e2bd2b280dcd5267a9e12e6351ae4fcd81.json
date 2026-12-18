@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00485\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00615\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00154\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00390\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00234\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00158\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00579\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00153\", \"relation\": \"changed\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00153\", \"primaryConsistentId\": null, \"reason\": \"Powell earlier testified that the Fed expected to keep the funds rate near zero until maximum employment and inflation conditions were met, but now states the Committee was set to begin a series of rate raises, abandoning the near-zero stance; the other candidates address different subjects (tools, taper, framework review, rate test height) and do not conflict with the current sentence.\", \"followUp\": \"Chairman Powell, on 2021-07-15 you testified that \\\"We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee's assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time\\\" — what changed between then and now that led the Committee to plan a series of rate raises?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2024,
+    "completionTokens": 3348,
+    "totalTokens": 5372,
+    "cost": 0.01748614,
+    "finishReason": "stop"
+  }
+}

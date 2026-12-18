@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52248-s00177\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00128\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00183\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00399\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00607\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00193\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00145\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00401\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00135\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00607\", \"primaryConsistentId\": \"CHRG-117shrg52248-s00177\", \"reason\": \"The current sentence repeats nearly verbatim Powell's prior statement that GDP is on track to grow about 5 percent in 2021, but it marks a downgrade from his earlier 6-to-7 percent growth expectation for the same year.\", \"followUp\": \"Chair Powell, on February 23, 2021 you said growth could be \\\"In the range of 6 to 7 percent\\\" for 2021; why did that forecast fall to about 5 percent, and what does that shortfall tell us about the recovery's momentum?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1835,
+    "completionTokens": 1182,
+    "totalTokens": 3017,
+    "cost": 0.00764782,
+    "finishReason": "stop"
+  }
+}

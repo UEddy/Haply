@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"maximum employment\",\"claim\":\"Most FOMC members believe current labor market conditions are consistent with maximum employment.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00841\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 247,
+    "completionTokens": 123,
+    "totalTokens": 370,
+    "cost": 0.000277125,
+    "finishReason": "stop"
+  }
+}

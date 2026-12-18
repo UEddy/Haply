@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not that high\",\"currentPhrase\":\"too high\",\"reason\":\"The earlier line characterized inflation as not that high, while the current line states that inflation is indisputably too high, a changed judgment on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 839,
+    "completionTokens": 350,
+    "totalTokens": 1189,
+    "cost": 0.0008396249999999999,
+    "finishReason": "stop"
+  }
+}

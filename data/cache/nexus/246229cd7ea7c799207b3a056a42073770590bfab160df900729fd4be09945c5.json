@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"still ground to cover\",\"currentPhrase\":\"consistent with maximum employment\",\"reason\":\"The earlier statement said there was still ground to cover to reach maximum employment, while the current statement says labor market conditions are now consistent with maximum employment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 667,
+    "completionTokens": 611,
+    "totalTokens": 1278,
+    "cost": 0.001166625,
+    "finishReason": "stop"
+  }
+}

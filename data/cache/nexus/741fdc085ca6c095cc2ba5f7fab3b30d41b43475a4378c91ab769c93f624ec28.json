@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00618\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00208\",\"reason\":\"The current sentence aligns with earlier statements about recruiting and retaining qualified staff for specialized, complicated audits; the other candidates are only topically related.\",\"followUp\":\"On 2021-06-16 you said, \\\"And we have proposed—the Biden budget proposes to close this tax gap by giving the IRS the resources and the technology, and the money and long-term time perspective, they need to recruit and train and retain qualified staff that can conduct specialized, complicated audits.\\\" Does your current statement that it is critical to hire people with expertise to conduct complex audits mean you still support that same proposal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1990,
+    "completionTokens": 3162,
+    "totalTokens": 5152,
+    "cost": 0.005489249999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"interagency rulemaking\",\n    \"claim\": \"The agency is working closely with the OCC and FDIC to develop a consensus proposed rule reflecting comments received on the advance notice of proposed rulemaking.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00625\"]\n  },\n  {\n    \"topic\": \"rulemaking timing\",\n    \"claim\": \"The timing for the proposed rule is expected to be soon, and the agencies are getting very close, though no specific date is given.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00626\", \"CHRG-117hhrg47131-s00627\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 354,
+    "completionTokens": 458,
+    "totalTokens": 812,
+    "cost": 0.00081975,
+    "finishReason": "stop"
+  }
+}

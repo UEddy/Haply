@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00619\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00643\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00127\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00127\",\"reason\":\"The current sentence echoes Powell's earlier statement that the Fed took forceful actions since the pandemic began to support the recovery as strongly as possible.\",\"followUp\":\"On 2021-02-23 you said, 'Since the beginning of the pandemic, we have taken forceful actions to provide support and stability, to ensure that the recovery will be as strong as possible, and to limit lasting damage to households, businesses, and communities.' When you say today that you turned your dials as hard as you could, which specific post-pandemic actions do you mean?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2031,
+    "completionTokens": 2077,
+    "totalTokens": 4108,
+    "cost": 0.0038771249999999995,
+    "finishReason": "stop"
+  }
+}

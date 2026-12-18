@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00989\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00854\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00468\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00038\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01164\",\"reason\":\"The current sentence aligns with Yellen's earlier statement that pandemic-related supply-chain and labor-supply factors contributed to inflation; the other candidates concern separate policy actions or topics.\",\"followUp\":\"On 2021-11-30 you said, 'So I think both of these factors play into inflation in the United States and also to other countries.' Do you agree that absent the pandemic, supply-chain problems, and the pandemic's labor-supply effects, the $2 trillion deficit spending would not have created inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2069,
+    "completionTokens": 4588,
+    "totalTokens": 6657,
+    "cost": 0.007657875,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00355\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01030\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00924\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00628\",\"reason\":\"The current statement declines to comment on congressional legislation while acknowledging a role for Congress, consistent with earlier statements that the Fed does not comment on or play a role in fiscal legislation; the other candidates are unrelated.\",\"followUp\":\"On 2021-02-23 you said, 'As I have said since the December press conference, I think, on every public occasion when I have been asked about it, I have said that it is not appropriate for the Fed to be playing a role in these fiscal discussions about particular provisions in particular laws.' Today you say you would not comment on congressional legislation but that there is a role for Congress—can you clarify what role you see for Congress versus the Fed in addressing housing-supply inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1839,
+    "completionTokens": 2548,
+    "totalTokens": 4387,
+    "cost": 0.00449913,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"balance sheet\",\"claim\":\"The balance sheet would be reduced.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00857\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 222,
+    "completionTokens": 495,
+    "totalTokens": 717,
+    "cost": 0.00082575,
+    "finishReason": "stop"
+  }
+}

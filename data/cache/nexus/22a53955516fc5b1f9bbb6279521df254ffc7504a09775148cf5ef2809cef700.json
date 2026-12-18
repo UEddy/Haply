@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00318\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00271\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00738\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00743\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01120\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00747\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00280\",\"reason\":\"The current sentence echoes the earlier obligation to explore and understand CBDC issues before deciding, and remains consistent with being undecided on benefits versus costs.\",\"followUp\":\"On 2021-07-15 you said, \\\"And you know, I think our obligation is to explore both the technology and the policy issues over the next couple of years.\\\" Today you say it is your obligation to move vigorously to understand the answers so you can deploy a CBDC if appropriate—what specific milestones will you use to decide whether deployment is appropriate?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2063,
+    "completionTokens": 6175,
+    "totalTokens": 8238,
+    "cost": 0.010036125,
+    "finishReason": "stop"
+  }
+}

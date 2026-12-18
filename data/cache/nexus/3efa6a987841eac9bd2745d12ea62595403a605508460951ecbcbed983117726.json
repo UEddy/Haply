@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00231\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00631\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00499\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00634\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00625\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00951\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00606\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00231\",\"reason\":\"The current sentence's reference to addressing a very significant risk is consistent with Yellen's earlier statement that stablecoins carry significant risks.\",\"followUp\":\"On 2021-11-30 you said, \\\"And the President’s working group, that I chair, recently issued or report indicating that there are significant risks associated with these currencies, risks to the payment system, risks of runs, and risks related to the concentration of economic power.\\\" Are you reaffirming that stablecoins pose those significant risks?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1673,
+    "completionTokens": 1082,
+    "totalTokens": 2755,
+    "cost": 0.0022503749999999998,
+    "finishReason": "stop"
+  }
+}

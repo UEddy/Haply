@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"comparable economies\",\n    \"claim\": \"The U.S. economy and political system are most comparable to those of Western Europe and Canada.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01392\"]\n  },\n  {\n    \"topic\": \"global inflation\",\n    \"claim\": \"Advanced economies, including Germany, are experiencing unusually high inflation, and it is a common problem.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01393\", \"CHRG-117hhrg47131-s01394\", \"CHRG-117hhrg47131-s01402\"]\n  },\n  {\n    \"topic\": \"U.S. inflation relative to peers\",\n    \"claim\": \"U.S. inflation is higher than in other advanced economies and is worse largely because the U.S. economy is stronger.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01395\", \"CHRG-117hhrg47131-s01399\", \"CHRG-117hhrg47131-s01403\"]\n  },\n  {\n    \"topic\": \"U.S. output recovery\",\n    \"claim\": \"U.S. output is well above pre-pandemic levels, while other countries are only returning to that level.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01396\", \"CHRG-117hhrg47131-s01397\"]\n  },\n  {\n    \"topic\": \"recovery drivers\",\n    \"claim\": \"The stronger U.S. recovery is attributable to monetary policy, fiscal policy, vaccines, and other factors.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01398\"]\n  },\n  {\n    \"topic\": \"monetary policy\",\n    \"claim\": \"The U.S. is raising rates and trying to control inflation, as other central banks are, and is committed to that effort.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01400\", \"CHRG-117hhrg47131-s01401\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 599,
+    "completionTokens": 1253,
+    "totalTokens": 1852,
+    "cost": 0.002104125,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00143\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00236\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00455\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00138\",\"primaryConsistentId\":\"CHRG-117shrg52248-s00143\",\"reason\":\"Yellen now calls the recovery strong and remarkable, matching her 2021-11-30 statement but shifting from her 2021-09-28 characterization of a fragile recovery.\",\"followUp\":\"On 2021-09-28 you said, \\\"We are in the midst of a fragile but rapid recovery from the pandemic-induced recession.\\\" How do you reconcile that with your statement today that the recovery remains strong and remarkable?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2055,
+    "completionTokens": 7026,
+    "totalTokens": 9081,
+    "cost": 0.011309625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"stablecoin regulation\",\n    \"claim\": \"There may be a role for well-regulated stablecoins.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01244\"]\n  },\n  {\n    \"topic\": \"stablecoin consumer adoption\",\n    \"claim\": \"Stablecoins could over time become efficient and popular among consumers, though that is not currently the case.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01245\"]\n  },\n  {\n    \"topic\": \"competition with China\",\n    \"claim\": \"Stablecoins might possibly help the United States compete with China.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01246\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 334,
+    "completionTokens": 286,
+    "totalTokens": 620,
+    "cost": 0.00055425,
+    "finishReason": "stop"
+  }
+}

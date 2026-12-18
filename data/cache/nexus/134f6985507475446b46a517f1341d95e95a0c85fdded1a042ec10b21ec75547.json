@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"housing prices\",\n    \"claim\": \"Housing prices are high due to difficulty obtaining lots, materials, and workers, along with extraordinarily high demand.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00150\", \"CHRG-117hhrg47131-s00151\"]\n  },\n  {\n    \"topic\": \"credit availability\",\n    \"claim\": \"Low interest rates have made credit widely available.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00152\"]\n  },\n  {\n    \"topic\": \"mortgage rates and demand\",\n    \"claim\": \"Mortgage rates are rising and will probably begin to cool housing demand.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00153\", \"CHRG-117hhrg47131-s00154\"]\n  },\n  {\n    \"topic\": \"congressional role in housing\",\n    \"claim\": \"Congress has a role in addressing housing, though the official declines to comment on specific legislation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00155\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 406,
+    "completionTokens": 641,
+    "totalTokens": 1047,
+    "cost": 0.00111375,
+    "finishReason": "stop"
+  }
+}

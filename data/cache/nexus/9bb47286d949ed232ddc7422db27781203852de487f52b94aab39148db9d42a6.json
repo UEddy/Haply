@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"american rescue plan and demand\",\n    \"claim\": \"The American Rescue Plan put money in people's pockets, helped them meet expenses, and contributed to strong demand in the U.S. economy.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00264\"]\n  },\n  {\n    \"topic\": \"american rescue plan and inflation\",\n    \"claim\": \"The American Rescue Plan is at most a small contributor to the amount of inflation observed.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00265\"]\n  },\n  {\n    \"topic\": \"pandemic-related inflation factors\",\n    \"claim\": \"Pandemic-driven supply chain problems, the shift of demand from services to goods, and long-lasting effects on labor supply are very important factors behind inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00266\", \"CHRG-117hhrg46301-s00267\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 389,
+    "completionTokens": 412,
+    "totalTokens": 801,
+    "cost": 0.0007638749999999999,
+    "finishReason": "stop"
+  }
+}

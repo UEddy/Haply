@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00539\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00729\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00502\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01237\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00504\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00206\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s01237\",\"reason\":\"The current sentence is consistent with Powell's earlier statements that the CRA rulemaking would produce a revised proposal after interagency work; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"We are working through the process of reviewing a really quite extensive group of comments and now engaging with the OCC to go forward and try to sort through that and come out with appropriate changes to what we proposed.\\\" Can you confirm whether the forthcoming CRA notice will address race and when it will be released?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2081,
+    "completionTokens": 4028,
+    "totalTokens": 6109,
+    "cost": 0.0068223749999999994,
+    "finishReason": "stop"
+  }
+}

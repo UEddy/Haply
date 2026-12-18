@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"cbo deficit score\",\n    \"claim\": \"The official agrees with CBO's analysis scoring a $367 billion deficit over 10 years, while noting that CBO excluded revenue from an $80 billion IRS investment.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00500\"]\n  },\n  {\n    \"topic\": \"irs investment revenue estimate\",\n    \"claim\": \"The Office of Tax Analysis estimates that the $80 billion IRS investment will yield $400 billion in revenue.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00501\"]\n  },\n  {\n    \"topic\": \"deficit financing\",\n    \"claim\": \"Combining the CBO score with the estimated IRS revenue means the proposal is more than fully paid for.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00502\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 379,
+    "completionTokens": 465,
+    "totalTokens": 844,
+    "cost": 0.000839625,
+    "finishReason": "stop"
+  }
+}

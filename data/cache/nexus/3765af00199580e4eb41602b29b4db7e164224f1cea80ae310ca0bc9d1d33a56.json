@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"tax enforcement information gaps\",\n    \"claim\": \"Opaque non-wage income and complex partnership or corporate income leave the IRS dependent on taxpayer honesty and without additional information sources.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00773\", \"CHRG-117hhrg46301-s00774\", \"CHRG-117hhrg46301-s00775\", \"CHRG-117hhrg46301-s00776\"]\n  },\n  {\n    \"topic\": \"audit rates\",\n    \"claim\": \"Audit rates have fallen to extremely low levels over the past decade.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00778\"]\n  },\n  {\n    \"topic\": \"audit deterrence\",\n    \"claim\": \"Higher audit rates would likely encourage more honest tax reporting.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00777\"]\n  },\n  {\n    \"topic\": \"irs auditing investment\",\n    \"claim\": \"Investing in IRS auditing capacity would directly increase tax collections and improve reporting honesty by raising the odds of audit.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00779\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 468,
+    "completionTokens": 625,
+    "totalTokens": 1093,
+    "cost": 0.0011129999999999998,
+    "finishReason": "stop"
+  }
+}

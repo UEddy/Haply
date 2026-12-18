@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00931\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00173\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00615\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00933\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00934\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00537\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00933\",\"reason\":\"The current tightening stance conflicts with the September 2021 statement that accommodation would continue until well into mid-2022, while it aligns with the July 2021 tentative plan to allow the balance sheet to shrink.\",\"followUp\":\"In your 2021-09-28 testimony, you said, 'We would continue to add accommodation, not subtract it, until well into the middle of next year.' How do you reconcile that with your statement today that it is appropriate to raise rates over the course of this year and let the balance sheet shrink?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2192,
+    "completionTokens": 6300,
+    "totalTokens": 8492,
+    "cost": 0.01021761,
+    "finishReason": "stop"
+  }
+}

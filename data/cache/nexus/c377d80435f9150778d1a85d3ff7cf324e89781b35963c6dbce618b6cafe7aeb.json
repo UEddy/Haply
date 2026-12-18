@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00472\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00544\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01019\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00796\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00628\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00985\",\"primaryConsistentId\":null,\"reason\":\"The current sentence acknowledges high inflation now and attributes part of it to policy actions, whereas the earlier statement expected the inflation effects not to be particularly large or persistent.\",\"followUp\":\"On 2021-02-23 you said, \\\"I would just say looking at the current situation, we do expect that inflation will move up, in part because of what you mentioned, which is enthusiastic spending as the economy reopens, but we do not expect that the effects on inflation will be particularly large or persistent, particularly from sort of a one-time amount of spending due to the current situation.\\\" Today you say policy actions are part of why inflation is high now—how do you reconcile that with your earlier expectation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2175,
+    "completionTokens": 3364,
+    "totalTokens": 5539,
+    "cost": 0.0058616250000000005,
+    "finishReason": "stop"
+  }
+}

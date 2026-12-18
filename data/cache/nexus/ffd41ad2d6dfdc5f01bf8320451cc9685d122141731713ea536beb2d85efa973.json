@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation factors\",\n    \"claim\": \"The action boosted demand, and demand is one of several factors contributing to inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00446\"]\n  },\n  {\n    \"topic\": \"pandemic and supply conditions\",\n    \"claim\": \"The pandemic, supply chain problems, and the pandemic's negative effect on labor supply are relevant conditions that would alter the outcome if absent.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00447\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 277,
+    "completionTokens": 754,
+    "totalTokens": 1031,
+    "cost": 0.0012348749999999999,
+    "finishReason": "stop"
+  }
+}

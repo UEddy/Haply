@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01019\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00233\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00214\",\"reason\":\"The current statement says stronger fiscal support contributed to the U.S. recovery being most advanced, consistent with earlier statements that fiscal support was central to recovery strength; no contradiction appears.\",\"followUp\":\"On 2021-03-24 you said, 'I think that the fiscal support that Congress has provided since the beginning has been really at the heart of the recovery and deserves much of the credit for the strength of the recovery over the course of the last year.' Today you describe stronger fiscal support as part of why our recovery is the most advanced among the largest economies—how do you reconcile that with your earlier 'at the heart' and 'much of the credit' language?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1831,
+    "completionTokens": 3886,
+    "totalTokens": 5717,
+    "cost": 0.006515625,
+    "finishReason": "stop"
+  }
+}

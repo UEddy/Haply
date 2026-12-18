@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00202\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00151\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00171\",\"reason\":\"The current sentence is consistent with the earlier Omicron downside-risk characterization because it acknowledges some slowing in activity while describing it as brief; the remaining candidates concern different variants, periods, or topics.\",\"followUp\":\"On 2021-12-01 you said, \\\"The recent rise in COVID-19 cases and the emergence of the Omicron variant pose downside risks to employment and economic activity and increased uncertainty for inflation.\\\" How does that downside-risk assessment square with your statement today that the Omicron slowdown seems to have been brief?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1867,
+    "completionTokens": 4575,
+    "totalTokens": 6442,
+    "cost": 0.00754866,
+    "finishReason": "stop"
+  }
+}

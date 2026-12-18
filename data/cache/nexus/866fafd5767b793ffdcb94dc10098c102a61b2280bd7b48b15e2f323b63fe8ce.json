@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00172\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00144\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00184\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00350\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00367\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00161\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00163\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00151\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00796\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg52157-s00197\", \"primaryConsistentId\": \"CHRG-117hhrg46301-s00151\", \"reason\": \"Powell now describes supply disruptions as larger, longer-lasting, and exacerbated by virus waves with price increases spreading broadly, stepping away from his earlier forecast that these effects 'will abate' and inflation would drop back toward 2 percent, while remaining consistent with his earlier statements that virus waves intensified supply chain disruptions.\", \"followUp\": \"On 2021-09-28 you told this committee: 'These effects have been larger and longer lasting than anticipated but they will abate, and as they do, inflation is expected to drop back toward our longer-run 2 percent goal.' Given that disruptions have instead been exacerbated by waves of the virus and price increases are spreading to a broader range of goods and services, do you still expect these effects to abate and inflation to return to your 2 percent goal, and if so, on what timeline?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2005,
+    "completionTokens": 2045,
+    "totalTokens": 4050,
+    "cost": 0.011726339999999998,
+    "finishReason": "stop"
+  }
+}

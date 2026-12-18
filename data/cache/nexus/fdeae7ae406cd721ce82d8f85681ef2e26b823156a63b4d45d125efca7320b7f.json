@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation\",\n    \"claim\": \"Inflation is unambiguously too high.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00824\"]\n  },\n  {\n    \"topic\": \"monetary policy\",\n    \"claim\": \"The Federal Reserve is using its tools to return inflation to price stability and will accomplish that goal.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00825\"]\n  },\n  {\n    \"topic\": \"u.s. dollar\",\n    \"claim\": \"The U.S. dollar is the strongest currency over the longer term.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00826\"]\n  },\n  {\n    \"topic\": \"reserve currency status\",\n    \"claim\": \"The dollar will remain the reserve currency as long as the United States upholds the rule of law and keeps inflation low and predictable.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00827\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 391,
+    "completionTokens": 436,
+    "totalTokens": 827,
+    "cost": 0.0008006249999999999,
+    "finishReason": "stop"
+  }
+}

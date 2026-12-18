@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00463\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01189\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00714\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00305\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01117\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00561\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01119\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00848\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00589\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00849\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01117\",\"reason\":\"The current sentence is consistent with earlier statements that CBO's score excluded enhanced tax-enforcement revenue and that Treasury supplied its own estimate, producing a positive combined effect; no earlier statement is contradicted.\",\"followUp\":\"On 2021-11-30 you said, \\\"It then notes that it did not include the revenue that would come from enhanced resources for tax enforcement.\\\" Is the $400 billion Treasury estimate you just cited the same enhanced tax enforcement revenue that CBO's score excluded?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1638,
+    "completionTokens": 6280,
+    "totalTokens": 7918,
+    "cost": 0.01003425,
+    "finishReason": "stop"
+  }
+}

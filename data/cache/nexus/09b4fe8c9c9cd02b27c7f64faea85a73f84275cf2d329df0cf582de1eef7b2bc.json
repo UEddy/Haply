@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00478\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00527\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00812\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00326\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00415\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00219\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00359\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00389\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01170\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00800\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00812\", \"primaryConsistentId\": \"CHRG-117shrg44741-s00478\", \"reason\": \"Powell now says getting inflation under control will take time, walking back his July 2021 expectation that high inflation would not persist for a long period, while reaffirming his earlier stance that the Fed knows how to and will bring inflation under control.\", \"followUp\": \"In July 2021 you said \\\"One way or the other, we are not going to be going into a period of high inflation for a long period of time because, of course, we have tools to address that\\\" (2021-07-15); given that inflation has now remained high for months and you say it will take some time to get it under control, why did the Fed's tools not prevent this prolonged period of high inflation?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1976,
+    "completionTokens": 882,
+    "totalTokens": 2858,
+    "cost": 0.0065685399999999994,
+    "finishReason": "stop"
+  }
+}

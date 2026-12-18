@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"they will abate\",\"currentPhrase\":\"price increases are now spreading\",\"reason\":\"The earlier last line forecasts that supply effects will abate and inflation will return toward 2 percent. The current last line reports newer conditions—larger, longer-lasting disruptions and broader price increases—without explicitly withdrawing that forecast.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 742,
+    "completionTokens": 1861,
+    "totalTokens": 2603,
+    "cost": 0.0030697499999999996,
+    "finishReason": "stop"
+  }
+}

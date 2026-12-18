@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"food supply and prices\",\n    \"claim\": \"Shipping, corn, wheat, and fertilizer disruptions are already affecting food prices and the food supply after sanctions.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00698\", \"CHRG-117hhrg47131-s00699\"]\n  },\n  {\n    \"topic\": \"federal reserve tools\",\n    \"claim\": \"The Federal Reserve lacks the tools to address these supply-driven food price pressures.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00700\"]\n  },\n  {\n    \"topic\": \"policy responsibility\",\n    \"claim\": \"Addressing these pressures is a matter for Congress and the Administration.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00701\"]\n  },\n  {\n    \"topic\": \"need for assistance\",\n    \"claim\": \"Assistance will be needed to address the situation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00702\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 396,
+    "completionTokens": 582,
+    "totalTokens": 978,
+    "cost": 0.0010215,
+    "finishReason": "stop"
+  }
+}

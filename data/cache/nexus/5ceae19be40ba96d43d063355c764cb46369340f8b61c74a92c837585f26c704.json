@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation control\",\n    \"claim\": \"The Federal Reserve has the tools and will use them to bring inflation under control, and supply-side improvement would make that task easier.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00675\",\n      \"CHRG-117hhrg47131-s00676\"\n    ]\n  },\n  {\n    \"topic\": \"inflation drivers\",\n    \"claim\": \"Inflation is driven by labor force supply, supply constraints and shortages, and exogenous events such as war that raise oil and gas prices.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00677\",\n      \"CHRG-117hhrg47131-s00678\",\n      \"CHRG-117hhrg47131-s00679\"\n    ]\n  },\n  {\n    \"topic\": \"inflation expectations\",\n    \"claim\": \"The Federal Reserve will ensure that exogenous price shocks do not provoke an inflation cycle.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00679\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 379,
+    "completionTokens": 777,
+    "totalTokens": 1156,
+    "cost": 0.0013076249999999998,
+    "finishReason": "stop"
+  }
+}

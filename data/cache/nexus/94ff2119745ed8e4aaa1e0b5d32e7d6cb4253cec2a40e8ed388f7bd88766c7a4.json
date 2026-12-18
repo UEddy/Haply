@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"central bank inflation responsibility\",\n    \"claim\": \"Central banks, including the Fed, now squarely take responsibility for inflation, unlike the 1970s when some argued an independent agency could not address certain matters and Congress should.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00477\", \"CHRG-117hhrg47131-s00478\"]\n  },\n  {\n    \"topic\": \"inflation targeting and transparency\",\n    \"claim\": \"Central banks around the world have inflation targets and transparency that allow them to be held accountable.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00479\", \"CHRG-117hhrg47131-s00480\"]\n  },\n  {\n    \"topic\": \"current policy response\",\n    \"claim\": \"The Fed is not waiting and is using its tools now, unlike in the 1970s.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00481\", \"CHRG-117hhrg47131-s00482\"]\n  },\n  {\n    \"topic\": \"inflation expectations\",\n    \"claim\": \"Inflation expectations have long been anchored, unlike the 1970s when they were allowed to become unanchored without much response; that will not happen today.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00482\", \"CHRG-117hhrg47131-s00483\", \"CHRG-117hhrg47131-s00484\", \"CHRG-117hhrg47131-s00485\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 576,
+    "completionTokens": 1094,
+    "totalTokens": 1670,
+    "cost": 0.001857,
+    "finishReason": "stop"
+  }
+}

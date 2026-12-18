@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"needs to continue to be accommodative\",\"currentPhrase\":\"remove accommodation\",\"reason\":\"The earlier statement says monetary policy needs to remain accommodative, while the current statement says the Fed is removing accommodation, reversing the earlier view on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 835,
+    "completionTokens": 494,
+    "totalTokens": 1329,
+    "cost": 0.001054125,
+    "finishReason": "stop"
+  }
+}

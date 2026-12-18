@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"advisory council composition\",\n    \"claim\": \"The Federal Reserve's advisory councils include a diverse group of people, including representatives of workers.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00463\"]\n  },\n  {\n    \"topic\": \"bank supervision advisory councils\",\n    \"claim\": \"The Federal Reserve does not have outside councils that advise it specifically on bank supervision.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00464\"]\n  },\n  {\n    \"topic\": \"representation on reserve bank boards\",\n    \"claim\": \"The Federal Reserve seeks representation from labor and from people representing low- and moderate-income communities on Reserve Bank boards and advisory councils.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00465\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 358,
+    "completionTokens": 464,
+    "totalTokens": 822,
+    "cost": 0.00083025,
+    "finishReason": "stop"
+  }
+}

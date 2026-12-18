@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"monetary policy tightening\",\n    \"claim\": \"The Federal Reserve began discussing significantly more rate increases at its December meeting.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00366\"]\n  },\n  {\n    \"topic\": \"market reaction\",\n    \"claim\": \"Market participants took the Federal Reserve at its word and have been reacting appropriately to its ongoing assessment of appropriate policy.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00367\", \"CHRG-117hhrg47131-s00368\"]\n  },\n  {\n    \"topic\": \"price stability commitment\",\n    \"claim\": \"The Federal Reserve is committed to achieving price stability and will use its tools to do so.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00369\", \"CHRG-117hhrg47131-s00370\"]\n  },\n  {\n    \"topic\": \"price stability and labor market\",\n    \"claim\": \"Price stability is an essential foundation for achieving other economic goals, including a strong labor market.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00371\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 451,
+    "completionTokens": 503,
+    "totalTokens": 954,
+    "cost": 0.000923625,
+    "finishReason": "stop"
+  }
+}

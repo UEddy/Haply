@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"war economic uncertainty\",\n    \"claim\": \"The ultimate economic effects of the war, sanctions, and future events are highly uncertain.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00287\"]\n  },\n  {\n    \"topic\": \"monetary policy timing\",\n    \"claim\": \"It is appropriate for the Federal Reserve to move ahead.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00288\"]\n  },\n  {\n    \"topic\": \"inflation\",\n    \"claim\": \"Inflation is too high.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00289\"]\n  },\n  {\n    \"topic\": \"price stability commitment\",\n    \"claim\": \"The Committee is committed to using its tools to return inflation to 2 percent.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00290\"]\n  },\n  {\n    \"topic\": \"policy approach\",\n    \"claim\": \"Given current conditions, the Federal Reserve needs to move carefully, remain nimble, and monitor developments as they evolve.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00291\",\n      \"CHRG-117hhrg47131-s00292\",\n      \"CHRG-117hhrg47131-s00293\"\n    ]\n  },\n  {\n    \"topic\": \"financial stability\",\n    \"claim\": \"The Federal Reserve will use its tools to support financial stability rather than create uncertainty.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00294\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 462,
+    "completionTokens": 746,
+    "totalTokens": 1208,
+    "cost": 0.00129225,
+    "finishReason": "stop"
+  }
+}

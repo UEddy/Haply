@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00905\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00913\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00345\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00921\",\"reason\":\"The current sentence aligns with Powell's earlier conditional that lower labor-force participation would show up in higher wages and inflation; the other candidates are only topically related or address different periods or claims.\",\"followUp\":\"On 2021-07-15 you said, \\\"But presumably, if there is less labor supply and lower participation structurally, then you would see that in the form of higher wages and higher inflation.\\\" Today you say the decline in labor force participation is contributing to wage inflation and actual inflation; do you view that decline as structural, and what does that imply for the labor shortage?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2123,
+    "completionTokens": 4320,
+    "totalTokens": 6443,
+    "cost": 0.007215119999999999,
+    "finishReason": "stop"
+  }
+}

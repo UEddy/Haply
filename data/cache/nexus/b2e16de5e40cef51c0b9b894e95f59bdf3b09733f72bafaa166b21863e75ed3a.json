@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"monetary policy effects\",\n    \"claim\": \"Monetary policy affects demand but cannot affect supply-side conditions.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00142\",\n      \"CHRG-117hhrg47131-s00143\"\n    ]\n  },\n  {\n    \"topic\": \"inflation causes\",\n    \"claim\": \"Current inflation results from elevated demand meeting supply-side constraints.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00144\"\n    ]\n  },\n  {\n    \"topic\": \"policy normalization\",\n    \"claim\": \"The Committee plans to move from highly stimulative settings toward more normal rates, and possibly tighter policy given elevated inflation.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00145\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 361,
+    "completionTokens": 724,
+    "totalTokens": 1085,
+    "cost": 0.001221375,
+    "finishReason": "stop"
+  }
+}

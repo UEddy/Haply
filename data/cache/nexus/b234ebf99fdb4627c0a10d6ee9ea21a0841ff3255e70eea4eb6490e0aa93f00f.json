@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"small business relief\", \"program implementation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 416,
+    "completionTokens": 385,
+    "totalTokens": 801,
+    "cost": 0.0007335,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"policy expectations\",\n    \"claim\": \"The official says they had an expectation, recognized it could be wrong, and believed they could pivot if it was.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01118\"]\n  },\n  {\n    \"topic\": \"policy pivot\",\n    \"claim\": \"The official says they did pivot and did so fairly quickly.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01119\"]\n  },\n  {\n    \"topic\": \"economic conditions\",\n    \"claim\": \"The official says that by the time they pivoted, the economy was moving very fast.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01119\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 340,
+    "completionTokens": 407,
+    "totalTokens": 747,
+    "cost": 0.0007379999999999999,
+    "finishReason": "stop"
+  }
+}

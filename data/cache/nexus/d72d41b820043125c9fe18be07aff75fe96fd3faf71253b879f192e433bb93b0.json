@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"economic factors\",\"claim\":\"A number of factors, including monetary policy, have contributed.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01009\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 245,
+    "completionTokens": 214,
+    "totalTokens": 459,
+    "cost": 0.000412875,
+    "finishReason": "stop"
+  }
+}

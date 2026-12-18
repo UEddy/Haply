@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00573\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01225\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00514\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00277\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00291\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00467\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00572\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00574\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00193\",\"reason\":\"The current sentence restates Powell's earlier 2021-09-28 characterization that the downturn's burden fell hardest on those least able to bear it; the other candidates concern different inequality topics.\",\"followUp\":\"On 2021-09-28 you said, \\\"The downturn has not fallen equally on all Americans, and those least able to shoulder the burden have been the hardest hit.\\\" How does that assessment inform your current view of labor market progress?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1598,
+    "completionTokens": 1020,
+    "totalTokens": 2618,
+    "cost": 0.00212925,
+    "finishReason": "stop"
+  }
+}

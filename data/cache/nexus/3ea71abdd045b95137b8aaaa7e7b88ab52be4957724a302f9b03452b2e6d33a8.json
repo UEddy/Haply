@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00352\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01016\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00352\",\"reason\":\"The current sentence is consistent with earlier statements that the economy was rebounding or recovering quickly; no candidate contradicts it.\",\"followUp\":\"On 2021-12-01 you said, “—a quickly rebounding economy.” How does that compare with your statement today that the economy was healing incredibly quickly over the second half of last year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1970,
+    "completionTokens": 5438,
+    "totalTokens": 7408,
+    "cost": 0.008860469999999999,
+    "finishReason": "stop"
+  }
+}

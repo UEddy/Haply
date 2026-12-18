@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"digital finance regulation\",\n    \"claim\": \"Congress should act on digital finance, including cryptocurrencies, because the growing industry lacks an adequate regulatory framework.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00243\",\n      \"CHRG-117hhrg47131-s00244\",\n      \"CHRG-117hhrg47131-s00245\"\n    ]\n  },\n  {\n    \"topic\": \"cryptocurrency safeguards\",\n    \"claim\": \"A regulatory framework is needed to prevent unbacked cryptocurrencies from being used for terrorist financing, criminal behavior, and tax avoidance.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00247\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 486,
+    "completionTokens": 759,
+    "totalTokens": 1245,
+    "cost": 0.0013207499999999999,
+    "finishReason": "stop"
+  }
+}

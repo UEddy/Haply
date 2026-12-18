@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"cbdc technical experimentation\",\n    \"claim\": \"The Boston Fed's work is technical experimentation on how a CBDC could be built, separate from the policy question of whether to pursue one.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01154\", \"CHRG-117hhrg47131-s01155\", \"CHRG-117hhrg47131-s01156\"]\n  },\n  {\n    \"topic\": \"cbdc project and public trust\",\n    \"claim\": \"The Fed will continue working on the CBDC project in coming years and seeks to build trust with Congress and the public as a fair and independent group.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01157\"]\n  },\n  {\n    \"topic\": \"cbdc structure recommendations\",\n    \"claim\": \"The Fed will recommend an appropriate structure if it decides to make a recommendation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01158\"]\n  },\n  {\n    \"topic\": \"cbdc authorizing legislation\",\n    \"claim\": \"Existing law does not contemplate a central bank digital currency, so ideally Congress would provide authorizing legislation with Fed participation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01159\"]\n  },\n  {\n    \"topic\": \"cbdc congressional process\",\n    \"claim\": \"The Fed would not ask Congress to start from scratch; it would work with Congress, bring a proposal, and Congress would authorize it.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01160\", \"CHRG-117hhrg47131-s01161\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 628,
+    "completionTokens": 614,
+    "totalTokens": 1242,
+    "cost": 0.0011565,
+    "finishReason": "stop"
+  }
+}

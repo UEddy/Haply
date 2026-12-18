@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00194\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00814\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01212\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00194\",\"reason\":\"The current sentence repeats the same virus-concern mechanism Powell gave on 2021-11-30; the other candidates are mostly only loosely related.\",\"followUp\":\"On 2021-11-30 you said, “Greater concerns about the virus could reduce people’s willingness to work in person, which would slow progress in the labor market and intensify supply chain disruptions.” How are those risks shaping your current outlook for the labor market and supply chains?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1943,
+    "completionTokens": 2312,
+    "totalTokens": 4255,
+    "cost": 0.004196625,
+    "finishReason": "stop"
+  }
+}

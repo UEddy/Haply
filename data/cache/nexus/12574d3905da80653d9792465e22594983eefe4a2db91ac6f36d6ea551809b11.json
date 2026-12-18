@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"pandemic policy response\",\n    \"claim\": \"After the pandemic, the Federal Reserve pushed its policy tools as aggressively as possible, and Congress did likewise through the CARES Act.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00404\", \"CHRG-117hhrg47131-s00405\"]\n  },\n  {\n    \"topic\": \"economic benefit\",\n    \"claim\": \"The economy benefited from those pandemic-era policy actions.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00406\"]\n  },\n  {\n    \"topic\": \"current economic conditions\",\n    \"claim\": \"The United States currently has the strongest economy in the world.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00407\"]\n  },\n  {\n    \"topic\": \"inflation causes\",\n    \"claim\": \"Actions by the Federal Reserve and Congress are partly responsible for current high inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00408\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 393,
+    "completionTokens": 606,
+    "totalTokens": 999,
+    "cost": 0.001056375,
+    "finishReason": "stop"
+  }
+}

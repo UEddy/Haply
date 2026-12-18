@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"child investments\",\"claim\":\"Investments in children would promote higher labor force participation and yield significant long-term benefits by helping children become more successful and better prepared for the economy.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00551\",\"CHRG-117hhrg46301-s00552\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 271,
+    "completionTokens": 344,
+    "totalTokens": 615,
+    "cost": 0.0006176249999999999,
+    "finishReason": "stop"
+  }
+}

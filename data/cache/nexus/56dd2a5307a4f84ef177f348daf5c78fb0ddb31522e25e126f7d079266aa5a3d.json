@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00354\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00450\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00640\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01030\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00459\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00354\",\"reason\":\"The current sentence is consistent with Powell's earlier description of incorporating likely congressional legislation into the Fed's forecast; the other candidates concern different fiscal-policy topics.\",\"followUp\":\"On 2021-07-15 you said, \\\"So the way it works is we watch what Congress is talking about, and then it reaches a point at which our staff will say that looks like it has got a good chance of happening, and then we will put something into—the staff will put something into the forecast, and all of us will make our own judgment about whether that was the right thing to do, whether it is too big or too small.\\\" Today you say you are assuming something passes but do not know exactly what; how does that assumption get reflected in the forecast?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1962,
+    "completionTokens": 2711,
+    "totalTokens": 4673,
+    "cost": 0.00480225,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01237\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00673\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00958\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00540\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00211\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01239\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00502\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00502\",\"reason\":\"The current statement aligns with earlier CRA rulemaking statements about processing comments and working with banking agencies; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, 'And so generally, you know, we are in the middle of setting up to try to write something that reflects those—you know, the appropriate comments, and then we will publish that again.' Can you confirm whether the Fed is now working with both the OCC and FDIC on a consensus NPR, and what is the expected timeline?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2107,
+    "completionTokens": 7518,
+    "totalTokens": 9625,
+    "cost": 0.012067124999999998,
+    "finishReason": "stop"
+  }
+}

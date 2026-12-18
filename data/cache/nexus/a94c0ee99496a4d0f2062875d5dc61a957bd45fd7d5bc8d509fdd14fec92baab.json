@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52248-s01031\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00654\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00449\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01017\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00214\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01027\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01029\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00354\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01033\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00882\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s01031\", \"reason\": \"Powell's current point that the near-term spending levels of the bill are what matters for inflation aligns with his earlier statement that unfunded spending tends to be stimulative in the short term; the other candidates address different subjects.\", \"followUp\": \"Yesterday you said \\\"unfunded spending tends to be stimulative, I think, in the short term\\\" (2021-11-30); given that, how would the front-loaded spending in the first couple of years of Build Back Better affect your inflation outlook if the bill passes?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1908,
+    "completionTokens": 767,
+    "totalTokens": 2675,
+    "cost": 0.0059650599999999995,
+    "finishReason": "stop"
+  }
+}

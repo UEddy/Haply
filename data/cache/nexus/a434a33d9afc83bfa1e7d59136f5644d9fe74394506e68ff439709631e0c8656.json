@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"paycheck protection program priority\",\n    \"claim\": \"In the more recent Paycheck Protection Program, priority access was given to Community Development Financial Institutions and Minority Depository Institutions to better support minority areas.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00392\"]\n  },\n  {\n    \"topic\": \"cdfi and mdi outreach\",\n    \"claim\": \"Congress has provided substantial resources to CDFIs and MDIs, which have demonstrated a strong ability to reach businesses in underserved areas.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00393\"]\n  },\n  {\n    \"topic\": \"treasury cdfi program and state small business credit initiative\",\n    \"claim\": \"Treasury's CDFI program is focused on ensuring support is delivered, and CDFIs and MDIs are expected to play a significant role in the State Small Business Credit Initiative.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00394\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 392,
+    "completionTokens": 420,
+    "totalTokens": 812,
+    "cost": 0.0007769999999999999,
+    "finishReason": "stop"
+  }
+}

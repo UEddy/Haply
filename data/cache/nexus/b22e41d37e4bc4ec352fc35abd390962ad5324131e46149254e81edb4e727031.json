@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"interest rates\",\n    \"claim\": \"Powell expects the Fed to move ahead with a rate increase in two weeks at the upcoming meeting.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00501\"]\n  },\n  {\n    \"topic\": \"balance sheet reduction\",\n    \"claim\": \"Powell is confident the Fed will make progress at the meeting toward agreeing on a plan to shrink the balance sheet.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00502\"]\n  },\n  {\n    \"topic\": \"balance sheet reduction timing\",\n    \"claim\": \"The timing for implementing the balance sheet reduction plan is not yet determined or clear.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00503\",\n      \"CHRG-117hhrg47131-s00504\",\n      \"CHRG-117hhrg47131-s00505\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 389,
+    "completionTokens": 704,
+    "totalTokens": 1093,
+    "cost": 0.0012018749999999998,
+    "finishReason": "stop"
+  }
+}

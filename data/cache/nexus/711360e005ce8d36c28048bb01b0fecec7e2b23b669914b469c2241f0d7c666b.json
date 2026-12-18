@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"fully paid for\",\"currentPhrase\":\"those portions of the bill that CBO scored\",\"reason\":\"The earlier line claimed the bill was fully paid for and that CBO found essentially the same; the current line narrows the endorsement to CBO's analysis of only the portions CBO scored.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 811,
+    "completionTokens": 1776,
+    "totalTokens": 2587,
+    "cost": 0.002968125,
+    "finishReason": "stop"
+  }
+}

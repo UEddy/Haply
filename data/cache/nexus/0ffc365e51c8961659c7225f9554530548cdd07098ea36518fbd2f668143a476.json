@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"climate financial risk\", \"fiscal policy\", \"balance sheet\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 485,
+    "completionTokens": 272,
+    "totalTokens": 757,
+    "cost": 0.0005722349999999999,
+    "finishReason": "stop"
+  }
+}

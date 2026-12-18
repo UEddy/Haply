@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00478\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00425\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00475\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00341\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00478\",\"reason\":\"The current inflation-control claim is consistent with Powell's earlier statements that the Fed knows how to keep inflation under control and that the U.S. had low inflation for some time; no earlier statement is contradicted.\",\"followUp\":\"On 2021-02-23 you said, \\\"So central banks and the Fed learned how to keep—the centrality of keeping inflation under control, and we know how to do that.\\\" How do you reconcile that with your statement today that inflation has been under control over a long period so the dollar preserves its value?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1774,
+    "completionTokens": 3760,
+    "totalTokens": 5534,
+    "cost": 0.00630525,
+    "finishReason": "stop"
+  }
+}

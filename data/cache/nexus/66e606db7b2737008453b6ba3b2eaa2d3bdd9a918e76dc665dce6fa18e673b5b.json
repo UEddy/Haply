@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00062\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00136\",\"reason\":\"The current sentence echoes Yellen's March 2021 concern that the COVID economy would cause prolonged harm to millions; the other candidates address different topics or later recovery conditions.\",\"followUp\":\"On 2021-03-24, you said, \\\"I looked at data like these, and I worried that the COVID economy was going to keep hurting millions of people now and haunt them long after the health emergency was over.\\\" How does that earlier concern relate to your statement today that the most significant risk was a shortage of jobs and a prolonged downturn that would scar many people?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2397,
+    "completionTokens": 2596,
+    "totalTokens": 4993,
+    "cost": 0.004792875,
+    "finishReason": "stop"
+  }
+}

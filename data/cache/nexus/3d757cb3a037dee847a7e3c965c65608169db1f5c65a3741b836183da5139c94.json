@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"monetary policy goal\",\"claim\":\"The Fed aims to raise interest rates to restrain inflation and return it to price-stability levels while sustaining economic expansion and a strong labor market, though it offers no guarantees.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01221\",\"CHRG-117hhrg47131-s01222\",\"CHRG-117hhrg47131-s01223\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 348,
+    "completionTokens": 724,
+    "totalTokens": 1072,
+    "cost": 0.0012165,
+    "finishReason": "stop"
+  }
+}

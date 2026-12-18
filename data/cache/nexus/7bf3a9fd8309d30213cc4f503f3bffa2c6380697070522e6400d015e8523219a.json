@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00461\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01164\",\"reason\":\"The current statement that pandemic-related supply-chain and labor-supply factors are very important is consistent with Yellen's earlier statement that both factors play into inflation.\",\"followUp\":\"On 2021-11-30 you said, \\\"So I think both of these factors play into inflation in the United States and also to other countries.\\\" Do you still consider those pandemic-related supply-chain and labor-supply factors very important contributors to inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2181,
+    "completionTokens": 1434,
+    "totalTokens": 3615,
+    "cost": 0.0029688749999999997,
+    "finishReason": "stop"
+  }
+}

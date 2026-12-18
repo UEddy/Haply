@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"cybersecurity\",\n    \"claim\": \"The official states that all possible actions to protect against cyber threats are being taken.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00520\"]\n  },\n  {\n    \"topic\": \"financial institution cybersecurity\",\n    \"claim\": \"Large private financial institutions have been taking cybersecurity protective measures for some time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00521\"]\n  },\n  {\n    \"topic\": \"cyber threat alert level\",\n    \"claim\": \"The official says the situation is uncertain but that they remain on high alert and will continue to be.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00522\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 312,
+    "completionTokens": 437,
+    "totalTokens": 749,
+    "cost": 0.0007725,
+    "finishReason": "stop"
+  }
+}

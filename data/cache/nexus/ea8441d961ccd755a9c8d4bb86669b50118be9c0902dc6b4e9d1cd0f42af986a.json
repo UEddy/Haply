@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg51633-s00559\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00145\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00218\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00353\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s01005\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00305\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00467\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00141\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00956\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00462\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00145\", \"reason\": \"Yellen's current claim that the enacted relief plan was focused on the crisis risk and has been successful matches her Nov 30 statement that the bold relief measures, including the American Rescue Plan, separated the economy from a prolonged-recession counterfactual.\", \"followUp\": \"On 2021-11-30 you said \\\"It is clear that what has separated us from that counterfactual are the bold relief measures Congress has enacted during the crisis—the CARES Act, the Consolidated Appropriations Act, and the American Rescue Plan Act.\\\"—given that success, why does the administration now need roughly $2 trillion in additional deficit spending?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1923,
+    "completionTokens": 703,
+    "totalTokens": 2626,
+    "cost": 0.00569762,
+    "finishReason": "stop"
+  }
+}

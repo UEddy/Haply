@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"agency independence\",\"claim\":\"The agency is independent.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00655\"]},{\"topic\":\"process progress\",\"claim\":\"The agency is in the middle of a process, though closer to the beginning than the middle.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00656\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 285,
+    "completionTokens": 318,
+    "totalTokens": 603,
+    "cost": 0.000583875,
+    "finishReason": "stop"
+  }
+}

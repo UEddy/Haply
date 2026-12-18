@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00192\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00375\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00897\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00813\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00192\",\"reason\":\"The current sentence nearly repeats the 2021-11-30 statement and is compatible with the other tool-use statements, with no changed position.\",\"followUp\":\"On 2021-11-30 you said, \\\"We are committed to our price-stability goal, and we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched.\\\" How will you operationalize that commitment if inflation remains elevated?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1578,
+    "completionTokens": 1736,
+    "totalTokens": 3314,
+    "cost": 0.00319575,
+    "finishReason": "stop"
+  }
+}

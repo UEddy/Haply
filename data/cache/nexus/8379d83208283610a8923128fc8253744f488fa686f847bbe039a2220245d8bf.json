@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00671\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00659\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s01011\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00976\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00209\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00975\",\"reason\":\"The current yes on financial-system capital and liquidity is consistent with the earlier assessment that the banking system is strong; the other candidates concern different subjects or past actions.\",\"followUp\":\"On 2021-11-30 you said, \\\"You know, I would say the banking system is strong.\\\" What data now support your conclusion that the U.S. financial system has the capital and liquidity to handle economic fallout from this war?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1870,
+    "completionTokens": 3102,
+    "totalTokens": 4972,
+    "cost": 0.00535425,
+    "finishReason": "stop"
+  }
+}

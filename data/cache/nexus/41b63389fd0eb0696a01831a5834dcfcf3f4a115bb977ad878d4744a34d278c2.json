@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial stability\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 406,
+    "completionTokens": 613,
+    "totalTokens": 1019,
+    "cost": 0.00097032,
+    "finishReason": "stop"
+  }
+}

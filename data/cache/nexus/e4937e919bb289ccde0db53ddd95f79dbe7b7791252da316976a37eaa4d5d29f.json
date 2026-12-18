@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00951\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00527\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00548\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00489\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00951\",\"reason\":\"The current sentence reiterates that inflation is high and that the Fed will act to get on top of it, matching earlier high-inflation characterizations without conflicting with any prior statement.\",\"followUp\":\"On 2021-11-30, you said, \\\"Now the economy is strong and inflationary pressures are high.\\\" Today you describe this as strong and high inflation and say you are going to get on top of it—what specific steps will you take?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1615,
+    "completionTokens": 8031,
+    "totalTokens": 9646,
+    "cost": 0.012652125,
+    "finishReason": "stop"
+  }
+}

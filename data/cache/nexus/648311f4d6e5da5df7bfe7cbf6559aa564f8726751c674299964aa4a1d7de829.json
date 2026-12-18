@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"energy market\",\n    \"claim\": \"Energy is a global market influenced by many factors.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00633\"]\n  },\n  {\n    \"topic\": \"energy supply and demand\",\n    \"claim\": \"Energy conditions reflect a combination of very strong broad-based demand and supply-side factors.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00634\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 270,
+    "completionTokens": 340,
+    "totalTokens": 610,
+    "cost": 0.0006112499999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00955\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01183\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00213\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00681\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00775\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00776\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00777\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00215\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00216\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01125\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg47083-s00955\", \"reason\": \"Yellen's current claim that childcare provisions will boost women's labor force participation, where the U.S. lags other developed countries, matches her March 2021 statement that paid leave and affordable child care are critical to enabling women to participate and distinguish the U.S. from those countries; the other candidates address different subjects like affordability, child outcomes, or worker wages.\", \"followUp\": \"In March 2021 you said \\\"They are really critical to enabling women to successfully participate\\\" regarding paid leave and affordable child care—does the Build Back Better childcare package as currently drafted include everything you then said distinguishes the U.S. from countries with higher women's labor force participation, or are elements like paid leave still missing?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2321,
+    "completionTokens": 764,
+    "totalTokens": 3085,
+    "cost": 0.006611,
+    "finishReason": "stop"
+  }
+}

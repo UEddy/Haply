@@ -734,6 +734,8 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     anyQueueWait: events.some((e) => e.queueMs > 0),
     totalCost,
     perCallCostSum: stats.costSum,
+    clock,
+    clockSource: source,
     simulatedDurationSeconds: durationSeconds,
     costPerHearingHour:
       totalCost !== null && simulatedHours > 0 ? totalCost / simulatedHours : null,

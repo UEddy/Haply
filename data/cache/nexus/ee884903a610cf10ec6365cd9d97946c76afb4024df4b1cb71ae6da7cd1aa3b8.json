@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00523\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00681\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00872\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00528\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00533\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00534\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00530\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01089\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00680\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00681\",\"reason\":\"The current statement that the Fed is working on climate scenarios is consistent with earlier statements that it was considering climate scenario tools and examining the option carefully.\",\"followUp\":\"On 2021-12-01 you said, \\\"And also what we are thinking about is what is the appropriate supervisory approach, how do we do this, which tools do we use, for example, climate scenario—\\\" Now you say you are working on the scenarios; which scenarios are you working on, and have you decided to conduct them?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1919,
+    "completionTokens": 4469,
+    "totalTokens": 6388,
+    "cost": 0.007423124999999999,
+    "finishReason": "stop"
+  }
+}

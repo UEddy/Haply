@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"survey data comparability\",\"claim\":\"The two surveys showed differences in data gathering, and it is unclear whether their data are comparable.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00618\",\"CHRG-117hhrg47131-s00619\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 309,
+    "completionTokens": 277,
+    "totalTokens": 586,
+    "cost": 0.000531375,
+    "finishReason": "stop"
+  }
+}

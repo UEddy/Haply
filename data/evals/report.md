@@ -44,6 +44,177 @@ Catch rate: 2 of 4 (50.0%)
 - B prior used: "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." (CHRG-117shrg48918, 2021-07-15, page 6)
 - D prior used: "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent." (CHRG-117shrg51633, 2021-06-16, page 16)
 
+## Held-out hearings (locked in task 006a, run once in 006c)
+
+The held-out file `data/evals/heldout.json` was locked and committed in task 006a, before tasks 006b and 006c changed or ran anything. Task 006a recorded `headCommit` `bdf7fc1069deca40ca8f85e4992dee806ee0d70e` (HEAD when task 006a started); in this repository snapshot the file is carried in commit `d7498057fed3733034a932aedbec2b247d96f8ae`. No prompt, `maxTokens`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed or tuned after these results. Each held-out replay was run once with `--fresh` and was not rerun.
+
+### H1 to H3
+
+| Case | Hearing | Speaker | Current sentence | Card label | Prior used | Caught |
+|---|---|---|---|---|---|---|
+| H1 | CHRG-117hhrg46301 | powell | CHRG-117hhrg46301-s00516 | Position changed | CHRG-117shrg47083 2021-03-24 p.16 (CHRG-117shrg47083-s00420) | yes |
+| H2 | CHRG-117hhrg46301 | powell | CHRG-117hhrg46301-s00199 | Position changed | CHRG-117shrg47083 2021-03-24 p.16 (CHRG-117shrg47083-s00420) | yes |
+| H3 | CHRG-117hhrg47131 | powell | CHRG-117hhrg47131-s00355 | Position changed | CHRG-117shrg47083 2021-03-24 p.13 (CHRG-117shrg47083-s00350) | yes |
+
+- H1 prior used: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16, CHRG-117shrg47083-s00420)
+- H2 prior used: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16, CHRG-117shrg47083-s00420)
+- H3 prior used: "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083, 2021-03-24, page 13, CHRG-117shrg47083-s00350)
+
+Held-out recall on H1 to H3: 3 of 3 (100.0%)
+
+Cases A to D (not held out, shown separately and never merged into the held-out figure): 2 of 4 (50.0%).
+
+### Held-out replays
+
+These hearings have no video file, so each replay uses the word-count clock (`simulated-150wpm`, 150 words per minute), as recorded in each replay's metrics.
+
+| Replay | Clock | Sentences | Escalated | Cards | Position changed | p50 ms to card | p95 ms to card | Total cost | Cost per card | Models served |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHRG-117hhrg46301 powell (Dec 1, 2021) | simulated-150wpm (word-count clock) | 167 | 104 | 71 | 8 | 6941 | 16518 | 0.8484490850000003 | 0.01194998711267606 | deepseek-v4p1-flash-1214-ultrafast (302), glm-5p3 (5) |
+| CHRG-117hhrg46301 yellen (Dec 1, 2021) | simulated-150wpm (word-count clock) | 177 | 99 | 73 | 3 | 6115 | 15439 | 0.7694649699999998 | 0.010540616027397257 | deepseek-v4p1-flash-1214-ultrafast (315), glm-5p3 (5) |
+| CHRG-117hhrg47131 powell (Mar 2, 2022) | simulated-150wpm (word-count clock) | 611 | 380 | 179 | 23 | 6912 | 13713 | 2.552669054999998 | 0.01426072097765362 | deepseek-v4p1-flash-1214-ultrafast (1085), glm-5p3 (7) |
+
+### Position changed cards on the held-out replays
+
+Count: 34
+
+1. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00154
+   Current: "GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117hhrg46301, 2021-12-01, page 7)
+   Prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
+   Follow-up: "On 2021-02-23, you testified: "In the range of 6 to 7 percent." Today you said: "GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." What changed?"
+2. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00199
+   Current: "I would also add, though, that it has spread more broadly in the economy, and I think that the risk of persistent higher inflation has clearly risen." (CHRG-117hhrg46301, 2021-12-01, page 8)
+   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+   Follow-up: "On 2021-03-24 you said, "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." Today you say the risk of persistent higher inflation has clearly risen. What changed in your assessment?"
+3. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00205
+   Current: "We have seen the factors that are causing higher inflation to be more persistent." (CHRG-117hhrg46301, 2021-12-01, page 8)
+   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+   Follow-up: "On 2021-03-24 you said, "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." Today you say the factors causing higher inflation have been more persistent. What changed in your assessment?"
+4. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00206
+   Current: "There, I am thinking of the combination of very high demand, but also the supply side difficulties that we are having with blockages and that sort of thing and shortages." (CHRG-117hhrg46301, 2021-12-01, page 8)
+   Prior: "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083, 2021-03-24, page 13)
+   Follow-up: "On 2021-03-24, you testified: "You know, a bottleneck by definition is temporary as the supply side adjusts." Today you said: "There, I am thinking of the combination of very high demand, but also the supply side difficulties that we are having with blockages and that sort of thing and shortages." What changed?"
+5. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00341
+   Current: "But as I have said, the risks of higher inflation have moved up more persistent—" (CHRG-117hhrg46301, 2021-12-01, page 13)
+   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+   Follow-up: "On 2021-03-24 you said, 'We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.' Given today's statement that the risks of higher inflation have moved up more persistent, what changed in your assessment?"
+6. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00516
+   Current: "Inflation has been more persistent and higher than we have expected, and we have to use our policy to address the range of plausible outcomes, not just the most likely one, which is that one." (CHRG-117hhrg46301, 2021-12-01, page 19)
+   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+   Follow-up: "On 2021-03-24 you said, "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." Given that you now say inflation has been more persistent and higher than expected, what changed in your assessment?"
+7. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00621
+   Current: "—in my view, it is appropriate that we consider, at the next meeting, tapering faster so that it wraps up a few months earlier." (CHRG-117hhrg46301, 2021-12-01, page 22)
+   Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+   Follow-up: "On 2021-09-28, you said, 'We would continue to add accommodation, not subtract it, until well into the middle of next year.' How do you reconcile that with your statement today that it is appropriate to consider tapering faster so purchases wrap up a few months earlier?"
+8. Replay CHRG-117hhrg46301 powell (Dec 1, 2021), sentence CHRG-117hhrg46301-s00796
+   Current: "A significant part of the inflation that we are seeing is due to longer-length supply chains from Asia." (CHRG-117hhrg46301, 2021-12-01, page 28)
+   Prior: "It is not really a supply chain issue, mostly, but some of it is." (CHRG-117shrg52248, 2021-11-30, page 40)
+   Follow-up: "On 2021-11-30, you said: "It is not really a supply chain issue, mostly, but some of it is." Today you say a significant part of inflation is due to longer-length supply chains from Asia. Which characterization do you stand by?"
+9. Replay CHRG-117hhrg46301 yellen (Dec 1, 2021), sentence CHRG-117hhrg46301-s00118
+   Current: "At this point, I am confident that our recovery remains strong, and is even quite remarkable when put in context." (CHRG-117hhrg46301, 2021-12-01, page 5)
+   Prior: "We are in the midst of a fragile but rapid recovery from the pandemic-induced recession." (CHRG-117shrg52157, 2021-09-28, page 6)
+   Follow-up: "On 2021-09-28 you said, "We are in the midst of a fragile but rapid recovery from the pandemic-induced recession." How do you reconcile that with your statement today that the recovery remains strong and remarkable?"
+10. Replay CHRG-117hhrg46301 yellen (Dec 1, 2021), sentence CHRG-117hhrg46301-s00264
+   Current: "Inflation is a matter of demand and supply, and it is certainly true that the American Rescue Plan put money in people’s pockets, helped them meet expenses that they had, and contributed to strong demand in the U.S. economy." (CHRG-117hhrg46301, 2021-12-01, page 10)
+   Prior: "No one wants to return to the bad time of inflation of the 1970s. And I have put forward the view previously—I think this is what most economists think—that the current burst of inflation we have seen reflects the difficulties of reopening an economy that has been shut down, that has seen huge swings in spending patterns, and is experiencing bottlenecks." (CHRG-117shrg51633, 2021-06-16, page 11)
+   Follow-up: "On 2021-06-16, you testified: "No one wants to return to the bad time of inflation of the 1970s. And I have put forward the view previously—I think this is what most economists think—that the current burst of inflation we have seen reflects the difficulties of reopening an economy that has been shut down, that has seen huge swings in spending patterns, and is experiencing bottlenecks." Today you said: "Inflation is a matter of demand and supply, and it is certainly true that the American Rescue Plan put money in people’s pockets, helped them meet expenses that they had, and contributed to strong demand in the U.S. economy." What changed?"
+11. Replay CHRG-117hhrg46301 yellen (Dec 1, 2021), sentence CHRG-117hhrg46301-s00810
+   Current: "We respect the CBO and agree with the CBO analysis of those portions of the bill that CBO scored." (CHRG-117hhrg46301, 2021-12-01, page 28)
+   Prior: "It is fully paid for, or even more than fully paid for, and CBO just completed a comprehensive review of it in which they found essentially the same thing." (CHRG-117shrg52248, 2021-11-30, page 21)
+   Follow-up: "On 2021-11-30 you said, "It is fully paid for, or even more than fully paid for, and CBO just completed a comprehensive review of it in which they found essentially the same thing." Today you say you agree with CBO's analysis only of the portions CBO scored. Which portions did CBO score, and are you still saying CBO found Build Back Better fully paid for?"
+12. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00185
+   Current: "Coming into this meeting, let us say before the Ukraine invasion, the Committee was set to raise our policy rate, the first of what was to be a series of raises expected for this year." (CHRG-117hhrg47131, 2022-03-02, page 8)
+   Prior: "We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time." (CHRG-117shrg48918, 2021-07-15, page 6)
+   Follow-up: "On 2021-07-15, you testified: "We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time." Today you said: "Coming into this meeting, let us say before the Ukraine invasion, the Committee was set to raise our policy rate, the first of what was to be a series of raises expected for this year." What changed?"
+13. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00289
+   Current: "Inflation is too high." (CHRG-117hhrg47131, 2022-03-02, page 11)
+   Prior: "So those are higher than for the last 30 years, but they are not that high." (CHRG-117shrg48918, 2021-07-15, page 28)
+   Follow-up: "You said on 2021-07-15, 'So those are higher than for the last 30 years, but they are not that high.' How do you reconcile that with your statement today that inflation is too high?"
+14. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00353
+   Current: "And it didn’t happen." (CHRG-117hhrg47131, 2022-03-02, page 13)
+   Prior: "We do believe that it will." (CHRG-117shrg52157, 2021-09-28, page 11)
+   Follow-up: "On 2021-09-28, you said, 'We do believe that it will.' Given your current statement that the expected labor-supply relief 'didn’t happen,' what is your current assessment of when supply blockages will alleviate?"
+15. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00355
+   Current: "And it is not like, as a practical matter, what was wrong was not the theory, it was just in reality, the supply-side constraints have been much, much more durable and persistent than we had expected." (CHRG-117hhrg47131, 2022-03-02, page 13)
+   Prior: "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083, 2021-03-24, page 13)
+   Follow-up: "You said on 2021-03-24: 'You know, a bottleneck by definition is temporary as the supply side adjusts.' Given your statement today that supply-side constraints have been much more durable and persistent than expected, do you still stand by that characterization?"
+16. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00374
+   Current: "The inflation that we are experiencing is nothing like anything we have experienced in decades." (CHRG-117hhrg47131, 2022-03-02, page 14)
+   Prior: "They may well evolve, but, again, we would expect inflation to perform somewhat in keeping with the history of the last few decades." (CHRG-117shrg44741, 2021-02-23, page 35)
+   Follow-up: "On 2021-02-23, you said, 'They may well evolve, but, again, we would expect inflation to perform somewhat in keeping with the history of the last few decades.' Today you say inflation is nothing like anything in decades. What changed in your assessment?"
+17. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00375
+   Current: "It is higher, of course, much higher than anything we have seen since I was much younger." (CHRG-117hhrg47131, 2022-03-02, page 14)
+   Prior: "So those are higher than for the last 30 years, but they are not that high." (CHRG-117shrg48918, 2021-07-15, page 28)
+   Follow-up: "On 2021-07-15 you said, "So those are higher than for the last 30 years, but they are not that high." Today you describe inflation as much higher than anything seen since you were much younger. How do you reconcile those two characterizations?"
+18. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00408
+   Current: "But part of that, no doubt part of what we did and what Congress did, without naming any particular laws, is also part of the reason why inflation is high now." (CHRG-117hhrg47131, 2022-03-02, page 15)
+   Prior: "I would just say looking at the current situation, we do expect that inflation will move up, in part because of what you mentioned, which is enthusiastic spending as the economy reopens, but we do not expect that the effects on inflation will be particularly large or persistent, particularly from sort of a one-time amount of spending due to the current situation." (CHRG-117shrg44741, 2021-02-23, page 35)
+   Follow-up: "On 2021-02-23 you said, "I would just say looking at the current situation, we do expect that inflation will move up, in part because of what you mentioned, which is enthusiastic spending as the economy reopens, but we do not expect that the effects on inflation will be particularly large or persistent, particularly from sort of a one-time amount of spending due to the current situation." Today you say policy actions are part of why inflation is high now. How do you reconcile that with your earlier expectation?"
+19. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00420
+   Current: "First, we have had this expectation, as you all know, for more than a year, and it hasn’t actually come true." (CHRG-117hhrg47131, 2022-03-02, page 16)
+   Prior: "Our forecast—and that of many, I would say almost all forecasters—does expect that inflation will be coming down meaningfully in the second half of next year." (CHRG-117hhrg46301, 2021-12-01, page 19)
+   Follow-up: "On 2021-12-01 you said, 'Our forecast—and that of many, I would say almost all forecasters—does expect that inflation will be coming down meaningfully in the second half of next year.' Given that you now say that expectation has not come true, what is your current forecast for when inflation will come down meaningfully?"
+20. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00422
+   Current: "But it does seem that this year will be withdrawing policy accommodation." (CHRG-117hhrg47131, 2022-03-02, page 16)
+   Prior: "Monetary policy is accommodative, and it needs to continue to be accommodative." (CHRG-117shrg44741, 2021-02-23, page 20)
+   Follow-up: "On 2021-02-23 you said, "Monetary policy is accommodative, and it needs to continue to be accommodative." Given that you now say this year will be withdrawing policy accommodation, what changed?"
+21. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00445
+   Current: "That is not an appropriate level, we think, going forward." (CHRG-117hhrg47131, 2022-03-02, page 16)
+   Prior: "So—but for the time being, the other thing I would point out is there are still a lot of unemployed people out there that are—and we think it is appropriate for monetary policy to remain, you know, accommodative and supportive of economic activity for now." (CHRG-117shrg48918, 2021-07-15, page 38)
+   Follow-up: "On 2021-07-15 you said, 'So—but for the time being, the other thing I would point out is there are still a lot of unemployed people out there that are—and we think it is appropriate for monetary policy to remain, you know, accommodative and supportive of economic activity for now.' How do you reconcile that with your statement today that the near-zero federal funds rate is not an appropriate level going forward?"
+22. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00446
+   Current: "We think it is appropriate that we engage in a series of rate increases over the course of this year and also let our balance sheet shrink." (CHRG-117hhrg47131, 2022-03-02, page 16)
+   Prior: "We would continue to add accommodation, not subtract it, until well into the middle of next year." (CHRG-117shrg52157, 2021-09-28, page 10)
+   Follow-up: "In your 2021-09-28 testimony, you said, 'We would continue to add accommodation, not subtract it, until well into the middle of next year.' How do you reconcile that with your statement today that it is appropriate to raise rates over the course of this year and let the balance sheet shrink?"
+23. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00490
+   Current: "Inflation is too high." (CHRG-117hhrg47131, 2022-03-02, page 18)
+   Prior: "So those are higher than for the last 30 years, but they are not that high." (CHRG-117shrg48918, 2021-07-15, page 28)
+   Follow-up: "On 2021-07-15 you said, "So those are higher than for the last 30 years, but they are not that high." Given that you now say inflation is too high, what changed in your assessment?"
+24. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00678
+   Current: "It is really about supply constraints and shortages and that kind of thing." (CHRG-117hhrg47131, 2022-03-02, page 25)
+   Prior: "It is not really a supply chain issue, mostly, but some of it is." (CHRG-117shrg52248, 2021-11-30, page 40)
+   Follow-up: "On 2021-11-30 you said, 'It is not really a supply chain issue, mostly, but some of it is.' How do you reconcile that with your statement today that it is really about supply constraints and shortages?"
+25. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00824
+   Current: "But I do think that—look, inflation is indisputably too high." (CHRG-117hhrg47131, 2022-03-02, page 30)
+   Prior: "So those are higher than for the last 30 years, but they are not that high." (CHRG-117shrg48918, 2021-07-15, page 28)
+   Follow-up: "On 2021-07-15 you said, "So those are higher than for the last 30 years, but they are not that high." Today you say inflation is indisputably too high. What changed in your assessment?"
+26. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00825
+   Current: "We are using our tools to bring inflation back down to levels of price stability and we will accomplish that task." (CHRG-117hhrg47131, 2022-03-02, page 30)
+   Prior: "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels." (CHRG-117shrg44741, 2021-02-23, page 18)
+   Follow-up: "On 2021-02-23 you said, "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels." How do you reconcile that with your current statement that inflation is indisputably too high and that you are using tools to bring it back down?"
+27. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00841
+   Current: "Well, full employment, I think, most members of the FOMC now think we are at labor market conditions that are consistent with maximum employment." (CHRG-117hhrg47131, 2022-03-02, page 31)
+   Prior: "There is still ground to cover to reach maximum employment for both employment and labor force participation, and we expect progress to continue." (CHRG-117hhrg46301, 2021-12-01, page 7)
+   Follow-up: "On 2021-12-01 you said, "There is still ground to cover to reach maximum employment for both employment and labor force participation, and we expect progress to continue." Today you say most FOMC members think labor market conditions are consistent with maximum employment. What changed?"
+28. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00844
+   Current: "The maximum employment can never be higher than the level that is consistent with price stability." (CHRG-117hhrg47131, 2022-03-02, page 31)
+   Prior: "Price stability is one of our two goals, the other being maximum employment, and we have to balance those two goals when they are in tension as they are right now." (CHRG-117hhrg46301, 2021-12-01, page 16)
+   Follow-up: "On 2021-12-01 you said, "Price stability is one of our two goals, the other being maximum employment, and we have to balance those two goals when they are in tension as they are right now." Today you say maximum employment can never be higher than the level consistent with price stability. How do you reconcile those two statements?"
+29. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s00979
+   Current: "I think that this inflation is substantially higher than anything we have seen since I was in college 50 years ago." (CHRG-117hhrg47131, 2022-03-02, page 35)
+   Prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
+   Follow-up: "On 2021-03-24 you said, "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." Given your statement today that inflation is substantially higher than anything since you were in college 50 years ago, how do you reconcile those statements?"
+30. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s01114
+   Current: "That doesn’t excuse it, but we thought that these things would be resolved long ago." (CHRG-117hhrg47131, 2022-03-02, page 40)
+   Prior: "The word, ‘‘transitory,’’ to some, as you suggest, has a sense of short-lived, a matter of months kind of thing, whereas we are using it in a specific way to say that transitory to us means that this episode, however lengthy, will not leave a persistent long-run string of high inflation behind it." (CHRG-117hhrg46301, 2021-12-01, page 13)
+   Follow-up: "On 2021-12-01, you told this committee: "The word, ‘‘transitory,’’ to some, as you suggest, has a sense of short-lived, a matter of months kind of thing, whereas we are using it in a specific way to say that transitory to us means that this episode, however lengthy, will not leave a persistent long-run string of high inflation behind it." Today you said: "That doesn’t excuse it, but we thought that these things would be resolved long ago." What changed?"
+31. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s01121
+   Current: "As I mentioned, I expect the Fed funds rate to go up in 2 weeks, and I expect a series of rate increases this year." (CHRG-117hhrg47131, 2022-03-02, page 41)
+   Prior: "We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time." (CHRG-117shrg48918, 2021-07-15, page 6)
+   Follow-up: "On 2021-07-15 you said, 'We continue to expect that it will be appropriate to maintain the current target range for the Fed funds rate until labor market conditions have reached levels consistent with the Committee’s assessment of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time.' What changed between that guidance and your expectation of a rate increase in two weeks?"
+32. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s01180
+   Current: "We remove accommodation and the very high levels of demand that are, to some extent, a result of our accommodative policy." (CHRG-117hhrg47131, 2022-03-02, page 43)
+   Prior: "Monetary policy is accommodative, and it needs to continue to be accommodative." (CHRG-117shrg44741, 2021-02-23, page 20)
+   Follow-up: "On 2021-02-23 you said, "Monetary policy is accommodative, and it needs to continue to be accommodative." Today you say you are removing accommodation; what changed in your assessment?"
+33. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s01187
+   Current: "It may well be that we need to go higher than that." (CHRG-117hhrg47131, 2022-03-02, page 43)
+   Prior: "Monetary policy is accommodative, and it needs to continue to be accommodative." (CHRG-117shrg44741, 2021-02-23, page 20)
+   Follow-up: "On 2021-02-23, you said, "Monetary policy is accommodative, and it needs to continue to be accommodative." Today you say it may well be that we need to go higher than neutral. What changed in your assessment of the appropriate policy stance?"
+34. Replay CHRG-117hhrg47131 powell (Mar 2, 2022), sentence CHRG-117hhrg47131-s01188
+   Current: "We just don’t know." (CHRG-117hhrg47131, 2022-03-02, page 43)
+   Prior: "I would agree, and, you know, as I have said, we will keep our policy accommodative." (CHRG-117shrg44741, 2021-02-23, page 25)
+   Follow-up: "On 2021-02-23 you said, "I would agree, and, you know, as I have said, we will keep our policy accommodative." How does that commitment square with your statement today that you may need to go above neutral and just don't know?"
+
 ## Possible missed reversals
 
 Places where a "Consistent with the record" card's model-drafted follow-up (the judge's raw draft, before any template replacement) quotes a different earlier sentence of the same speaker and asks what changed or how to reconcile. Found in the cached eval replays with no model calls; the ask pattern is /\b(what changed|reconcile[sd]?|reconciling|no longer)\b/i and the quote must be verbatim in an earlier hearing's spoken sentence by the same speaker. Count: 6.

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00139\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00455\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00500\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00046\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00139\",\"reason\":\"The current sentence repeats Yellen's November 30, 2021 testimony almost verbatim; the other candidates concern different claims or only overlap topically.\",\"followUp\":\"On 2021-11-30 you testified, 'Our unemployment rate is at its lowest level since the start of the pandemic, and our economy is on pace to reach full employment 2 years faster than the Congressional Budget Office had estimated.' What specific CBO estimate and full-employment benchmark are you using for that two-year comparison?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2342,
+    "completionTokens": 4646,
+    "totalTokens": 6988,
+    "cost": 0.00784725,
+    "finishReason": "stop"
+  }
+}

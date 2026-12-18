@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"balance sheet runoff mechanism\",\n    \"claim\": \"Under the prior approach, a cap was set on runoff and amounts above the cap were reinvested in both mortgage-backed securities and Treasuries.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00881\"]\n  },\n  {\n    \"topic\": \"runoff cap level\",\n    \"claim\": \"The level of the runoff cap does not materially affect how long balance sheet reduction takes.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00884\"]\n  },\n  {\n    \"topic\": \"balance sheet normalization timeline\",\n    \"claim\": \"Returning the balance sheet to its needed level is expected to take roughly three years, with that level reflecting public demand for Fed liabilities plus a buffer and ample reserves.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00885\", \"CHRG-117hhrg47131-s00888\"]\n  },\n  {\n    \"topic\": \"reserve level framework\",\n    \"claim\": \"The appropriate reserve level is determined by considering the size of the economy and banking system and asking what level of reserves will be needed.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00886\"]\n  },\n  {\n    \"topic\": \"balance sheet runoff approach\",\n    \"claim\": \"The Fed will set a course toward the needed reserve level and may slow its approach as it gets close.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00887\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 552,
+    "completionTokens": 1032,
+    "totalTokens": 1584,
+    "cost": 0.0017549999999999998,
+    "finishReason": "stop"
+  }
+}

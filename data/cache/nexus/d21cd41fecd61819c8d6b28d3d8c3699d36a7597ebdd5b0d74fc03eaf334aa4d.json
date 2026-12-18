@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00152\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00189\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00165\",\"reason\":\"The current sentence closely matches Powell's December 1, 2021 expectation that inflation would decline as supply and demand imbalances abated; no candidate is a clear changed position.\",\"followUp\":\"On 2021-12-01 you said, 'Most forecasters, including at the Fed, continue to expect that inflation will move down significantly over the next year as supply and demand imbalances abate.' How does that expectation compare with your current statement that inflation will decline over the course of this year as supply constraints ease and demand moderates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1822,
+    "completionTokens": 6382,
+    "totalTokens": 8204,
+    "cost": 0.010242285,
+    "finishReason": "stop"
+  }
+}

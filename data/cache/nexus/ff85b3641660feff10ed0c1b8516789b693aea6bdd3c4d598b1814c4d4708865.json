@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"balance sheet\", \"monetary policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 474,
+    "completionTokens": 134,
+    "totalTokens": 608,
+    "cost": 0.00037874999999999996,
+    "finishReason": "stop"
+  }
+}

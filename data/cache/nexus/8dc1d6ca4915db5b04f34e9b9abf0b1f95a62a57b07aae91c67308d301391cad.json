@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s01115\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00563\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01111\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00563\",\"reason\":\"The current sentence is consistent with earlier statements that personnel shortages make taxpayer phone service frustrating and that resources affect service, and it does not contradict any earlier statement.\",\"followUp\":\"On 2021-03-24 you said, \\\"It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?\\\" How specifically will the additional hiring improve customer service, and how will you measure that improvement?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1839,
+    "completionTokens": 4888,
+    "totalTokens": 6727,
+    "cost": 0.008021625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01056\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00854\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00167\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00354\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01203\",\"reason\":\"The current sentence echoes Yellen's 2021-11-30 statement that controlling the pandemic is key to making people feel safe to work, and no candidate conflicts with it.\",\"followUp\":\"On 2021-11-30, you said, \\\"So I would say that in the short run vaccinations and increasing the number of people who have boosters to get the pandemic under control, to reduce number of cases, that is the single most important thing we need to do to create an environment in which people feel it is safe to work.\\\" How do you expect that safe-to-work environment to translate into the worker-supply increase you just described?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2049,
+    "completionTokens": 2963,
+    "totalTokens": 5012,
+    "cost": 0.005212875,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01013\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00346\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00844\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00297\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00478\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00544\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00189\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00199\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00221\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52248-s01013\",\n  \"reason\": \"The current sentence closely matches Powell's 2021-11-30 statement that demand hit a hard supply constraint, and it does not contradict any earlier statement.\",\n  \"followUp\": \"On 2021-11-30 you said, \\\"We saw high demand coming, we saw some higher inflation coming, but what really happened was this demand came and hit a kind of a hard constraint in the form of these supply constraints.\\\" How does that hard-constraint diagnosis relate to your statement today that COVID continues to impose supply-side constraints and high inflation is seen everywhere?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1965,
+    "completionTokens": 6358,
+    "totalTokens": 8323,
+    "cost": 0.010273875,
+    "finishReason": "stop"
+  }
+}

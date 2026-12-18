@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00229\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00236\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00132\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00137\",\"reason\":\"The current sentence repeats Yellen's 2021-11-30 testimony verbatim; the other candidates are compatible but not the same claim or concern different aspects.\",\"followUp\":\"On 2021-11-30, you testified, 'It is never wise to make too much of one piece of economic data, but in this case it was an addition to a mounting body of evidence that points to a clear conclusion: Our economic recovery is on track.' Which additional data since that hearing have added to that mounting body of evidence?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2196,
+    "completionTokens": 6217,
+    "totalTokens": 8413,
+    "cost": 0.010101224999999998,
+    "finishReason": "stop"
+  }
+}

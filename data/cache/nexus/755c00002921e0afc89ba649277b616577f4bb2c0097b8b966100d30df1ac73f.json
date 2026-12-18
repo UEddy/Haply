@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"economic outlook\",\"claim\":\"In early 2020, they were considering severe adverse scenarios and hoped those would not materialize in the first half of 2020.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00773\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 268,
+    "completionTokens": 264,
+    "totalTokens": 532,
+    "cost": 0.0004965,
+    "finishReason": "stop"
+  }
+}

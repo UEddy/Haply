@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation outlook\",\n    \"claim\": \"An expected improvement has not materialized for over a year, and the Fed cannot confidently predict when a turning point will occur.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00420\",\n      \"CHRG-117hhrg47131-s00421\"\n    ]\n  },\n  {\n    \"topic\": \"monetary policy\",\n    \"claim\": \"The Fed appears likely to withdraw policy accommodation this year.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00422\"\n    ]\n  },\n  {\n    \"topic\": \"fiscal policy\",\n    \"claim\": \"Fiscal policy's contribution to growth is expected to decline and become negative under current conditions.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00423\"\n    ]\n  },\n  {\n    \"topic\": \"supply chains and labor supply\",\n    \"claim\": \"Improvements in supply chains and labor supply are expected to relieve inflation, but the timing is highly uncertain.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00424\"\n    ]\n  },\n  {\n    \"topic\": \"price stability\",\n    \"claim\": \"The Fed is committed to achieving price stability by whatever means necessary.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00425\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 447,
+    "completionTokens": 691,
+    "totalTokens": 1138,
+    "cost": 0.001204125,
+    "finishReason": "stop"
+  }
+}

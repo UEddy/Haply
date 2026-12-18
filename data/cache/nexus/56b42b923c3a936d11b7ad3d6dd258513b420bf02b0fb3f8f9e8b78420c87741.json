@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation\",\n    \"claim\": \"Inflation is substantially higher than anything seen in the past 50 years and is strong and high.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00979\", \"CHRG-117hhrg47131-s00980\"]\n  },\n  {\n    \"topic\": \"inflation control\",\n    \"claim\": \"It is very important to bring inflation under control, and the official commits to doing so.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00980\"]\n  },\n  {\n    \"topic\": \"labor market\",\n    \"claim\": \"The labor market is extremely strong.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00981\"]\n  },\n  {\n    \"topic\": \"inflation control\",\n    \"claim\": \"The strong labor market puts the economy in a good position to bring inflation under control.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00982\"]\n  },\n  {\n    \"topic\": \"labor market outlook\",\n    \"claim\": \"Workers will continue to obtain good jobs and pay increases for some time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00983\"]\n  },\n  {\n    \"topic\": \"monetary policy\",\n    \"claim\": \"The economy is strong enough to absorb the planned interest rate increases.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00984\"]\n  },\n  {\n    \"topic\": \"demand and supply\",\n    \"claim\": \"Demand and supply need to be brought back into alignment to return inflation to an appropriate level.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00985\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 456,
+    "completionTokens": 874,
+    "totalTokens": 1330,
+    "cost": 0.0014819999999999998,
+    "finishReason": "stop"
+  }
+}

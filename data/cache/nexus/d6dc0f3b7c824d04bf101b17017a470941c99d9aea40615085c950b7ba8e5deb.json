@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00343\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00337\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00168\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00987\",\"reason\":\"The current sentence reaffirms anchored inflation expectations over a long period, matching Powell's earlier statement that expectations have been grounded for more than a quarter century; no earlier statement is contradicted.\",\"followUp\":\"On 2021-02-23 you said, 'And we would expect that the longer-run inflation dynamics that we have seen for more than a quarter century, where inflation expectations are grounded and inflation does not move up very much or it does not move down in bad times, does not move up that much in good times, we think those will not go away overnight.' Does that remain your view today when you say inflation expectations have been anchored for a long time?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2079,
+    "completionTokens": 5361,
+    "totalTokens": 7440,
+    "cost": 0.008794665,
+    "finishReason": "stop"
+  }
+}

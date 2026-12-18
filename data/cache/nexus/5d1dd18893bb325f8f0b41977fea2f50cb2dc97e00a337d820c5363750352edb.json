@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"affordable housing policy\",\n    \"claim\": \"The Federal Reserve's policy tools generally do not address affordable housing needs, which are primarily fiscal and housing policy matters.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01498\", \"CHRG-117hhrg47131-s01499\"]\n  },\n  {\n    \"topic\": \"housing costs and labor\",\n    \"claim\": \"High housing costs make it harder for workers to live near work, limit workforce participation, and ultimately constrain the economy.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01500\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 354,
+    "completionTokens": 339,
+    "totalTokens": 693,
+    "cost": 0.0006412499999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"housing inflation measurement\",\n    \"claim\": \"Housing inflation is a significant component of CPI but is less prominent in PCE.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00167\", \"CHRG-117hhrg47131-s00168\"]\n  },\n  {\n    \"topic\": \"housing inflation and economic tightness\",\n    \"claim\": \"Housing inflation reflects economic tightness more than temporary supply-side constraints.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00169\"]\n  },\n  {\n    \"topic\": \"housing inflation monitoring\",\n    \"claim\": \"Housing inflation is watched carefully alongside wages and is a major contributor to inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00170\"]\n  },\n  {\n    \"topic\": \"interest rates and housing\",\n    \"claim\": \"Higher interest rates moving toward more normal levels should cool the interest-sensitive housing market over time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00171\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 415,
+    "completionTokens": 433,
+    "totalTokens": 848,
+    "cost": 0.0008051250000000001,
+    "finishReason": "stop"
+  }
+}

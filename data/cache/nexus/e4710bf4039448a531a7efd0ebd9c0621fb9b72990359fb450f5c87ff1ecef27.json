@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"monetary policy\", \"claim\": \"Powell expects the federal funds rate to rise at the March meeting and to be increased in a series of steps over 2022.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01121\"]},\n  {\"topic\": \"policy approach\", \"claim\": \"Given current conditions, the Fed intends to move carefully in raising rates.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s01122\"]}\n]",
+    "modelServed": "glm-5p3-flash",
+    "promptTokens": 263,
+    "completionTokens": 109,
+    "totalTokens": 372,
+    "cost": 0.00009395,
+    "finishReason": "stop"
+  }
+}

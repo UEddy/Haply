@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00907\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00828\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00621\",\"reason\":\"The current sentence restates Yellen's earlier claim that the tax-gap problem lies in opaque non-wage income the IRS cannot see, not low-income wage earners.\",\"followUp\":\"On 2021-09-28 you said, 'But there are a class of partnerships, businesses, high-income individuals who have opaque sources of income that the IRS does not have direct information about and that is where the tax gap is, not low-income people.' Which opaque income streams should the IRS be given visibility into first?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2114,
+    "completionTokens": 4630,
+    "totalTokens": 6744,
+    "cost": 0.00773775,
+    "finishReason": "stop"
+  }
+}

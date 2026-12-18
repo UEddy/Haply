@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"interagency rulemaking\",\"claim\":\"The Federal Reserve is working with the OCC and FDIC to develop a notice of proposed rulemaking after considering public comments, and is carefully considering the issue.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s01253\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 345,
+    "completionTokens": 405,
+    "totalTokens": 750,
+    "cost": 0.0007368749999999999,
+    "finishReason": "stop"
+  }
+}

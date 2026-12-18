@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation burden\",\n    \"claim\": \"Inflation disproportionately harms people living on bank deposits and CDs, typically retirees and the elderly.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01444\", \"CHRG-117hhrg47131-s01445\"]\n  },\n  {\n    \"topic\": \"inflation policy\",\n    \"claim\": \"Reducing inflation to appropriate levels is necessary, and the official is working toward that goal.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s01446\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 314,
+    "completionTokens": 241,
+    "totalTokens": 555,
+    "cost": 0.00047924999999999997,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"do not expect that that upward pressure will produce substantially higher prices\",\"currentPhrase\":\"inflation is substantially higher\",\"reason\":\"The earlier statement expected upward pressure not to produce substantially higher prices, while the current statement says inflation is substantially higher than in decades.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 703,
+    "completionTokens": 533,
+    "totalTokens": 1236,
+    "cost": 0.0010631249999999998,
+    "finishReason": "stop"
+  }
+}

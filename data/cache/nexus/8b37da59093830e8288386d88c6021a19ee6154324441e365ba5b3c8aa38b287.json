@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00889\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01045\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00512\",\"reason\":\"The current sentence repeats the earlier emphasis on outreach so families know about and apply for the Child Tax Credit; the other candidates concern different topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"Special attention has gone to how to create awareness and make sure that the families that did not file a tax return this year or last year know about their eligibility for the Child Tax Credit, and to apply for it.\\\" How is Treasury measuring whether that outreach is reaching Latino families who are less likely to report receiving monthly payments?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2251,
+    "completionTokens": 2531,
+    "totalTokens": 4782,
+    "cost": 0.004640625,
+    "finishReason": "stop"
+  }
+}

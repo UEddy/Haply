@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00733\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00177\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00354\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01033\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00883\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00137\",\"reason\":\"No earlier statement is contradicted; the current remark is most directly consistent with Powell's earlier statement that unprecedented fiscal and monetary actions supported the recovery.\",\"followUp\":\"On 2021-02-23 you said, \\\"The overall recovery in economic activity since last spring is due in part to unprecedented fiscal and monetary actions, which have provided essential support to many households, businesses, and communities.\\\" How does that earlier characterization relate to your statement today that \\\"We had a very stimulative 2020\\\"?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1953,
+    "completionTokens": 4775,
+    "totalTokens": 6728,
+    "cost": 0.007831665,
+    "finishReason": "stop"
+  }
+}

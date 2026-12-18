@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"energy prices\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 500,
+    "completionTokens": 233,
+    "totalTokens": 733,
+    "cost": 0.0005076,
+    "finishReason": "stop"
+  }
+}

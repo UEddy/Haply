@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"will not worsen the debt or deficit path\",\"currentPhrase\":\"$367 billion deficit over 10 years\",\"reason\":\"The earlier last line reported that CBO found the plans would not worsen the debt or deficit path; the current last line instead agrees with a CBO score showing a $367 billion deficit while qualifying that IRS revenue was omitted.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 759,
+    "completionTokens": 1497,
+    "totalTokens": 2256,
+    "cost": 0.0022986,
+    "finishReason": "stop"
+  }
+}

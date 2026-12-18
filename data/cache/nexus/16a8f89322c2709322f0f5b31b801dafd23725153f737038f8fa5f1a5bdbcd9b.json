@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"wage growth by income quartile\",\n    \"claim\": \"Real wages have risen for the bottom quartile but not for the second, third, and fourth quartiles, with bottom-quartile nominal wage growth exceeding inflation.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00794\",\n      \"CHRG-117hhrg47131-s00795\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 292,
+    "completionTokens": 301,
+    "totalTokens": 593,
+    "cost": 0.000561,
+    "finishReason": "stop"
+  }
+}

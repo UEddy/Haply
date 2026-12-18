@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00823\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00603\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01024\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00429\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s01024\",\"reason\":\"The current clarification that the inflation decline is an expectation and forecast is consistent with Powell's earlier emphasis on uncertainty around forecasts; the other candidates concern different forecasts or topics.\",\"followUp\":\"On 2021-11-30 you said, \\\"What you hear us saying is that there is tremendous uncertainty around our forecasts, and we have been saying that for some time.\\\" How does that square with your statement today that the inflation decline is an expectation and a forecast?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1845,
+    "completionTokens": 3388,
+    "totalTokens": 5233,
+    "cost": 0.0057738749999999995,
+    "finishReason": "stop"
+  }
+}

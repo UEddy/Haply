@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"oil price outlook\",\n    \"claim\": \"Oil prices depend on future events and on how the current situation develops.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00583\", \"CHRG-117hhrg47131-s00584\"]\n  },\n  {\n    \"topic\": \"oil price increases\",\n    \"claim\": \"Oil prices have risen substantially recently and over the preceding three months.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00585\", \"CHRG-117hhrg47131-s00586\"]\n  },\n  {\n    \"topic\": \"oil price pass-through\",\n    \"claim\": \"Oil price increases pass through to gas prices, lower economic activity, and headline inflation, with larger increases having larger effects.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00587\"]\n  },\n  {\n    \"topic\": \"inflation persistence\",\n    \"claim\": \"An oil price increase does not necessarily lead to repeated inflation increases, and the Federal Reserve would use its tools to prevent that outcome.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00588\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 440,
+    "completionTokens": 790,
+    "totalTokens": 1230,
+    "cost": 0.0013499999999999999,
+    "finishReason": "stop"
+  }
+}

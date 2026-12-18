@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00516\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01044\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00166\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00971\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01113\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00516\",\"reason\":\"The current sentence reiterates the earlier outreach-and-Congress-help-get-the-word-out position; the other candidates concern different subjects.\",\"followUp\":\"On 2021-06-16, you said, \\\"And we are working hard with members of Congress and through many different areas to get the word out into those communities and the nonprofit organizations that work with individuals—low-income individuals who really need that money, are eligible for it, but do not file taxes.\\\" What specific additional role are you asking Members of Congress to play now beyond that outreach?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1742,
+    "completionTokens": 3049,
+    "totalTokens": 4791,
+    "cost": 0.00522675,
+    "finishReason": "stop"
+  }
+}

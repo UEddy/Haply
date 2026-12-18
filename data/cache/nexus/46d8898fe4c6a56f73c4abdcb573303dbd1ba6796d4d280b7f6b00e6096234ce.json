@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"central bank digital currency\",\n    \"claim\": \"The Federal Reserve issued a paper seeking public comment on the costs and benefits of a potential U.S. central bank digital currency.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00254\", \"CHRG-117hhrg47131-s00255\", \"CHRG-117hhrg47131-s00256\"]\n  },\n  {\n    \"topic\": \"cbdc cost-benefit study\",\n    \"claim\": \"Whether a CBDC's benefits outweigh its costs remains unanswered, and the Fed will invest resources to study the question and be prepared to deploy one if appropriate.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00258\", \"CHRG-117hhrg47131-s00259\"]\n  },\n  {\n    \"topic\": \"unbacked digital currencies and law evasion\",\n    \"claim\": \"If unbacked digital currencies are used to evade visibility or the law, a law-abiding CBDC would not prevent that use.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00261\", \"CHRG-117hhrg47131-s00262\", \"CHRG-117hhrg47131-s00263\"]\n  },\n  {\n    \"topic\": \"unbacked digital currencies\",\n    \"claim\": \"Existing unbacked digital currencies are speculative vehicles rather than payment instruments or stores of value, similar to gold.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00264\", \"CHRG-117hhrg47131-s00265\", \"CHRG-117hhrg47131-s00266\", \"CHRG-117hhrg47131-s00267\", \"CHRG-117hhrg47131-s00268\"]\n  },\n  {\n    \"topic\": \"cbdc scope\",\n    \"claim\": \"A potential U.S. CBDC could have a broader scope than existing unbacked digital currencies.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00269\"]\n  },\n  {\n    \"topic\": \"cbdc decision\",\n    \"claim\": \"The Fed has not decided whether to issue a CBDC but is committed to understanding the technical and policy issues involved.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00270\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 801,
+    "completionTokens": 1709,
+    "totalTokens": 2510,
+    "cost": 0.0028638749999999997,
+    "finishReason": "stop"
+  }
+}

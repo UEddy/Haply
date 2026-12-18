@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"inflation\",\n    \"claim\": \"Inflation is too high.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00490\"]\n  },\n  {\n    \"topic\": \"monetary policy response\",\n    \"claim\": \"The Federal Reserve understands the inflation problem and is working to bring inflation back under control, though it will take time.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00491\", \"CHRG-117hhrg47131-s00492\"]\n  },\n  {\n    \"topic\": \"global inflation\",\n    \"claim\": \"Inflation is occurring worldwide and is more pronounced in the United States because its economy is stronger.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00493\", \"CHRG-117hhrg47131-s00494\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 346,
+    "completionTokens": 647,
+    "totalTokens": 993,
+    "cost": 0.00110025,
+    "finishReason": "stop"
+  }
+}

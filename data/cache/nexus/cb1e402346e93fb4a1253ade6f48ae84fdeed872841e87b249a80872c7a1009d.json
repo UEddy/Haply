@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"monetary policy tapering\",\"claim\":\"It is appropriate to consider at the next meeting tapering asset purchases faster so that tapering concludes a few months earlier.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00621\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 247,
+    "completionTokens": 124,
+    "totalTokens": 371,
+    "cost": 0.000278625,
+    "finishReason": "stop"
+  }
+}

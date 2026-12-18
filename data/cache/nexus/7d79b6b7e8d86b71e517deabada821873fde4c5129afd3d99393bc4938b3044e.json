@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"child tax credit and food insecurity\",\"claim\":\"In the months after child tax credit payments began, substantially fewer families reported food insecurity.\",\"sentenceIds\":[\"CHRG-117hhrg46301-s00562\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 268,
+    "completionTokens": 290,
+    "totalTokens": 558,
+    "cost": 0.0005355,
+    "finishReason": "stop"
+  }
+}

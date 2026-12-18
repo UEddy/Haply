@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\"topic\": \"inflation\", \"claim\": \"Inflation is running well above the Federal Reserve's target.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00971\"]},\n  {\"topic\": \"labor market\", \"claim\": \"The labor market is extremely tight.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00972\"]},\n  {\"topic\": \"economic growth\", \"claim\": \"The economy is growing strongly.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00973\"]},\n  {\"topic\": \"monetary policy\", \"claim\": \"The Federal Reserve expects to raise its policy rate in a series of increases this year, moving away from pandemic-era low levels toward a more appropriate setting given the strong recovery and elevated inflation.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00973\", \"CHRG-117hhrg47131-s00974\"]},\n  {\"topic\": \"policy communication\", \"claim\": \"The Federal Reserve has communicated its policy expectations transparently and clearly, and markets have accepted them.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00975\"]},\n  {\"topic\": \"policy outlook\", \"claim\": \"The Federal Reserve plans to return to price stability while supporting continued economic expansion.\", \"sentenceIds\": [\"CHRG-117hhrg47131-s00975\"]}\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 425,
+    "completionTokens": 548,
+    "totalTokens": 973,
+    "cost": 0.0009813749999999998,
+    "finishReason": "stop"
+  }
+}

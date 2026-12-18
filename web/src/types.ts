@@ -201,3 +201,14 @@ export interface Position {
   sentences?: { id: string; text: string; page: number }[];
   packageId: string;
 }
+
+export interface ReplayIndexEntry {
+  id: string;
+  file: string;
+  packageId: string;
+  speaker: string;
+  date: string;
+  label: string;
+  heldOut: boolean;
+  note?: string;
+}

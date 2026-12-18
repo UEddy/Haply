@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\": \"inflation forecast\", \"claim\": \"The forecast, shared by nearly all forecasters, expects inflation to come down meaningfully in the second half of next year, though it is only an expectation.\", \"sentenceIds\": [\"CHRG-117hhrg46301-s00511\", \"CHRG-117hhrg46301-s00512\"]}]",
+    "modelServed": "glm-5p3-flash",
+    "promptTokens": 260,
+    "completionTokens": 82,
+    "totalTokens": 342,
+    "cost": 0.00007999999999999999,
+    "finishReason": "stop"
+  }
+}

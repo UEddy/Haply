@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01011\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00544\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00544\",\"reason\":\"The current sentence echoes Powell's earlier statements that he and other forecasters missed the supply-side problems; no earlier sentence states a conflicting transitory expectation.\",\"followUp\":\"On 2021-11-30 you said, 'So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things.' Today you say those supply-side constraints were not as transitory as hoped and that other central banks made the same mistake. What specifically did you learn about the duration of those constraints, and which constraints proved less transitory than expected?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2155,
+    "completionTokens": 6070,
+    "totalTokens": 8225,
+    "cost": 0.009913125,
+    "finishReason": "stop"
+  }
+}

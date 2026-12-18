@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00857\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00213\",\"reason\":\"The current sentence closely matches Yellen's 2021-11-30 description of Build Back Better's childcare, pre-K, and child tax credit provisions, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-11-30 you said, \\\"There are subsidies for quality childcare that will bring down the cost for the great majority of American families, universal pre-K for 3- and 4-year-olds, and a child tax credit.\\\" How does the one-year continuation of the child tax credit you describe today relate to that earlier description?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2381,
+    "completionTokens": 6449,
+    "totalTokens": 8830,
+    "cost": 0.010566375,
+    "finishReason": "stop"
+  }
+}

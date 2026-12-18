@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"fiscal sustainability\",\n    \"claim\": \"The U.S. needs to return to a sustainable fiscal path.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00882\"]\n  },\n  {\n    \"topic\": \"timing of fiscal adjustment\",\n    \"claim\": \"Fiscal adjustment should occur when the economy is strong, tax revenues are flowing, and employment is high.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00883\"]\n  },\n  {\n    \"topic\": \"fiscal strategy\",\n    \"claim\": \"The right approach is a longer-term plan to make the economy grow faster than the debt.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00883\"]\n  },\n  {\n    \"topic\": \"debt trajectory\",\n    \"claim\": \"Debt growing faster than the economy is unsustainable, and that is currently occurring.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00884\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 354,
+    "completionTokens": 711,
+    "totalTokens": 1065,
+    "cost": 0.00119925,
+    "finishReason": "stop"
+  }
+}

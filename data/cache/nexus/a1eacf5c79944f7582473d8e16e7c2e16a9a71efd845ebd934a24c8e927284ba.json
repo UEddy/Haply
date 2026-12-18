@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00511\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00381\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00340\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00691\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg46301-s00511\",\"primaryConsistentId\":null,\"reason\":\"Powell now acknowledges that the inflation-decline expectation he previously described has not come true; no candidate makes the same substantive claim as the current sentence.\",\"followUp\":\"On 2021-12-01 you said, 'Our forecast—and that of many, I would say almost all forecasters—does expect that inflation will be coming down meaningfully in the second half of next year.' Given that you now say that expectation has not come true, what is your current forecast for when inflation will come down meaningfully?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1874,
+    "completionTokens": 4660,
+    "totalTokens": 6534,
+    "cost": 0.00769275,
+    "finishReason": "stop"
+  }
+}

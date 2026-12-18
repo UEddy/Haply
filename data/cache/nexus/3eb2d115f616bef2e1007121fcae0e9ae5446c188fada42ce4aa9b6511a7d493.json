@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[{\"topic\":\"supply-side issues\",\"claim\":\"The official welcomes assistance on supply-side issues and seeks improvement on the supply side.\",\"sentenceIds\":[\"CHRG-117hhrg47131-s00951\"]}]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 338,
+    "completionTokens": 399,
+    "totalTokens": 737,
+    "cost": 0.00072525,
+    "finishReason": "stop"
+  }
+}

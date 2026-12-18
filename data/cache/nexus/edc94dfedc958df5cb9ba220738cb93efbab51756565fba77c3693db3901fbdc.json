@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"labor force participation\",\n    \"claim\": \"The decline in labor force participation reflects retirements and a smaller labor force, with many retirees choosing to leave while some others want to return but face barriers such as childcare or COVID concerns.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00536\", \"CHRG-117hhrg47131-s00540\", \"CHRG-117hhrg47131-s00541\"]\n  },\n  {\n    \"topic\": \"labor shortage\",\n    \"claim\": \"Lower labor force participation is contributing to labor shortages, and having a few million more workers would reduce the shortage.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00537\", \"CHRG-117hhrg47131-s00538\", \"CHRG-117hhrg47131-s00542\"]\n  },\n  {\n    \"topic\": \"potential output\",\n    \"claim\": \"A smaller labor force lowers the country's potential output.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00539\"]\n  },\n  {\n    \"topic\": \"inflation\",\n    \"claim\": \"The decline in labor force participation is contributing to wage inflation and actual inflation.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00542\"]\n  },\n  {\n    \"topic\": \"international comparison\",\n    \"claim\": \"The decline in labor force participation has been much larger than in comparable nations and was unexpected.\",\n    \"sentenceIds\": [\"CHRG-117hhrg47131-s00542\"]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 510,
+    "completionTokens": 713,
+    "totalTokens": 1223,
+    "cost": 0.00126075,
+    "finishReason": "stop"
+  }
+}

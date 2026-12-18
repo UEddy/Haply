@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00664\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00664\",\"reason\":\"The current sentence aligns with earlier statements that the monetary-aggregate relationship no longer holds and that the Fed now focuses on real supply-demand imbalances; the other candidates concern specific inflation drivers, forecasts, or other topics.\",\"followUp\":\"On 2021-02-23 you said, 'M2 was removed some years ago from the standard list of leading indicators, and just that classic relationship between monetary aggregates and economic growth and the size of the economy, it just no longer holds.' Do you still view the shift from monetary aggregates to supply-demand imbalances as a permanent change in the Fed’s framework?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2352,
+    "completionTokens": 7401,
+    "totalTokens": 9753,
+    "cost": 0.011919555,
+    "finishReason": "stop"
+  }
+}

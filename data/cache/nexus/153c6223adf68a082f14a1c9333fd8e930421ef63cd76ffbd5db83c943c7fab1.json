@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"november economic significance\",\n    \"claim\": \"November was economically significant and Congress contributed substantially to it.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00108\"]\n  },\n  {\n    \"topic\": \"infrastructure investment\",\n    \"claim\": \"The economy has long needed upgraded roads, ports, and broadband, and bipartisan passage of the largest infrastructure package was welcome.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00109\"]\n  },\n  {\n    \"topic\": \"jobs report\",\n    \"claim\": \"The November 5 jobs report showed 531,000 jobs added and was consequential.\",\n    \"sentenceIds\": [\"CHRG-117hhrg46301-s00110\"]\n  },\n  {\n    \"topic\": \"economic recovery\",\n    \"claim\": \"Despite caution about single data points, evidence indicates the recovery is on track.\",\n    \"sentenceIds\": [\"CHRG-117hhrg",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1740,
+    "completionTokens": 4000,
+    "totalTokens": 5740,
+    "cost": 0.0066525,
+    "finishReason": "length"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "[\n  {\n    \"topic\": \"federal funds rate stance\",\n    \"claim\": \"The federal funds rate is near zero, about 8 basis points, which is very stimulative and not an appropriate level going forward.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00443\",\n      \"CHRG-117hhrg47131-s00444\",\n      \"CHRG-117hhrg47131-s00445\"\n    ]\n  },\n  {\n    \"topic\": \"monetary policy path\",\n    \"claim\": \"It is appropriate to raise rates in a series over the course of the year and to shrink the balance sheet.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00446\"\n    ]\n  },\n  {\n    \"topic\": \"inflation transmission\",\n    \"claim\": \"Higher interest rates should moderate demand and annual price increases over time, consistent with how interest-rate policy has historically worked, and the Fed uses its tools to bring inflation under control.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00447\",\n      \"CHRG-117hhrg47131-s00448\",\n      \"CHRG-117hhrg47131-s00450\"\n    ]\n  },\n  {\n    \"topic\": \"competition policy\",\n    \"claim\": \"The Federal Reserve does not conduct competition policy, so Powell cannot comment on that aspect.\",\n    \"sentenceIds\": [\n      \"CHRG-117hhrg47131-s00449\",\n      \"CHRG-117hhrg47131-s00450\"\n    ]\n  }\n]",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 490,
+    "completionTokens": 1434,
+    "totalTokens": 1924,
+    "cost": 0.0023347499999999996,
+    "finishReason": "stop"
+  }
+}
