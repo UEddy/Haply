@@ -38,7 +38,7 @@ On four real reversals I labelled by hand, it caught two. I'd rather miss one th
 
 ## 2:15 My favorite Nexus feature (about 15 s)
 My favorite feature about Fireworks Nexus is {your pick}.
-{Example from the build. A suggestion you can check in data/evals/report.md: "Auto, and that every response says which model served it. On the Nov 30 replay Auto used a DeepSeek flash model for 394 of 397 calls and a GLM model for 3, and I never had to pick."}
+{Example from the build. A suggestion you can check in data/evals/report.md: "Auto, and that every response says which model served it. On the Nov 30 replay Auto used a DeepSeek flash model for 388 of 391 calls and a GLM model for 3, and I never had to pick."}
 
 ## 2:30 Close (about 5 s)
 [Haply wordmark. Repo link. "Video: U.S. Senate Committee on Banking, Housing, and Urban Affairs. Transcripts: govinfo.gov."]
