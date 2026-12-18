@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00303\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00461\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00214\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00382\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00562\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00265\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00127\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00127\",\"reason\":\"No prior statement conflicts; the current sentence aligns most closely with the earlier claim that Child Tax Credit payments sharply reduced food insecurity among families with children.\",\"followUp\":\"On 2021-12-01 you said, 'And, in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.' Can you explain how the Child Tax Credit produced that reduction while contributing literally nothing to inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2178,
+    "completionTokens": 6657,
+    "totalTokens": 8835,
+    "cost": 0.010738305,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00447\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00194\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00147\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg46301-s00194\",\"primaryConsistentId\":null,\"reason\":\"Powell earlier said he did not see wage growth at a troubling rate that would spark higher inflation, but now says the wage growth rate is inconsistent with 2 percent inflation over time.\",\"followUp\":\"On 2021-12-01 you said, 'At this point, we don’t see them moving up at a troubling rate that would tend to spark higher inflation, but that is something we are watching very carefully.' Today you say wage growth is not consistent with 2 percent inflation over time—what changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2364,
+    "completionTokens": 4551,
+    "totalTokens": 6915,
+    "cost": 0.007653465,
+    "finishReason": "stop"
+  }
+}

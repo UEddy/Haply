@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00362\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00740\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00267\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00446\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00555\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00347\",\"primaryConsistentId\":null,\"reason\":\"Yellen now says 'transitory' was a poor term, stepping away from her earlier characterization of transitory influences.\",\"followUp\":\"On 2021-06-16, you said, \\\"Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.\\\" Today you say both of you could have used a better term than \\\"transitory\\\"—what term would you use now, and what did you mean then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2039,
+    "completionTokens": 1330,
+    "totalTokens": 3369,
+    "cost": 0.002759625,
+    "finishReason": "stop"
+  }
+}

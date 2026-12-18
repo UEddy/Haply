@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00264\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00813\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00296\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00361\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00270\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00574\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00442\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00739\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00270\",\"reason\":\"The current sentence is consistent with earlier statements that pandemic relief and income-support measures boosted demand; the other candidates concern unrelated tax, fiscal-space, deficit, or spending topics.\",\"followUp\":\"On 2021-12-01 you said, \\\"The Recovery Plan did boost demand, and that is one reason that most households are in a favorable financial position, much better than they otherwise would have been, and it has enabled their spending.\\\" How do you reconcile that with your statement today that the Child Tax Credit increased demand only somewhat?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1933,
+    "completionTokens": 2969,
+    "totalTokens": 4902,
+    "cost": 0.005178375,
+    "finishReason": "stop"
+  }
+}

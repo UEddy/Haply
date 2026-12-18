@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00165\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01340\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00985\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00308\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00985\",\"reason\":\"The current conditional about demand moving down and inflation falling is broadly consistent with the earlier statement that demand and supply must be aligned to bring inflation back, while the other candidates concern forecasts, expectations, or different mechanisms.\",\"followUp\":\"On 2022-03-02 you said, \\\"Ultimately, we need to get demand and supply back in alignment so that we can get inflation back to a more appropriate level.\\\" Given your statement today that if demand can move back down inflation could move back as quickly as it went up, how are you measuring whether demand and supply are moving back into alignment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1897,
+    "completionTokens": 7016,
+    "totalTokens": 8913,
+    "cost": 0.011235375,
+    "finishReason": "stop"
+  }
+}

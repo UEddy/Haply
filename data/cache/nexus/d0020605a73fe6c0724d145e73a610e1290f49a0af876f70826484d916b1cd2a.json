@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00171\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01134\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00391\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00641\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00192\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s01489\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00154\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s01488\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg47131-s01489\",\n  \"reason\": \"The current statement aligns with earlier remarks that higher mortgage rates reduce housing demand, and no earlier statement is contradicted.\",\n  \"followUp\": \"On 2022-03-02 you said, \\\"What will happen as we raise interest rates—and this is already happening, it is already priced in—is that mortgage rates will go up and you will see that prices will begin to go up more slowly, demand will decline, and hopefully, we will get back to a place where demand and supply are well-aligned.\\\" Given today's statement that higher mortgage rates are already moving demand down significantly, how do you now assess the path to aligning housing demand and supply?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1870,
+    "completionTokens": 3889,
+    "totalTokens": 5759,
+    "cost": 0.00653475,
+    "finishReason": "stop"
+  }
+}

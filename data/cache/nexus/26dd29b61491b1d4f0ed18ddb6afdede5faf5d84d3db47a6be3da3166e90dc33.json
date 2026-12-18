@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00791\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00464\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence only commits to a frank discussion and does not make the same substantive claim as any earlier statement.\",\"followUp\":\"\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1630,
+    "completionTokens": 1327,
+    "totalTokens": 2957,
+    "cost": 0.00260175,
+    "finishReason": "stop"
+  }
+}

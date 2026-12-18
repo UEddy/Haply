@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg47131-s00126\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00201\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00129\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00619\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00174\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00187\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00119\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00114\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00126\", \"reason\": \"The current sentence repeats Powell's earlier formulation that policy decisions depend on incoming data and the evolving outlook, matching his March 2022 testimony nearly word for word, while the virus-dependent-outlook candidates concern a different subject.\", \"followUp\": \"In March you said policy must be \\\"nimble in responding to incoming data and the evolving outlook\\\" (2022-03-02); what specific incoming data over the next few months would cause you to slow the pace of rate increases?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1867,
+    "completionTokens": 604,
+    "totalTokens": 2471,
+    "cost": 0.00511294,
+    "finishReason": "stop"
+  }
+}

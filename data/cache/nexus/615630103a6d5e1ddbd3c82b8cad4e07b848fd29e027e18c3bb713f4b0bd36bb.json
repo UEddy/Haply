@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg46301-s00700\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00980\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00955\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00187\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00382\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s01338\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s01401\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00980\", \"reason\": \"Powell's current statement that he is now acting to get on top of inflation by raising rates directly follows through on his March 2022 commitment that getting inflation under control is 'exactly what we are going to do,' with no candidate being abandoned or contradicted.\", \"followUp\": \"On 2022-03-02 you said 'This is strong and high inflation, and it is very important that we get on top of it and that is exactly what we are going to do' — given that you are now accelerating rate increases, what specific outcomes would tell you these actions are succeeding in getting inflation under control?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1985,
+    "completionTokens": 1262,
+    "totalTokens": 3247,
+    "cost": 0.00824174,
+    "finishReason": "stop"
+  }
+}

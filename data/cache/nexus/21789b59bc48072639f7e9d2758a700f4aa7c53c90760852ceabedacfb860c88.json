@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00479\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00489\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00289\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00490\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00824\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00824\",\"reason\":\"The current sentence aligns with earlier statements that inflation is too high, while the other candidates concern different inflation dynamics or policy topics.\",\"followUp\":\"On 2022-03-02 you said, \\\"But I do think that—look, inflation is indisputably too high.\\\" Today you said the greatest pain would be if we allow this high inflation to continue. How does that assessment affect your view of the pace of further rate increases?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1606,
+    "completionTokens": 4310,
+    "totalTokens": 5916,
+    "cost": 0.007067249999999999,
+    "finishReason": "stop"
+  }
+}

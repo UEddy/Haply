@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00492\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00363\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00796\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00982\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00675\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01400\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01400\",\"reason\":\"Powell’s current sentence restates his earlier commitment to act to bring inflation back under control; no earlier statement is contradicted.\",\"followUp\":\"On 2022-03-02 you said, \\\"And we’re going through this same process that the Bank of England and other central banks are going through, which is raising rates and trying to get inflation back under control.\\\" Today you say your part is to do what you can to get inflation back under control—what specific additional actions does that mean beyond the rate path already underway?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2004,
+    "completionTokens": 5042,
+    "totalTokens": 7046,
+    "cost": 0.00825717,
+    "finishReason": "stop"
+  }
+}

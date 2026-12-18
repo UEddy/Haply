@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00328\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00159\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00683\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00627\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00125\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00252\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00721\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00157\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00412\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00799\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": null, \"reason\": \"The current sentence addresses the uncertain economic or revenue impact of Pillar One depending on undecided details, while the candidates address implementation authority, Pillar Two enforcement, or unrelated tax topics, so none make a comparable substantive claim.\", \"followUp\": \"\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2276,
+    "completionTokens": 563,
+    "totalTokens": 2839,
+    "cost": 0.0056635999999999995,
+    "finishReason": "stop"
+  }
+}

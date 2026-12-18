@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01198\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00618\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00392\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00234\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00122\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01198\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that markets react quickly even to talk of raising rates, while the other candidates concern different policy tools or tests.\",\"followUp\":\"On 2022-03-02 you said, \\\"In this world that we live in now, when we make a decision about interest rates, or frankly, even talk about a decision to raise interest rates, markets pick it up like that.\\\" How does that market anticipation compare with the tightening now occurring before actual rate increases?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1871,
+    "completionTokens": 2005,
+    "totalTokens": 3876,
+    "cost": 0.0037091249999999997,
+    "finishReason": "stop"
+  }
+}

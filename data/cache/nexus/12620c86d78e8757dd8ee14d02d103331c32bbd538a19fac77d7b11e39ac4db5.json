@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00332\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01043\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00111\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00112\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00114\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00039\",\"reason\":\"The current broad claim of economic accomplishment is consistent with the earlier statement that the American Rescue Plan put the country on track for recovery; the other candidates concern different subjects or specific data.\",\"followUp\":\"On 2021-06-16 you said, 'Thanks to this Congress and its passage of the American Rescue Plan, we are well on our way towards that goal.' When you say today that 'we have accomplished a lot,' which accomplishments are you citing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1876,
+    "completionTokens": 4916,
+    "totalTokens": 6792,
+    "cost": 0.008049569999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01446\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00527\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00542\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00408\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00144\",\"reason\":\"The current sentence about sharp supply-driven price declines is closest to Powell's earlier statement that rapid bottleneck-driven price increases should partially reverse as bottlenecks unwind; the others are only topically related.\",\"followUp\":\"On 2021-07-15 you said, \\\"In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind.\\\" Does your statement today that \\\"You could get sharp declines for the same reason\\\" mean you now see a sharper reversal than the partial reversal you described then?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1817,
+    "completionTokens": 4583,
+    "totalTokens": 6400,
+    "cost": 0.007552199999999999,
+    "finishReason": "stop"
+  }
+}

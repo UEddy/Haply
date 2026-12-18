@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00106\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00103\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00104\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00105\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00106\",\"reason\":\"The only close match is Powell's earlier statement that labor supply remains subdued, which is consistent with his current agreement that there is a labor supply problem; the other candidates concern labor-market improvement or employment data and are unrelated.\",\"followUp\":\"On 2022-03-02 you said, 'Labor demand is very strong, and while labor force participation has ticked up, labor supply remains subdued.' Today you said 'No argument there' to the statement that we have a labor supply problem; do you see those as the same labor-supply constraint?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1971,
+    "completionTokens": 5264,
+    "totalTokens": 7235,
+    "cost": 0.008635125,
+    "finishReason": "stop"
+  }
+}

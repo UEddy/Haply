@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01061\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00557\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00558\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01067\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00558\",\"reason\":\"No prior statement conflicts; the strongest consistent statement is the 2021-12-01 description of affordable housing as a very significant problem for decades.\",\"followUp\":\"On 2021-12-01 you said, \\\"Yes, I think that has been a very significant problem for decades and has made it exceptionally difficult, especially for lower-income families to manage in expensive parts of the country.\\\" Do you still view affordable housing as a significant, longstanding problem, and what has made it a growing challenge now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1786,
+    "completionTokens": 7584,
+    "totalTokens": 9370,
+    "cost": 0.01204575,
+    "finishReason": "stop"
+  }
+}

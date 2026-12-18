@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00336\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00141\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00396\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00195\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00190\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01187\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s01340\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00314\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00681\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00531\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00396\", \"reason\": \"The current sentence repeats Powell's earlier observation that before the pandemic unemployment well below 4 percent coexisted with very modest inflation, matching his 2021-09-28 testimony; the other candidates address different subjects.\", \"followUp\": \"On 2021-09-28 you said, \\\"Well, we do, but if you saw, we had 3.5 percent unemployment and very modest inflation for a couple of years before the pandemic.\\\" Given that the world you were looking at then no longer describes today's economy, does the Fed's framework still commit you to pushing inflation below 2 percent so that it averages 2 percent over time?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2262,
+    "completionTokens": 1801,
+    "totalTokens": 4063,
+    "cost": 0.011,
+    "finishReason": "stop"
+  }
+}

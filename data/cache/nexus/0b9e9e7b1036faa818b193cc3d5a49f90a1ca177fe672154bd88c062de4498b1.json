@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00407\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00701\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00899\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00853\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00611\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01456\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01191\",\"reason\":\"The current statement that recession likelihood is not particularly elevated is consistent with the earlier view that a soft landing without recession is more likely than not.\",\"followUp\":\"On 2022-03-02, you said, \\\"I also do think, and I think it is more likely than not that we can achieve what we call a soft landing, and they are far more common in our history than is generally understood, and that would be what you described, which is to get inflation back under control without a recession.\\\" Do you still view a soft landing as more likely than not?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1950,
+    "completionTokens": 1043,
+    "totalTokens": 2993,
+    "cost": 0.00229575,
+    "finishReason": "stop"
+  }
+}

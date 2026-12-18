@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"fiscal policy\", \"tax policy\", \"international tax\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 531,
+    "completionTokens": 216,
+    "totalTokens": 747,
+    "cost": 0.0005231249999999999,
+    "finishReason": "stop"
+  }
+}

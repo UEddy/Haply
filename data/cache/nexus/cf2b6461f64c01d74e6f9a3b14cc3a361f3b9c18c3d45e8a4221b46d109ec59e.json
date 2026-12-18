@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00972\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00148\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00511\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00562\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00263\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00264\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00261\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00513\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00149\",\"reason\":\"No candidate conflicts; the current remark about the IRS delivering monthly Child Tax Credit payments aligns with earlier statements that those payments were sent out monthly.\",\"followUp\":\"On 2021-11-30 you said, “First, the American Rescue Plan’s expanded Child Tax Credit has been sent out every month since July, putting about $77 billion in the pockets of families of more than 61 million children.” How does that monthly delivery record inform your current statement that it is amazing the IRS was able to get out the payments?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1806,
+    "completionTokens": 4050,
+    "totalTokens": 5856,
+    "cost": 0.00675225,
+    "finishReason": "stop"
+  }
+}

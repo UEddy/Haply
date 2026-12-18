@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00472\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00494\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01005\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00338\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00393\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00206\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00678\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01337\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00494\",\"reason\":\"The current comparative demand-driven characterization is consistent with Powell's earlier statement that U.S. inflation was more pronounced because the economy was stronger; the other candidates are only topically related or address different aspects.\",\"followUp\":\"On 2022-03-02 you said, \\\"We are seeing it more in the United States because our economy is stronger, but we are seeing it everywhere in the world.\\\" How does that relate to your current statement that U.S. inflation has more of a demand-driven component than Europe's?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1964,
+    "completionTokens": 7747,
+    "totalTokens": 9711,
+    "cost": 0.011683004999999998,
+    "finishReason": "stop"
+  }
+}

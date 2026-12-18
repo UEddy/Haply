@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg47131-s00583\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00170\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00813\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00317\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00369\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s01417\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00203\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00583\", \"reason\": \"Powell's current point that oil futures best capture forward-looking factors matches his earlier statement that oil prices depend on events that have not yet occurred, while the tool-use candidates concern inflation policy, not oil prices.\", \"followUp\": \"On 2022-03-02 you said 'Obviously, the price of oil depends on events that haven't occurred yet' — given that oil futures are your guide, what do current futures tell you about how long elevated oil and gas prices will persist?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1643,
+    "completionTokens": 568,
+    "totalTokens": 2211,
+    "cost": 0.0047994,
+    "finishReason": "stop"
+  }
+}

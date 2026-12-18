@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00937\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00220\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00851\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01148\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00851\",\"reason\":\"The current sentence is consistent with the earlier statement that tax policies address climate change, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01 you said, \\\"Treasury is also involved with the Administration in trying to put in place policies—economic policies, tax policies, spending policies—that will address climate change itself and, of course, very substantial policies are included in Build Back Better, and the infrastructure plan also contains policies that address climate change and are oriented toward trying to meet our commitment to the 1.5 target.\\\" How do the clean energy tax credits you describe today fit with those policies?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2077,
+    "completionTokens": 3377,
+    "totalTokens": 5454,
+    "cost": 0.005844375,
+    "finishReason": "stop"
+  }
+}

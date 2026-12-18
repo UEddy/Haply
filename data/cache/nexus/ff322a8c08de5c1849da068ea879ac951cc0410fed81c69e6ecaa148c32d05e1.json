@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00419\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00794\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00253\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01507\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00531\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01167\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00190\",\"reason\":\"The current sentence echoes Powell's earlier positive view of rising wages, while the other candidates concern different labor-market topics.\",\"followUp\":\"In your December 1, 2021 testimony you said, 'On wages, we have seen wages moving up significantly, and at this point, of course, we like to see wages move up.' Do you still hold that view even as you emphasize that the rate of wage growth must be consistent with 2 percent inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2545,
+    "completionTokens": 1358,
+    "totalTokens": 3903,
+    "cost": 0.0029913749999999997,
+    "finishReason": "stop"
+  }
+}

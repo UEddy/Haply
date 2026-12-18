@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00349\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00664\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00359\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00057\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55411-s00061\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00349\",\"primaryConsistentId\":null,\"reason\":\"Yellen now says the forecaster consensus was wrong and the bout was not temporary, directly walking back her earlier statement that the consensus was that the bout was temporary.\",\"followUp\":\"On 2021-06-16, you said, \\\"And I think the consensus of forecasters is that this bout is temporary.\\\" Given your statement today that the consensus was wrong and this bout has not proved temporary, what changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1887,
+    "completionTokens": 1350,
+    "totalTokens": 3237,
+    "cost": 0.002732625,
+    "finishReason": "stop"
+  }
+}

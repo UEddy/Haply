@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00891\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01489\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01488\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00447\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01489\",\"reason\":\"The current sentence restates the same housing-market mechanism as the 2022-03-02 statement that rate increases should moderate demand and align housing supply and demand; the other candidates concern inflation, general monetary policy, or only loosely related housing conditions.\",\"followUp\":\"On 2022-03-02 you said, \\\"What will happen as we raise interest rates—and this is already happening, it is already priced in—is that mortgage rates will go up and you will see that prices will begin to go up more slowly, demand will decline, and hopefully, we will get back to a place where demand and supply are well-aligned.\\\" Given today's housing affordability concerns, how are you measuring whether demand is moderating enough to bring housing supply and demand into better alignment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2007,
+    "completionTokens": 2068,
+    "totalTokens": 4075,
+    "cost": 0.0037987649999999995,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00980\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00472\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00315\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00837\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00474\",\"primaryConsistentId\":\"CHRG-117shrg52157-s00197\",\"reason\":\"The current statement acknowledges current inflation is troubling and discusses paths down to 2 percent, conflicting with the earlier expectation that inflation would not rise to troubling levels while aligning with the earlier expectation of a return toward 2 percent.\",\"followUp\":\"On 2021-02-23 you said, 'Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels.' Do you now acknowledge that inflation rose to troubling levels, and what path do you see to bring it back to 2 percent with less troubling outcomes?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2101,
+    "completionTokens": 6403,
+    "totalTokens": 8504,
+    "cost": 0.010392375,
+    "finishReason": "stop"
+  }
+}

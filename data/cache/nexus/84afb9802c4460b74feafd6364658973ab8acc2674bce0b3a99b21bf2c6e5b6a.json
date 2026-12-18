@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"climate change\", \"energy policy\", \"tax policy\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 479,
+    "completionTokens": 185,
+    "totalTokens": 664,
+    "cost": 0.00045712499999999996,
+    "finishReason": "stop"
+  }
+}

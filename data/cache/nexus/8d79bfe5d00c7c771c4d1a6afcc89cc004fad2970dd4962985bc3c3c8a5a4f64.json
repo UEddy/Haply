@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00168\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00339\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00834\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00267\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00588\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00168\",\"reason\":\"The current sentence echoes Powell's earlier statement that the Fed looks more prominently at PCE as a different measure from CPI; the other candidates concern unrelated inflation topics.\",\"followUp\":\"On 2022-03-02, you said, \\\"We also look more prominently at personal consumption expenditure (PCE), which is a different measure, and it is something less than that.\\\" Today you described PCE as \\\"a better approach\\\" than CPI—what specifically makes PCE better, and how does its composition differ from CPI?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2206,
+    "completionTokens": 1976,
+    "totalTokens": 4182,
+    "cost": 0.00379125,
+    "finishReason": "stop"
+  }
+}

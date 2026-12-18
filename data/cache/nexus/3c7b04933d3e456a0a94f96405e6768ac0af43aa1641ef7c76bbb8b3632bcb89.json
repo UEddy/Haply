@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"don’t see them moving up at a troubling rate\",\"currentPhrase\":\"not consistent with 2 percent inflation over time\",\"reason\":\"Earlier, the speaker did not see wage growth as troubling or likely to spark higher inflation; now the speaker characterizes the rate of wage growth as inconsistent with 2 percent inflation over time.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 820,
+    "completionTokens": 875,
+    "totalTokens": 1695,
+    "cost": 0.00162,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00301\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00165\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01340\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00648\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00340\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00197\",\"primaryConsistentId\":null,\"reason\":\"The current sentence retracts the earlier expectation that inflation would fall as supply blockages or imbalances abated, directly conflicting with candidates 1, 2, 3, and 9; the others concern different mechanisms or subjects.\",\"followUp\":\"On 2021-09-28 you said, \\\"These effects have been larger and longer lasting than anticipated but they will abate, and as they do, inflation is expected to drop back toward our longer-run 2 percent goal.\\\" Given today's statement that you no longer believe inflation will come down as supply blockages abate, what changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1627,
+    "completionTokens": 8665,
+    "totalTokens": 10292,
+    "cost": 0.013607624999999998,
+    "finishReason": "stop"
+  }
+}

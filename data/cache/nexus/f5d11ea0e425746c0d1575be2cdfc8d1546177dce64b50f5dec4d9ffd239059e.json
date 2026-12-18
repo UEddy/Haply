@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00623\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00587\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00412\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00143\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01080\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00623\",\"reason\":\"The current statement is consistent with Yellen’s earlier statements that 137 countries endorsed a global minimum tax of at least 15 percent; no earlier statement is contradicted.\",\"followUp\":\"On 2021-11-30 you said, “And this international tax agreement that has been endorsed by, I think, 137 countries, countries have agreed to hold hands and say, ‘‘Enough is enough.” How does the current global deal force those 137 signatories to impose the minimum tax on overseas earnings?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2232,
+    "completionTokens": 5963,
+    "totalTokens": 8195,
+    "cost": 0.009781499999999999,
+    "finishReason": "stop"
+  }
+}

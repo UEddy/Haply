@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"international tax\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 341,
+    "completionTokens": 420,
+    "totalTokens": 761,
+    "cost": 0.0007578749999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00142\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00170\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00897\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01202\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00142\",\"reason\":\"The current sentence restates Powell's earlier view that monetary policy cannot affect supply-side conditions; the other candidates concern different tool uses or topics.\",\"followUp\":\"On 2022-03-02, you said, \\\"Our policies really cannot, as you point out, affect supply-side conditions.\\\" Today you said neither global oil prices nor the refining spread are things the Fed has tools to affect—is that the same limitation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1846,
+    "completionTokens": 1770,
+    "totalTokens": 3616,
+    "cost": 0.0033472499999999995,
+    "finishReason": "stop"
+  }
+}

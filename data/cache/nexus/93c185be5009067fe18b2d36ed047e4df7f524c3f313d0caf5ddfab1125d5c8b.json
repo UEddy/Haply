@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00241\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01095\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00361\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00827\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00720\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00617\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00501\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00238\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00617\",\"reason\":\"No candidate contradicts the current statement; the strongest consistent prior statement is the 2021-09-28 statement that the tax gap deprives the government of resources.\",\"followUp\":\"On 2021-09-28 you said, 'That is taxes that are due and are not being paid to the Government that deprive us of the resources we need to do critical investments to make America more productive and competitive.' How does that resource-deprivation concern relate to your statement today that tackling the $600 billion annual tax gap is important for fiscal responsibility?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1817,
+    "completionTokens": 8034,
+    "totalTokens": 9851,
+    "cost": 0.012675045,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01225\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00289\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00152\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00401\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00259\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00289\",\"reason\":\"The current sentence echoes Powell's earlier statement that monetary policy cannot target particular groups; the other candidates concern different subjects.\",\"followUp\":\"On 2021-02-23, you said, \\\"It does not enable us to target particular groups.\\\" If monetary policy cannot target particular groups, what tools does Congress have to close the remaining racial employment gaps?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1691,
+    "completionTokens": 1004,
+    "totalTokens": 2695,
+    "cost": 0.00212469,
+    "finishReason": "stop"
+  }
+}

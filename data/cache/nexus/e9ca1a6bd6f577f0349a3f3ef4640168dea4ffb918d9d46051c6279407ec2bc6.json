@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00552\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00216\",\"reason\":\"No changed relation; the current investment list is consistent with earlier prescription-drug, child-care, and labor-participation statements, with the prescription-drug sentence the closest match.\",\"followUp\":\"On 2021-11-30 you said, \\\"There are subsidies, an increase in the Pell Grant and money for education and for workforce training that will make that more affordable, and reductions in the cost of prescription drugs.\\\" Today you list lowering prescription drug costs among the investments Congress can make; do you still support that reduction, and how would you pay for it without raising taxes?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2151,
+    "completionTokens": 8478,
+    "totalTokens": 10629,
+    "cost": 0.013487609999999999,
+    "finishReason": "stop"
+  }
+}

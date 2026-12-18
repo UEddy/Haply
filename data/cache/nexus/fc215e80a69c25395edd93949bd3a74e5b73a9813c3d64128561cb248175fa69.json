@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"tax enforcement\", \"irs administration\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 558,
+    "completionTokens": 217,
+    "totalTokens": 775,
+    "cost": 0.0005097599999999999,
+    "finishReason": "stop"
+  }
+}

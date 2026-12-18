@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not a problem for this time\",\"currentPhrase\":\"full scope of the problem\",\"reason\":\"The earlier line judged inflation not to be a problem at that time, while the current line acknowledges the problem's full scope and says the Fed is addressing it vigorously.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 902,
+    "completionTokens": 524,
+    "totalTokens": 1426,
+    "cost": 0.0011242499999999998,
+    "finishReason": "stop"
+  }
+}

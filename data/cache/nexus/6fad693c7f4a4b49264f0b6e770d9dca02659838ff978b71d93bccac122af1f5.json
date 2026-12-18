@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00371\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00338\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01416\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01398\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01393\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00371\",\"reason\":\"The current sentence echoes the earlier claim that price stability is foundational for the broader economy, while the other candidates concern different topics.\",\"followUp\":\"On 2022-03-02 you said, \\\"Really, that is an essential bedrock element of everything else we want to achieve in the economy, including a strong labor market.\\\" How does getting back to price stability specifically help rural America?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1747,
+    "completionTokens": 981,
+    "totalTokens": 2728,
+    "cost": 0.00206415,
+    "finishReason": "stop"
+  }
+}

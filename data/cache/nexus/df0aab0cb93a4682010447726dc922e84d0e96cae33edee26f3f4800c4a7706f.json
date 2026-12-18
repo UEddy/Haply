@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00336\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00636\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00429\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00675\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00891\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00429\",\"reason\":\"The current sentence restates Powell's earlier focus on supply-demand imbalances in the real economy and does not contradict any earlier statement.\",\"followUp\":\"In your 2021-12-01 testimony, you said, “And now we think more of just the imbalances between supply and demand in the real economy rather than monetary aggregates, which isn’t to say that was wrong when written.” Today you say there are parts of the economy where demand exceeds supply and that is where your tools can help. Which parts of the real economy are you focused on, and how do your tools help there?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1871,
+    "completionTokens": 6071,
+    "totalTokens": 7942,
+    "cost": 0.009808125000000001,
+    "finishReason": "stop"
+  }
+}

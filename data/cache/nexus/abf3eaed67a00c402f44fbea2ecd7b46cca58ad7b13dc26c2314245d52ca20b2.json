@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00345\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00109\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00160\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00184\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00193\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00349\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00146\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00110\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00112\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00116\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00112\", \"reason\": \"The current sentence reiterates Powell's earlier point that high inflation burdens lower-income people most, matching his March 2022 statement about hardship on those least able to meet higher costs.\", \"followUp\": \"You said on 2022-03-02 that 'We understand that high inflation imposes significant hardship, especially on those least able to meet the higher costs of essentials like food, housing, and transportation' — given that oil, gas, and food prices are outside the Fed's control, how do you weigh the harm your rate hikes may cause to those same lower-income workers against the harm you say entrenched inflation would cause them?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1935,
+    "completionTokens": 717,
+    "totalTokens": 2652,
+    "cost": 0.00577602,
+    "finishReason": "stop"
+  }
+}

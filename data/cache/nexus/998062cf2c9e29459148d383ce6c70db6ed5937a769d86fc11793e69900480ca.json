@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00621\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00421\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00828\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00777\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00561\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00207\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01112\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00422\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00596\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00618\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52248-s00828\", \"reason\": \"The current sentence's claim that diminished IRS oversight lets high earners cheat matches Yellen's repeated earlier statements that IRS underfunding has prevented meaningful audits of high-income individuals, where the tax gap lies.\", \"followUp\": \"On 2021-11-30 you said \\\"And the IRS has been starved of resources over the last decade, so that they are not able to conduct meaningful audits of either high-income individuals or complex partnerships or corporations\\\" — do you agree that the 86 percent drop in audit rates for those earning over $5 million has effectively given the wealthiest filers a free pass, and what funding level is needed to reverse it?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2169,
+    "completionTokens": 1369,
+    "totalTokens": 3538,
+    "cost": 0.009060200000000001,
+    "finishReason": "stop"
+  }
+}

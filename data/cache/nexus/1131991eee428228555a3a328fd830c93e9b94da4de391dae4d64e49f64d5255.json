@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00447\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00847\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00989\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00266\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00594\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00576\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01163\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00271\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00271\",\"reason\":\"No changed relation; the current statement acknowledges inflation and pandemic supply-chain headwinds, consistent with earlier statements linking pandemic supply-chain problems to price pressures.\",\"followUp\":\"On 2021-12-01 you said, 'But the fact that the spending because of the pandemic has been so focused on goods as opposed to services has contributed massively to the supply chain problems that are boosting prices.' Do you still view pandemic-driven supply-chain problems as contributing to rising prices?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2364,
+    "completionTokens": 5930,
+    "totalTokens": 8294,
+    "cost": 0.00972417,
+    "finishReason": "stop"
+  }
+}

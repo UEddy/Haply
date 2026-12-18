@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00627\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00327\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00590\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00800\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00146\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00327\",\"reason\":\"The current statement aligns with Yellen's earlier statement that Congress could implement the agreement through multiple mechanisms, including treaty ratification, while leaving the form open.\",\"followUp\":\"On 2021-09-28 you said, “I believe there are a number of ways in which Congress could implement it, but certainly ratification of a treaty would be one way in which Congress could authorize.” Which form of congressional authorization is now under consideration, and what remains to be determined?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1800,
+    "completionTokens": 1527,
+    "totalTokens": 3327,
+    "cost": 0.0029655,
+    "finishReason": "stop"
+  }
+}

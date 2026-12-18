@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00425\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00382\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00326\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00370\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00425\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00370\",\"reason\":\"The current statement reiterates the earlier commitment to restore or achieve price stability and does not walk back any prior characterization.\",\"followUp\":\"On 2022-03-02, you said, \\\"We will use our tools to achieve price stability.\\\" What specific tools and timeline do you now have in mind to restore price stability?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1627,
+    "completionTokens": 2966,
+    "totalTokens": 4593,
+    "cost": 0.005059124999999999,
+    "finishReason": "stop"
+  }
+}

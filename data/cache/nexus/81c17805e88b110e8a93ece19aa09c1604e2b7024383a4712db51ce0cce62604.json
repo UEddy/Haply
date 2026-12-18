@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00320\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00270\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00280\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00977\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00741\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00678\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01422\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00243\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01161\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00552\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00243\",\"reason\":\"The current statement aligns with Powell's earlier call for congressional action on digital finance and cryptocurrencies, while the other candidates concern different subjects.\",\"followUp\":\"On 2022-03-02, you said, \\\"And I just think it underscores the need really for congressional action on digital finance, including cryptocurrencies.\\\" Today you say Congress would need to clarify who has authority over crypto. What specific authority should Congress clarify?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1878,
+    "completionTokens": 1414,
+    "totalTokens": 3292,
+    "cost": 0.00282525,
+    "finishReason": "stop"
+  }
+}

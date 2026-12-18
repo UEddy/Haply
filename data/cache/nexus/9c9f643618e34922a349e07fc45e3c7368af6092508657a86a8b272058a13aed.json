@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"tax policy\", \"program implementation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 498,
+    "completionTokens": 301,
+    "totalTokens": 799,
+    "cost": 0.0006382499999999999,
+    "finishReason": "stop"
+  }
+}

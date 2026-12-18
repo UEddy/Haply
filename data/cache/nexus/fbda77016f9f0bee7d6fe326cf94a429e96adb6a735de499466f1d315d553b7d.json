@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"housing market\", \"supply chain\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 504,
+    "completionTokens": 350,
+    "totalTokens": 854,
+    "cost": 0.000714,
+    "finishReason": "stop"
+  }
+}

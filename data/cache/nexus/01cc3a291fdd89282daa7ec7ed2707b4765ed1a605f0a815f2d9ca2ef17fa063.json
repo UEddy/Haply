@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"banking system strength\", \"community development\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 529,
+    "completionTokens": 1782,
+    "totalTokens": 2311,
+    "cost": 0.002841975,
+    "finishReason": "stop"
+  }
+}

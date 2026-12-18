@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00447\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01221\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00485\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00447\",\"reason\":\"The current sentence describes the asset-price and wealth channel by which higher rates reduce demand, consistent with Powell’s earlier statement that demand will moderate as rates enter the economy; the other candidates concern different tools, tests, or rate drivers.\",\"followUp\":\"On 2022-03-02 you said, “And what will happen then over time is that demand will moderate as interest rates get into the economy over time, and these annual price increases in everything where prices are going up will moderate as well.” How does the asset-price and wealth channel you described today fit with that earlier statement about demand moderating?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1945,
+    "completionTokens": 2268,
+    "totalTokens": 4213,
+    "cost": 0.004131375,
+    "finishReason": "stop"
+  }
+}

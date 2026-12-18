@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00555\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00933\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00936\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00956\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00069\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00438\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00555\",\"reason\":\"The current sentence aligns with Yellen’s earlier statements that proposed legislation would lower consumer costs, especially prescription drug costs, and no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01, you said, \\\"Yes, it would certainly cut the cost of living, especially for retirees who have been struggling with the cost of prescription drugs, but many others as well.\\\" Today you say prescription drug market reform will help lower costs paid by American consumers. Can you explain how the proposed prescription drug reforms will lower costs for retirees and other consumers?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2116,
+    "completionTokens": 2813,
+    "totalTokens": 4929,
+    "cost": 0.005013,
+    "finishReason": "stop"
+  }
+}

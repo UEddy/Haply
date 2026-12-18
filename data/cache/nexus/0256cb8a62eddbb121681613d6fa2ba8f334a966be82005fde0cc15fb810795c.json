@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00719\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00164\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00822\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00488\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00149\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00390\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00415\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00289\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00490\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00824\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg47131-s00719\",\n  \"reason\": \"The current statement reiterates that inflation remains far too high while noting a lower recent rate, consistent with earlier statements that inflation is far too high.\",\n  \"followUp\": \"On 2022-03-02 you said, \\\"I would also say that is not really what we think of as the source of inflation, admitting that inflation, proclaiming that inflation is far too high and that we are committed to using our tools to get it back down.\\\" You now say inflation is still far too high but has been running at a lower rate over the last four or five months—what specific progress would you need to see before you stop describing inflation as far too high?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1803,
+    "completionTokens": 7470,
+    "totalTokens": 9273,
+    "cost": 0.011881125,
+    "finishReason": "stop"
+  }
+}

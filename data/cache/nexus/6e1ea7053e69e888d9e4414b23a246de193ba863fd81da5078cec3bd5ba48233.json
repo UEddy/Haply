@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00424\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00111\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00476\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00111\",\"reason\":\"The current sentence extends Powell's earlier statement that virus waves exacerbated supply disruptions; no earlier statement is contradicted.\",\"followUp\":\"On 2022-03-02 you said, \\\"These supply disruptions have been larger and longer-lasting than anticipated, exacerbated by waves of the virus, and price increases are now spreading to a broader range of goods and services.\\\" How do the China lockdowns you mention today fit into that assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1967,
+    "completionTokens": 6133,
+    "totalTokens": 8100,
+    "cost": 0.00992757,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00262\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00228\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00141\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00127\",\"reason\":\"The current pride in the expanded Child Tax Credit aligns with the earlier characterization of its food-insecurity reduction as a profound economic and moral victory; the other candidates are different subjects or only factual overlap.\",\"followUp\":\"On 2021-12-01, you said, 'And, in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.' Do you still stand by that characterization today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1919,
+    "completionTokens": 4483,
+    "totalTokens": 6402,
+    "cost": 0.007444124999999999,
+    "finishReason": "stop"
+  }
+}

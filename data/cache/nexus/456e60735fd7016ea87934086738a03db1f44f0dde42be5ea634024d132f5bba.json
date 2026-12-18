@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00109\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00417\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00340\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01169\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00165\",\"reason\":\"The current statement reports significant core PCE moderation from late last year, aligning with the earlier forecast that inflation would move down significantly over the next year; the other candidates concern different measures, timeframes, or topics.\",\"followUp\":\"On 2021-12-01 you said, 'Most forecasters, including at the Fed, continue to expect that inflation will move down significantly over the next year as supply and demand imbalances abate.' Given today's statement that core PCE has moderated significantly from late last year, do you still expect inflation to move down significantly over the next year?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1848,
+    "completionTokens": 7665,
+    "totalTokens": 9513,
+    "cost": 0.012190499999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00039\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00111\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00112\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00114\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00115\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00137\",\"reason\":\"The current claim of addressing inflation from a situation of strength is consistent with earlier statements that the economic recovery was on track and strong, and no earlier characterization is contradicted.\",\"followUp\":\"On 2021-11-30 you said, \\\"Our economic recovery is on track.\\\" Do you still characterize the economy as strong enough to address inflation from a situation of strength?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1866,
+    "completionTokens": 4199,
+    "totalTokens": 6065,
+    "cost": 0.0069703199999999995,
+    "finishReason": "stop"
+  }
+}

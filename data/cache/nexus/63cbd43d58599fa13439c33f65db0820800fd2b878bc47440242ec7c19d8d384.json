@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00424\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00602\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00975\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01415\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01113\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00424\",\"reason\":\"The current statement echoes Powell's earlier 2022-03-02 statement that supply-chain improvement is a key source of inflation relief with uncertain timing; the other candidates concern different forecasts, causes, or policy topics.\",\"followUp\":\"On 2022-03-02 you said, 'And just the natural improvement of supply chains and labor supply and things like that, those are the things we are looking to for relief on inflation, that we are hoping for, but it’s very difficult to say when they will happen.' How does the duration of the war in Ukraine now affect your assessment of when that supply-chain relief will arrive?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2060,
+    "completionTokens": 3258,
+    "totalTokens": 5318,
+    "cost": 0.0056595,
+    "finishReason": "stop"
+  }
+}

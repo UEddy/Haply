@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00972\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00178\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00272\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00182\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00102\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00681\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00972\",\"reason\":\"The current sentence repeats Powell's March 2022 characterization that the labor market is extremely tight; the 2021 statements reflect earlier data and conditions rather than a conflicting position.\",\"followUp\":\"On 2022-03-02 you said, \\\"The labor market is extremely tight.\\\" Today you say it has remained extremely tight; which indicators will you watch to judge whether that tightness is beginning to ease?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2053,
+    "completionTokens": 3652,
+    "totalTokens": 5705,
+    "cost": 0.0062383199999999995,
+    "finishReason": "stop"
+  }
+}

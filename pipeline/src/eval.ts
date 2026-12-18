@@ -631,6 +631,16 @@ function judgeLabel(judge: JudgeResult | null): string {
   return "unrelated";
 }
 
+function fmtCatch(c: { caught: number; total: number } | null | undefined): string {
+  return c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
+}
+
+function fmtEsc(
+  e: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null | undefined,
+): string {
+  return e ? `${e.escalatedCount} of ${e.sentencesScreened} sentences (${fmtPct(e.escalationRate)})` : "null";
+}
+
 interface PreviousResults {
   generatedAt?: string;
   catchRate?: { caught: number; total: number };
@@ -645,10 +655,29 @@ interface PreviousResults {
     simulatedHours: number;
     cardsPerSimulatedHour: number | null;
   }[];
+  pairs?: {
+    id: string;
+    cardLabel: string | null;
+    caught: boolean;
+    cardPriorUsed: {
+      sentenceId: string | null;
+      hearing: string;
+      date: string;
+      page: number;
+      text: string;
+      accepted: boolean;
+    } | null;
+  }[];
   synthetic?: {
     correct: number;
     total: number;
     confusion: Record<string, Record<string, number>>;
+    cases?: {
+      id: string;
+      expectedLabel: string;
+      cardLabel: string | null;
+      correct: boolean;
+    }[];
   };
   metrics?: {
     p50MsToCard?: number | null;
@@ -686,6 +715,61 @@ interface PreviousResults {
     speaker: string;
     cardsByLabel?: Record<string, number>;
   }[];
+}
+
+// ---------------------------------------------------------------------------
+// Pinned comparison baselines
+// ---------------------------------------------------------------------------
+export interface ComparisonBaselineSpec {
+  task: string;
+  commit: string;
+}
+
+// Named commits for the comparison table columns. Each commit is the task that
+// produced the figures, so a column never drifts when data/evals/results.json
+// at HEAD changes. 260fc67 is task 005e; e665118 is task 006b (the fresh run
+// carried in CHRG-117shrg52248-powell-fresh.json).
+export const COMPARISON_BASELINES: ComparisonBaselineSpec[] = [
+  { task: "005e", commit: "260fc67" },
+  { task: "006b", commit: "e665118" },
+];
+
+// This eval run (data/evals/report.md and results.json it writes).
+export const THIS_RUN_TASK = "006e";
+
+export const RESULTS_REL_PATH = "data/evals/results.json";
+
+// The Nov 30, 2021 fresh replay at data/replays/CHRG-117shrg52248-powell-fresh.json
+// was made in task 006b and was not rerun after that.
+export const FRESH_RUN_FILE = "CHRG-117shrg52248-powell-fresh.json";
+export const FRESH_RUN_TASK = "006b";
+
+// The fresh run preserved before the 006b fresh run overwrote the file above;
+// it was made in task 005c and shown through task 005e.
+export const PREVIOUS_FRESH_RUN_FILE = "CHRG-117shrg52248-powell-fresh-005c.json";
+export const PREVIOUS_FRESH_RUN_TASK = "005c";
+
+export function showJsonAtCommit<T>(commit: string, path: string): T | null {
+  try {
+    const raw = execFileSync("git", ["show", `${commit}:${path}`], {
+      cwd: root,
+      encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    return JSON.parse(raw) as T;
+  } catch {
+    return null;
+  }
+}
+
+// Every comparison baseline is read from its named commit, so the columns stay
+// fixed no matter what data/evals/results.json holds at HEAD.
+export function loadComparisonBaselines(): Record<string, PreviousResults | null> {
+  const out: Record<string, PreviousResults | null> = {};
+  for (const b of COMPARISON_BASELINES) {
+    out[b.task] = showJsonAtCommit<PreviousResults>(b.commit, RESULTS_REL_PATH);
+  }
+  return out;
 }
 
 async function main(): Promise<void> {
@@ -855,53 +939,8 @@ async function main(): Promise<void> {
       })
     : null;
 
-  const resultsPath = resolve(evalsDir, "results.json");
-  let previousResults: PreviousResults | null = null;
-  // Prefer the committed results at HEAD so the comparison stays against task 005b
-  // even when the eval is re-run in the same working tree.
-  try {
-    const raw = execFileSync("git", ["show", "HEAD:data/evals/results.json"], {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: 64 * 1024 * 1024,
-    });
-    previousResults = JSON.parse(raw) as PreviousResults;
-  } catch {
-    previousResults = null;
-  }
-  if (!previousResults && existsSync(resultsPath)) {
-    try {
-      previousResults = JSON.parse(readFileSync(resultsPath, "utf8")) as PreviousResults;
-    } catch {
-      previousResults = null;
-    }
-  }
-  const previousRun = previousResults
-    ? {
-        generatedAt: previousResults.generatedAt ?? null,
-        catchRate: previousResults.catchRate ?? null,
-        escalation: previousResults.escalation ?? null,
-        controls: previousResults.controls ?? [],
-        synthetic: previousResults.synthetic
-          ? {
-              correct: previousResults.synthetic.correct,
-              total: previousResults.synthetic.total,
-              confusion: previousResults.synthetic.confusion,
-            }
-          : null,
-        metrics: previousResults.metrics
-          ? {
-              tokens: previousResults.metrics.tokens ?? null,
-              p50MsToCard: previousResults.metrics.p50MsToCard ?? null,
-              p95MsToCard: previousResults.metrics.p95MsToCard ?? null,
-              usageCostSum: previousResults.metrics.usageCostSum ?? null,
-              modelsServed: previousResults.metrics.modelsServed ?? null,
-            }
-          : null,
-        freshReplay: previousResults.freshReplay ?? null,
-        sessions: previousResults.sessions ?? [],
-      }
-    : null;
+  // Pinned comparison baselines, each read from its named commit.
+  const baselines = loadComparisonBaselines();
 
   // 1. Resolve pairs with findVerbatim and write pairs.json.
   const { cases, controls } = buildPairs();
@@ -1398,7 +1437,6 @@ async function main(): Promise<void> {
       possibleMissedReversals: possibleMissedReversals.length,
     },
     topics: topicMaps,
-    previousRun,
     freshReplay,
     usageCapHit: capHit,
     incomplete,
@@ -1710,6 +1748,119 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
+  // Task 006e: the same eval on the current record, compared case by case with
+  // the task 006b baseline pinned above.
+  {
+    const base006b = baselines["006b"] ?? null;
+    const base006bSpec = COMPARISON_BASELINES.find((b) => b.task === "006b")!;
+    const fmtPrior = (
+      p: {
+        sentenceId: string | null;
+        hearing: string;
+        date: string;
+        page: number;
+        text: string;
+      } | null,
+    ): string =>
+      p
+        ? `${p.hearing} ${p.date} p.${p.page} (${p.sentenceId ?? "no id"}): "${mdCell(p.text)}"`
+        : "none";
+    const pairDiff = (
+      oldP: {
+        cardLabel: string | null;
+        caught: boolean;
+        cardPriorUsed: { sentenceId: string | null } | null;
+      } | null,
+      newP: {
+        cardLabel: string | null;
+        caught: boolean;
+        cardPriorUsed: { sentenceId: string | null } | null;
+      },
+    ): string => {
+      if (!oldP) return `not in the task ${base006bSpec.task} results.json`;
+      const bits: string[] = [];
+      if ((oldP.cardLabel ?? "no card") !== (newP.cardLabel ?? "no card")) {
+        bits.push(`card label ${oldP.cardLabel ?? "no card"} to ${newP.cardLabel ?? "no card"}`);
+      }
+      if (oldP.caught !== newP.caught) {
+        bits.push(`caught ${oldP.caught ? "yes" : "no"} to ${newP.caught ? "yes" : "no"}`);
+      }
+      const oldPrior = oldP.cardPriorUsed?.sentenceId ?? null;
+      const newPrior = newP.cardPriorUsed?.sentenceId ?? null;
+      if (oldPrior !== newPrior) {
+        bits.push(`prior used ${oldPrior ?? "none"} to ${newPrior ?? "none"}`);
+      }
+      if (bits.length === 0) return "unchanged";
+      return bits.join("; ");
+    };
+    lines.push(`## Eval on the current record (task ${THIS_RUN_TASK})`);
+    lines.push("");
+    lines.push(
+      `This eval ran on the current record in \`data/positions/*\`, after task 006c added the two House hearings (\`CHRG-117hhrg46301\` and \`CHRG-117hhrg47131\`), so every session dated after Dec 1, 2021 and the synthetic cases saw a larger record. No prompt, \`maxTokens\`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed; only the record grew. Every figure below is compared case by case with the task ${base006bSpec.task} eval, read from \`git show ${base006bSpec.commit}:${RESULTS_REL_PATH}\` (commit ${base006bSpec.commit} is task ${base006bSpec.task}).`,
+    );
+    lines.push("");
+    lines.push("### Labelled reversals A to D on the current record");
+    lines.push("");
+    lines.push(
+      `| Case | Task ${base006bSpec.task} card label | Task ${base006bSpec.task} caught | Task ${base006bSpec.task} prior used | Task ${THIS_RUN_TASK} card label | Task ${THIS_RUN_TASK} caught | Task ${THIS_RUN_TASK} prior used | Difference from task ${base006bSpec.task} |`,
+    );
+    lines.push("|---|---|---|---|---|---|---|---|");
+    for (const p of pairResults) {
+      const oldP = base006b?.pairs?.find((x) => x.id === p.id) ?? null;
+      lines.push(
+        `| ${p.id} | ${oldP ? oldP.cardLabel ?? "no card" : "not in baseline"} | ${oldP ? (oldP.caught ? "yes" : "no") : "not in baseline"} | ${fmtPrior(oldP?.cardPriorUsed ?? null)} | ${p.cardLabel ?? "no card"} | ${p.caught ? "yes" : "no"} | ${fmtPrior(p.cardPriorUsed)} | ${pairDiff(oldP, p)} |`,
+      );
+    }
+    lines.push("");
+    lines.push(
+      `Catch rate: task ${base006bSpec.task} ${fmtCatch(base006b?.catchRate)}; task ${THIS_RUN_TASK} ${fmtCatch(results.catchRate)}.`,
+    );
+    lines.push("");
+    lines.push("### Synthetic cases on the current record");
+    lines.push("");
+    lines.push(
+      `Synthetic correct: task ${base006bSpec.task} ${base006b?.synthetic ? `${base006b.synthetic.correct} of ${base006b.synthetic.total}` : "null"}; task ${THIS_RUN_TASK} ${results.synthetic.correct} of ${results.synthetic.total}.`,
+    );
+    lines.push("");
+    const synthDiffs: string[] = [];
+    for (const r of syntheticResults) {
+      const oldC = base006b?.synthetic?.cases?.find((x) => x.id === r.id) ?? null;
+      const oldLabel = oldC ? oldC.cardLabel ?? "no card" : "not in baseline";
+      const newLabel = r.cardLabel ?? "no card";
+      const oldCorrect = oldC ? (oldC.correct ? "correct" : "incorrect") : "not in baseline";
+      const newCorrect = r.correct ? "correct" : "incorrect";
+      if (oldLabel !== newLabel || oldCorrect !== newCorrect) {
+        synthDiffs.push(
+          `${r.id}: card label ${oldLabel} to ${newLabel}, ${oldCorrect} to ${newCorrect}`,
+        );
+      }
+    }
+    lines.push(
+      synthDiffs.length === 0
+        ? `No synthetic case changed its card label or its correctness from task ${base006bSpec.task}.`
+        : `Synthetic cases that changed from task ${base006bSpec.task}: ${synthDiffs.join("; ")}.`,
+    );
+    lines.push("");
+    lines.push("### Control hearings on the current record");
+    lines.push("");
+    lines.push(
+      `| Control | Task ${base006bSpec.task} Position changed cards | Task ${THIS_RUN_TASK} Position changed cards | Difference |`,
+    );
+    lines.push("|---|---|---|---|");
+    for (const c of controlResults) {
+      const oldC = base006b?.controls?.find((x) => x.id === c.id) ?? null;
+      const oldN = oldC?.positionChangedCards ?? null;
+      const newN = c.positionChangedCards;
+      const diff =
+        oldN === null || newN === null
+          ? "not available"
+          : newN === oldN
+            ? "unchanged"
+            : `${newN - oldN > 0 ? "+" : ""}${newN - oldN}`;
+      lines.push(`| ${c.id} | ${oldN ?? "null"} | ${newN ?? "not run"} | ${diff} |`);
+    }
+    lines.push("");
+  }
   lines.push("## Held-out hearings (locked in task 006a, run once in 006c)");
   lines.push("");
   if (!heldoutFile) {
@@ -1935,10 +2086,16 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  lines.push("## Comparison: task 005b, task 005c, task 005d, task 005e, this run (006b)");
+  const baseline005eSpec = COMPARISON_BASELINES.find((b) => b.task === "005e")!;
+  const freshRunSource = `the fresh run made in task ${FRESH_RUN_TASK} (\`data/replays/${FRESH_RUN_FILE}\`)`;
+  const previousFreshRunSource = `the fresh run made in task ${PREVIOUS_FRESH_RUN_TASK} and shown through task ${baseline005eSpec.task} (\`data/replays/${PREVIOUS_FRESH_RUN_FILE}\`)`;
+  const baselineColumns = COMPARISON_BASELINES.map((b) => `Task ${b.task}`);
+  lines.push(
+    `## Comparison: task 005b, task 005c, task 005d, ${COMPARISON_BASELINES.map((b) => `task ${b.task}`).join(", ")}, this run (task ${THIS_RUN_TASK})`,
+  );
   lines.push("");
   lines.push(
-    "Task 005b, task 005c and task 005d values are taken from the git history of this report (`data/evals/report.md`; commits 2e2f5c9 for 005b, fd7604b for 005c and 1882a6d for 005d). Task 005e values come from `data/evals/results.json` as it stood before this run. This run (006b) values come from this eval run, with the Nov 30, 2021 replay figures from the 006b fresh run.",
+    `Task 005b, task 005c and task 005d values are taken from the git history of this report (\`data/evals/report.md\`; commits 2e2f5c9 for 005b, fd7604b for 005c and 1882a6d for 005d). ${COMPARISON_BASELINES.map((b) => `Task ${b.task} values come from \`git show ${b.commit}:${RESULTS_REL_PATH}\` (commit ${b.commit} is task ${b.task}).`).join(" ")} This run (task ${THIS_RUN_TASK}) values come from this eval run on the current record, with the Nov 30, 2021 replay figures from ${freshRunSource}, which was not rerun.`,
   );
   lines.push("");
   lines.push(
@@ -1949,115 +2106,120 @@ async function main(): Promise<void> {
     `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
   lines.push("");
-  lines.push("| Metric | Task 005b | Task 005c | Task 005d | Task 005e | This run (006b) |");
-  lines.push("|---|---|---|---|---|---|");
-  const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
-    c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
-  const fmtEsc = (
-    e: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null | undefined,
-  ): string =>
-    e ? `${e.escalatedCount} of ${e.sentencesScreened} sentences (${fmtPct(e.escalationRate)})` : "null";
+  lines.push(
+    `| Metric | Task 005b | Task 005c | Task 005d | ${baselineColumns.join(" | ")} | This run (task ${THIS_RUN_TASK}) |`,
+  );
+  lines.push(`|---|---|---|---|${COMPARISON_BASELINES.map(() => "---|").join("")}---|`);
   const curControl = (id: string): string => {
     const c = controlResults.find((x) => x.id === id);
     return c && c.positionChangedCards !== null ? String(c.positionChangedCards) : "not run";
   };
   const curNov30Changed = freshFile ? String(freshChanged.length) : "not run";
-  const prevCatch = previousRun?.catchRate ?? null;
-  const prevSynth = previousRun?.synthetic ?? null;
-  const prevControl = (id: string): string => {
-    const c = previousRun?.controls?.find((x) => x.id === id);
+  const curSynth = syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`;
+  const baselineControl = (b: PreviousResults | null | undefined, id: string): string => {
+    const c = b?.controls?.find((x) => x.id === id);
     return c && c.positionChangedCards !== null ? String(c.positionChangedCards) : "null";
   };
-  const prevNov30 = previousRun?.sessions?.find(
-    (x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell",
-  );
-  const prevNov30Changed =
-    previousRun?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] !== undefined
-      ? String(previousRun.freshReplay.metrics.cardsByLabel["Position changed"])
-      : prevNov30?.cardsByLabel?.["Position changed"] !== undefined
-        ? String(prevNov30.cardsByLabel["Position changed"])
-        : "null";
-  const prevFreshMetrics = previousRun?.freshReplay?.metrics ?? null;
-  const prevTokens = previousRun?.metrics?.tokens ?? null;
-  const curSynth = syntheticResults.length === syntheticFile.cases.length ? `${results.synthetic.correct} of ${results.synthetic.total}` : `partial ${results.synthetic.correct} of ${syntheticResults.length} (${syntheticFile.cases.length} cases)`;
-  const prevFreshM = previousRun?.freshReplay?.metrics;
-  const prevEscForRow =
-    prevFreshM &&
-    typeof prevFreshM.sentencesScreened === "number" &&
-    typeof prevFreshM.escalatedCount === "number"
-      ? {
-          sentencesScreened: prevFreshM.sentencesScreened,
-          escalatedCount: prevFreshM.escalatedCount,
-          escalationRate: prevFreshM.escalationRate ?? null,
-        }
-      : previousRun?.escalation?.after ?? null;
+  const baselineNov30Changed = (b: PreviousResults | null | undefined): string => {
+    const fromFresh = b?.freshReplay?.metrics?.cardsByLabel?.["Position changed"];
+    if (fromFresh !== undefined) return String(fromFresh);
+    const session = b?.sessions?.find(
+      (x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell",
+    );
+    const fromSession = session?.cardsByLabel?.["Position changed"];
+    return fromSession !== undefined ? String(fromSession) : "null";
+  };
+  const baselineEsc = (b: PreviousResults | null | undefined): string => {
+    const m = b?.freshReplay?.metrics;
+    if (m && typeof m.sentencesScreened === "number" && typeof m.escalatedCount === "number") {
+      return fmtEsc({
+        sentencesScreened: m.sentencesScreened,
+        escalatedCount: m.escalatedCount,
+        escalationRate: m.escalationRate ?? null,
+      });
+    }
+    return fmtEsc(b?.escalation?.after);
+  };
+  const baselineSynth = (b: PreviousResults | null | undefined): string =>
+    b?.synthetic ? `${b.synthetic.correct} of ${b.synthetic.total}` : "null";
+  const baselineNum = (v: number | null | undefined): string =>
+    v === null || v === undefined ? "null" : String(v);
+  const baselineCells = (fn: (b: PreviousResults | null) => string): string =>
+    COMPARISON_BASELINES.map((spec) => fn(baselines[spec.task] ?? null)).join(" | ");
   lines.push(
-    `| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${fmtCatch(prevCatch)} | ${fmtCatch(results.catchRate)} |`,
-  );
-  lines.push(
-    `| Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | ${prevSynth ? `${prevSynth.correct} of ${prevSynth.total}` : "null"} | ${curSynth} |`,
-  );
-  lines.push(`| Position changed cards, control-powell-48918 | 6 | 6 | 6 | ${prevControl("control-powell-48918")} | ${curControl("control-powell-48918")} |`);
-  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 0 | 0 | ${prevControl("control-yellen-52157")} | ${curControl("control-yellen-52157")} |`);
-  lines.push(`| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | ${prevNov30Changed} | ${curNov30Changed} |`);
-  lines.push(
-    `| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | ${fmtEsc(prevEscForRow)} | ${fmtEsc(reportEscalation)} |`,
+    `| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${baselineCells((b) => fmtCatch(b?.catchRate))} | ${fmtCatch(results.catchRate)} |`,
   );
   lines.push(
-    `| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | ${rms(prevFreshMetrics?.p50MsToCard)} | ${rms(reportP50)} |`,
+    `| Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | ${baselineCells((b) => baselineSynth(b))} | ${curSynth} |`,
+  );
+  lines.push(`| Position changed cards, control-powell-48918 | 6 | 6 | 6 | ${baselineCells((b) => baselineControl(b, "control-powell-48918"))} | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 0 | 0 | ${baselineCells((b) => baselineControl(b, "control-yellen-52157"))} | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | ${baselineCells((b) => baselineNov30Changed(b))} | ${curNov30Changed} |`);
+  lines.push(
+    `| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | ${baselineCells((b) => baselineEsc(b))} | ${fmtEsc(reportEscalation)} |`,
   );
   lines.push(
-    `| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | ${rms(prevFreshMetrics?.p95MsToCard)} | ${rms(reportP95)} |`,
+    `| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | ${baselineCells((b) => rms(b?.freshReplay?.metrics?.p50MsToCard))} | ${rms(reportP50)} |`,
   );
   lines.push(
-    `| Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | ${prevTokens?.totalTokens ?? "null"} | ${results.metrics.tokens.totalTokens} |`,
+    `| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | ${baselineCells((b) => rms(b?.freshReplay?.metrics?.p95MsToCard))} | ${rms(reportP95)} |`,
   );
   lines.push(
-    `| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | ${prevTokens?.calls ?? "null"} | ${results.metrics.tokens.calls} |`,
+    `| Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | ${baselineCells((b) => baselineNum(b?.metrics?.tokens?.totalTokens))} | ${results.metrics.tokens.totalTokens} |`,
   );
   lines.push(
-    `| Calls cached (eval) | 2403 | 3272 | 3272 | ${prevTokens?.cachedCalls ?? "null"} | ${results.metrics.tokens.cachedCalls} |`,
+    `| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | ${baselineCells((b) => baselineNum(b?.metrics?.tokens?.calls))} | ${results.metrics.tokens.calls} |`,
   );
   lines.push(
-    `| Calls uncached (eval) | 881 | 0 | 0 | ${prevTokens?.uncachedCalls ?? "null"} | ${results.metrics.tokens.uncachedCalls} |`,
+    `| Calls cached (eval) | 2403 | 3272 | 3272 | ${baselineCells((b) => baselineNum(b?.metrics?.tokens?.cachedCalls))} | ${results.metrics.tokens.cachedCalls} |`,
   );
   lines.push(
-    `| Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
+    `| Calls uncached (eval) | 881 | 0 | 0 | ${baselineCells((b) => baselineNum(b?.metrics?.tokens?.uncachedCalls))} | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | ${baselineCells((b) => baselineNum(b?.metrics?.usageCostSum))} | ${results.metrics.usageCostSum ?? "null"} |`,
   );
   lines.push("");
-  // Plain comparison against task 005e.
+  // Plain comparison against task 005e (commit 260fc67).
+  const base005e = baselines["005e"] ?? null;
   const b005e = {
-    p50: previousRun?.freshReplay?.metrics?.p50MsToCard ?? 5658,
-    p95: previousRun?.freshReplay?.metrics?.p95MsToCard ?? 12725,
-    cards: previousRun?.freshReplay?.metrics?.cardsTotal ?? 79,
-    changed: previousRun?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] ?? previousRun?.sessions?.find((x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell")?.cardsByLabel?.["Position changed"] ?? 12,
-    catchCaught: previousRun?.catchRate?.caught ?? 2,
-    catchTotal: previousRun?.catchRate?.total ?? 4,
-    synthCorrect: previousRun?.synthetic?.correct ?? 21,
-    synthTotal: previousRun?.synthetic?.total ?? 24,
-    controlPowell: previousRun?.controls?.find((x) => x.id === "control-powell-48918")?.positionChangedCards ?? 6,
-    controlYellen: previousRun?.controls?.find((x) => x.id === "control-yellen-52157")?.positionChangedCards ?? 0,
+    p50: base005e?.freshReplay?.metrics?.p50MsToCard ?? null,
+    p95: base005e?.freshReplay?.metrics?.p95MsToCard ?? null,
+    cards: base005e?.freshReplay?.metrics?.cardsTotal ?? null,
+    changed: base005e?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] ??
+      base005e?.sessions?.find((x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell")?.cardsByLabel?.["Position changed"] ??
+      null,
+    catchCaught: base005e?.catchRate?.caught ?? null,
+    catchTotal: base005e?.catchRate?.total ?? null,
+    synthCorrect: base005e?.synthetic?.correct ?? null,
+    synthTotal: base005e?.synthetic?.total ?? null,
+    controlPowell: base005e?.controls?.find((x) => x.id === "control-powell-48918")?.positionChangedCards ?? null,
+    controlYellen: base005e?.controls?.find((x) => x.id === "control-yellen-52157")?.positionChangedCards ?? null,
   };
   const curPowellControl = controlResults.find((x) => x.id === "control-powell-48918")?.positionChangedCards ?? null;
   const curYellenControl = controlResults.find((x) => x.id === "control-yellen-52157")?.positionChangedCards ?? null;
   const curCards = freshFile ? runMetricsOf(freshFile).cards : null;
   const curChanged = freshFile ? freshChanged.length : null;
+  const demoReplayFileCur = replayFiles.get("CHRG-117shrg52248:powell") ?? null;
+  const demoReplayChanged = demoReplayFileCur
+    ? demoReplayFileCur.events.filter((e) => e.card && e.card.label === "Position changed").length
+    : null;
   const cmpText = (name: string, prev: number | null, cur: number | null, higherIsWorse: boolean): string => {
-    if (prev === null || cur === null) return `${name}: 005e ${prev ?? "null"} to ${cur ?? "null"}`;
+    if (prev === null || cur === null) return `${name}: task ${baseline005eSpec.task} ${prev ?? "null"} to ${cur ?? "null"}`;
     if (cur === prev) return `${name}: unchanged at ${cur}`;
     const worse = higherIsWorse ? cur > prev : cur < prev;
     return `${name}: ${prev} to ${cur} (${worse ? "regression" : "improvement"}, ${cur > prev ? "+" : ""}${cur - prev})`;
   };
   lines.push(
-    `In this eval ${results.metrics.tokens.uncachedCalls === 0 ? `all ${results.metrics.tokens.calls} calls were served from the call cache, so the eval-wide token and \`usage.cost\` totals are 0 by design` : `${results.metrics.tokens.uncachedCalls} of ${results.metrics.tokens.calls} calls were not served from the call cache (changed request bodies)`}; the 006b fresh run made ${freshFile ? freshFile.metrics.tokens.calls : "null"} calls with ${freshFile ? freshFile.metrics.tokens.totalTokens : "null"} tokens and \`usage.cost\` ${freshFile ? freshFile.metrics.totalCost : "null"}, as shown in the Web replay section.`,
+    `In this eval ${results.metrics.tokens.uncachedCalls === 0 ? `all ${results.metrics.tokens.calls} calls were served from the call cache, so the eval-wide token and \`usage.cost\` totals are 0 by design` : `${results.metrics.tokens.uncachedCalls} of ${results.metrics.tokens.calls} calls were not served from the call cache (changed request bodies)`}; ${freshRunSource} made ${freshFile ? freshFile.metrics.tokens.calls : "null"} calls with ${freshFile ? freshFile.metrics.tokens.totalTokens : "null"} tokens and \`usage.cost\` ${freshFile ? freshFile.metrics.totalCost : "null"}, as shown in the Web replay section.`,
   );
   lines.push("");
   lines.push(
-    `The Position changed cards row for the Nov 30, 2021 replay counts the 006b fresh run (${curChanged ?? "null"} cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts ${prevNov30?.cardsByLabel?.["Position changed"] ?? "null"} Position changed cards because it comes from the cached eval replays, not the fresh run.`,
+    `The Position changed cards row for the Nov 30, 2021 replay counts ${curChanged ?? "null"} cards from ${freshRunSource}, the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts ${demoReplayChanged ?? "null"} Position changed cards because it comes from the cached eval replay of this run, not the fresh run.`,
   );
   lines.push("");
   lines.push(
-    `Compared plainly with task 005e (p50 ${b005e.p50} ms, p95 ${b005e.p95} ms, ${b005e.cards} cards, ${b005e.changed} Position changed, catches ${b005e.catchCaught} of ${b005e.catchTotal}, synthetic ${b005e.synthCorrect} of ${b005e.synthTotal}, controls ${b005e.controlPowell} and ${b005e.controlYellen}): ${[
+    `Compared plainly with task ${baseline005eSpec.task} (commit ${baseline005eSpec.commit}; p50 ${b005e.p50 ?? "null"} ms, p95 ${b005e.p95 ?? "null"} ms, ${b005e.cards ?? "null"} cards, ${b005e.changed ?? "null"} Position changed, catches ${b005e.catchCaught ?? "null"} of ${b005e.catchTotal ?? "null"}, synthetic ${b005e.synthCorrect ?? "null"} of ${b005e.synthTotal ?? "null"}, controls ${b005e.controlPowell ?? "null"} and ${b005e.controlYellen ?? "null"}): ${[
       cmpText("p50 ms to card", b005e.p50, reportP50, true),
       cmpText("p95 ms to card", b005e.p95, reportP95, true),
       cmpText("cards on the Nov 30 fresh run", b005e.cards, curCards, true),
@@ -2069,7 +2231,7 @@ async function main(): Promise<void> {
     ].join("; ")}. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.`,
   );
   lines.push("");
-  const prevStageFile = loadReplayFile("CHRG-117shrg52248-powell-fresh-005c.json");
+  const prevStageFile = loadReplayFile(PREVIOUS_FRESH_RUN_FILE);
   if (prevStageFile && freshFile) {
     const before = prevStageFile.metrics;
     const after = freshFile.metrics;
@@ -2113,84 +2275,9 @@ async function main(): Promise<void> {
         ? "Completion token counts are about the same while time to first token and stage times rose, so the slower run produced about the same output more slowly."
         : "Completion token counts and times changed as shown above.";
     lines.push(
-      `Comparing the 005e run (\`data/replays/CHRG-117shrg52248-powell-fresh-005c.json\`) with the latest Nov 30 run, task 006b (\`data/replays/CHRG-117shrg52248-powell-fresh.json\`), from each replay file's metrics: per-stage median ms ${stagePairs.join(", ")}; time to first token p50 ${ttftPairs.join(", ")}; median completion tokens ${tokenPairs.join(", ")}. ${conclusion}`,
+      `Comparing ${previousFreshRunSource} with ${freshRunSource}, from each replay file's metrics: per-stage median ms ${stagePairs.join(", ")}; time to first token p50 ${ttftPairs.join(", ")}; median completion tokens ${tokenPairs.join(", ")}. ${conclusion}`,
     );
     lines.push("");
-  }
-  lines.push("## Comparison with previous run");
-  lines.push("");
-  if (!previousRun) {
-    lines.push("- Previous run: null (no prior results.json found)");
-  } else {
-    const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
-      c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
-    const fmtEsc = (
-      e: { sentencesScreened: number; escalatedCount: number; escalationRate: number | null } | null | undefined,
-    ): string =>
-      e ? `${e.escalatedCount} of ${e.sentencesScreened} sentences (${fmtPct(e.escalationRate)})` : "null";
-    const prevMetrics = previousRun.metrics;
-    const curMetrics = results.metrics;
-    lines.push(`Previous run generated: ${previousRun.generatedAt ?? "null"}`);
-    lines.push(`This run generated: ${results.generatedAt}`);
-    lines.push("");
-    lines.push("| Metric | Previous | This run |");
-    lines.push("|---|---|---|");
-    lines.push(
-      `| Catch rate | ${fmtCatch(previousRun.catchRate)} | ${fmtCatch(results.catchRate)} |`,
-    );
-    const prevEscFresh = previousRun.freshReplay?.metrics;
-    const prevEscValue =
-      prevEscFresh &&
-      typeof prevEscFresh.sentencesScreened === "number" &&
-      typeof prevEscFresh.escalatedCount === "number"
-        ? {
-            sentencesScreened: prevEscFresh.sentencesScreened,
-            escalatedCount: prevEscFresh.escalatedCount,
-            escalationRate: prevEscFresh.escalationRate ?? null,
-          }
-        : previousRun.escalation?.after;
-    lines.push(
-      `| Escalation, Nov 30, 2021 replay (fresh run 1) | ${fmtEsc(prevEscValue)} | ${fmtEsc(reportEscalation)} |`,
-    );
-    lines.push(
-      `| Escalation, all sessions | ${fmtEsc(previousRun.escalation?.allSessions)} | ${fmtEsc({ sentencesScreened, escalatedCount, escalationRate: sentencesScreened > 0 ? escalatedCount / sentencesScreened : null })} |`,
-    );
-    for (const c of controlResults) {
-      const prev = previousRun.controls.find((x) => x.id === c.id);
-      lines.push(
-        `| Position changed cards, ${c.id} | ${prev ? prev.positionChangedCards : "null"} | ${c.positionChangedCards} |`,
-      );
-      lines.push(
-        `| Position changed cards per simulated hour, ${c.id} | ${prev && prev.cardsPerSimulatedHour !== null ? prev.cardsPerSimulatedHour.toFixed(2) : "null"} | ${c.cardsPerSimulatedHour === null ? "null" : c.cardsPerSimulatedHour.toFixed(2)} |`,
-      );
-    }
-    lines.push(`| Prompt tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.promptTokens ?? "null"} | ${curMetrics.tokens.promptTokens} |`);
-    lines.push(
-      `| Completion tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.completionTokens ?? "null"} | ${curMetrics.tokens.completionTokens} |`,
-    );
-    lines.push(`| Total tokens (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.totalTokens ?? "null"} | ${curMetrics.tokens.totalTokens} |`);
-    lines.push(`| Calls (eval, all sessions + synthetic) | ${prevMetrics?.tokens?.calls ?? "null"} | ${curMetrics.tokens.calls} |`);
-    lines.push("");
-    lines.push("### Synthetic confusion table");
-    lines.push("");
-    const writeConfusion = (title: string, confusionTable: Record<string, Record<string, number>> | null | undefined): void => {
-      lines.push(title);
-      lines.push("");
-      lines.push("| Expected | Position changed | Consistent with the record | No card |");
-      lines.push("|---|---|---|---|");
-      for (const exp of ["changed", "consistent", "none"]) {
-        const row = confusionTable?.[exp] ?? {};
-        lines.push(
-          `| ${exp} | ${row["Position changed"] ?? 0} | ${row["Consistent with the record"] ?? 0} | ${row["No card"] ?? 0} |`,
-        );
-      }
-      lines.push("");
-    };
-    writeConfusion("Previous run:", previousRun.synthetic?.confusion);
-    writeConfusion("This run:", confusion);
-    lines.push(
-      `Synthetic correct: previous ${previousRun.synthetic ? `${previousRun.synthetic.correct} of ${previousRun.synthetic.total}` : "null"}; this run ${results.synthetic.correct} of ${results.synthetic.total}`,
-    );
   }
   lines.push("");
   lines.push("## Metrics");
@@ -2648,17 +2735,10 @@ async function main(): Promise<void> {
   lines.push("");
   lines.push("## Web replay (uncached run)");
   lines.push("");
-  let previousFreshFile: ReplayFile | null = null;
-  try {
-    const raw = execFileSync("git", ["show", "HEAD:data/replays/CHRG-117shrg52248-powell-fresh.json"], {
-      cwd: root,
-      encoding: "utf8",
-      maxBuffer: 64 * 1024 * 1024,
-    });
-    previousFreshFile = JSON.parse(raw) as ReplayFile;
-  } catch {
-    previousFreshFile = null;
-  }
+  // The previous fresh run for the card diff below: the fresh run made in
+  // task 005c and shown through task 005e, preserved in its own file. The
+  // current fresh run is the task 006b run in CHRG-117shrg52248-powell-fresh.json.
+  const previousFreshFile = loadReplayFile(PREVIOUS_FRESH_RUN_FILE);
   if (!freshFile) {
     lines.push("- No fresh replay file was found.");
   } else {
@@ -2797,13 +2877,20 @@ async function main(): Promise<void> {
       const oldChanged = previousFreshFile.events.filter(
         (e) => e.card && e.card.label === "Position changed",
       );
-      const newKey = (e: ReplayEvent): string => `${e.sentenceId}|${e.card!.prior.text}`;
-      const newKeys = new Set(freshChanged.map(newKey));
-      const oldKeys = new Set(oldChanged.map(newKey));
-      const removed = oldChanged.filter((e) => !newKeys.has(newKey(e)));
-      const added = freshChanged.filter((e) => !oldKeys.has(newKey(e)));
+      const oldBySentence = new Map(oldChanged.map((e) => [e.sentenceId, e]));
+      const newBySentence = new Map(freshChanged.map((e) => [e.sentenceId, e]));
+      const removed = oldChanged.filter((e) => !newBySentence.has(e.sentenceId));
+      const added = freshChanged.filter((e) => !oldBySentence.has(e.sentenceId));
+      const priorMoved = freshChanged.filter((e) => {
+        const oldEvent = oldBySentence.get(e.sentenceId);
+        return oldEvent !== undefined && oldEvent.card!.prior.text !== e.card!.prior.text;
+      });
       lines.push("");
       lines.push("### Cards that were Position changed in the previous fresh run and are not now");
+      lines.push("");
+      lines.push(
+        `The previous fresh run is ${previousFreshRunSource}. The current fresh run is ${freshRunSource}. A card is matched by sentence id.`,
+      );
       lines.push("");
       if (removed.length === 0) {
         lines.push("- None.");
@@ -2822,7 +2909,7 @@ async function main(): Promise<void> {
             if (oldJudgeId !== newJudgeId) {
               reasons.push(
                 newJudgeId
-                  ? `\`judge.primaryChangedId\` changed from ${oldJudgeId} to ${newJudgeId} (a different earlier sentence), so the old prior quote is no longer the card prior; the sentence still has a Position changed card against the new prior`
+                  ? `\`judge.primaryChangedId\` changed from ${oldJudgeId} to ${newJudgeId} (a different earlier sentence)`
                   : `\`judge.primaryChangedId\` changed from ${oldJudgeId} to null`,
               );
             }
@@ -2850,7 +2937,7 @@ async function main(): Promise<void> {
           lines.push(
             `  Old prior: "${oldEvent.card!.prior.text}" (${oldEvent.card!.prior.hearing}, ${oldEvent.card!.prior.date}, page ${oldEvent.card!.prior.page})`,
           );
-          lines.push(`  Removed by: ${reasons.join(" ")}`);
+          lines.push(`  Removed by: ${reasons.join("; ")}`);
         }
       }
       lines.push("");
@@ -2865,6 +2952,19 @@ async function main(): Promise<void> {
           );
           lines.push(
             `  Prior: "${e.card!.prior.text}" (${e.card!.prior.hearing}, ${e.card!.prior.date}, page ${e.card!.prior.page})`,
+          );
+        }
+      }
+      lines.push("");
+      lines.push("Position changed in both fresh runs but against a different prior:");
+      lines.push("");
+      if (priorMoved.length === 0) {
+        lines.push("- None.");
+      } else {
+        for (const e of priorMoved) {
+          const oldEvent = oldBySentence.get(e.sentenceId)!;
+          lines.push(
+            `- ${e.sentenceId}: old prior "${oldEvent.card!.prior.text}" (${oldEvent.card!.prior.sentenceId ?? "no id"}) to new prior "${e.card!.prior.text}" (${e.card!.prior.sentenceId ?? "no id"})`,
           );
         }
       }

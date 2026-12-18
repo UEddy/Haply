@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00478\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00945\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00181\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01446\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00474\",\"reason\":\"The current sentence repeats the same expectation as the 2021-02-23 statement; the other candidates concern different inflation-related subjects or conditional reactions.\",\"followUp\":\"On 2021-02-23 you said, \\\"Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels.\\\" You repeated that expectation today; what evidence would cause you to revise it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1529,
+    "completionTokens": 3879,
+    "totalTokens": 5408,
+    "cost": 0.006391875,
+    "finishReason": "stop"
+  }
+}

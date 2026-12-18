@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00931\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00510\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01043\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00930\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00937\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01181\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00931\",\"reason\":\"The current sentence echoes earlier statements that tools or applications should be available so entitled families can receive payments; the other candidates concern different subjects.\",\"followUp\":\"On 2021-12-01 you said, \\\"We made an application available on mobile devices that is in Spanish as well, to try to make sure that they receive the payments they are entitled to, but I would be glad to get back to you with more detail on this.\\\" What additional tools are you making available now to help entitled families access those payments easily?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2196,
+    "completionTokens": 4985,
+    "totalTokens": 7181,
+    "cost": 0.008235585,
+    "finishReason": "stop"
+  }
+}

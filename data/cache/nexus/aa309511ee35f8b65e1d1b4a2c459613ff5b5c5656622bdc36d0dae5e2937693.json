@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial regulation\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 422,
+    "completionTokens": 227,
+    "totalTokens": 649,
+    "cost": 0.00049875,
+    "finishReason": "stop"
+  }
+}

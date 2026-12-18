@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01073\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00160\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00642\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00700\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00690\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00700\",\"reason\":\"Powell’s current focus on the addressable demand-side part of inflation aligns with his earlier acknowledgment that the Fed lacks tools for supply-driven price pressures.\",\"followUp\":\"On 2022-03-02 you said, 'The Fed doesn’t really have the tools to address this.' How does that fit with your statement today that you are focused on the part of inflation you can address and that there is a job to do on demand?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1694,
+    "completionTokens": 3760,
+    "totalTokens": 5454,
+    "cost": 0.00627525,
+    "finishReason": "stop"
+  }
+}

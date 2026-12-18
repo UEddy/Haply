@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"housing market\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 515,
+    "completionTokens": 153,
+    "totalTokens": 668,
+    "cost": 0.000422625,
+    "finishReason": "stop"
+  }
+}

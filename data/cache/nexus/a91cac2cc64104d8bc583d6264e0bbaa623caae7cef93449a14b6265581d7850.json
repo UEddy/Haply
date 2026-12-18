@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01159\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00576\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00348\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00463\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00573\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00267\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00446\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00576\",\"reason\":\"The current sentence is consistent with earlier statements that pandemic-induced supply-chain and semiconductor shortages contributed to inflation; no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01 you said, \\\"That huge demand for goods has resulted in massive supply chain bottlenecks that have crippled our ports and our transportation system and caused a shortage of semiconductors that have led to huge increases in the price of new and used vehicles.\\\" How does that earlier account of semiconductor-driven vehicle price increases relate to your current statement that insufficient domestic semiconductor capacity is causing a significant piece of inflation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2109,
+    "completionTokens": 3197,
+    "totalTokens": 5306,
+    "cost": 0.00552831,
+    "finishReason": "stop"
+  }
+}

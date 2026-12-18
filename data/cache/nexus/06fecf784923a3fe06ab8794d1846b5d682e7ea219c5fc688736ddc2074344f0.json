@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00197\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00097\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00425\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00610\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00844\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00197\",\"reason\":\"Current sentence restates the Fed’s maximum-employment and price-stability mandate and adds banking/payment-system responsibilities, consistent with earlier mandate statements.\",\"followUp\":\"On 2021-03-24 you said, “The Fed’s response has been guided by our mandate to promote maximum employment and price stability for the American people, along with our responsibilities to promote the stability of the financial system.” Do you still characterize the Fed’s mandate that way, and how does that relate to your statement today that credit allocation is not the Fed’s job?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1789,
+    "completionTokens": 5316,
+    "totalTokens": 7105,
+    "cost": 0.008644875,
+    "finishReason": "stop"
+  }
+}

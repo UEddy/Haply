@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00477\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01414\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00821\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00494\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00472\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00377\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg47131-s00494\",\"primaryConsistentId\":\"CHRG-117hhrg46301-s00477\",\"reason\":\"The current statement aligns with the earlier same-features/different-degrees comparison but conflicts with the earlier claim that inflation was more pronounced in the U.S.\",\"followUp\":\"In your 2022-03-02 testimony, you said, 'We are seeing it more in the United States because our economy is stronger, but we are seeing it everywhere in the world.' Today you say the levels are similar but composition differs—which characterization do you stand by?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1946,
+    "completionTokens": 7824,
+    "totalTokens": 9770,
+    "cost": 0.012428999999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00170\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00980\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00516\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00864\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00425\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00980\",\"reason\":\"The current sentence endorses transportation and housing among the major price-increase factors, consistent with Powell's earlier statement that transportation is a big issue; no earlier statement is contradicted.\",\"followUp\":\"On 2021-09-28 you said, \\\"So transportation is a big issue.\\\" Today you agreed transportation issues are among the major factors driving price increases; how do you weigh transportation bottlenecks against the other factors you listed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1943,
+    "completionTokens": 5656,
+    "totalTokens": 7599,
+    "cost": 0.009212625,
+    "finishReason": "stop"
+  }
+}

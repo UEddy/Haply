@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00140\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00313\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00265\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00239\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00317\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00348\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00129\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00463\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00463\",\"primaryConsistentId\":null,\"reason\":\"The only prior statement on inflation's trajectory said monthly rates were tapering, while the current sentence expects inflation to remain high.\",\"followUp\":\"On 2021-09-28, you said, \\\"But I think we are seeing monthly inflation rates taper off.\\\" Today you say you expect inflation to remain high; how do you reconcile those statements?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1766,
+    "completionTokens": 5299,
+    "totalTokens": 7065,
+    "cost": 0.008610749999999999,
+    "finishReason": "stop"
+  }
+}

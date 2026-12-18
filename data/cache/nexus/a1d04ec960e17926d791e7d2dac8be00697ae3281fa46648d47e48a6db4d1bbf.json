@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00313\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00520\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00204\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00548\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00355\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00420\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00302\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00985\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00313\",\"primaryConsistentId\":\"CHRG-117hhrg46301-s00204\",\"reason\":\"The current sentence reverses Powell's earlier expectation that fiscal support would not produce very large or persistent increases, while it aligns with his later acknowledgment that inflation has been persistent.\",\"followUp\":\"On 2021-02-23 you said, \\\"And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.\\\" Given your statement today that it now looks like that did result in very large increases and they have been persistent, what changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1808,
+    "completionTokens": 5397,
+    "totalTokens": 7205,
+    "cost": 0.0087735,
+    "finishReason": "stop"
+  }
+}

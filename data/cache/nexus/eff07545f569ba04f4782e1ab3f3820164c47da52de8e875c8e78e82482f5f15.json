@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00826\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01093\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01116\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00238\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01021\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00363\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00826\",\"reason\":\"The current sentence is consistent with Yellen’s earlier Treasury estimate that enhanced tax enforcement would generate substantial revenue; the other candidates are only loosely related or concern different subjects.\",\"followUp\":\"On 2021-12-01 you said, \\\"Our estimate, Treasury’s estimate, is it will generate $400 billion over 10 years.\\\" How does that estimate support your current statement that it would generate substantial revenue in an efficient and fair manner?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1752,
+    "completionTokens": 2753,
+    "totalTokens": 4505,
+    "cost": 0.0047291699999999996,
+    "finishReason": "stop"
+  }
+}

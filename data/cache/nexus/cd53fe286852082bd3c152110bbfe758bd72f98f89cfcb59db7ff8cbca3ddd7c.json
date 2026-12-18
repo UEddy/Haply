@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00064\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00303\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00955\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00552\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00681\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00311\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00379\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00552\",\"reason\":\"The current sentence echoes Yellen's earlier statements that child-care and childhood investments would promote labor-force participation, with no contradiction among the candidates.\",\"followUp\":\"On 2021-12-01 you said, \\\"It would promote higher labor force participation, and these investments in children would have a significant payoff, making them more successful and better-prepared to succeed in our economy.\\\" Does your current statement that child care and early childhood education investments would enable greater labor force participation reflect the same assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2094,
+    "completionTokens": 3771,
+    "totalTokens": 5865,
+    "cost": 0.00638001,
+    "finishReason": "stop"
+  }
+}

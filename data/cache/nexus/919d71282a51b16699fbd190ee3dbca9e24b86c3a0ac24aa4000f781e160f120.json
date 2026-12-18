@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00039\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00118\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00951\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00138\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00143\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00435\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00114\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00213\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00138\",\"primaryConsistentId\":\"s00118\",\"reason\":\"The current robust-recovery characterization aligns with earlier strong/on-track recovery statements but conflicts with the earlier 'fragile' characterization.\",\"followUp\":\"On 2021-09-28 you said, \\\"We are in the midst of a fragile but rapid recovery from the pandemic-induced recession.\\\" Today you describe a robust recovery over the past year and a half; which characterization do you stand by?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2193,
+    "completionTokens": 4281,
+    "totalTokens": 6474,
+    "cost": 0.007186545,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00897\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00244\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00599\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00368\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01017\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00598\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01199\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00597\",\"reason\":\"The current statement repeats Powell's earlier assessment that markets are functioning well, and no candidate conflicts with it.\",\"followUp\":\"On 2022-03-02 you said, \\\"I would say our markets have been functioning well.\\\" Do you still assess markets as functioning well today, and which markets are you watching most closely?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1800,
+    "completionTokens": 1641,
+    "totalTokens": 3441,
+    "cost": 0.0031364999999999995,
+    "finishReason": "stop"
+  }
+}

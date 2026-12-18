@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00985\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00358\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s01158\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00422\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00300\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00165\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00188\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s01177\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s01340\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00446\", \"relation\": \"consistent\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg47131-s01177\",\n  \"reason\": \"The current sentence restates Powell's earlier commitments to raise rates, shrink the balance sheet, align supply and demand, and return inflation to 2 percent; no earlier statement is contradicted.\",\n  \"followUp\": \"On 2022-03-02 you said, \\\"We are going to use our tools, we are going to raise interest rates, and we are going to shrink our balance sheet over the course of this year.\\\" Today you say you are focused on shrinking the balance sheet and raising rates; can you specify the pace and sequence of those actions?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1837,
+    "completionTokens": 4851,
+    "totalTokens": 6688,
+    "cost": 0.007965375,
+    "finishReason": "stop"
+  }
+}

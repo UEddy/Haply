@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg52157-s00940\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00555\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01130\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00212\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00686\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01223\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s01129\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00055\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg51633-s00967\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00936\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg52157-s00940\", \"reason\": \"Yellen's current claim that renewable investments will bring down household energy costs aligns with her earlier sworn statement that the President's program would not raise energy costs for typical families, while the other candidates address different subjects.\", \"followUp\": \"On 2021-09-28 you testified, \\\"I do not believe that the President’s program is going to lead to increases in the cost of energy for the typical family\\\" — given current energy prices, do you still stand by that statement, and how specifically will renewable investments bring down utility bills?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2119,
+    "completionTokens": 717,
+    "totalTokens": 2836,
+    "cost": 0.0061214,
+    "finishReason": "stop"
+  }
+}

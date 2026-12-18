@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00161\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00633\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00405\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00341\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00587\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00111\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00192\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00161\",\"reason\":\"The current remark echoes Powell's earlier general principle that expanding productive capacity can ease constraints, while the other candidates concern different supply-chain, energy, or bottleneck topics.\",\"followUp\":\"On 2022-03-02, you said, 'Over time, of course, anything that expands the productive capacity of the United States over time would, in principle, make greater potential output and a less constraining economy.' Does that same principle apply to refinery capacity today, and what effect would reducing the regulatory burden on refineries have in the short run?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1602,
+    "completionTokens": 3154,
+    "totalTokens": 4756,
+    "cost": 0.00533175,
+    "finishReason": "stop"
+  }
+}

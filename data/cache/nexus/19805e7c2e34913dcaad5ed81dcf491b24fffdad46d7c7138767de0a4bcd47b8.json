@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00512\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00929\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00465\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01124\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00515\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01045\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00213\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00929\",\"reason\":\"The current statement expresses pride in Treasury and IRS efforts to deliver the Child Tax Credit to non-filers, consistent with earlier statements about outreach and speeding delivery to non-filers; no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01, you said, “But we have been trying to speed the delivery, for example, of the child tax payments to individuals who didn’t file a return in either 2019 or 2020.” Can you describe what Treasury and the IRS did after that to ensure those non-filers actually received the credit?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2469,
+    "completionTokens": 4811,
+    "totalTokens": 7280,
+    "cost": 0.008142375,
+    "finishReason": "stop"
+  }
+}

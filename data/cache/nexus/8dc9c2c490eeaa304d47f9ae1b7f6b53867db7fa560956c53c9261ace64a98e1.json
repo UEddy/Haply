@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00476\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01013\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00844\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00476\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00110\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00169\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00355\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01013\",\"reason\":\"The current sentence reiterates that early-2021 inflation came from strong demand colliding with unanticipated supply constraints, matching earlier sworn descriptions; no candidate shows a walk-back.\",\"followUp\":\"On 2021-11-30 you said, “We saw high demand coming, we saw some higher inflation coming, but what really happened was this demand came and hit a kind of a hard constraint in the form of these supply constraints.” How does that earlier description of demand hitting supply constraints inform the pathways you now say could produce a soft landing?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2064,
+    "completionTokens": 3012,
+    "totalTokens": 5076,
+    "cost": 0.005292,
+    "finishReason": "stop"
+  }
+}

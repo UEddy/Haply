@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00936\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00933\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00937\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00940\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s01129\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s01131\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s01133\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": null,\n  \"reason\": \"The current remark concerns whether oil production is already profitable enough to need a higher tax credit, while the earlier statements concern clean electricity, energy costs, or fossil-fuel subsidy policy and do not make the same claim or conflict with it.\",\n  \"followUp\": \"\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1572,
+    "completionTokens": 4927,
+    "totalTokens": 6499,
+    "cost": 0.00798,
+    "finishReason": "stop"
+  }
+}

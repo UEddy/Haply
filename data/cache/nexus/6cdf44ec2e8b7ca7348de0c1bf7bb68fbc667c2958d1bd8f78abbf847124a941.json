@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00445\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00164\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01186\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00121\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00973\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01186\",\"reason\":\"The current neutral estimate and restrictive-policy intent align with Powell's March 2022 neutral-rate range, and no earlier statement is contradicted.\",\"followUp\":\"On 2022-03-02 you said, \\\"We talk about getting to a neutral rate, which would be somewhere between 2 and 2.5 percent.\\\" Today you estimate the longer-run neutral level around 2.5 percent; what evidence supports moving above that level into a modestly restrictive stance?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2036,
+    "completionTokens": 6481,
+    "totalTokens": 8517,
+    "cost": 0.010485,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"fairly small rate increases\",\"currentPhrase\":\"even more expeditiously than we had been\",\"reason\":\"The earlier line characterizes the rate increases as fairly small and gradual, while the current line calls for moving the policy rate up more expeditiously than before, revising the earlier characterization/pace.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 748,
+    "completionTokens": 797,
+    "totalTokens": 1545,
+    "cost": 0.0014759999999999999,
+    "finishReason": "stop"
+  }
+}

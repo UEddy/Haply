@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00367\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00135\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00479\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00563\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00739\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00848\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00143\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00143\",\"reason\":\"The current pay-for/deficit-reduction statement aligns with earlier statements that permanent spending should be paid for and that offsets reduce deficits; no earlier statement is contradicted.\",\"followUp\":\"On 2021-12-01 you said, \\\"In fact, the offsets in these bills mean they actually reduce annual deficits over time.\\\" Do you still maintain that those offsets will reduce annual deficits over time?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1906,
+    "completionTokens": 7593,
+    "totalTokens": 9499,
+    "cost": 0.01210425,
+    "finishReason": "stop"
+  }
+}

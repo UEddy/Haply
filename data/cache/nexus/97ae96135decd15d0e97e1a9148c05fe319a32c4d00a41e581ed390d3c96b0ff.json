@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00119\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00744\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01207\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00136\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00239\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00245\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00239\",\"reason\":\"The current sentence restates the earlier concern that a prolonged recession would scar Americans, most directly matching the 2021-12-01 statement.\",\"followUp\":\"On 2021-12-01 you said, \\\"We were very concerned that the most significant risk facing the American economy was a shortage of jobs and a prolonged downturn that would scar many people, particularly the most—\\\" Do you still stand by that characterization today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1920,
+    "completionTokens": 5920,
+    "totalTokens": 7840,
+    "cost": 0.0096,
+    "finishReason": "stop"
+  }
+}

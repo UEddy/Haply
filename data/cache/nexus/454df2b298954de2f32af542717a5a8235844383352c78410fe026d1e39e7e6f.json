@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01199\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01205\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01199\",\"reason\":\"The current sentence is consistent with earlier statements that financial conditions had already tightened and that anticipated rate increases were reflected in financial conditions; no candidate conflicts.\",\"followUp\":\"On 2022-03-02, you said, \\\"Financial positions have already tightened.\\\" How does that earlier assessment compare with your statement today that financial conditions have been tightening since last fall and have now tightened significantly?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1772,
+    "completionTokens": 2674,
+    "totalTokens": 4446,
+    "cost": 0.0046659449999999995,
+    "finishReason": "stop"
+  }
+}

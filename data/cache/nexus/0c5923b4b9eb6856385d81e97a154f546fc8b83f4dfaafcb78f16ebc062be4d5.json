@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00412\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00954\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00849\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00070\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00899\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01074\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00899\",\"reason\":\"The current sentence restates budget priorities and tax fairness, matching earlier tax-fairness statements; no earlier statement is contradicted.\",\"followUp\":\"On 2021-06-16 you said, 'We have proposed to change the tax laws to make them much fairer on all of these dimensions, and that is central to the tax proposals President Biden has put into this budget.' How does this budget continue to prioritize a fairer tax system?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1950,
+    "completionTokens": 5531,
+    "totalTokens": 7481,
+    "cost": 0.00902775,
+    "finishReason": "stop"
+  }
+}

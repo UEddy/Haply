@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00190\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00136\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00175\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00154\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00154\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01489\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00171\",\"reason\":\"The current statement is consistent with earlier expectations that higher rates would cool the housing market; the 2021 positive characterizations are ordinary updates rather than conflicts.\",\"followUp\":\"On 2022-03-02 you said, \\\"As I mentioned, higher interest rates do—housing is a very interest-sensitive sector, and higher interest rates, really interest rates that move back toward a more normal level should act to cool off the housing market over time.\\\" How much of the current softening in housing activity do you attribute to higher mortgage rates?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1955,
+    "completionTokens": 4043,
+    "totalTokens": 5998,
+    "cost": 0.006797625,
+    "finishReason": "stop"
+  }
+}

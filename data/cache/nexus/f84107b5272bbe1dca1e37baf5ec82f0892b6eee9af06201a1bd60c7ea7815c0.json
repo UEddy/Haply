@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01172\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00339\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01483\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00447\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01483\",\"reason\":\"Powell's current statement that higher rates should slow rapid housing-price increases matches his earlier sworn statements that higher rates should cool the housing market and moderate price increases; no candidate conflicts.\",\"followUp\":\"On 2022-03-02 you said, “And to the extent housing prices—we are not saying they will go down, but we are saying that the increases will be much smaller.” How will the Fed ensure that the current slowdown in rapid price increases does not turn into the price declines you said were not needed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2098,
+    "completionTokens": 4202,
+    "totalTokens": 6300,
+    "cost": 0.007033889999999999,
+    "finishReason": "stop"
+  }
+}

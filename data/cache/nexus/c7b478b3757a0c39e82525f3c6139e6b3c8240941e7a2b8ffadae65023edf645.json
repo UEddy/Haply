@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00719\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00416\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00169\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00290\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01401\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00290\",\"reason\":\"The current sentence restates a strong commitment to bring inflation down; the consistent candidates express the same commitment, while the others concern forecasts, expectations, supply conditions, or the broader dual mandate.\",\"followUp\":\"On 2022-03-02 you said, \\\"The Committee is committed to using our tools to bring it back down to levels of price stability, which is to say 2 percent inflation.\\\" Today you say you are moving expeditiously; what specific additional pace or tools are you using now to bring inflation back down?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1741,
+    "completionTokens": 6933,
+    "totalTokens": 8674,
+    "cost": 0.011052375,
+    "finishReason": "stop"
+  }
+}

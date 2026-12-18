@@ -12,7 +12,7 @@
   "fresh": false,
   "concurrency": 8,
   "speculate": false,
-  "generatedAt": "2026-12-18T05:59:06.543Z",
+  "generatedAt": "2026-12-18T10:41:24.263Z",
   "models": {
     "requested": "auto"
   },
@@ -16048,7 +16048,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 0,
+      "msTotal": 1,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -16246,8 +16246,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 5.865551000000778,
-      "gateMs": 0.8933319999996456,
+      "retrievalMs": 5.776733000006061,
+      "gateMs": 1.1660440000123344,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -16280,16 +16280,16 @@
         "followUp": "On 2021-03-24, you told this committee: \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 22
+        "msToCard": 27
       },
       "cardIndex": 0,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 22,
-      "msToCard": 22,
-      "msToCardWork": 22,
-      "residualMs": 15.241116999999576,
+      "msTotal": 27,
+      "msToCard": 27,
+      "msToCardWork": 27,
+      "residualMs": 20.057222999981605,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -16483,8 +16483,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.828357999999753,
-      "gateMs": 0.7244009999994887,
+      "retrievalMs": 3.2976589999743737,
+      "gateMs": 0.8860419999691658,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -16517,16 +16517,16 @@
         "followUp": "On 2021-03-24 you said, \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" How do you assess that hole now given the Delta variant?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 23
+        "msToCard": 28
       },
       "cardIndex": 1,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 23,
-      "msToCard": 23,
-      "msToCardWork": 23,
-      "residualMs": 19.44724100000076,
+      "msTotal": 28,
+      "msToCard": 28,
+      "msToCardWork": 28,
+      "residualMs": 23.81629900005646,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -16720,8 +16720,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.6672429999998712,
-      "gateMs": 0.7088449999992008,
+      "retrievalMs": 3.145286000042688,
+      "gateMs": 0.8413189999992028,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -16754,16 +16754,16 @@
         "followUp": "On 2021-03-24, you said, 'In fact, I think we may see a return to full employment next year.' Do you still expect a return to full employment next year?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 24
+        "msToCard": 29
       },
       "cardIndex": 2,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 24,
-      "msToCard": 24,
-      "msToCardWork": 24,
-      "residualMs": 20.623912000000928,
+      "msTotal": 29,
+      "msToCard": 29,
+      "msToCardWork": 29,
+      "residualMs": 25.01339499995811,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -16964,7 +16964,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5968889999994644,
+      "retrievalMs": 3.0377860000007786,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -16983,7 +16983,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 24,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17179,7 +17179,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.591261999999915,
+      "retrievalMs": 3.1144879999919794,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -17198,7 +17198,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 24,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17398,7 +17398,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.910939999999755,
+      "retrievalMs": 5.6424129999941215,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -17417,7 +17417,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 24,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17472,7 +17472,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 21,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17724,7 +17724,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5872260000005554,
+      "retrievalMs": 3.1533199999830686,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -17743,7 +17743,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17798,7 +17798,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -17853,7 +17853,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -18046,8 +18046,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.6022490000004836,
-      "gateMs": 1.2045439999992595,
+      "retrievalMs": 3.1526190000004135,
+      "gateMs": 1.5516130000469275,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -18080,16 +18080,16 @@
         "followUp": "On 2021-06-16, you said, \"We have worked very hard with the IRS to begin monthly payments to eligible families, starting July 15th.\" Can you update the committee on how those monthly payments are reaching eligible families and what impact you are seeing?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 18
       },
       "cardIndex": 3,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.193207000000257,
+      "msTotal": 18,
+      "msToCard": 18,
+      "msToCardWork": 18,
+      "residualMs": 13.295767999952659,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -18141,7 +18141,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -18196,7 +18196,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -18392,7 +18392,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.597475000000486,
+      "retrievalMs": 3.166205000015907,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -18411,7 +18411,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 18,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -18611,8 +18611,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.2772869999998875,
-      "gateMs": 0.7507130000003599,
+      "retrievalMs": 5.163448999985121,
+      "gateMs": 0.977943999983836,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -18645,16 +18645,16 @@
         "followUp": "On 2021-03-24, you said, \"There are so many more relief programs, including one that will provide $350 billion in aid to State and local governments.\" Can you explain how those dollars are now helping local governments get up and running?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 11
+        "msToCard": 15
       },
       "cardIndex": 4,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 11,
-      "msToCard": 11,
-      "msToCardWork": 11,
-      "residualMs": 6.971999999999753,
+      "msTotal": 15,
+      "msToCard": 15,
+      "msToCardWork": 15,
+      "residualMs": 8.858607000031043,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -18848,8 +18848,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.533735999999408,
-      "gateMs": 1.2244369999998526,
+      "retrievalMs": 3.0997199999983422,
+      "gateMs": 1.0806960000190884,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -18882,16 +18882,16 @@
         "followUp": "On 2021-03-24, you said, \"There are so many more relief programs, including one that will provide $350 billion in aid to State and local governments.\" How are you ensuring states and localities can rely on that relief money now instead of making painful budget cuts?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 19
       },
       "cardIndex": 5,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.24182700000074,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.81958399998257,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -19085,8 +19085,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.590803000000051,
-      "gateMs": 0.7329939999999624,
+      "retrievalMs": 3.0745139999780804,
+      "gateMs": 0.8948289999971166,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -19119,16 +19119,16 @@
         "followUp": "On 2021-03-24, you said, “Congress intended for there to be a lot of flexibility in how States and localities can use those funds, and we will certainly try to make sure that they are distributed as Congress intended and that the flexibility is there, although we also want to make sure that there—you know, we have requirements to make sure the money is used responsibly in accordance with Congress’ direction.” Do you still maintain that Congress intended substantial flexibility in how states and localities use these funds?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 20
       },
       "cardIndex": 6,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.676202999999987,
+      "msTotal": 20,
+      "msToCard": 20,
+      "msToCardWork": 20,
+      "residualMs": 16.030657000024803,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -19321,7 +19321,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.6732819999997446,
+      "retrievalMs": 4.820259000000078,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -19340,7 +19340,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 19,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -19537,8 +19537,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.804247000000032,
-      "gateMs": 0.7095449999997072,
+      "retrievalMs": 3.0621599999722093,
+      "gateMs": 0.8748909999849275,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -19571,16 +19571,16 @@
         "followUp": "On 2021-03-24, you said, \"There is a good deal of flexibility within the law on how the funds can be used.\" Can you specify how that flexibility is paying off now with the spread of the Delta variant and which communities have used it?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 24
       },
       "cardIndex": 7,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.48620800000026,
+      "msTotal": 24,
+      "msToCard": 24,
+      "msToCardWork": 24,
+      "residualMs": 20.062949000042863,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -19632,7 +19632,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -19826,8 +19826,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.552389999999832,
-      "gateMs": 0.7455490000002101,
+      "retrievalMs": 3.0421339999884367,
+      "gateMs": 0.9071119999862276,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -19860,16 +19860,16 @@
         "followUp": "On 2021-03-24 you said, \"We are working on it 24/7 to get it out as rapidly as we possibly can.\" What specific actions is Treasury taking now to expedite the relief dollars that are not yet out the door?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 19
       },
       "cardIndex": 8,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.702060999999958,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 15.050754000025336,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -19921,7 +19921,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -20174,7 +20174,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5623279999999795,
+      "retrievalMs": 3.0444469999638386,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -20193,7 +20193,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 15,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -20248,7 +20248,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -20445,7 +20445,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.517439999999624,
+      "retrievalMs": 4.678835999977309,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -20464,7 +20464,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 15,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -20664,8 +20664,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.6152519999996002,
-      "gateMs": 0.7620029999998224,
+      "retrievalMs": 3.1658640000387095,
+      "gateMs": 1.0818570000119507,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -20698,16 +20698,16 @@
         "followUp": "On 2021-03-24, you said, 'We are cutting through the red tape for them, while still taking reasonable steps to prevent fraud and abuse.' What specific state and local barriers remain, and what is Treasury doing to ensure those barriers are removed?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 18
+        "msToCard": 24
       },
       "cardIndex": 9,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 18,
-      "msToCard": 18,
-      "msToCardWork": 18,
-      "residualMs": 14.622745000000577,
+      "msTotal": 24,
+      "msToCard": 24,
+      "msToCardWork": 24,
+      "residualMs": 19.75227899994934,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -20759,7 +20759,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -20956,7 +20956,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.868674000000283,
+      "retrievalMs": 3.1404660000116564,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -20975,7 +20975,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 15,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -21175,7 +21175,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4930870000007417,
+      "retrievalMs": 3.0769580000196584,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -21194,7 +21194,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 15,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -21393,7 +21393,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.548182999999881,
+      "retrievalMs": 3.0739419999881648,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -21412,7 +21412,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 23,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -21610,7 +21610,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.440327999999681,
+      "retrievalMs": 4.817765000043437,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -21629,7 +21629,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 17,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -21831,7 +21831,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5352849999999307,
+      "retrievalMs": 3.1443940000026487,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -21850,7 +21850,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 17,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -22047,7 +22047,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.9166290000002846,
+      "retrievalMs": 3.179169000010006,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -22066,7 +22066,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 17,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -22269,7 +22269,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4734989999997197,
+      "retrievalMs": 3.0501379999914207,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -22288,7 +22288,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -22343,7 +22343,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -22545,7 +22545,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.473092000000179,
+      "retrievalMs": 3.1293160000350326,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -22564,7 +22564,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -22815,7 +22815,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4646270000002914,
+      "retrievalMs": 5.078459999989718,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -22834,7 +22834,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -23032,7 +23032,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4778699999997116,
+      "retrievalMs": 3.1995670000324026,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -23051,7 +23051,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -23259,7 +23259,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.9557800000002317,
+      "retrievalMs": 3.1858009999850765,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -23278,7 +23278,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -23478,7 +23478,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.495159000000058,
+      "retrievalMs": 3.0638339999713935,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -23497,7 +23497,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -23695,7 +23695,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.400242000000617,
+      "retrievalMs": 3.091766000026837,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -23714,7 +23714,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -23909,7 +23909,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.67971899999975,
+      "retrievalMs": 5.106874000048265,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -23928,7 +23928,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 20,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24129,7 +24129,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.740057999999408,
+      "retrievalMs": 3.25067300000228,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -24148,7 +24148,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 16,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24348,7 +24348,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.165129999999408,
+      "retrievalMs": 3.104479999979958,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -24367,7 +24367,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 16,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24561,7 +24561,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.484121999999843,
+      "retrievalMs": 3.2162780000362545,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -24580,7 +24580,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 19,
+      "msTotal": 26,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24711,7 +24711,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.498884000000544,
+      "retrievalMs": 5.115279000019655,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -24730,7 +24730,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24785,7 +24785,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -24985,7 +24985,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4607319999995525,
+      "retrievalMs": 3.1228140000021085,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -25004,7 +25004,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -25166,7 +25166,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.3798139999998966,
+      "retrievalMs": 2.9601699999766424,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -25185,7 +25185,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 23,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -25347,7 +25347,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4420829999999114,
+      "retrievalMs": 3.556592000008095,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -25366,7 +25366,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -25560,8 +25560,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.835920000000442,
-      "gateMs": 1.0997209999995903,
+      "retrievalMs": 3.107365000003483,
+      "gateMs": 2.2511279999744147,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -25594,16 +25594,16 @@
         "followUp": "On 2021-06-16 you said, \"Anything that affects U.S. tax law must be enacted by the U.S. Congress.\" Which specific congressional implementation paths do you believe are available for Pillar One, and is Senate treaty ratification one of them?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 10
+        "msToCard": 13
       },
       "cardIndex": 10,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 10,
-      "msToCard": 10,
-      "msToCardWork": 10,
-      "residualMs": 6.064358999999968,
+      "msTotal": 13,
+      "msToCard": 13,
+      "msToCardWork": 13,
+      "residualMs": 7.641507000022102,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -25655,7 +25655,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -25904,7 +25904,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4190630000002784,
+      "retrievalMs": 6.94853900000453,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -25923,7 +25923,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 17,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26118,7 +26118,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4210739999998623,
+      "retrievalMs": 4.081651999964379,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -26137,7 +26137,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26192,7 +26192,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26247,7 +26247,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26302,7 +26302,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26494,7 +26494,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4456529999997656,
+      "retrievalMs": 3.033847999991849,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -26513,7 +26513,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26705,7 +26705,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.454367000000275,
+      "retrievalMs": 3.0086009999504313,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -26724,7 +26724,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26915,7 +26915,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.764686000000438,
+      "retrievalMs": 3.029660000000149,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -26934,7 +26934,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 18,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -26989,7 +26989,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -27184,8 +27184,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.447360999999546,
-      "gateMs": 0.7731169999997292,
+      "retrievalMs": 5.029819999996107,
+      "gateMs": 1.084391999989748,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -27218,16 +27218,16 @@
         "followUp": "On 2021-03-24 you said, 'There is a good deal of flexibility within the law on how the funds can be used.' Can you specify which variety of needs the State and local fiscal relief funds are now serving and how Treasury is tracking that?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 17
       },
       "cardIndex": 11,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.779522000000725,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 10.885788000014145,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -27422,7 +27422,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.432554999999411,
+      "retrievalMs": 3.004694000002928,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -27441,7 +27441,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 16,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -27641,7 +27641,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.431814999999915,
+      "retrievalMs": 3.0096020000055432,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -27660,7 +27660,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 13,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -27715,7 +27715,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -27916,7 +27916,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.9883040000004257,
+      "retrievalMs": 5.047924000013154,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -27935,7 +27935,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28131,8 +28131,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.526170999999522,
-      "gateMs": 1.0880079999997179,
+      "retrievalMs": 3.0984389999648556,
+      "gateMs": 1.4574390000198036,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -28165,16 +28165,16 @@
         "followUp": "On 2021-06-16 you said, \"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\" Do you still support eliminating stepped-up basis?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 8
+        "msToCard": 12
       },
       "cardIndex": 12,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 8,
-      "msToCard": 8,
-      "msToCardWork": 8,
-      "residualMs": 4.38582100000076,
+      "msTotal": 12,
+      "msToCard": 12,
+      "msToCardWork": 12,
+      "residualMs": 7.444122000015341,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -28226,7 +28226,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28281,7 +28281,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28336,7 +28336,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28391,7 +28391,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 2,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28446,7 +28446,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 2,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -28644,8 +28644,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4698950000001787,
-      "gateMs": 0.997323999999935,
+      "retrievalMs": 3.1156499999924563,
+      "gateMs": 1.355076999985613,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -28678,16 +28678,16 @@
         "followUp": "On 2021-06-16, you said, \"And in the case of family farms and businesses, there would be no tax levied as long as it stays in the family.\" Can you explain how the substantial exemptions you mention today protect family farms and small businesses from the proposed stepped-up basis change?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 26
       },
       "cardIndex": 14,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.532780999999886,
+      "msTotal": 26,
+      "msToCard": 26,
+      "msToCardWork": 26,
+      "residualMs": 21.52927300002193,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -28880,8 +28880,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5684280000004946,
-      "gateMs": 1.0823850000006132,
+      "retrievalMs": 3.257223999942653,
+      "gateMs": 1.479879999998957,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -28914,16 +28914,16 @@
         "followUp": "On 2021-06-16, you said, \"Only if the farm were eventually sold would there be taxes.\" Does your current statement that an heir would inherit the original basis and pay taxes on eventual sale mean the same thing for all inherited assets, not just family farms?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 16
+        "msToCard": 21
       },
       "cardIndex": 13,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 16,
-      "msToCard": 16,
-      "msToCardWork": 16,
-      "residualMs": 12.349186999998892,
+      "msTotal": 21,
+      "msToCard": 21,
+      "msToCardWork": 21,
+      "residualMs": 16.26289600005839,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -29110,8 +29110,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4951959999998508,
-      "gateMs": 0.9788590000007389,
+      "retrievalMs": 3.093159000040032,
+      "gateMs": 1.2848460000241175,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -29144,16 +29144,16 @@
         "followUp": "On 2021-06-16, you testified: \"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 22
+        "msToCard": 30
       },
       "cardIndex": 15,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 22,
-      "msToCard": 22,
-      "msToCardWork": 22,
-      "residualMs": 18.52594499999941,
+      "msTotal": 30,
+      "msToCard": 30,
+      "msToCardWork": 30,
+      "residualMs": 25.62199499993585,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -29348,7 +29348,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4920279999996637,
+      "retrievalMs": 4.799791000026744,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -29367,7 +29367,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 25,
+      "msTotal": 35,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -29560,7 +29560,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8982169999999314,
+      "retrievalMs": 3.172696999972686,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -29579,7 +29579,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 25,
+      "msTotal": 35,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -29775,7 +29775,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4454429999996137,
+      "retrievalMs": 3.0624320000060834,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -29794,7 +29794,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 22,
+      "msTotal": 31,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -29989,7 +29989,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4533689999998387,
+      "retrievalMs": 3.0397789999842644,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -30008,7 +30008,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 20,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -30177,7 +30177,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.462195000000065,
+      "retrievalMs": 4.792788999970071,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -30196,7 +30196,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 20,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -30397,8 +30397,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8188019999997778,
-      "gateMs": 0.7582170000005135,
+      "retrievalMs": 3.1267809999990277,
+      "gateMs": 1.107094999984838,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -30431,16 +30431,16 @@
         "followUp": "On 2021-03-24 you said, \"Well, if a country has too much debt, it may drive up interest rates, and in the process of doing that, it can crowd out other forms of productive investment in the economy, capital investment, housing, or other interest-sensitive sectors.\" How does that interest-rate mechanism apply to the mortgage, auto, and credit-card payments you just described?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 19
       },
       "cardIndex": 16,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.422980999999709,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.766124000016134,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -30635,7 +30635,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.427005999999892,
+      "retrievalMs": 3.0059459999902174,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -30654,7 +30654,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -30853,7 +30853,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4167120000001887,
+      "retrievalMs": 2.981499999994412,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -30872,7 +30872,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 23,
+      "msTotal": 30,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -31071,8 +31071,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5244379999994635,
-      "gateMs": 0.7150060000003577,
+      "retrievalMs": 3.1038379999808967,
+      "gateMs": 1.0569110000506043,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -31105,16 +31105,16 @@
         "followUp": "On 2021-03-24 you said, \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" Do you still hold that view now that you describe the country as on the road to recovery and warn that a debt-limit crisis would be a self-inflicted wound?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 23
+        "msToCard": 30
       },
       "cardIndex": 17,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 23,
-      "msToCard": 23,
-      "msToCardWork": 23,
-      "residualMs": 19.76055600000018,
+      "msTotal": 30,
+      "msToCard": 30,
+      "msToCardWork": 30,
+      "residualMs": 25.8392509999685,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -31192,7 +31192,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.462689999999384,
+      "retrievalMs": 4.937147999997251,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -31211,7 +31211,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 23,
+      "msTotal": 30,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -31292,7 +31292,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4127379999999903,
+      "retrievalMs": 3.0236390000209212,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -31311,7 +31311,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 20,
+      "msTotal": 27,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -31496,7 +31496,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.7896319999999832,
+      "retrievalMs": 3.1545920000062324,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -31515,7 +31515,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 18,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -31709,7 +31709,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4659529999998995,
+      "retrievalMs": 3.042072999989614,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -31728,7 +31728,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 18,
+      "msTotal": 23,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -31925,8 +31925,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.467381000000387,
-      "gateMs": 0.9767000000001644,
+      "retrievalMs": 4.859281999990344,
+      "gateMs": 1.5185319999582134,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -31959,16 +31959,16 @@
         "followUp": "On 2021-06-16, you testified: \"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 17
       },
       "cardIndex": 18,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.555918999999449,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 10.622186000051443,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -32166,8 +32166,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.282885000000533,
-      "gateMs": 0.9290479999999661,
+      "retrievalMs": 3.073361000046134,
+      "gateMs": 1.2111089999671094,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -32200,16 +32200,16 @@
         "followUp": "On 2021-06-16, you testified: \"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 18
       },
       "cardIndex": 19,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 8.7880669999995,
+      "msTotal": 18,
+      "msToCard": 18,
+      "msToCardWork": 18,
+      "residualMs": 13.715529999986757,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -32402,8 +32402,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8112120000005234,
-      "gateMs": 0.9485670000003665,
+      "retrievalMs": 3.0457489999826066,
+      "gateMs": 1.4892669999971986,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -32436,16 +32436,16 @@
         "followUp": "On 2021-06-16 you said, \"I believe our economy is on track to get back to a more normal operation, and that inflation will decline over time.\" Given that you now say monthly inflation rates are tapering off, what is your current expectation for when inflation will decline?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 28
       },
       "cardIndex": 20,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.24022099999911,
+      "msTotal": 28,
+      "msToCard": 28,
+      "msToCardWork": 28,
+      "residualMs": 23.464984000020195,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -32644,7 +32644,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.42817500000001,
+      "retrievalMs": 3.0617099999799393,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -32663,7 +32663,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 19,
+      "msTotal": 28,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -32871,7 +32871,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4408919999996215,
+      "retrievalMs": 3.1873440000345,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -32890,7 +32890,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 21,
+      "msTotal": 29,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33087,8 +33087,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4348089999994045,
-      "gateMs": 1.2480859999996028,
+      "retrievalMs": 4.921637999999803,
+      "gateMs": 1.2344230000162497,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -33121,16 +33121,16 @@
         "followUp": "On 2021-06-16, you said, \"But there are also bottlenecks, and clearly firms are having difficulty hiring workers.\" How do those bottlenecks compare with the supply bottlenecks you are describing now?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 21
       },
       "cardIndex": 21,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.317105000000993,
+      "msTotal": 21,
+      "msToCard": 21,
+      "msToCardWork": 21,
+      "residualMs": 14.843938999983948,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -33182,7 +33182,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 18,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33237,7 +33237,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 17,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33489,7 +33489,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4008539999995264,
+      "retrievalMs": 3.04237399995327,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -33508,7 +33508,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33563,7 +33563,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 5,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33618,7 +33618,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33818,7 +33818,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.467066000000159,
+      "retrievalMs": 3.0973160000285134,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -33837,7 +33837,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33892,7 +33892,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -33936,7 +33936,7 @@
       "escalated": false,
       "judge": null,
       "check": null,
-      "retrievalMs": 0.007993000000169559,
+      "retrievalMs": 0.020798999990802258,
       "gateMs": null,
       "speculativeChecks": null,
       "outcome": "no_prior_statement",
@@ -33947,7 +33947,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 2,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34002,7 +34002,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 2,
+      "msTotal": 3,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34057,7 +34057,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 2,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34112,7 +34112,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 0,
+      "msTotal": 1,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34311,7 +34311,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4097949999995762,
+      "retrievalMs": 6.9883130000089295,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -34330,7 +34330,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34385,7 +34385,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34440,7 +34440,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34484,7 +34484,7 @@
       "escalated": false,
       "judge": null,
       "check": null,
-      "retrievalMs": 0.007254000000102678,
+      "retrievalMs": 0.022391000005882233,
       "gateMs": null,
       "speculativeChecks": null,
       "outcome": "no_prior_statement",
@@ -34495,7 +34495,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34539,7 +34539,7 @@
       "escalated": false,
       "judge": null,
       "check": null,
-      "retrievalMs": 0.00501799999983632,
+      "retrievalMs": 0.008005000010598451,
       "gateMs": null,
       "speculativeChecks": null,
       "outcome": "no_prior_statement",
@@ -34550,7 +34550,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 0,
+      "msTotal": 1,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34746,7 +34746,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4102120000006835,
+      "retrievalMs": 3.147339000017382,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -34765,7 +34765,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 11,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -34995,7 +34995,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4316119999994044,
+      "retrievalMs": 3.08213799999794,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -35014,7 +35014,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -35209,7 +35209,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.776861000000281,
+      "retrievalMs": 3.066869999980554,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -35228,7 +35228,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -35283,7 +35283,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -35483,7 +35483,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.474850999999944,
+      "retrievalMs": 3.046552000043448,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -35502,7 +35502,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -35754,8 +35754,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.46263799999997,
-      "gateMs": 0.9428090000001248,
+      "retrievalMs": 3.058143000002019,
+      "gateMs": 1.3988590000080876,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -35788,16 +35788,16 @@
         "followUp": "You said on 2021-06-16: \"President Biden feels that it is crucial that we have a tax system that is fair, and one where we enforce tax laws so that individuals and corporations pay what they owe.\" How does Treasury's high priority translate into closing the tax gap?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 17
+        "msToCard": 22
       },
       "cardIndex": 23,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 17,
-      "msToCard": 17,
-      "msToCardWork": 17,
-      "residualMs": 13.594552999999905,
+      "msTotal": 22,
+      "msToCard": 22,
+      "msToCardWork": 22,
+      "residualMs": 17.542997999989893,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -35956,8 +35956,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.494416999999885,
-      "gateMs": 0.7569149999999354,
+      "retrievalMs": 5.252665999985766,
+      "gateMs": 1.1024759999709204,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -35990,16 +35990,16 @@
         "followUp": "On 2021-03-24 you said, 'Yes, and I am very focused on pursuing diversity and hiring to make sure that we do have diversity in the economics team at Treasury and throughout Treasury.' How does that commitment apply to political appointments and Latino recruitment at Treasury?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 17
       },
       "cardIndex": 22,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.74866800000018,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 10.644858000043314,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -36158,8 +36158,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8012360000002445,
-      "gateMs": 0.9130000000004657,
+      "retrievalMs": 3.135137000004761,
+      "gateMs": 1.1744000000180677,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -36192,16 +36192,16 @@
         "followUp": "On 2021-06-16 you said, \"I have met with our OMWI officer, and diversity and inclusion in our contracting and in hiring is a very high priority.\" Can you provide the specific numbers and timeline for the three Latino offers and how they change Treasury's hiring numbers?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 14
+        "msToCard": 19
       },
       "cardIndex": 24,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 14,
-      "msToCard": 14,
-      "msToCardWork": 14,
-      "residualMs": 10.28576399999929,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.690462999977171,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -36360,8 +36360,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8939730000001873,
-      "gateMs": 0.6942330000001675,
+      "retrievalMs": 3.0941100000054576,
+      "gateMs": 3.1153599999961443,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -36394,16 +36394,16 @@
         "followUp": "On 2021-03-24 you said, \"Yes, and I am very focused on pursuing diversity and hiring to make sure that we do have diversity in the economics team at Treasury and throughout Treasury.\" How are you tracking demographic composition and progress in hiring across the Department now?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 17
       },
       "cardIndex": 25,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.411793999999645,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 10.790529999998398,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -36455,7 +36455,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 11,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -36510,7 +36510,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -36764,7 +36764,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.468254999999772,
+      "retrievalMs": 3.194457000005059,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -36783,7 +36783,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -36838,7 +36838,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -36893,7 +36893,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -36948,7 +36948,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -37142,8 +37142,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.49870699999974,
-      "gateMs": 0.9544799999994211,
+      "retrievalMs": 3.1349669999908656,
+      "gateMs": 1.4764929999946617,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -37176,16 +37176,16 @@
         "followUp": "On 2021-06-16 you said, \"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\" Today you described the tax gap as estimated at $7 trillion; is that the same estimate, or has it been revised?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 15
       },
       "cardIndex": 26,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.546813000000839,
+      "msTotal": 15,
+      "msToCard": 15,
+      "msToCardWork": 15,
+      "residualMs": 10.388540000014473,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -37377,8 +37377,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.767203000000336,
-      "gateMs": 0.9425999999994019,
+      "retrievalMs": 3.1442929999902844,
+      "gateMs": 1.4347859999979846,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -37411,16 +37411,16 @@
         "followUp": "On 2021-06-16 you said, \"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\" How does that revenue loss compare with the $7 trillion tax gap you described today?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 16
+        "msToCard": 22
       },
       "cardIndex": 27,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 16,
-      "msToCard": 16,
-      "msToCardWork": 16,
-      "residualMs": 12.290197000000262,
+      "msTotal": 22,
+      "msToCard": 22,
+      "msToCardWork": 22,
+      "residualMs": 17.42092100001173,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -37611,8 +37611,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.885773999999401,
-      "gateMs": 0.934106000000611,
+      "retrievalMs": 3.122392999997828,
+      "gateMs": 1.3506790000246838,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -37645,16 +37645,16 @@
         "followUp": "On 2021-06-16 you said, “We have proposed an increase in mandatory spending because the IRS really does not have the kind of budget certainty that it needs to undertake long-term programs of modernization of their technology, and hiring and training and retaining the qualified cadre of staff that are needed to improve their audit performance, and trying to close the tax gap.” Given your statement today that the tax gap partly exists because the IRS has been deprived of revenue to hire auditors, how would the proposed mandatory spending address that hiring shortfall while using the information the IRS already has?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 20
+        "msToCard": 27
       },
       "cardIndex": 28,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 20,
-      "msToCard": 20,
-      "msToCardWork": 20,
-      "residualMs": 16.180119999999988,
+      "msTotal": 27,
+      "msToCard": 27,
+      "msToCardWork": 27,
+      "residualMs": 22.526927999977488,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -37706,7 +37706,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -37761,7 +37761,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -37958,8 +37958,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.543761999999333,
-      "gateMs": 1.253085999999712,
+      "retrievalMs": 5.41336600005161,
+      "gateMs": 1.3493069999967702,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -37992,16 +37992,16 @@
         "followUp": "On 2021-06-16 you said, \"The tax gap really reflects shortfalls in reporting by high-income individuals and by companies.\" How do the opaque income sources from partnerships and businesses you describe now fit within that earlier characterization?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 25
       },
       "cardIndex": 29,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.203152000000955,
+      "msTotal": 25,
+      "msToCard": 25,
+      "msToCardWork": 25,
+      "residualMs": 18.23732699995162,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -38196,8 +38196,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4601339999999254,
-      "gateMs": 0.9487770000005185,
+      "retrievalMs": 3.0851430000038818,
+      "gateMs": 1.2277699999976903,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -38230,16 +38230,16 @@
         "followUp": "On 2021-06-16 you said, \"Having the IRS collect just a few additional pieces of information that will be simple for financial institutions to provide will help the IRS target their audits on the individuals who are not paying their fair share and who lead honest taxpayers—who earn mainly wage income that is accurately reported to the IRS—lead them to feel that they are not getting fair treatment because high-income individuals and companies, either because of our tax laws or because they do not accurately report their income, are able to evade their responsibilities.\" Today you said additional information would help to. Could you complete that thought and specify what it would help the IRS do?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 17
+        "msToCard": 23
       },
       "cardIndex": 30,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 17,
-      "msToCard": 17,
-      "msToCardWork": 17,
-      "residualMs": 13.591088999999556,
+      "msTotal": 23,
+      "msToCard": 23,
+      "msToCardWork": 23,
+      "residualMs": 18.687086999998428,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -38432,7 +38432,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4926839999998265,
+      "retrievalMs": 3.1157399999792688,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -38451,7 +38451,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -38506,7 +38506,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -38726,7 +38726,7 @@
         "costAll": 0,
         "retryWaitMs": 0
       },
-      "retrievalMs": 2.425973999999769,
+      "retrievalMs": 5.21605400001863,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -38745,7 +38745,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 23,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -38800,7 +38800,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -39018,7 +39018,7 @@
         "costAll": 0,
         "retryWaitMs": 0
       },
-      "retrievalMs": 2.380403999999544,
+      "retrievalMs": 3.041242000006605,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -39037,7 +39037,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 20,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -39235,8 +39235,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4607420000002094,
-      "gateMs": 0.7393540000002758,
+      "retrievalMs": 3.099038999993354,
+      "gateMs": 1.105401000007987,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -39269,16 +39269,16 @@
         "followUp": "On 2021-03-24 you said, 'It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?' How will the resources you are trying to add now make that handling more expeditious?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 11
+        "msToCard": 16
       },
       "cardIndex": 31,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 11,
-      "msToCard": 11,
-      "msToCardWork": 11,
-      "residualMs": 7.799903999999515,
+      "msTotal": 16,
+      "msToCard": 16,
+      "msToCardWork": 16,
+      "residualMs": 11.795559999998659,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -39319,7 +39319,7 @@
       "escalated": false,
       "judge": null,
       "check": null,
-      "retrievalMs": 0.007301000000552449,
+      "retrievalMs": 0.01600000000325963,
       "gateMs": null,
       "speculativeChecks": null,
       "outcome": "no_prior_statement",
@@ -39330,7 +39330,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -39385,7 +39385,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -39440,7 +39440,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 4,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -39703,8 +39703,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4598860000005516,
-      "gateMs": 0.7191609999999855,
+      "retrievalMs": 3.0892410000087693,
+      "gateMs": 3.199416999996174,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -39737,16 +39737,16 @@
         "followUp": "On 2021-03-24, you said, 'And most economists and observers believe that interest rates have been trending down in developed countries now for several decades, but that trend predates the financial crisis, and is likely to continue.' Do you still expect that long-term decline in interest rates to continue?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 8
+        "msToCard": 11
       },
       "cardIndex": 32,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 8,
-      "msToCard": 8,
-      "msToCardWork": 8,
-      "residualMs": 4.820952999999463,
+      "msTotal": 11,
+      "msToCard": 11,
+      "msToCardWork": 11,
+      "residualMs": 4.7113419999950565,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -39942,8 +39942,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.828599000000395,
-      "gateMs": 0.7211680000000342,
+      "retrievalMs": 3.1005020000156946,
+      "gateMs": 1.0641040000482462,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -39976,16 +39976,16 @@
         "followUp": "On 2021-03-24 you said, \"And so I think that is a more meaningful metric of the burden of the debt on society and on the Federal finances.\" Is the real net interest cost you now call a better measure of fiscal sustainability the same metric you had in mind then?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 18
       },
       "cardIndex": 33,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.450232999999571,
+      "msTotal": 18,
+      "msToCard": 18,
+      "msToCardWork": 18,
+      "residualMs": 13.83539399993606,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -40037,7 +40037,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -40092,7 +40092,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -40290,8 +40290,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.517550999999912,
-      "gateMs": 0.9601540000003297,
+      "retrievalMs": 3.203693999967072,
+      "gateMs": 1.4288550000055693,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -40324,16 +40324,16 @@
         "followUp": "On 2021-06-16 you said, \"Over the next decade, the real interest cost on the debt is projected to be either negative or just barely positive.\" How does that projection account for 10-year Treasury yields reverting to more normal levels?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 19
       },
       "cardIndex": 34,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.522294999999758,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.367451000027359,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -40528,8 +40528,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.462939999999435,
-      "gateMs": 0.7000879999995959,
+      "retrievalMs": 3.111192000040319,
+      "gateMs": 0.978503999998793,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -40562,16 +40562,16 @@
         "followUp": "On 2021-03-24, you said, \"In fact, interest payments on that debt relative to GDP have not gone up at all.\" Today you say the Biden administration's plans keep that under 1 percent of GDP. Can you explain how those statements fit together?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 14
+        "msToCard": 20
       },
       "cardIndex": 35,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 14,
-      "msToCard": 14,
-      "msToCardWork": 14,
-      "residualMs": 10.83697200000097,
+      "msTotal": 20,
+      "msToCard": 20,
+      "msToCardWork": 20,
+      "residualMs": 15.910303999960888,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -40770,8 +40770,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4701480000003357,
-      "gateMs": 0.7160920000005717,
+      "retrievalMs": 3.1253690000157803,
+      "gateMs": 1.1029570000246167,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -40804,16 +40804,16 @@
         "followUp": "On 2021-03-24, you said, \"We are conducting outreach to State housing agencies to understand their needs and to make sure these funds are quickly and effectively distributed to communities in need.\" What has that outreach shown, and what is Treasury doing now to ensure remaining emergency rental assistance reaches families in Minnesota?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 27
       },
       "cardIndex": 36,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.813759999999093,
+      "msTotal": 27,
+      "msToCard": 27,
+      "msToCardWork": 27,
+      "residualMs": 22.771673999959603,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -40865,7 +40865,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -41062,7 +41062,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.826524999999492,
+      "retrievalMs": 5.332082999986596,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -41081,7 +41081,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -41274,7 +41274,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.40252799999962,
+      "retrievalMs": 3.1278629999724217,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -41293,7 +41293,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -41484,7 +41484,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.427476000000752,
+      "retrievalMs": 3.03470900002867,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -41503,7 +41503,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -41704,7 +41704,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4397829999998066,
+      "retrievalMs": 3.0816970000159927,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -41723,7 +41723,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -41921,7 +41921,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.442704999999478,
+      "retrievalMs": 3.1032170000253245,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -41940,7 +41940,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42132,7 +42132,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.777751000000535,
+      "retrievalMs": 5.149142000009306,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -42151,7 +42151,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 13,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42206,7 +42206,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42261,7 +42261,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42392,7 +42392,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.590852999999697,
+      "retrievalMs": 3.22246899997117,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -42411,7 +42411,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 21,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42542,7 +42542,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.521653000000697,
+      "retrievalMs": 3.09953000000678,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -42561,7 +42561,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -42692,8 +42692,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.451857999999447,
-      "gateMs": 0.6964520000001357,
+      "retrievalMs": 3.112174000008963,
+      "gateMs": 3.3655370000051335,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -42726,16 +42726,16 @@
         "followUp": "On 2021-03-24, you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that relate to your statement today that quality childcare influences the course of children’s success over their whole lives?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 11
+        "msToCard": 17
       },
       "cardIndex": 37,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 11,
-      "msToCard": 11,
-      "msToCardWork": 11,
-      "residualMs": 7.851690000000417,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 10.522288999985904,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -42929,8 +42929,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.412771999999677,
-      "gateMs": 0.9771160000000236,
+      "retrievalMs": 3.022626999998465,
+      "gateMs": 1.4679989999858662,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -42963,16 +42963,16 @@
         "followUp": "On 2021-06-16 you said, \"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\" Does that same 15-year paid-for standard apply to the $3.5 trillion package you are discussing today?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 16
+        "msToCard": 21
       },
       "cardIndex": 38,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 16,
-      "msToCard": 16,
-      "msToCardWork": 16,
-      "residualMs": 12.6101120000003,
+      "msTotal": 21,
+      "msToCard": 21,
+      "msToCardWork": 21,
+      "residualMs": 16.50937400001567,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -43024,7 +43024,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 13,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -43079,7 +43079,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -43283,8 +43283,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.8668330000000424,
-      "gateMs": 0.934505000000172,
+      "retrievalMs": 3.241066000016872,
+      "gateMs": 1.2268499999772757,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -43317,16 +43317,16 @@
         "followUp": "On 2021-06-16, you said: 'And really, I did not see any—and I believe most economists saw very little evidence of a boom in investment spending or productivity that resulted from it.' How does that assessment bear on your current statement that the likely impact on investment spending is very small?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 17
       },
       "cardIndex": 39,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.198661999999786,
+      "msTotal": 17,
+      "msToCard": 17,
+      "msToCardWork": 17,
+      "residualMs": 12.532084000005852,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -43378,7 +43378,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -43575,7 +43575,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4665699999995923,
+      "retrievalMs": 3.1117840000079013,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -43594,7 +43594,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 19,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -43790,7 +43790,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.3944030000002385,
+      "retrievalMs": 3.04094299999997,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -43809,7 +43809,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 18,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -44006,8 +44006,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4845130000003337,
-      "gateMs": 0.9301539999996749,
+      "retrievalMs": 5.316392000007909,
+      "gateMs": 1.4903800000320189,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -44040,16 +44040,16 @@
         "followUp": "On 2021-06-16 you said, “It does it through a series of smart policies, including child care and paid leave so more parents can join the workforce; a mass modernization in greening of America’s infrastructure to spur commerce and reduce emissions; an investment to make housing and education available for all; and the list goes on.” How does that support your current statement that the Build Back Better package will improve corporate competitiveness by investing in critical infrastructure?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 19
+        "msToCard": 26
       },
       "cardIndex": 40,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 19,
-      "msToCard": 19,
-      "msToCardWork": 19,
-      "residualMs": 15.585332999999991,
+      "msTotal": 26,
+      "msToCard": 26,
+      "msToCardWork": 26,
+      "residualMs": 19.193227999960072,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -44101,7 +44101,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -44298,8 +44298,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.006304999999884,
-      "gateMs": 0.945093999999699,
+      "retrievalMs": 3.097237000009045,
+      "gateMs": 3.7410539999837056,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -44332,16 +44332,16 @@
         "followUp": "On 2021-06-16, you said, \"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\" Does that same 15-year pay-for commitment apply to the Build Back Better agenda you now say will pay for itself?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 21
+        "msToCard": 32
       },
       "cardIndex": 41,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 21,
-      "msToCard": 21,
-      "msToCardWork": 21,
-      "residualMs": 17.048601000000417,
+      "msTotal": 32,
+      "msToCard": 32,
+      "msToCardWork": 32,
+      "residualMs": 25.16170900000725,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -44541,7 +44541,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.497947999999269,
+      "retrievalMs": 3.074244000017643,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -44560,7 +44560,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 21,
+      "msTotal": 32,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -44755,8 +44755,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.473476000000119,
-      "gateMs": 0.942971999999827,
+      "retrievalMs": 3.1010740000056103,
+      "gateMs": 1.3167580000008456,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -44789,16 +44789,16 @@
         "followUp": "On 2021-06-16, you testified, \"The reason our deficits are as large as they are now—of course the pandemic contributed, but the 2017 law made a big contribution.\" How does that contribution compare with the deficit impact of the Biden package?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 21
+        "msToCard": 32
       },
       "cardIndex": 42,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 21,
-      "msToCard": 21,
-      "msToCardWork": 21,
-      "residualMs": 17.583552000000054,
+      "msTotal": 32,
+      "msToCard": 32,
+      "msToCardWork": 32,
+      "residualMs": 27.582167999993544,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -44989,8 +44989,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.514993000000686,
-      "gateMs": 0.9113239999996949,
+      "retrievalMs": 3.1386940000229515,
+      "gateMs": 1.2357170000323094,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -45023,16 +45023,16 @@
         "followUp": "On 2021-06-16 you said, \"It pays for itself through a long-overdue reformation of the tax code that will make it fairer, without touching the vast majority of Americans, those who earn less than $400,000 a year.\" How does that square with your statement today that beyond a 10-year horizon the package will improve tax collections and reduce deficits substantially?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 15
+        "msToCard": 21
       },
       "cardIndex": 43,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 15,
-      "msToCard": 15,
-      "msToCardWork": 15,
-      "residualMs": 11.573682999999619,
+      "msTotal": 21,
+      "msToCard": 21,
+      "msToCardWork": 21,
+      "residualMs": 16.62558899994474,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -45084,7 +45084,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -45279,8 +45279,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4578789999995934,
-      "gateMs": 0.9272670000000289,
+      "retrievalMs": 3.103188000037335,
+      "gateMs": 1.4561769999563694,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -45313,16 +45313,16 @@
         "followUp": "On 2021-06-16, you said: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does your support for extending it now include making the expansion permanent?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 17
+        "msToCard": 24
       },
       "cardIndex": 44,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 17,
-      "msToCard": 17,
-      "msToCardWork": 17,
-      "residualMs": 13.614854000000378,
+      "msTotal": 24,
+      "msToCard": 24,
+      "msToCardWork": 24,
+      "residualMs": 19.440635000006296,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -45450,7 +45450,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.7945079999999507,
+      "retrievalMs": 3.1697320000384934,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -45469,7 +45469,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -45524,7 +45524,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -45718,8 +45718,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4566219999996974,
-      "gateMs": 1.244857000000593,
+      "retrievalMs": 3.144544999988284,
+      "gateMs": 1.2452040000353009,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -45752,16 +45752,16 @@
         "followUp": "On 2021-06-16, you testified: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 17
+        "msToCard": 23
       },
       "cardIndex": 45,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 17,
-      "msToCard": 17,
-      "msToCardWork": 17,
-      "residualMs": 13.29852099999971,
+      "msTotal": 23,
+      "msToCard": 23,
+      "msToCardWork": 23,
+      "residualMs": 18.610250999976415,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -45813,7 +45813,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 11,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -45944,7 +45944,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.433532000000014,
+      "retrievalMs": 5.295783999958076,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -45963,7 +45963,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46164,7 +46164,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.479327000000012,
+      "retrievalMs": 3.169060999993235,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -46183,7 +46183,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46238,7 +46238,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 9,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46433,7 +46433,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.3847300000006726,
+      "retrievalMs": 3.072961000027135,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -46452,7 +46452,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 19,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46650,7 +46650,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5004330000001573,
+      "retrievalMs": 3.05537000001641,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -46669,7 +46669,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46724,7 +46724,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46779,7 +46779,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46834,7 +46834,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -46889,7 +46889,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47086,7 +47086,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.497736000000259,
+      "retrievalMs": 5.342172000033315,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -47105,7 +47105,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 13,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47204,7 +47204,7 @@
       "escalated": false,
       "judge": null,
       "check": null,
-      "retrievalMs": 0.010121000000253844,
+      "retrievalMs": 0.026909999956842512,
       "gateMs": null,
       "speculativeChecks": null,
       "outcome": "no_prior_statement",
@@ -47215,7 +47215,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47384,8 +47384,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.9425370000008115,
-      "gateMs": 0.9816119999995863,
+      "retrievalMs": 3.1761640000040643,
+      "gateMs": 1.4863829999812879,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -47418,16 +47418,16 @@
         "followUp": "On 2021-06-16 you said, \"Well, climate change is a global threat.\" Today you described climate change as an existential threat that absolutely must be addressed; how do you understand the relationship between those two descriptions?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 17
+        "msToCard": 21
       },
       "cardIndex": 46,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 17,
-      "msToCard": 17,
-      "msToCardWork": 17,
-      "residualMs": 13.075850999999602,
+      "msTotal": 21,
+      "msToCard": 21,
+      "msToCardWork": 21,
+      "residualMs": 16.337453000014648,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -47479,7 +47479,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47534,7 +47534,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47730,7 +47730,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.540367999999944,
+      "retrievalMs": 3.2665620000334457,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -47749,7 +47749,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 21,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -47870,7 +47870,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.988871000000472,
+      "retrievalMs": 3.143874000001233,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -47889,7 +47889,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 21,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48081,7 +48081,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4605920000003607,
+      "retrievalMs": 3.1156409999821335,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -48100,7 +48100,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 13,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48155,7 +48155,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48347,8 +48347,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.5460480000001553,
-      "gateMs": 0.7679189999998925,
+      "retrievalMs": 5.4445810000179335,
+      "gateMs": 1.0999639999936335,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -48381,16 +48381,16 @@
         "followUp": "On 2021-03-24 you said, \"But the risks it focused on were ones having to do with open-end mutual funds that can experience massive withdrawals and be forced to sell off assets that could create fire sales.\" How does today's example of open-end bond funds relate to that earlier assessment?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 7
+        "msToCard": 13
       },
       "cardIndex": 47,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 7,
-      "msToCard": 7,
-      "msToCardWork": 7,
-      "residualMs": 3.686032999999952,
+      "msTotal": 13,
+      "msToCard": 13,
+      "msToCardWork": 13,
+      "residualMs": 6.455454999988433,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -48442,7 +48442,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48634,7 +48634,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.455837999999858,
+      "retrievalMs": 3.1332840000395663,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -48653,7 +48653,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48708,7 +48708,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 9,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -48901,8 +48901,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.066703000000416,
-      "gateMs": 0.7532179999998334,
+      "retrievalMs": 3.2964370000408962,
+      "gateMs": 1.1713569999556057,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -48935,16 +48935,16 @@
         "followUp": "On 2021-03-24 you said, \"I think it is very important to make sure that financial institutions are resilient to the risks from climate change as well as other risks, and I think it is important for regulators to assess those risks both to understand them and to help the institutions themselves understand and manage their risks.\" How is FSOC's current climate-risk work translating that into concrete assessments and coordination with regulators?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 18
       },
       "cardIndex": 48,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.18007899999975,
+      "msTotal": 18,
+      "msToCard": 18,
+      "msToCardWork": 18,
+      "residualMs": 13.532206000003498,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -48996,7 +48996,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 5,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49051,7 +49051,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 5,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49251,7 +49251,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.437217000000601,
+      "retrievalMs": 3.094723000016529,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -49270,7 +49270,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49474,7 +49474,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4077180000003864,
+      "retrievalMs": 5.313938000006601,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -49493,7 +49493,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49548,7 +49548,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49603,7 +49603,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 3,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -49864,7 +49864,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.462738000000172,
+      "retrievalMs": 3.1782380000222474,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -49883,7 +49883,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50080,7 +50080,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4374980000002324,
+      "retrievalMs": 3.1718460000120103,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -50099,7 +50099,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50154,7 +50154,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 5,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50209,7 +50209,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 0,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50264,7 +50264,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 0,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50319,7 +50319,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 0,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50374,7 +50374,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 1,
+      "msTotal": 0,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50570,8 +50570,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 3.181618999999955,
-      "gateMs": 0.9993180000001303,
+      "retrievalMs": 3.465751999989152,
+      "gateMs": 4.049838000035379,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -50604,16 +50604,16 @@
         "followUp": "On 2021-06-16 you said, \"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\" Today you describe international provisions to reduce incentives to export jobs and profits to low-taxed areas; can you explain how those reforms would address the incentives you identified?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 8
+        "msToCard": 12
       },
       "cardIndex": 49,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 8,
-      "msToCard": 8,
-      "msToCardWork": 8,
-      "residualMs": 3.8190629999999146,
+      "msTotal": 12,
+      "msToCard": 12,
+      "msToCardWork": 12,
+      "residualMs": 4.484409999975469,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -50803,8 +50803,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.449684000000161,
-      "gateMs": 0.9086729999999079,
+      "retrievalMs": 3.1570579999824986,
+      "gateMs": 1.280920999997761,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -50837,16 +50837,16 @@
         "followUp": "You said on 2021-06-16: \"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\" How does that estimate compare with the $7 trillion figure you cited today?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 8
+        "msToCard": 13
       },
       "cardIndex": 50,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 8,
-      "msToCard": 8,
-      "msToCardWork": 8,
-      "residualMs": 4.641642999999931,
+      "msTotal": 13,
+      "msToCard": 13,
+      "msToCardWork": 13,
+      "residualMs": 8.56202100001974,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -50898,7 +50898,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 11,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -50953,7 +50953,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 6,
+      "msTotal": 7,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51008,7 +51008,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51063,7 +51063,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51118,7 +51118,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51173,7 +51173,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 4,
+      "msTotal": 8,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51228,7 +51228,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 0,
+      "msTotal": 1,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51427,7 +51427,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4779400000006717,
+      "retrievalMs": 3.198705999995582,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -51446,7 +51446,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 14,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51669,7 +51669,7 @@
         "costAll": 0,
         "retryWaitMs": 0
       },
-      "retrievalMs": 2.5071230000003197,
+      "retrievalMs": 3.2177319999900647,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -51688,7 +51688,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 18,
+      "msTotal": 26,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -51885,8 +51885,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.9299510000000737,
-      "gateMs": 0.9364700000005541,
+      "retrievalMs": 3.1693910000030883,
+      "gateMs": 4.131228999991436,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -51919,16 +51919,16 @@
         "followUp": "On 2021-06-16 you said, \"But it is absolutely top priority to safeguard taxpayer data.\" How will the proposed IRS investment and new controls ensure that taxpayer information is protected?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 18
       },
       "cardIndex": 51,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.133578999999372,
+      "msTotal": 18,
+      "msToCard": 18,
+      "msToCardWork": 18,
+      "residualMs": 10.699380000005476,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -51980,7 +51980,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -52035,7 +52035,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -52235,8 +52235,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.439624999999978,
-      "gateMs": 0.9241879999999583,
+      "retrievalMs": 3.1539629999897443,
+      "gateMs": 1.238240999984555,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -52269,16 +52269,16 @@
         "followUp": "On 2021-06-16 you said, \"So it is not detailed information.\" Can you confirm that the current proposal still reports only a small amount of aggregate information and not every transaction under $600?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 19
       },
       "cardIndex": 52,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.636187000000064,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.6077960000257,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -52330,7 +52330,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 11,
+      "msTotal": 13,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -52385,7 +52385,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 2,
+      "msTotal": 6,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -52579,8 +52579,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4386240000003454,
-      "gateMs": 0.9611540000005334,
+      "retrievalMs": 3.1493239999981597,
+      "gateMs": 3.706499000021722,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -52613,16 +52613,16 @@
         "followUp": "On 2021-06-16, you testified: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does that still hold today, and what would change it?",
         "followUpSource": "template",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 13
+        "msToCard": 23
       },
       "cardIndex": 53,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 13,
-      "msToCard": 13,
-      "msToCardWork": 13,
-      "residualMs": 9.600221999999121,
+      "msTotal": 23,
+      "msToCard": 23,
+      "msToCardWork": 23,
+      "residualMs": 16.144176999980118,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -52750,8 +52750,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.454976999999417,
-      "gateMs": 0.6846449999993638,
+      "retrievalMs": 3.0911959999939427,
+      "gateMs": 1.00527800002601,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -52784,16 +52784,16 @@
         "followUp": "On 2021-03-24 you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that assessment inform your view that the Child Tax Credit is a very important support for children and their families?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 14
+        "msToCard": 24
       },
       "cardIndex": 54,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 14,
-      "msToCard": 14,
-      "msToCardWork": 14,
-      "residualMs": 10.86037800000122,
+      "msTotal": 24,
+      "msToCard": 24,
+      "msToCardWork": 24,
+      "residualMs": 19.903525999980047,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -52921,7 +52921,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4963129999996454,
+      "retrievalMs": 3.2726430000038818,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -52940,7 +52940,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 17,
+      "msTotal": 25,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -53071,8 +53071,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.7975040000001172,
-      "gateMs": 0.7155179999999746,
+      "retrievalMs": 3.1650939999963157,
+      "gateMs": 1.0902669999632053,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -53105,16 +53105,16 @@
         "followUp": "On 2021-03-24 you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that assessment inform your view that child security makes all the difference to children's success in life?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 18
+        "msToCard": 27
       },
       "cardIndex": 55,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 18,
-      "msToCard": 18,
-      "msToCardWork": 18,
-      "residualMs": 14.486977999999908,
+      "msTotal": 27,
+      "msToCard": 27,
+      "msToCardWork": 27,
+      "residualMs": 22.74463900004048,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -53305,8 +53305,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.548337000000174,
-      "gateMs": 0.7033970000002228,
+      "retrievalMs": 3.307548000011593,
+      "gateMs": 1.0648790000122972,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -53339,16 +53339,16 @@
         "followUp": "On 2021-03-24 you said, 'Yes, and it also helps children, I think, in the long run succeed to have that additional support.' How do the Build Back Better child care and preschool supports you describe today fit with that view?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 21
+        "msToCard": 31
       },
       "cardIndex": 56,
       "beatsTheAnswer": false,
       "beatsTheAnswerWork": false,
       "allCallsUncached": false,
-      "msTotal": 21,
-      "msToCard": 21,
-      "msToCardWork": 21,
-      "residualMs": 17.748265999999603,
+      "msTotal": 31,
+      "msToCard": 31,
+      "msToCardWork": 31,
+      "residualMs": 26.62757299997611,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -53400,7 +53400,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 10,
+      "msTotal": 15,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -53601,7 +53601,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4289490000001024,
+      "retrievalMs": 3.1269329999922775,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -53620,7 +53620,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 16,
+      "msTotal": 24,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -53816,7 +53816,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.427128000000266,
+      "retrievalMs": 3.181643999996595,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -53835,7 +53835,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 14,
+      "msTotal": 23,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54035,7 +54035,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.782438000000184,
+      "retrievalMs": 5.291766999987885,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -54054,7 +54054,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 15,
+      "msTotal": 22,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54109,7 +54109,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 7,
+      "msTotal": 12,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54278,8 +54278,8 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.562732999999753,
-      "gateMs": 0.9500980000002528,
+      "retrievalMs": 3.3183480000006966,
+      "gateMs": 1.4840189999667928,
       "speculativeChecks": {
         "started": 0,
         "used": false,
@@ -54312,16 +54312,16 @@
         "followUp": "On 2021-06-16, you said, \"Well, climate change is a global threat.\" Do you continue to characterize climate change as both a global threat and an existential threat?",
         "followUpSource": "model",
         "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-        "msToCard": 12
+        "msToCard": 19
       },
       "cardIndex": 57,
       "beatsTheAnswer": true,
       "beatsTheAnswerWork": true,
       "allCallsUncached": false,
-      "msTotal": 12,
-      "msToCard": 12,
-      "msToCardWork": 12,
-      "residualMs": 8.487168999999994,
+      "msTotal": 19,
+      "msToCard": 19,
+      "msToCardWork": 19,
+      "residualMs": 14.19763300003251,
       "queueMs": 0,
       "promptTokens": 0,
       "completionTokens": 0,
@@ -54514,7 +54514,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4426110000003973,
+      "retrievalMs": 3.1868840000242926,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -54533,7 +54533,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 18,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54726,7 +54726,7 @@
         "retryWaitMs": 0
       },
       "check": null,
-      "retrievalMs": 2.4826640000001134,
+      "retrievalMs": 3.222360000014305,
       "gateMs": null,
       "speculativeChecks": {
         "started": 0,
@@ -54745,7 +54745,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 12,
+      "msTotal": 18,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54800,7 +54800,7 @@
       "beatsTheAnswer": null,
       "beatsTheAnswerWork": null,
       "allCallsUncached": false,
-      "msTotal": 8,
+      "msTotal": 10,
       "msToCard": null,
       "msToCardWork": null,
       "residualMs": null,
@@ -54832,7 +54832,7 @@
       "followUp": "On 2021-03-24, you told this committee: \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 22
+      "msToCard": 27
     },
     {
       "label": "Consistent with the record",
@@ -54854,7 +54854,7 @@
       "followUp": "On 2021-03-24 you said, \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" How do you assess that hole now given the Delta variant?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 23
+      "msToCard": 28
     },
     {
       "label": "Consistent with the record",
@@ -54876,7 +54876,7 @@
       "followUp": "On 2021-03-24, you said, 'In fact, I think we may see a return to full employment next year.' Do you still expect a return to full employment next year?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 24
+      "msToCard": 29
     },
     {
       "label": "Consistent with the record",
@@ -54898,7 +54898,7 @@
       "followUp": "On 2021-06-16, you said, \"We have worked very hard with the IRS to begin monthly payments to eligible families, starting July 15th.\" Can you update the committee on how those monthly payments are reaching eligible families and what impact you are seeing?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 18
     },
     {
       "label": "Consistent with the record",
@@ -54920,7 +54920,7 @@
       "followUp": "On 2021-03-24, you said, \"There are so many more relief programs, including one that will provide $350 billion in aid to State and local governments.\" Can you explain how those dollars are now helping local governments get up and running?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 11
+      "msToCard": 15
     },
     {
       "label": "Consistent with the record",
@@ -54942,7 +54942,7 @@
       "followUp": "On 2021-03-24, you said, \"There are so many more relief programs, including one that will provide $350 billion in aid to State and local governments.\" How are you ensuring states and localities can rely on that relief money now instead of making painful budget cuts?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -54964,7 +54964,7 @@
       "followUp": "On 2021-03-24, you said, “Congress intended for there to be a lot of flexibility in how States and localities can use those funds, and we will certainly try to make sure that they are distributed as Congress intended and that the flexibility is there, although we also want to make sure that there—you know, we have requirements to make sure the money is used responsibly in accordance with Congress’ direction.” Do you still maintain that Congress intended substantial flexibility in how states and localities use these funds?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 20
     },
     {
       "label": "Consistent with the record",
@@ -54986,7 +54986,7 @@
       "followUp": "On 2021-03-24, you said, \"There is a good deal of flexibility within the law on how the funds can be used.\" Can you specify how that flexibility is paying off now with the spread of the Delta variant and which communities have used it?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 24
     },
     {
       "label": "Consistent with the record",
@@ -55008,7 +55008,7 @@
       "followUp": "On 2021-03-24 you said, \"We are working on it 24/7 to get it out as rapidly as we possibly can.\" What specific actions is Treasury taking now to expedite the relief dollars that are not yet out the door?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -55030,7 +55030,7 @@
       "followUp": "On 2021-03-24, you said, 'We are cutting through the red tape for them, while still taking reasonable steps to prevent fraud and abuse.' What specific state and local barriers remain, and what is Treasury doing to ensure those barriers are removed?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 18
+      "msToCard": 24
     },
     {
       "label": "Consistent with the record",
@@ -55052,7 +55052,7 @@
       "followUp": "On 2021-06-16 you said, \"Anything that affects U.S. tax law must be enacted by the U.S. Congress.\" Which specific congressional implementation paths do you believe are available for Pillar One, and is Senate treaty ratification one of them?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 10
+      "msToCard": 13
     },
     {
       "label": "Consistent with the record",
@@ -55074,7 +55074,7 @@
       "followUp": "On 2021-03-24 you said, 'There is a good deal of flexibility within the law on how the funds can be used.' Can you specify which variety of needs the State and local fiscal relief funds are now serving and how Treasury is tracking that?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55096,7 +55096,7 @@
       "followUp": "On 2021-06-16 you said, \"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\" Do you still support eliminating stepped-up basis?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 8
+      "msToCard": 12
     },
     {
       "label": "Consistent with the record",
@@ -55118,7 +55118,7 @@
       "followUp": "On 2021-06-16, you said, \"Only if the farm were eventually sold would there be taxes.\" Does your current statement that an heir would inherit the original basis and pay taxes on eventual sale mean the same thing for all inherited assets, not just family farms?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 16
+      "msToCard": 21
     },
     {
       "label": "Consistent with the record",
@@ -55140,7 +55140,7 @@
       "followUp": "On 2021-06-16, you said, \"And in the case of family farms and businesses, there would be no tax levied as long as it stays in the family.\" Can you explain how the substantial exemptions you mention today protect family farms and small businesses from the proposed stepped-up basis change?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 26
     },
     {
       "label": "Consistent with the record",
@@ -55162,7 +55162,7 @@
       "followUp": "On 2021-06-16, you testified: \"We feel that eliminating stepped-up basis in death is an important way of closing what is really a significant loophole, which is that capital gains can escape taxation entirely if individuals hold property until death.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 22
+      "msToCard": 30
     },
     {
       "label": "Consistent with the record",
@@ -55184,7 +55184,7 @@
       "followUp": "On 2021-03-24 you said, \"Well, if a country has too much debt, it may drive up interest rates, and in the process of doing that, it can crowd out other forms of productive investment in the economy, capital investment, housing, or other interest-sensitive sectors.\" How does that interest-rate mechanism apply to the mortgage, auto, and credit-card payments you just described?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -55206,7 +55206,7 @@
       "followUp": "On 2021-03-24 you said, \"While we are seeing signs of recovery, we should be clear-eyed about the hole we are digging out of.\" Do you still hold that view now that you describe the country as on the road to recovery and warn that a debt-limit crisis would be a self-inflicted wound?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 23
+      "msToCard": 30
     },
     {
       "label": "Consistent with the record",
@@ -55228,7 +55228,7 @@
       "followUp": "On 2021-06-16, you testified: \"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55250,7 +55250,7 @@
       "followUp": "On 2021-06-16, you testified: \"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 18
     },
     {
       "label": "Consistent with the record",
@@ -55272,7 +55272,7 @@
       "followUp": "On 2021-06-16 you said, \"I believe our economy is on track to get back to a more normal operation, and that inflation will decline over time.\" Given that you now say monthly inflation rates are tapering off, what is your current expectation for when inflation will decline?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 28
     },
     {
       "label": "Consistent with the record",
@@ -55294,7 +55294,7 @@
       "followUp": "On 2021-06-16, you said, \"But there are also bottlenecks, and clearly firms are having difficulty hiring workers.\" How do those bottlenecks compare with the supply bottlenecks you are describing now?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 21
     },
     {
       "label": "Consistent with the record",
@@ -55316,7 +55316,7 @@
       "followUp": "On 2021-03-24 you said, 'Yes, and I am very focused on pursuing diversity and hiring to make sure that we do have diversity in the economics team at Treasury and throughout Treasury.' How does that commitment apply to political appointments and Latino recruitment at Treasury?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55338,7 +55338,7 @@
       "followUp": "You said on 2021-06-16: \"President Biden feels that it is crucial that we have a tax system that is fair, and one where we enforce tax laws so that individuals and corporations pay what they owe.\" How does Treasury's high priority translate into closing the tax gap?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 17
+      "msToCard": 22
     },
     {
       "label": "Consistent with the record",
@@ -55360,7 +55360,7 @@
       "followUp": "On 2021-06-16 you said, \"I have met with our OMWI officer, and diversity and inclusion in our contracting and in hiring is a very high priority.\" Can you provide the specific numbers and timeline for the three Latino offers and how they change Treasury's hiring numbers?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 14
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -55382,7 +55382,7 @@
       "followUp": "On 2021-03-24 you said, \"Yes, and I am very focused on pursuing diversity and hiring to make sure that we do have diversity in the economics team at Treasury and throughout Treasury.\" How are you tracking demographic composition and progress in hiring across the Department now?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55404,7 +55404,7 @@
       "followUp": "On 2021-06-16 you said, \"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\" Today you described the tax gap as estimated at $7 trillion; is that the same estimate, or has it been revised?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 15
     },
     {
       "label": "Consistent with the record",
@@ -55426,7 +55426,7 @@
       "followUp": "On 2021-06-16 you said, \"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\" How does that revenue loss compare with the $7 trillion tax gap you described today?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 16
+      "msToCard": 22
     },
     {
       "label": "Consistent with the record",
@@ -55448,7 +55448,7 @@
       "followUp": "On 2021-06-16 you said, “We have proposed an increase in mandatory spending because the IRS really does not have the kind of budget certainty that it needs to undertake long-term programs of modernization of their technology, and hiring and training and retaining the qualified cadre of staff that are needed to improve their audit performance, and trying to close the tax gap.” Given your statement today that the tax gap partly exists because the IRS has been deprived of revenue to hire auditors, how would the proposed mandatory spending address that hiring shortfall while using the information the IRS already has?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 20
+      "msToCard": 27
     },
     {
       "label": "Consistent with the record",
@@ -55470,7 +55470,7 @@
       "followUp": "On 2021-06-16 you said, \"The tax gap really reflects shortfalls in reporting by high-income individuals and by companies.\" How do the opaque income sources from partnerships and businesses you describe now fit within that earlier characterization?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 25
     },
     {
       "label": "Consistent with the record",
@@ -55492,7 +55492,7 @@
       "followUp": "On 2021-06-16 you said, \"Having the IRS collect just a few additional pieces of information that will be simple for financial institutions to provide will help the IRS target their audits on the individuals who are not paying their fair share and who lead honest taxpayers—who earn mainly wage income that is accurately reported to the IRS—lead them to feel that they are not getting fair treatment because high-income individuals and companies, either because of our tax laws or because they do not accurately report their income, are able to evade their responsibilities.\" Today you said additional information would help to. Could you complete that thought and specify what it would help the IRS do?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 17
+      "msToCard": 23
     },
     {
       "label": "Consistent with the record",
@@ -55514,7 +55514,7 @@
       "followUp": "On 2021-03-24 you said, 'It is estimated at something like $7.5 trillion over the next decade, and more generally, I think IRS needs funding to be able to appropriately manage the burdens it has, including, you know, providing support to taxpayers who call, a shortage of personnel makes it a frustrating matter to try to call to get advice over the telephone?' How will the resources you are trying to add now make that handling more expeditious?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 11
+      "msToCard": 16
     },
     {
       "label": "Consistent with the record",
@@ -55536,7 +55536,7 @@
       "followUp": "On 2021-03-24, you said, 'And most economists and observers believe that interest rates have been trending down in developed countries now for several decades, but that trend predates the financial crisis, and is likely to continue.' Do you still expect that long-term decline in interest rates to continue?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 8
+      "msToCard": 11
     },
     {
       "label": "Consistent with the record",
@@ -55558,7 +55558,7 @@
       "followUp": "On 2021-03-24 you said, \"And so I think that is a more meaningful metric of the burden of the debt on society and on the Federal finances.\" Is the real net interest cost you now call a better measure of fiscal sustainability the same metric you had in mind then?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 18
     },
     {
       "label": "Consistent with the record",
@@ -55580,7 +55580,7 @@
       "followUp": "On 2021-06-16 you said, \"Over the next decade, the real interest cost on the debt is projected to be either negative or just barely positive.\" How does that projection account for 10-year Treasury yields reverting to more normal levels?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -55602,7 +55602,7 @@
       "followUp": "On 2021-03-24, you said, \"In fact, interest payments on that debt relative to GDP have not gone up at all.\" Today you say the Biden administration's plans keep that under 1 percent of GDP. Can you explain how those statements fit together?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 14
+      "msToCard": 20
     },
     {
       "label": "Consistent with the record",
@@ -55624,7 +55624,7 @@
       "followUp": "On 2021-03-24, you said, \"We are conducting outreach to State housing agencies to understand their needs and to make sure these funds are quickly and effectively distributed to communities in need.\" What has that outreach shown, and what is Treasury doing now to ensure remaining emergency rental assistance reaches families in Minnesota?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 27
     },
     {
       "label": "Consistent with the record",
@@ -55646,7 +55646,7 @@
       "followUp": "On 2021-03-24, you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that relate to your statement today that quality childcare influences the course of children’s success over their whole lives?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 11
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55668,7 +55668,7 @@
       "followUp": "On 2021-06-16 you said, \"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\" Does that same 15-year paid-for standard apply to the $3.5 trillion package you are discussing today?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 16
+      "msToCard": 21
     },
     {
       "label": "Consistent with the record",
@@ -55690,7 +55690,7 @@
       "followUp": "On 2021-06-16, you said: 'And really, I did not see any—and I believe most economists saw very little evidence of a boom in investment spending or productivity that resulted from it.' How does that assessment bear on your current statement that the likely impact on investment spending is very small?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 17
     },
     {
       "label": "Consistent with the record",
@@ -55712,7 +55712,7 @@
       "followUp": "On 2021-06-16 you said, “It does it through a series of smart policies, including child care and paid leave so more parents can join the workforce; a mass modernization in greening of America’s infrastructure to spur commerce and reduce emissions; an investment to make housing and education available for all; and the list goes on.” How does that support your current statement that the Build Back Better package will improve corporate competitiveness by investing in critical infrastructure?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 19
+      "msToCard": 26
     },
     {
       "label": "Consistent with the record",
@@ -55734,7 +55734,7 @@
       "followUp": "On 2021-06-16, you said, \"I believe we are getting back on track because, for 15 years, every dollar of spending proposed in this budget is paid for.\" Does that same 15-year pay-for commitment apply to the Build Back Better agenda you now say will pay for itself?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 21
+      "msToCard": 32
     },
     {
       "label": "Consistent with the record",
@@ -55756,7 +55756,7 @@
       "followUp": "On 2021-06-16, you testified, \"The reason our deficits are as large as they are now—of course the pandemic contributed, but the 2017 law made a big contribution.\" How does that contribution compare with the deficit impact of the Biden package?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 21
+      "msToCard": 32
     },
     {
       "label": "Consistent with the record",
@@ -55778,7 +55778,7 @@
       "followUp": "On 2021-06-16 you said, \"It pays for itself through a long-overdue reformation of the tax code that will make it fairer, without touching the vast majority of Americans, those who earn less than $400,000 a year.\" How does that square with your statement today that beyond a 10-year horizon the package will improve tax collections and reduce deficits substantially?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 15
+      "msToCard": 21
     },
     {
       "label": "Consistent with the record",
@@ -55800,7 +55800,7 @@
       "followUp": "On 2021-06-16, you said: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does your support for extending it now include making the expansion permanent?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 17
+      "msToCard": 24
     },
     {
       "label": "Consistent with the record",
@@ -55822,7 +55822,7 @@
       "followUp": "On 2021-06-16, you testified: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 17
+      "msToCard": 23
     },
     {
       "label": "Consistent with the record",
@@ -55844,7 +55844,7 @@
       "followUp": "On 2021-06-16 you said, \"Well, climate change is a global threat.\" Today you described climate change as an existential threat that absolutely must be addressed; how do you understand the relationship between those two descriptions?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 17
+      "msToCard": 21
     },
     {
       "label": "Consistent with the record",
@@ -55866,7 +55866,7 @@
       "followUp": "On 2021-03-24 you said, \"But the risks it focused on were ones having to do with open-end mutual funds that can experience massive withdrawals and be forced to sell off assets that could create fire sales.\" How does today's example of open-end bond funds relate to that earlier assessment?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 7
+      "msToCard": 13
     },
     {
       "label": "Consistent with the record",
@@ -55888,7 +55888,7 @@
       "followUp": "On 2021-03-24 you said, \"I think it is very important to make sure that financial institutions are resilient to the risks from climate change as well as other risks, and I think it is important for regulators to assess those risks both to understand them and to help the institutions themselves understand and manage their risks.\" How is FSOC's current climate-risk work translating that into concrete assessments and coordination with regulators?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 18
     },
     {
       "label": "Consistent with the record",
@@ -55910,7 +55910,7 @@
       "followUp": "On 2021-06-16 you said, \"So I think workers, Senator, in Ohio are right to worry that our tax system contains incentives that make it profitable, in some cases, for American firms to move jobs overseas, and also sometimes to move income overseas to deprive the U.S. of tax revenue we could use and absolutely need for things like the Child Tax Credit, and for education, research and development, manufacturing, and other things that would be very positive for them.\" Today you describe international provisions to reduce incentives to export jobs and profits to low-taxed areas; can you explain how those reforms would address the incentives you identified?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 8
+      "msToCard": 12
     },
     {
       "label": "Consistent with the record",
@@ -55932,7 +55932,7 @@
       "followUp": "You said on 2021-06-16: \"One number we have been using, one estimate is that it will amount to at least $7 trillion over the next decade.\" How does that estimate compare with the $7 trillion figure you cited today?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 8
+      "msToCard": 13
     },
     {
       "label": "Consistent with the record",
@@ -55954,7 +55954,7 @@
       "followUp": "On 2021-06-16 you said, \"But it is absolutely top priority to safeguard taxpayer data.\" How will the proposed IRS investment and new controls ensure that taxpayer information is protected?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 18
     },
     {
       "label": "Consistent with the record",
@@ -55976,7 +55976,7 @@
       "followUp": "On 2021-06-16 you said, \"So it is not detailed information.\" Can you confirm that the current proposal still reports only a small amount of aggregate information and not every transaction under $600?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 19
     },
     {
       "label": "Consistent with the record",
@@ -55998,7 +55998,7 @@
       "followUp": "On 2021-06-16, you testified: \"I think putting this Child Tax Credit in place really is an important step, and we are proposing to continue it, to make the nonrefundablity permanent and the increase in the size of it.\" Does that still hold today, and what would change it?",
       "followUpSource": "template",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 13
+      "msToCard": 23
     },
     {
       "label": "Consistent with the record",
@@ -56020,7 +56020,7 @@
       "followUp": "On 2021-03-24 you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that assessment inform your view that the Child Tax Credit is a very important support for children and their families?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 14
+      "msToCard": 24
     },
     {
       "label": "Consistent with the record",
@@ -56042,7 +56042,7 @@
       "followUp": "On 2021-03-24 you said, \"Yes, and it also helps children, I think, in the long run succeed to have that additional support.\" How does that assessment inform your view that child security makes all the difference to children's success in life?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 18
+      "msToCard": 27
     },
     {
       "label": "Consistent with the record",
@@ -56064,7 +56064,7 @@
       "followUp": "On 2021-03-24 you said, 'Yes, and it also helps children, I think, in the long run succeed to have that additional support.' How do the Build Back Better child care and preschool supports you describe today fit with that view?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 21
+      "msToCard": 31
     },
     {
       "label": "Consistent with the record",
@@ -56086,7 +56086,7 @@
       "followUp": "On 2021-06-16, you said, \"Well, climate change is a global threat.\" Do you continue to characterize climate change as both a global threat and an existential threat?",
       "followUpSource": "model",
       "servedBy": "deepseek-v4p1-flash-1214-ultrafast",
-      "msToCard": 12
+      "msToCard": 19
     }
   ],
   "metrics": {
@@ -56116,8 +56116,8 @@
         "p95": 0
       },
       "retrieval": {
-        "median": 2.4845130000003337,
-        "p95": 3.165129999999408
+        "median": 3.135137000004761,
+        "p95": 5.332082999986596
       },
       "judge": {
         "median": 0,
@@ -56128,16 +56128,16 @@
         "p95": 0
       },
       "gate": {
-        "median": 0.9272670000000289,
-        "p95": 1.244857000000593
+        "median": 1.238240999984555,
+        "p95": 3.7410539999837056
       },
       "queue": {
         "median": 0,
         "p95": 0
       },
       "other": {
-        "median": 11.317105000000993,
-        "p95": 19.44724100000076
+        "median": 15.910303999960888,
+        "p95": 25.8392509999685
       }
     },
     "stageTtftMs": {
@@ -56158,6 +56158,8 @@
     "anyQueueWait": false,
     "totalCost": 0,
     "perCallCostSum": 0,
+    "clock": "simulated-150wpm",
+    "clockSource": "simulated at 150 words per minute",
     "simulatedDurationSeconds": 10402.400000000016,
     "costPerHearingHour": 0,
     "costPerCard": 0,
@@ -56196,90 +56198,174 @@
           "start": "2026-12-17",
           "end": "2026-12-20"
         },
-        "totalCostUsd": 21.924336453,
+        "totalCostUsd": 36.086164033,
         "total": {
-          "costUsd": 21.924336453,
+          "costUsd": 36.086164033,
           "actualTotalCost": {
-            "units": 21,
-            "nanos": 924336453,
+            "units": 36,
+            "nanos": 86164033,
             "currencyCode": "USD",
-            "usd": 21.924336453
+            "usd": 36.086164033
           },
           "baselineCost": {
-            "units": 666,
-            "nanos": 627683200,
+            "units": 820,
+            "nanos": 734157400,
             "currencyCode": "USD",
-            "usd": 666.6276832
+            "usd": 820.7341574
           },
           "estimatedSavings": {
-            "units": 644,
-            "nanos": 703346747,
+            "units": 784,
+            "nanos": 647993367,
             "currencyCode": "USD",
-            "usd": 644.703346747
+            "usd": 784.647993367
           },
-          "estimatedSavingsFraction": 0.9671115721631045,
-          "cacheHitRateFraction": 0.8064865022856398,
-          "inputTokens": 19544388,
-          "cacheReadInputTokens": 81453156,
+          "estimatedSavingsFraction": 0.9560318481841706,
+          "cacheHitRateFraction": 0.8587882928869723,
+          "inputTokens": 24134996,
+          "cacheReadInputTokens": 146778567,
           "cacheWriteInputTokens": 0,
-          "outputTokens": 28607975
+          "outputTokens": 34741923
         },
         "byModel": [
           {
-            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-            "costUsd": 20.150792633000002,
+            "model": "accounts/fireworks/models/glm-5p3",
+            "costUsd": 9.18146818,
             "actualTotalCost": {
-              "units": 20,
-              "nanos": 150792633,
+              "units": 9,
+              "nanos": 181468180,
               "currencyCode": "USD",
-              "usd": 20.150792633000002
+              "usd": 9.18146818
             },
             "baselineCost": {
-              "units": 660,
-              "nanos": 839466000,
+              "units": 12,
+              "nanos": 42178000,
               "currencyCode": "USD",
-              "usd": 660.839466
+              "usd": 12.042178
             },
             "estimatedSavings": {
-              "units": 640,
-              "nanos": 688673367,
+              "units": 2,
+              "nanos": 860709820,
               "currencyCode": "USD",
-              "usd": 640.688673367
+              "usd": 2.86070982
             },
-            "estimatedSavingsFraction": 0.9695072802552624,
-            "cacheHitRateFraction": 0.8101583986732573,
-            "inputTokens": 18930722,
-            "cacheReadInputTokens": 80787790,
+            "estimatedSavingsFraction": 0.23755750994546004,
+            "cacheHitRateFraction": 0.9833804607362531,
+            "inputTokens": 486600,
+            "cacheReadInputTokens": 28792190,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 28447951
+            "outputTokens": 216867
+          },
+          {
+            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+            "costUsd": 3.167009946,
+            "actualTotalCost": {
+              "units": 3,
+              "nanos": 167009946,
+              "currencyCode": "USD",
+              "usd": 3.167009946
+            },
+            "baselineCost": {
+              "units": 104,
+              "nanos": 573640400,
+              "currencyCode": "USD",
+              "usd": 104.5736404
+            },
+            "estimatedSavings": {
+              "units": 101,
+              "nanos": 406630454,
+              "currencyCode": "USD",
+              "usd": 101.406630454
+            },
+            "estimatedSavingsFraction": 0.9697150263308612,
+            "cacheHitRateFraction": 0.8711143000821979,
+            "inputTokens": 3064796,
+            "cacheReadInputTokens": 20714382,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 4408579
+          },
+          {
+            "model": "accounts/fireworks/models/glm-5p3-flash",
+            "costUsd": 0.0007509,
+            "actualTotalCost": {
+              "units": 0,
+              "nanos": 750900,
+              "currencyCode": "USD",
+              "usd": 0.0007509
+            },
+            "baselineCost": {
+              "units": 0,
+              "nanos": 25304000,
+              "currencyCode": "USD",
+              "usd": 0.025304
+            },
+            "estimatedSavings": {
+              "units": 0,
+              "nanos": 24553100,
+              "currencyCode": "USD",
+              "usd": 0.0245531
+            },
+            "estimatedSavingsFraction": 0.9703248498261144,
+            "cacheHitRateFraction": 0,
+            "inputTokens": 2366,
+            "cacheReadInputTokens": 0,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 792
+          },
+          {
+            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+            "costUsd": 21.215296997,
+            "actualTotalCost": {
+              "units": 21,
+              "nanos": 215296997,
+              "currencyCode": "USD",
+              "usd": 21.215296997
+            },
+            "baselineCost": {
+              "units": 696,
+              "nanos": 858085600,
+              "currencyCode": "USD",
+              "usd": 696.8580856
+            },
+            "estimatedSavings": {
+              "units": 675,
+              "nanos": 642788603,
+              "currencyCode": "USD",
+              "usd": 675.642788603
+            },
+            "estimatedSavingsFraction": 0.9695557855531898,
+            "cacheHitRateFraction": 0.8273984022452613,
+            "inputTokens": 19815955,
+            "cacheReadInputTokens": 94991528,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 29929798
           },
           {
             "model": "accounts/fireworks/models/glm-5p3",
-            "costUsd": 1.77286497,
+            "costUsd": 2.52095916,
             "actualTotalCost": {
-              "units": 1,
-              "nanos": 772864970,
+              "units": 2,
+              "nanos": 520959160,
               "currencyCode": "USD",
-              "usd": 1.77286497
+              "usd": 2.52095916
             },
             "baselineCost": {
-              "units": 5,
-              "nanos": 765181200,
+              "units": 7,
+              "nanos": 211913400,
               "currencyCode": "USD",
-              "usd": 5.7651812
+              "usd": 7.2119134
             },
             "estimatedSavings": {
-              "units": 3,
-              "nanos": 992316230,
+              "units": 4,
+              "nanos": 690954240,
               "currencyCode": "USD",
-              "usd": 3.99231623
+              "usd": 4.69095424
             },
-            "estimatedSavingsFraction": 0.692487554424135,
-            "cacheHitRateFraction": 0.5210493878883892,
-            "inputTokens": 611607,
-            "cacheReadInputTokens": 665366,
+            "estimatedSavingsFraction": 0.650445170348274,
+            "cacheHitRateFraction": 0.749244912502501,
+            "inputTokens": 763220,
+            "cacheReadInputTokens": 2280467,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 159284
+            "outputTokens": 185147
           },
           {
             "model": "accounts/fireworks/models/glm-5p3-flash",
@@ -56310,7 +56396,7 @@
             "outputTokens": 740
           }
         ],
-        "rawTotalSize": 3,
+        "rawTotalSize": 6,
         "basis": {
           "baselineModelId": "claude-opus-5-5",
           "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -56327,90 +56413,174 @@
           "start": "2026-12-17",
           "end": "2026-12-20"
         },
-        "totalCostUsd": 21.924336453,
+        "totalCostUsd": 36.086164033,
         "total": {
-          "costUsd": 21.924336453,
+          "costUsd": 36.086164033,
           "actualTotalCost": {
-            "units": 21,
-            "nanos": 924336453,
+            "units": 36,
+            "nanos": 86164033,
             "currencyCode": "USD",
-            "usd": 21.924336453
+            "usd": 36.086164033
           },
           "baselineCost": {
-            "units": 666,
-            "nanos": 627683200,
+            "units": 820,
+            "nanos": 734157400,
             "currencyCode": "USD",
-            "usd": 666.6276832
+            "usd": 820.7341574
           },
           "estimatedSavings": {
-            "units": 644,
-            "nanos": 703346747,
+            "units": 784,
+            "nanos": 647993367,
             "currencyCode": "USD",
-            "usd": 644.703346747
+            "usd": 784.647993367
           },
-          "estimatedSavingsFraction": 0.9671115721631045,
-          "cacheHitRateFraction": 0.8064865022856398,
-          "inputTokens": 19544388,
-          "cacheReadInputTokens": 81453156,
+          "estimatedSavingsFraction": 0.9560318481841706,
+          "cacheHitRateFraction": 0.8587882928869723,
+          "inputTokens": 24134996,
+          "cacheReadInputTokens": 146778567,
           "cacheWriteInputTokens": 0,
-          "outputTokens": 28607975
+          "outputTokens": 34741923
         },
         "byModel": [
           {
-            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-            "costUsd": 20.150792633000002,
+            "model": "accounts/fireworks/models/glm-5p3",
+            "costUsd": 9.18146818,
             "actualTotalCost": {
-              "units": 20,
-              "nanos": 150792633,
+              "units": 9,
+              "nanos": 181468180,
               "currencyCode": "USD",
-              "usd": 20.150792633000002
+              "usd": 9.18146818
             },
             "baselineCost": {
-              "units": 660,
-              "nanos": 839466000,
+              "units": 12,
+              "nanos": 42178000,
               "currencyCode": "USD",
-              "usd": 660.839466
+              "usd": 12.042178
             },
             "estimatedSavings": {
-              "units": 640,
-              "nanos": 688673367,
+              "units": 2,
+              "nanos": 860709820,
               "currencyCode": "USD",
-              "usd": 640.688673367
+              "usd": 2.86070982
             },
-            "estimatedSavingsFraction": 0.9695072802552624,
-            "cacheHitRateFraction": 0.8101583986732573,
-            "inputTokens": 18930722,
-            "cacheReadInputTokens": 80787790,
+            "estimatedSavingsFraction": 0.23755750994546004,
+            "cacheHitRateFraction": 0.9833804607362531,
+            "inputTokens": 486600,
+            "cacheReadInputTokens": 28792190,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 28447951
+            "outputTokens": 216867
+          },
+          {
+            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+            "costUsd": 3.167009946,
+            "actualTotalCost": {
+              "units": 3,
+              "nanos": 167009946,
+              "currencyCode": "USD",
+              "usd": 3.167009946
+            },
+            "baselineCost": {
+              "units": 104,
+              "nanos": 573640400,
+              "currencyCode": "USD",
+              "usd": 104.5736404
+            },
+            "estimatedSavings": {
+              "units": 101,
+              "nanos": 406630454,
+              "currencyCode": "USD",
+              "usd": 101.406630454
+            },
+            "estimatedSavingsFraction": 0.9697150263308612,
+            "cacheHitRateFraction": 0.8711143000821979,
+            "inputTokens": 3064796,
+            "cacheReadInputTokens": 20714382,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 4408579
+          },
+          {
+            "model": "accounts/fireworks/models/glm-5p3-flash",
+            "costUsd": 0.0007509,
+            "actualTotalCost": {
+              "units": 0,
+              "nanos": 750900,
+              "currencyCode": "USD",
+              "usd": 0.0007509
+            },
+            "baselineCost": {
+              "units": 0,
+              "nanos": 25304000,
+              "currencyCode": "USD",
+              "usd": 0.025304
+            },
+            "estimatedSavings": {
+              "units": 0,
+              "nanos": 24553100,
+              "currencyCode": "USD",
+              "usd": 0.0245531
+            },
+            "estimatedSavingsFraction": 0.9703248498261144,
+            "cacheHitRateFraction": 0,
+            "inputTokens": 2366,
+            "cacheReadInputTokens": 0,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 792
+          },
+          {
+            "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+            "costUsd": 21.215296997,
+            "actualTotalCost": {
+              "units": 21,
+              "nanos": 215296997,
+              "currencyCode": "USD",
+              "usd": 21.215296997
+            },
+            "baselineCost": {
+              "units": 696,
+              "nanos": 858085600,
+              "currencyCode": "USD",
+              "usd": 696.8580856
+            },
+            "estimatedSavings": {
+              "units": 675,
+              "nanos": 642788603,
+              "currencyCode": "USD",
+              "usd": 675.642788603
+            },
+            "estimatedSavingsFraction": 0.9695557855531898,
+            "cacheHitRateFraction": 0.8273984022452613,
+            "inputTokens": 19815955,
+            "cacheReadInputTokens": 94991528,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 29929798
           },
           {
             "model": "accounts/fireworks/models/glm-5p3",
-            "costUsd": 1.77286497,
+            "costUsd": 2.52095916,
             "actualTotalCost": {
-              "units": 1,
-              "nanos": 772864970,
+              "units": 2,
+              "nanos": 520959160,
               "currencyCode": "USD",
-              "usd": 1.77286497
+              "usd": 2.52095916
             },
             "baselineCost": {
-              "units": 5,
-              "nanos": 765181200,
+              "units": 7,
+              "nanos": 211913400,
               "currencyCode": "USD",
-              "usd": 5.7651812
+              "usd": 7.2119134
             },
             "estimatedSavings": {
-              "units": 3,
-              "nanos": 992316230,
+              "units": 4,
+              "nanos": 690954240,
               "currencyCode": "USD",
-              "usd": 3.99231623
+              "usd": 4.69095424
             },
-            "estimatedSavingsFraction": 0.692487554424135,
-            "cacheHitRateFraction": 0.5210493878883892,
-            "inputTokens": 611607,
-            "cacheReadInputTokens": 665366,
+            "estimatedSavingsFraction": 0.650445170348274,
+            "cacheHitRateFraction": 0.749244912502501,
+            "inputTokens": 763220,
+            "cacheReadInputTokens": 2280467,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 159284
+            "outputTokens": 185147
           },
           {
             "model": "accounts/fireworks/models/glm-5p3-flash",
@@ -56441,7 +56611,7 @@
             "outputTokens": 740
           }
         ],
-        "rawTotalSize": 3,
+        "rawTotalSize": 6,
         "basis": {
           "baselineModelId": "claude-opus-5-5",
           "baselineProvider": "PROVIDER_ANTHROPIC",

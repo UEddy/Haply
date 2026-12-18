@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00300\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00165\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00188\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01340\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s01183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00434\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00206\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00340\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00300\",\"reason\":\"The current sentence closely repeats Powell's 2021-09-28 statement that inflation will come down once supply blockages abate; the other candidates are related but not the same substantive claim.\",\"followUp\":\"On 2021-09-28 you said, \\\"And this is really a mismatch between demand and supply, and we need those supply blockages to alleviate, to abate before inflation can come down.\\\" Do you still believe inflation will come down once those supply blockages abate?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1670,
+    "completionTokens": 7557,
+    "totalTokens": 9227,
+    "cost": 0.01196175,
+    "finishReason": "stop"
+  }
+}

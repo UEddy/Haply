@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00371\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00327\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00615\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00679\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00677\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00374\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00371\",\"reason\":\"The current sentence echoes earlier statements that restoring price stability is essential for a strong labor market, and no candidate conflicts with it.\",\"followUp\":\"On 2022-03-02, you said, \\\"Really, that is an essential bedrock element of everything else we want to achieve in the economy, including a strong labor market.\\\" Today you say restoring price stability is essential for the benefit of the labor market; how do you reconcile those statements with your view that a recession should not be provoked?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1989,
+    "completionTokens": 2512,
+    "totalTokens": 4501,
+    "cost": 0.004454339999999999,
+    "finishReason": "stop"
+  }
+}

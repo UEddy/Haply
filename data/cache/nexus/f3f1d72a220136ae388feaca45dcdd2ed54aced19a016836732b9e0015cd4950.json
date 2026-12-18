@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00234\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01134\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00963\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00615\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00384\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00579\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01489\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01489\",\"reason\":\"The current sentence echoes Powell's earlier statements that higher rates cool or slow the housing market, especially his March 2022 remark that this was already happening; the other candidates concern different topics.\",\"followUp\":\"On 2022-03-02 you said, \\\"What will happen as we raise interest rates—and this is already happening, it is already priced in—is that mortgage rates will go up and you will see that prices will begin to go up more slowly, demand will decline, and hopefully, we will get back to a place where demand and supply are well-aligned.\\\" Given your statement today that raising rates is slowing the housing market now, what indicators are you watching to ensure the slowdown remains orderly?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1880,
+    "completionTokens": 2777,
+    "totalTokens": 4657,
+    "cost": 0.0048705,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01489\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00875\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00841\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01498\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00171\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00154\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00397\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01488\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00249\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01489\",\"reason\":\"The current forecast of fewer home sales and lower housing-market activity matches Powell’s earlier expectation that rate increases would reduce demand and cool the housing market; no earlier statement is contradicted.\",\"followUp\":\"On 2022-03-02 you said, 'What will happen as we raise interest rates—and this is already happening, it is already priced in—is that mortgage rates will go up and you will see that prices will begin to go up more slowly, demand will decline, and hopefully, we will get back to a place where demand and supply are well-aligned.' How does today’s expectation of fewer home sales and lower housing-market activity fit with that earlier forecast?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1993,
+    "completionTokens": 3869,
+    "totalTokens": 5862,
+    "cost": 0.006495015,
+    "finishReason": "stop"
+  }
+}

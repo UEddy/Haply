@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01191\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00900\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00176\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00278\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00333\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00852\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00349\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00636\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00429\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01191\",\"reason\":\"The current sentence is consistent with Powell's earlier soft-landing statement that inflation could be controlled without a recession; the other candidates concern different forecasts or topics.\",\"followUp\":\"On 2022-03-02 you said, \\\"I also do think, and I think it is more likely than not that we can achieve what we call a soft landing, and they are far more common in our history than is generally understood, and that would be what you described, which is to get inflation back under control without a recession.\\\" How does that square with your statement today that we do not know demand has to actually go down, which would be a recession?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1709,
+    "completionTokens": 3246,
+    "totalTokens": 4955,
+    "cost": 0.005509875,
+    "finishReason": "stop"
+  }
+}

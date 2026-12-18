@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00425\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00955\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00476\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00187\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00126\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00184\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00133\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00098\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg47131-s00133\",\n  \"reason\": \"The current sentence reiterates Powell's commitment to do what the Fed can to reduce inflation, matching his earlier pledge to do everything possible to achieve price stability.\",\n  \"followUp\": \"On 2022-03-02 you said, \\\"We at the Federal Reserve will do everything we can to achieve our maximum employment and price stability goals.\\\" Today you say you will do what you can to get inflation down; what specific additional actions can and will the Fed take?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1936,
+    "completionTokens": 3961,
+    "totalTokens": 5897,
+    "cost": 0.0066675,
+    "finishReason": "stop"
+  }
+}

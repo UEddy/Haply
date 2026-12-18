@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00390\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00700\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00665\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00844\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00184\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00491\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00184\",\"reason\":\"The current statement aligns with Powell's earlier commitment to flexible, non-autopilot policymaking, while the other candidates concern different topics.\",\"followUp\":\"On 2022-03-02 you said, \\\"We are never on autopilot, obviously, and at a time like this, what we aim to do is to lay out our principles, and then, with whatever clarity we do have, proceed to implement them, those policies, carefully and nimbly.\\\" Does your statement today that you would never take something off the table mean a 100 basis point increase remains possible at future meetings?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1832,
+    "completionTokens": 3547,
+    "totalTokens": 5379,
+    "cost": 0.0060075,
+    "finishReason": "stop"
+  }
+}

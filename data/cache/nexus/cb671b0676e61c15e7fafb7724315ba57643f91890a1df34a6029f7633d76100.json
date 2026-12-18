@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg47131-s00105\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00144\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00196\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00140\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00193\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00160\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00190\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00574\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00190\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00105\", \"reason\": \"The current sentence repeats nearly verbatim Powell's March 2022 statement that labor market improvements were widespread including for lower-wage workers, African Americans, and Hispanics, while the 2021 statements about disproportionate joblessness reflect different conditions and claims rather than a conflicting position.\", \"followUp\": \"On 2022-03-02 you stated, \\\"The improvements in labor market conditions have been widespread, including for workers at the lower end of the wage distribution, as well as for African Americans and Hispanics.\\\" — what specific evidence supports that these gains have continued or broadened over the past three months?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1816,
+    "completionTokens": 935,
+    "totalTokens": 2751,
+    "cost": 0.006656399999999999,
+    "finishReason": "stop"
+  }
+}

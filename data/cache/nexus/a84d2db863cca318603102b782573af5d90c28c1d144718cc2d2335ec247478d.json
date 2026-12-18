@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00265\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00724\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00719\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00561\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00726\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00930\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00208\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00262\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00561\",\"reason\":\"The current statement that the IRS suffers from huge under-investments aligns with earlier statements that the IRS needs more funding and resources; no contradiction appears.\",\"followUp\":\"On 2021-03-24, you said, 'I have not had a detailed discussion with the IRS Commissioner about the issue that you raise, but, you know, in general, the IRS needs more funding to be able to work appropriately to put in place the technology it needs to collect taxes.' Today you describe huge under-investments—can you quantify the funding gap and commit to supporting it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1785,
+    "completionTokens": 5461,
+    "totalTokens": 7246,
+    "cost": 0.008860874999999999,
+    "finishReason": "stop"
+  }
+}

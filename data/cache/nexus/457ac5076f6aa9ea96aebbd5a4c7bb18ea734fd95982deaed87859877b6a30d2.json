@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg47083-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00201\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00129\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00175\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00197\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00195\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00602\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00619\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00537\", \"relation\": \"consistent\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg44741-s00537\", \"reason\": \"Powell's current statement that the rate path depends on incoming data matches his earlier data-dependent approach to policy, while the virus-dependence and other candidates address different subjects.\", \"followUp\": \"In 2021 you said \\\"you can expect us to move patiently over time as we see better data coming in\\\" (2021-02-23); given that you now plan to raise rates above neutral, what data would cause you to pause or reverse course?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1697,
+    "completionTokens": 769,
+    "totalTokens": 2466,
+    "cost": 0.0057594,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00190\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00794\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00190\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00920\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00144\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00196\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00187\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00167\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00105\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg47131-s00108\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg46301-s00190\",\n  \"reason\": \"Powell's current statement that policy is 'really not about reducing wages' aligns with his earlier stance welcoming wage growth, while his remarks on flattening wage growth are ordinary data updates rather than position changes.\",\n  \"followUp\": \"On 2021-12-01 you said, 'On wages, we have seen wages moving up significantly, and at this point, of course, we like to see wages move up.' Given that you now say it is 'really not about reducing wages,' can you explain specifically what outcome for wage growth the Fed's tightening is intended to produce?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1921,
+    "completionTokens": 899,
+    "totalTokens": 2820,
+    "cost": 0.00655722,
+    "finishReason": "stop"
+  }
+}

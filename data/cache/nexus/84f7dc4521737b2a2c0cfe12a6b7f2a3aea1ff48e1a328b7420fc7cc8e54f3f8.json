@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00558\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00551\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01074\",\"reason\":\"The current sentence is consistent with earlier statements that administration housing provisions substantially support affordable housing supply and production; the remaining candidates concern different subjects or only overlap topically.\",\"followUp\":\"On 2021-11-30 you said, \\\"In total, I think the housing-related provisions amount to almost $150 billion, so I think that that is substantial support to raise the supply of affordable housing in this country.\\\" Today you cite the Low-Income Housing Tax Credit and New Markets initiative; how do those efforts compare with that $150 billion support?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2036,
+    "completionTokens": 4549,
+    "totalTokens": 6585,
+    "cost": 0.007587,
+    "finishReason": "stop"
+  }
+}

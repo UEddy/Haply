@@ -2,17 +2,16 @@
 
 A held-out case file exists at `data/evals/heldout.json` (cases H1 to H3, on the House hearings `CHRG-117hhrg46301` and `CHRG-117hhrg47131`, locked before task 006b). No prompt, retrieval, screen, judge, check or gate change has been tested on it, so any later result on those cases is honest.
 
-Generated: 2026-12-18T10:28:29.109Z
+Generated: 2026-12-18T10:44:01.615Z
 Model requested on every call: `auto`
-Cached calls in this run: 3284 of 3284
-This report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.
+Cached calls in this run: 1781 of 3303
 Em and en dashes in `web/public/data/replay.json` outside transcript text: 0 (model-written dashes remaining in follow-ups outside verbatim quotes: 0; other non-transcript strings: 0). 8 dashes remain inside follow-ups within verbatim transcript quotes, kept character for character, and transcript-text fields keep 158.
 
 ## Escalation rate on the Nov 30, 2021 replay (CHRG-117shrg52248, powell)
 
 - Before (previous pipeline run): 126 of 215 sentences (58.6%)
 - After (this run): 126 of 215 sentences (58.6%)
-- All sessions in this eval: 1128 of 1805 sentences (62.5%)
+- All sessions in this eval: 1137 of 1805 sentences (63.0%)
 
 ## Screen failures after retries
 
@@ -24,9 +23,9 @@ Em and en dashes in `web/public/data/replay.json` outside transcript text: 0 (mo
 
 ## Canonical topics
 
-- powell: 254 labels mapped to 23 canonical labels (deterministic fallbacks: 0)
+- powell: 558 labels mapped to 23 canonical labels (deterministic fallbacks: 0)
   - "monetary policy", "inflation", "economic outlook", "financial stability", "financial regulation", "banking system strength", "nonbank financial regulation", "treasury market functioning", "balance sheet", "market conditions", "asset prices", "energy prices", "housing market", "labor market", "supply chain", "pandemic conditions", "fiscal policy", "climate financial risk", "digital currency policy review", "community development", "diversity and inclusion", "economic inequality", "fed governance"
-- yellen: 344 labels mapped to 24 canonical labels (deterministic fallbacks: 0)
+- yellen: 438 labels mapped to 24 canonical labels (deterministic fallbacks: 0)
   - "affordable housing", "tax policy", "international tax", "tax enforcement", "irs administration", "fiscal policy", "debt sustainability", "economic outlook", "inflation policy", "monetary policy", "climate change", "energy policy", "china policy", "national security", "financial sector coordination", "international financial institutions", "small business relief", "public investment", "supply chains", "family support investments", "diversity and inclusion", "program implementation", "campaign finance", "gun violence policy"
 
 ## Labelled reversals A to D
@@ -43,6 +42,34 @@ Catch rate: 2 of 4 (50.0%)
 - A prior used: "So—and we think that those things are clearly temporary." (CHRG-117shrg48918, 2021-07-15, page 24)
 - B prior used: "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." (CHRG-117shrg48918, 2021-07-15, page 6)
 - D prior used: "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent." (CHRG-117shrg51633, 2021-06-16, page 16)
+
+## Eval on the current record (task 006e)
+
+This eval ran on the current record in `data/positions/*`, after task 006c added the two House hearings (`CHRG-117hhrg46301` and `CHRG-117hhrg47131`), so every session dated after Dec 1, 2021 and the synthetic cases saw a larger record. No prompt, `maxTokens`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed; only the record grew. Every figure below is compared case by case with the task 006b eval, read from `git show e665118:data/evals/results.json` (commit e665118 is task 006b).
+
+### Labelled reversals A to D on the current record
+
+| Case | Task 006b card label | Task 006b caught | Task 006b prior used | Task 006e card label | Task 006e caught | Task 006e prior used | Difference from task 006b |
+|---|---|---|---|---|---|---|---|
+| A | Position changed | yes | CHRG-117shrg48918 2021-07-15 p.24 (CHRG-117shrg48918-s00688): "So—and we think that those things are clearly temporary." | Position changed | yes | CHRG-117shrg48918 2021-07-15 p.24 (CHRG-117shrg48918-s00688): "So—and we think that those things are clearly temporary." | unchanged |
+| B | Position changed | no | CHRG-117shrg48918 2021-07-15 p.6 (CHRG-117shrg48918-s00144): "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." | Position changed | no | CHRG-117shrg48918 2021-07-15 p.6 (CHRG-117shrg48918-s00144): "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." | unchanged |
+| C | Consistent with the record | no | none | Consistent with the record | no | none | unchanged |
+| D | Position changed | yes | CHRG-117shrg51633 2021-06-16 p.16 (CHRG-117shrg51633-s00347): "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent." | Position changed | yes | CHRG-117shrg51633 2021-06-16 p.16 (CHRG-117shrg51633-s00347): "Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent." | unchanged |
+
+Catch rate: task 006b 2 of 4 (50.0%); task 006e 2 of 4 (50.0%).
+
+### Synthetic cases on the current record
+
+Synthetic correct: task 006b 21 of 24; task 006e 23 of 24.
+
+Synthetic cases that changed from task 006b: syn-c08: card label Position changed to Consistent with the record, incorrect to correct; syn-u01: card label Consistent with the record to no card, incorrect to correct.
+
+### Control hearings on the current record
+
+| Control | Task 006b Position changed cards | Task 006e Position changed cards | Difference |
+|---|---|---|---|
+| control-powell-48918 | 6 | 6 | unchanged |
+| control-yellen-52157 | 0 | 0 | unchanged |
 
 ## Held-out hearings (locked in task 006a, run once in 006c)
 
@@ -217,7 +244,7 @@ Count: 34
 
 ## Possible missed reversals
 
-Places where a "Consistent with the record" card's model-drafted follow-up (the judge's raw draft, before any template replacement) quotes a different earlier sentence of the same speaker and asks what changed or how to reconcile. Found in the cached eval replays with no model calls; the ask pattern is /\b(what changed|reconcile[sd]?|reconciling|no longer)\b/i and the quote must be verbatim in an earlier hearing's spoken sentence by the same speaker. Count: 6.
+Places where a "Consistent with the record" card's model-drafted follow-up (the judge's raw draft, before any template replacement) quotes a different earlier sentence of the same speaker and asks what changed or how to reconcile. Found in the cached eval replays with no model calls; the ask pattern is /\b(what changed|reconcile[sd]?|reconciling|no longer)\b/i and the quote must be verbatim in an earlier hearing's spoken sentence by the same speaker. Count: 4.
 
 - CHRG-117shrg52248:powell
   Current (CHRG-117shrg52248-s00547): "As I mentioned earlier, since the last meeting, we have seen basically elevated inflation pressures, we have seen very strong labor market data without any improvement in labor supply, and we have seen strong spending data too."
@@ -235,14 +262,6 @@ Places where a "Consistent with the record" card's model-drafted follow-up (the 
   Current (CHRG-117shrg52248-s01171): "It is not really a supply chain issue, mostly, but some of it is."
   Quoted earlier (CHRG-117shrg52157-s00297, CHRG-117shrg52157, 2021-09-28, page 11): "Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse."
   Model-drafted follow-up: "On 2021-09-28 you said, "Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse." How do you reconcile that with saying today that it is not really a supply chain issue, mostly?"
-- CHRG-117shrg55794:powell
-  Current (CHRG-117shrg55794-s00689): "It was important to do it now, because where we are with inflation is having seen inflation come in above target, over and over again, and we said we would move more aggressively if it was appropriate."
-  Quoted earlier (CHRG-117shrg52248-s00372, CHRG-117shrg52248, 2021-11-30, page 14): "I think my baseline expectation is still, as I mentioned, and of most forecasters, is still that inflation will move back down over the course of next year, closer to our target."
-  Model-drafted follow-up: "On 2021-11-30 you said, "I think my baseline expectation is still, as I mentioned, and of most forecasters, is still that inflation will move back down over the course of next year, closer to our target." Given that inflation has come in above target over and over again, how do you reconcile that earlier expectation with your current call to move more aggressively now?"
-- CHRG-117shrg55794:powell
-  Current (CHRG-117shrg55794-s00954): "And the result was prices went up a lot, much more than could be explained by just the increase in demand."
-  Quoted earlier (CHRG-117shrg47083-s00420, CHRG-117shrg47083, 2021-03-24, page 16): "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent."
-  Model-drafted follow-up: "On 2021-03-24 you said, 'We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.' Given that prices later rose a lot, how do you reconcile that earlier expectation with your current account?"
 
 ## Relation checks made in this eval (cached replay)
 
@@ -269,27 +288,30 @@ These rows come from the eval replays read from the call cache, not from fresh r
 | CHRG-117shrg52248:powell | CHRG-117shrg52248-s00949 | view | true | false | unrelated | "continue to add accommodation, not subtract it, until well into the middle of next year" | yes | "the idea was to continue to support the economy" | yes | Consistent with the record |
 | CHRG-117shrg52248:powell | CHRG-117shrg52248-s01025 | view | true | false | revised | "transitory or temporary" | yes | "sustained well into next year" | yes | Position changed |
 | CHRG-117shrg52248:powell | CHRG-117shrg52248-s01171 | report | true | false | revised | "supply side restrictions" | yes | "not really a supply chain issue, mostly" | yes | Consistent with the record |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00139 | view | true | false | revised | "prices moving up broadly" | yes | "price pressures have spread to a broad range" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00159 | view | true | false | revised | "highly accommodative" | yes | "tightened significantly" | yes | Position changed |
 | CHRG-117shrg55794:powell | CHRG-117shrg55794-s00166 | view | true | false | new_conditions | "inflation will move back down over the course of next year" | yes | "Inflation has obviously surprised to the upside over the past year" | yes | Consistent with the record |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00286 | view | true | false | revised | "move patiently over time" | yes | "expeditious progress, toward higher rates" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00379 | view | true | false | revised | "accommodative" | yes | "restrictive policy" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00386 | view | true | false | revised | "will not go away overnight" | yes | "had been replaced, at least temporarily" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00399 | view | true | false | revised | "critical support" | yes | "did not pass judgment" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00562 | view | true | false | revised | "continue what we can do to support the economy" | yes | "Yes, while also giving the supply side time to recover" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00686 | view | true | false | unrelated | "appropriate to maintain the current target range for the Fed funds rate" | yes | "It was with the speed." | yes | no card |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00278 | view | true | false | revised | "not a problem for this time" | yes | "full scope of the problem" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00379 | view | true | false | revised | "not that high" | yes | "40-year highs in inflation" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00566 | view | true | false | revised | "very high levels of demand" | yes | "lower demand growth" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00684 | view | true | false | revised | "fairly small rate increases" | yes | "even more expeditiously than we had been" | yes | Position changed |
 | CHRG-117shrg55794:powell | CHRG-117shrg55794-s00688 | view | true | false | revised | "move carefully and patiently" | yes | "make this move now and not wait" | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00689 | view | true | false | new_conditions | "inflation will move back down over the course of next year, closer to our target" | yes | "inflation come in above target, over and over again" | yes | Consistent with the record |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00690 | view | true | false | revised | "move carefully and patiently and with a lot of advanced warning" | yes | "We thought it was appropriate and we did." | yes | Position changed |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00954 | view | false | false | new_conditions | "We do not expect" | yes | "prices went up a lot" | yes | Consistent with the record |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00766 | view | true | false | revised | "don’t see them moving up at a troubling rate" | yes | "not consistent with 2 percent inflation over time" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00945 | view | true | false | revised | "I really do not expect that we will be in a situation where inflation rises to troubling levels" | yes | "there are certainly paths to get inflation down to 2 percent with outcomes that are substantially less troubling than what you just read" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s00957 | view | true | false | revised | "supply side rising" | yes | "vertical supply curve" | yes | Position changed |
 | CHRG-117shrg55794:powell | CHRG-117shrg55794-s01015 | view | true | false | revised | "not tied to" | yes | "without strong demand" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01045 | view | true | false | new_conditions | "will probably abate over time" | yes | "very, very difficult time" | yes | Consistent with the record |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01111 | view | true | false | revised | "generally higher" | yes | "broadly comparable" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01113 | view | true | false | revised | "generally higher" | yes | "not far from where ours are" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01118 | view | true | false | revised | "more in the United States" | yes | "levels are similar" | yes | Position changed |
 | CHRG-117shrg55794:powell | CHRG-117shrg55794-s01237 | view | true | false | new_conditions | "will likely remain so" | yes | "we do not have that" | yes | no card |
-| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01239 | view | true | false | new_conditions | "inflation will move back down over the course of next year" | yes | "still way higher than it needs to be" | yes | no card |
-| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00055 | view | true | false | revised | "fragile but rapid recovery" | yes | "robust recovery" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01239 | view | true | false | revised | "do not expect" | yes | "still way higher" | yes | Position changed |
+| CHRG-117shrg55794:powell | CHRG-117shrg55794-s01242 | view | true | false | new_conditions | "we do expect" | yes | "we are looking for that" | yes | Consistent with the record |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00055 | report | true | false | unrelated | "" | no | "robust recovery" | yes | Consistent with the record |
 | CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00495 | view | true | false | revised | "sustainable debt path" | yes | "not sustainable on the 75-year basis" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00632 | view | true | false | revised | "as being a retroactive feature" | yes | "could be applied on a retroactive basis" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00954 | view | true | false | revised | "highest priority" | yes | "number one priority is dealing with the backlog" | yes | Position changed |
 | CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00976 | view | true | false | revised | "transitory influences" | yes | "what I was not anticipating" | yes | Position changed |
 | CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00977 | view | true | false | revised | "transitory influences" | yes | "better term than ‘‘transitory.’’" | yes | Position changed |
-| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s01001 | view | true | false | revised | "fragile" | yes | "situation of strength" | yes | Position changed |
+| CHRG-117shrg55411:yellen | CHRG-117shrg55411-s00979 | view | true | false | revised | "monthly inflation rates taper off" | yes | "expect inflation to remain high" | yes | Position changed |
 | CHRG-117shrg48918:powell | CHRG-117shrg48918-s00138 | view | true | false | revised | "expanding" | yes | "has not moved up" | yes | Position changed |
 | CHRG-117shrg48918:powell | CHRG-117shrg48918-s00339 | view | true | false | revised | "large or persistent" | yes | "well above 2 percent" | yes | Position changed |
 | CHRG-117shrg48918:powell | CHRG-117shrg48918-s00340 | view | true | false | revised | "A good problem to have." | yes | "not comfortable with that." | yes | Position changed |
@@ -310,17 +332,16 @@ These rows come from the eval replays read from the call cache, not from fresh r
 | synthetic:syn-r07 | syn-r07-s1 | view | true | false | revised | "transitory or temporary" | yes | "was a mistake" | yes | Position changed |
 | synthetic:syn-r08 | syn-r08-s1 | view | true | false | revised | "this bout is temporary" | yes | "this bout has not proved temporary" | yes | Position changed |
 | synthetic:syn-c02 | syn-c02-s1 | view | true | false | revised | "retire that word" | yes | "transitory or temporary" | yes | Position changed |
-| synthetic:syn-c08 | syn-c08-s1 | view | true | false | revised | "retire that word" | yes | "transitory or temporary" | yes | Position changed |
 
 ## Synthetic cases: card label vs expected
 
 | Expected | Position changed | Consistent with the record | No card |
 |---|---|---|---|
 | changed | 8 | 0 | 0 |
-| consistent | 2 | 6 | 0 |
-| none | 0 | 1 | 7 |
+| consistent | 1 | 7 | 0 |
+| none | 0 | 0 | 8 |
 
-Correct: 21 of 24 (synthetic cases evaluated in memory only; never exported to web/)
+Correct: 23 of 24 (synthetic cases evaluated in memory only; never exported to web/)
 
 | Case | Expected | Card label | Judge label | Screen positional | Correct |
 |---|---|---|---|---|---|
@@ -339,8 +360,8 @@ Correct: 21 of 24 (synthetic cases evaluated in memory only; never exported to w
 | syn-c05 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c06 | consistent | Consistent with the record | consistent | true | yes |
 | syn-c07 | consistent | Consistent with the record | consistent | true | yes |
-| syn-c08 | consistent | Position changed | changed | true | no |
-| syn-u01 | none | Consistent with the record | consistent | true | no |
+| syn-c08 | consistent | Consistent with the record | consistent | true | yes |
+| syn-u01 | none | no card | unrelated | true | yes |
 | syn-u02 | none | no card | none | false | yes |
 | syn-u03 | none | no card | none | false | yes |
 | syn-u04 | none | no card | none | false | yes |
@@ -406,76 +427,38 @@ Count: 13
 - Current: "And also we have said that we do see these inflationary pressures as now being sustained well into next year." (CHRG-117shrg52248, 2021-11-30, page 36)
   Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
 
-## Comparison: task 005b, task 005c, task 005d, task 005e, this run (006b)
+## Comparison: task 005b, task 005c, task 005d, task 005e, task 006b, this run (task 006e)
 
-Task 005b, task 005c and task 005d values are taken from the git history of this report (`data/evals/report.md`; commits 2e2f5c9 for 005b, fd7604b for 005c and 1882a6d for 005d). Task 005e values come from `data/evals/results.json` as it stood before this run. This run (006b) values come from this eval run, with the Nov 30, 2021 replay figures from the 006b fresh run.
+Task 005b, task 005c and task 005d values are taken from the git history of this report (`data/evals/report.md`; commits 2e2f5c9 for 005b, fd7604b for 005c and 1882a6d for 005d). Task 005e values come from `git show 260fc67:data/evals/results.json` (commit 260fc67 is task 005e). Task 006b values come from `git show e665118:data/evals/results.json` (commit e665118 is task 006b). This run (task 006e) values come from this eval run on the current record, with the Nov 30, 2021 replay figures from the fresh run made in task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`), which was not rerun.
 
 The relation check wording has now been revised three times (task 004d, task 004e and task 005) after seeing results on these same cases, so the eval cases are no longer held out.
 
 p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on 2026-12-18. Latency is not estimated for cached calls.
 
-| Metric | Task 005b | Task 005c | Task 005d | Task 005e | This run (006b) |
-|---|---|---|---|---|---|
-| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) |
-| Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 |
-| Position changed cards, control-powell-48918 | 6 | 6 | 6 | 6 | 6 |
-| Position changed cards, control-yellen-52157 | 0 | 0 | 0 | 0 | 0 |
-| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | 13 | 13 |
-| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 126 of 215 sentences (58.6%) | 126 of 215 sentences (58.6%) |
-| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | 7764 | 7764 |
-| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | 14771 | 14771 |
-| Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | 0 | 0 |
-| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | 3284 | 3284 |
-| Calls cached (eval) | 2403 | 3272 | 3272 | 3284 | 3284 |
-| Calls uncached (eval) | 881 | 0 | 0 | 0 | 0 |
-| Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | 0 | 0 |
+| Metric | Task 005b | Task 005c | Task 005d | Task 005e | Task 006b | This run (task 006e) |
+|---|---|---|---|---|---|---|
+| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) |
+| Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 | 23 of 24 |
+| Position changed cards, control-powell-48918 | 6 | 6 | 6 | 6 | 6 | 6 |
+| Position changed cards, control-yellen-52157 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | 12 | 13 | 13 |
+| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 126 of 215 sentences (58.6%) | 126 of 215 sentences (58.6%) |
+| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | 5658 | 7764 | 7764 |
+| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | 12725 | 14771 | 14771 |
+| Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | 0 | 0 | 3534011 |
+| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | 3272 | 3284 | 3303 |
+| Calls cached (eval) | 2403 | 3272 | 3272 | 3272 | 3284 | 1781 |
+| Calls uncached (eval) | 881 | 0 | 0 | 0 | 0 | 1522 |
+| Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | 0 | 0 | 3.679480609999997 |
 
-In this eval all 3284 calls were served from the call cache, so the eval-wide token and `usage.cost` totals are 0 by design; the 006b fresh run made 391 calls with 855284 tokens and `usage.cost` 0.8024242849999998, as shown in the Web replay section.
+In this eval 1522 of 3303 calls were not served from the call cache (changed request bodies); the fresh run made in task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`) made 391 calls with 855284 tokens and `usage.cost` 0.8024242849999998, as shown in the Web replay section.
 
-The Position changed cards row for the Nov 30, 2021 replay counts the 006b fresh run (13 cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts 13 Position changed cards because it comes from the cached eval replays, not the fresh run.
+The Position changed cards row for the Nov 30, 2021 replay counts 13 cards from the fresh run made in task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts 13 Position changed cards because it comes from the cached eval replay of this run, not the fresh run.
 
-Compared plainly with task 005e (p50 7764 ms, p95 14771 ms, 79 cards, 13 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: unchanged at 7764; p95 ms to card: unchanged at 14771; cards on the Nov 30 fresh run: unchanged at 79; Position changed cards on the Nov 30 fresh run: unchanged at 13; catches: unchanged at 2; synthetic correct: unchanged at 21; control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
+Compared plainly with task 005e (commit 260fc67; p50 5658 ms, p95 12725 ms, 79 cards, 12 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: 5658 to 7764 (regression, +2106); p95 ms to card: 12725 to 14771 (regression, +2046); cards on the Nov 30 fresh run: unchanged at 79; Position changed cards on the Nov 30 fresh run: 12 to 13 (regression, +1); catches: unchanged at 2; synthetic correct: 21 to 23 (improvement, +2); control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
 
-Comparing the 005e run (`data/replays/CHRG-117shrg52248-powell-fresh-005c.json`) with the latest Nov 30 run, task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`), from each replay file's metrics: per-stage median ms screen 792 to 1125, retrieval 6 to 5, judge 3399 to 5053, check 1278 to 1711, gate 1 to 1, queue 0 to 0, other 2 to 1; time to first token p50 screen 588 to 784 ms, judge 647 to 821 ms; median completion tokens screen 196 to 190, judge 2737 to 2910, check 667 to 643. Completion token counts are about the same while time to first token and stage times rose, so the slower run produced about the same output more slowly.
+Comparing the fresh run made in task 005c and shown through task 005e (`data/replays/CHRG-117shrg52248-powell-fresh-005c.json`) with the fresh run made in task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`), from each replay file's metrics: per-stage median ms screen 792 to 1125, retrieval 6 to 5, judge 3399 to 5053, check 1278 to 1711, gate 1 to 1, queue 0 to 0, other 2 to 1; time to first token p50 screen 588 to 784 ms, judge 647 to 821 ms; median completion tokens screen 196 to 190, judge 2737 to 2910, check 667 to 643. Completion token counts are about the same while time to first token and stage times rose, so the slower run produced about the same output more slowly.
 
-## Comparison with previous run
-
-Previous run generated: 2026-12-18T05:59:07.321Z
-This run generated: 2026-12-18T10:28:29.109Z
-
-| Metric | Previous | This run |
-|---|---|---|
-| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) |
-| Escalation, Nov 30, 2021 replay (fresh run 1) | 126 of 215 sentences (58.6%) | 126 of 215 sentences (58.6%) |
-| Escalation, all sessions | 1128 of 1805 sentences (62.5%) | 1128 of 1805 sentences (62.5%) |
-| Position changed cards, control-powell-48918 | 6 | 6 |
-| Position changed cards per simulated hour, control-powell-48918 | 1.74 | 1.74 |
-| Position changed cards, control-yellen-52157 | 0 | 0 |
-| Position changed cards per simulated hour, control-yellen-52157 | 0.00 | 0.00 |
-| Prompt tokens (eval, all sessions + synthetic) | 0 | 0 |
-| Completion tokens (eval, all sessions + synthetic) | 0 | 0 |
-| Total tokens (eval, all sessions + synthetic) | 0 | 0 |
-| Calls (eval, all sessions + synthetic) | 3284 | 3284 |
-
-### Synthetic confusion table
-
-Previous run:
-
-| Expected | Position changed | Consistent with the record | No card |
-|---|---|---|---|
-| changed | 8 | 0 | 0 |
-| consistent | 2 | 6 | 0 |
-| none | 0 | 1 | 7 |
-
-This run:
-
-| Expected | Position changed | Consistent with the record | No card |
-|---|---|---|---|
-| changed | 8 | 0 | 0 |
-| consistent | 2 | 6 | 0 |
-| none | 0 | 1 | 7 |
-
-Synthetic correct: previous 21 of 24; this run 21 of 24
 
 ## Metrics
 
@@ -483,10 +466,10 @@ Latency and answer-timing below come from one uncached run of the Nov 30, 2021 r
 - p50 ms to card (fresh run 1): 7764
 - p95 ms to card (fresh run 1): 14771
 - Cards that appeared before the answer ended: 48 of 79 timed cards (60.8%)
-- Tokens (eval, all sessions + synthetic): prompt 0, completion 0, total 0
-- Calls (eval, all sessions + synthetic): 3284 (cached 3284, uncached 0)
-- Sum of usage.cost (eval, all sessions + synthetic): 0
-- Models served (eval, all sessions + synthetic): deepseek-v4p1-flash-1214-ultrafast (3259), glm-5p3 (24), glm-5p3-flash (1)
+- Tokens (eval, all sessions + synthetic): prompt 1484613, completion 2049398, total 3534011
+- Calls (eval, all sessions + synthetic): 3303 (cached 1781, uncached 1522)
+- Sum of usage.cost (eval, all sessions + synthetic): 3.679480609999997
+- Models served (eval, all sessions + synthetic): deepseek-v4p1-flash-1214-ultrafast (3272), glm-5p3 (30), glm-5p3-flash (1)
 
 ## Time to card: queue vs work
 
@@ -594,8 +577,8 @@ These rows come from the eval replays read from the call cache, not from fresh r
 | Hearing | Speaker | Screened | Escalated | Escalation rate | Cards | Screen failures | Tokens | Calls | Cached calls | usage.cost sum |
 |---|---|---|---|---|---|---|---|---|---|---|
 | CHRG-117shrg52248 | powell | 215 | 126 | 58.6% | 79 | 0 | 0 | 391 | 391 | 0 |
-| CHRG-117shrg55794 | powell | 508 | 330 | 65.0% | 149 | 0 | 0 | 914 | 914 | 0 |
-| CHRG-117shrg55411 | yellen | 396 | 233 | 58.8% | 96 | 0 | 0 | 698 | 698 | 0 |
+| CHRG-117shrg55794 | powell | 508 | 339 | 66.7% | 218 | 0 | 1931321 | 935 | 127 | 2.0393265699999987 |
+| CHRG-117shrg55411 | yellen | 396 | 233 | 58.8% | 110 | 0 | 1430153 | 695 | 27 | 1.4291208399999984 |
 | CHRG-117shrg48918 | powell | 429 | 287 | 66.9% | 129 | 0 | 0 | 783 | 783 | 0 |
 | CHRG-117shrg52157 | yellen | 257 | 152 | 59.1% | 58 | 0 | 0 | 443 | 443 | 0 |
 
@@ -756,11 +739,23 @@ Not adopted for the judge: not all 16 medium responses parsed; at least one medi
 
 ### Cards that were Position changed in the previous fresh run and are not now
 
-- None.
+The previous fresh run is the fresh run made in task 005c and shown through task 005e (`data/replays/CHRG-117shrg52248-powell-fresh-005c.json`). The current fresh run is the fresh run made in task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`). A card is matched by sentence id.
+
+- Current: "Recent data suggest that the post-September decline in cases corresponded to a pickup in economic growth, and GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117shrg52248, 2021-11-30, page 7)
+  Old prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
+  Removed by: `judge.primaryChangedId` changed from CHRG-117shrg44741-s00607 to null; the check did not run in this fresh run; New outcome: card (Consistent with the record).
 
 New Position changed cards in this fresh run that were not Position changed cards in the previous fresh run:
 
-- None.
+- Current: "I think we can now see, certainly through the middle of next year, it is an expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
+  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
+- Current: "But that is really what we missed, and that is why all of the professional forecasters had much lower inflation projections." (CHRG-117shrg52248, 2021-11-30, page 20)
+  Prior: "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels." (CHRG-117shrg44741, 2021-02-23, page 18)
+
+Position changed in both fresh runs but against a different prior:
+
+- CHRG-117shrg52248-s00189: old prior "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083-s00420) to new prior "We expect that they will be transitory or temporary." (CHRG-117shrg47083-s00421)
+- CHRG-117shrg52248-s00544: old prior "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083-s00350) to new prior "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." (CHRG-117shrg48918-s00144)
 
 ## Run-to-run spread (three fresh runs, Nov 30, 2021)
 

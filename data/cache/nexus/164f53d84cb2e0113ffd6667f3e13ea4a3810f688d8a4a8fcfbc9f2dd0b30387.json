@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00111\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00144\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00162\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00312\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00110\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00720\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00144\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00111\",\"reason\":\"The current sentence closely restates Powell's 2022-03-02 characterization that supply disruptions were larger and longer-lasting than anticipated and price increases were spreading broadly.\",\"followUp\":\"On 2022-03-02 you said, \\\"These supply disruptions have been larger and longer-lasting than anticipated, exacerbated by waves of the virus, and price increases are now spreading to a broader range of goods and services.\\\" Do you still characterize the supply constraints and price pressures in those same terms today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1947,
+    "completionTokens": 4412,
+    "totalTokens": 6359,
+    "cost": 0.00668001,
+    "finishReason": "stop"
+  }
+}

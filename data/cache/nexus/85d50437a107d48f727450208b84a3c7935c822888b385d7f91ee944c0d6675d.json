@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00160\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00812\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00381\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00209\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00482\",\"relation\":\"consistent\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00480\",\"primaryConsistentId\":\"CHRG-117hhrg47131-s00482\",\"reason\":\"Powell now describes inflation as a problem and vigorous tool use, shifting from his earlier 'not a problem for this time' characterization, while remaining consistent with his March 2022 statement that the Fed is using its tools now.\",\"followUp\":\"On 2021-02-23, you said, 'But I think this is not a problem for this time, as near as I can figure, and if it does turn out to be, then we do have the tools we need.' Given your statement today that you now understand the full scope of the problem, do you stand by that earlier characterization?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1866,
+    "completionTokens": 6685,
+    "totalTokens": 8551,
+    "cost": 0.01072725,
+    "finishReason": "stop"
+  }
+}

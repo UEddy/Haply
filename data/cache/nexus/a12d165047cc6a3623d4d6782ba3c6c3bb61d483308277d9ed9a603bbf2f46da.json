@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00212\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00720\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00940\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00323\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00217\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00240\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00555\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00851\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01063\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00212\",\"reason\":\"No candidate conflicts; the current sentence echoes earlier statements that administration and congressional programs can address and lower household costs.\",\"followUp\":\"On 2021-11-30, you testified: \\\"The Build Back Better plan contains support for households to help address some of the most burdensome and most rapidly rising costs that they face, for example, the cost of childcare, which is virtually unaffordable for many American families.\\\" Which of the cost-reducing measures you just described would you prioritize now?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2028,
+    "completionTokens": 3623,
+    "totalTokens": 5651,
+    "cost": 0.0061589850000000005,
+    "finishReason": "stop"
+  }
+}

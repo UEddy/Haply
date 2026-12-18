@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00301\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00485\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01133\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00339\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01341\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00354\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01341\",\"reason\":\"The current statement echoes the earlier conditional commitment to keep moving if inflation does not come down as expected, without contradicting earlier testimony.\",\"followUp\":\"On 2022-03-02 you said, 'We expect to see that happening, and to the extent that we don’t see it happen, we are prepared to move more aggressively.' Since you are not yet seeing prices stabilize, what additional moves are you prepared to make?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2080,
+    "completionTokens": 7492,
+    "totalTokens": 9572,
+    "cost": 0.012018,
+    "finishReason": "stop"
+  }
+}

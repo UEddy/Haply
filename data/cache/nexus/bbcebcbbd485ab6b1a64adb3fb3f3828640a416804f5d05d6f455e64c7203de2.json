@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00629\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00178\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00535\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00355\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00319\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00924\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00534\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00748\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00629\",\"reason\":\"The current sentence directly echoes Powell's earlier statement that the Fed did not comment on the Tax Cuts and Jobs Act; the other candidates address different fiscal-policy points.\",\"followUp\":\"On 2021-02-23 you said, \\\"We did not comment on the Tax Cuts and Jobs Act.\\\" Today you say you did not pass judgment on it; does the Fed still take no position on the inflation effects of that law?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1810,
+    "completionTokens": 7978,
+    "totalTokens": 9788,
+    "cost": 0.01264575,
+    "finishReason": "stop"
+  }
+}

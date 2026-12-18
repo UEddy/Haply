@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"do not expect\",\"currentPhrase\":\"still way higher\",\"reason\":\"The earlier line expected upward price pressure not to be substantial or persistent, while the current line judges inflation to remain far above the desired level, indicating a changed assessment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 726,
+    "completionTokens": 949,
+    "totalTokens": 1675,
+    "cost": 0.0016957499999999998,
+    "finishReason": "stop"
+  }
+}

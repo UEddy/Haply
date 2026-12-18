@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01489\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00636\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00324\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00193\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00201\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01488\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01486\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01489\",\"reason\":\"The current sentence restates Powell's March 2022 expectation that higher rates would slow demand and align housing supply and demand; the other candidates are only loosely related.\",\"followUp\":\"On 2022-03-02 you said, 'What will happen as we raise interest rates—and this is already happening, it is already priced in—is that mortgage rates will go up and you will see that prices will begin to go up more slowly, demand will decline, and hopefully, we will get back to a place where demand and supply are well-aligned.' How does your current statement about slowing demand to a more sustainable pace and restoring balance between supply and demand relate to that expectation?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1860,
+    "completionTokens": 2275,
+    "totalTokens": 4135,
+    "cost": 0.00411,
+    "finishReason": "stop"
+  }
+}

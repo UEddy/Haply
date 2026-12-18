@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00623\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00327\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00683\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01080\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00815\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00819\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00798\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01085\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00623\",\"reason\":\"The current sentence repeats the earlier 137-country agreement on the international tax rules and adds China's participation; the other candidates concern different aspects or later status updates, not conflicting positions.\",\"followUp\":\"On 2021-11-30 you said, \\\"And this international tax agreement that has been endorsed by, I think, 137 countries, countries have agreed to hold hands and say, ‘‘Enough is enough.\\\" How will you ensure China, as one of those 137, actually complies rather than merely endorsing the agreement?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1909,
+    "completionTokens": 5317,
+    "totalTokens": 7226,
+    "cost": 0.008691375,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00987\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00990\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00292\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00271\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00447\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00573\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00576\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00347\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg51633-s00347\",\"primaryConsistentId\":null,\"reason\":\"The current statement acknowledges that the earlier transitory expectation was made without anticipating COVID variants and Ukraine shocks, walking back that forecast.\",\"followUp\":\"On 2021-06-16, you said, \\\"Well, I previously said that I see important transitory influences at work, and I do not anticipate that it will be permanent.\\\" Given your statement today that you did not anticipate multiple COVID variants and Russia’s invasion, do you now expect inflation to remain elevated for an extended period?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2147,
+    "completionTokens": 3039,
+    "totalTokens": 5186,
+    "cost": 0.005363625,
+    "finishReason": "stop"
+  }
+}

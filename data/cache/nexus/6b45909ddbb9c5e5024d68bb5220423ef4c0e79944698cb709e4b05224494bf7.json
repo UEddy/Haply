@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00418\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00150\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00127\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00303\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00305\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00150\",\"reason\":\"No candidate conflicts; her current agreement aligns with earlier statements that the expanded Child Tax Credit reduced food insecurity.\",\"followUp\":\"On 2021-11-30 you said, \\\"Families are using these funds for essential needs like food, and in fact, according to the Census Bureau, food insecurity among families with children dropped 24 percent after the July payments, which is a profound economic and moral victory for the country.\\\" Do you still stand by that assessment today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1925,
+    "completionTokens": 4271,
+    "totalTokens": 6196,
+    "cost": 0.007128375,
+    "finishReason": "stop"
+  }
+}

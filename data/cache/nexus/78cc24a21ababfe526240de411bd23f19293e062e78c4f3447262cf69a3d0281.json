@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"public investment\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 622,
+    "completionTokens": 235,
+    "totalTokens": 857,
+    "cost": 0.00040494,
+    "finishReason": "stop"
+  }
+}

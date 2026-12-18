@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s00982\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00155\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00547\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00686\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00191\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00981\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00719\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00975\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00719\",\"reason\":\"The current sentence is consistent with Powell's earlier commitment to bring inflation down; the other candidates are only loosely related.\",\"followUp\":\"On 2022-03-02 you said, \\\"I would also say that is not really what we think of as the source of inflation, admitting that inflation, proclaiming that inflation is far too high and that we are committed to using our tools to get it back down.\\\" How does that commitment inform your statement today that bringing inflation down is essential to sustained strong labor market conditions?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1860,
+    "completionTokens": 5025,
+    "totalTokens": 6885,
+    "cost": 0.008235,
+    "finishReason": "stop"
+  }
+}

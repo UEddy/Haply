@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"financial regulation\", \"climate financial risk\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 482,
+    "completionTokens": 502,
+    "totalTokens": 984,
+    "cost": 0.00080439,
+    "finishReason": "stop"
+  }
+}

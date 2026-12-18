@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00577\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00952\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00360\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00500\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00383\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00216\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00110\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00111\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00360\",\"reason\":\"The current statement continues Yellen's earlier expectation that the mid-session review would forecast higher inflation, while the other candidates concern unrelated labor-force, childcare, recovery, or jobs topics.\",\"followUp\":\"On 2021-06-16 you said, \\\"We are going to be doing a mid-session review and coming out with a new forecast, as certainly for this year inflation will be higher than that.\\\" Given that you now say the numbers are not locked in but it is likely to be higher, what specific 2022 inflation rate does the mid-session review now project?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2099,
+    "completionTokens": 1719,
+    "totalTokens": 3818,
+    "cost": 0.003365625,
+    "finishReason": "stop"
+  }
+}

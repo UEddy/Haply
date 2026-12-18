@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01446\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00358\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00259\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00171\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00197\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00985\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01221\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01340\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s01221\",\"reason\":\"The current sentence restates the earlier goal of raising rates to bring inflation back to 2 percent and does not conflict with any earlier statement.\",\"followUp\":\"On 2022-03-02 you said, “Our goal, of course, is to raise interest rates in a way that restrains inflation and gets it back to levels that we would call consistent with price stability, and to do that while still sustaining an expansion and a strong labor market.” Today you said the way to get inflation back to 2 percent is to raise rates to that level. Can you confirm that raising rates to a modestly restrictive level remains the intended path to achieve that goal?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1959,
+    "completionTokens": 5408,
+    "totalTokens": 7367,
+    "cost": 0.008846624999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00627\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01094\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00691\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00125\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00799\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00143\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00590\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00632\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s01080\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00627\",\"reason\":\"The current sentence reiterates support for moving forward on a global agreement including a global minimum tax, consistent with earlier statements and not contradicting any candidate.\",\"followUp\":\"On 2021-11-30 you said, “And that is what the 15 percent global minimum tax achieves.” Today you say you are focused on moving forward on the global agreement including a global minimum tax; how will you ensure it delivers the level playing field and revenues you described?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2111,
+    "completionTokens": 5200,
+    "totalTokens": 7311,
+    "cost": 0.008534294999999999,
+    "finishReason": "stop"
+  }
+}

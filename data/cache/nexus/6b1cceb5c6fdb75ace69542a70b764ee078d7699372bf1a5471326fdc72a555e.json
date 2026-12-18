@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00679\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00837\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00193\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00679\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01169\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s00679\",\"reason\":\"No candidate conflicts; the strongest consistency is with Powell's 2022-03-02 statement that war-driven oil and gas price increases feed into prices.\",\"followUp\":\"On 2022-03-02 you said, 'It is also about exogenous events, like a war, which will drive up the price of oil and gas, and that will get into prices, certainly, and we will make sure that it doesn’t provoke a cycle of inflation.' Given that, how are you thinking about preventing war-driven commodity price increases from feeding into a broader inflation cycle?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2014,
+    "completionTokens": 4430,
+    "totalTokens": 6444,
+    "cost": 0.00740025,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01074\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00825\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00690\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01158\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00862\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00359\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00690\",\"reason\":\"The current sentence reiterates focus on the Fed's assigned mandate, matching earlier statements about existing mandates, with no conflicting earlier characterization.\",\"followUp\":\"On 2021-12-01 you said, \\\"I am focused on the United States and our existing mandates.\\\" Today you describe \\\"sticking to our knitting and carrying out the task that we have been assigned.\\\" Which existing mandates does that include, and are you saying the Fed will not assist fiscal policy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1695,
+    "completionTokens": 5405,
+    "totalTokens": 7100,
+    "cost": 0.008743125000000001,
+    "finishReason": "stop"
+  }
+}

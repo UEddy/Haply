@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"national security\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 504,
+    "completionTokens": 241,
+    "totalTokens": 745,
+    "cost": 0.0005505,
+    "finishReason": "stop"
+  }
+}

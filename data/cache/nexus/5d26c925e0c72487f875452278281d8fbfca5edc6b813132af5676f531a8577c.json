@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"monthly inflation rates taper off\",\"currentPhrase\":\"expect inflation to remain high\",\"reason\":\"The earlier line characterized monthly inflation rates as tapering off, while the current line expects inflation to remain high, a different expectation on inflation's path.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 783,
+    "completionTokens": 819,
+    "totalTokens": 1602,
+    "cost": 0.001522125,
+    "finishReason": "stop"
+  }
+}

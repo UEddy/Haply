@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00239\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00144\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00138\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00131\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00038\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00119\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00464\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01068\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00363\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00110\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00119\",\"reason\":\"The current sentence restates the earlier concern about a possible prolonged recession; the remaining candidates address different subjects.\",\"followUp\":\"On 2021-12-01 you said, \\\"We should not forget that last winter, there was a risk that our economy was going to slip into a prolonged recession.\\\" How does that earlier risk assessment relate to your current statement that you had to address the possibility of a downturn matching the Great Recession?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1995,
+    "completionTokens": 3016,
+    "totalTokens": 5011,
+    "cost": 0.005272124999999999,
+    "finishReason": "stop"
+  }
+}

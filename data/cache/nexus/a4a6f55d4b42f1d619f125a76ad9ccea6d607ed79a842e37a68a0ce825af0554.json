@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01005\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00511\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00290\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00825\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00394\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01494\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00195\",\"primaryConsistentId\":null,\"reason\":\"Current says there is no compelling evidence inflation is coming down, conflicting with earlier expectations that inflation would moderate after the coming months.\",\"followUp\":\"On 2021-09-28 you said, \\\"Inflation is elevated and will likely remain so in coming months before moderating.\\\" Today you say there is no compelling evidence inflation is coming down. What changed in your assessment?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1828,
+    "completionTokens": 8520,
+    "totalTokens": 10348,
+    "cost": 0.0134655,
+    "finishReason": "stop"
+  }
+}

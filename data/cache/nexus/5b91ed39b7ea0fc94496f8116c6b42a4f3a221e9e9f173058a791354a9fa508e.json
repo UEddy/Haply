@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01399\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00161\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00195\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00142\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00149\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00719\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00109\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00110\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117hhrg47131-s01399\",\"primaryConsistentId\":null,\"reason\":\"Earlier Powell said U.S. inflation was generally higher than advanced economies; now he characterizes it as broadly comparable and not far from Canada's.\",\"followUp\":\"On 2022-03-02 you said, \\\"So, of the advanced economies, ours is generally higher.\\\" Today you say U.S. inflation is broadly comparable to other major economies and not far from Canada's. Which characterization do you stand by?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2063,
+    "completionTokens": 5753,
+    "totalTokens": 7816,
+    "cost": 0.009403125,
+    "finishReason": "stop"
+  }
+}

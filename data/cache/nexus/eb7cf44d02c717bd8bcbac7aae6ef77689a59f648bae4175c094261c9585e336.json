@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00245\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00641\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00374\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00194\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00597\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00897\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00114\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg47131-s00597\",\"reason\":\"The current sentence is consistent with Powell's earlier statement that markets were functioning well; the other candidates concern different subjects or different periods.\",\"followUp\":\"On 2022-03-02 you said, 'I would say our markets have been functioning well.' How does that compare with your statement today that the Treasury market has been functioning all through this period of significant policy change?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1774,
+    "completionTokens": 3046,
+    "totalTokens": 4820,
+    "cost": 0.00523425,
+    "finishReason": "stop"
+  }
+}

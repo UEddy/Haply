@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg46301-s00777\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00375\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00760\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00826\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00616\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00778\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00771\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00596\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00718\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00363\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00771\",\"reason\":\"The only close match is the earlier statement that third-party-reported wage and salary income has 95–98% compliance, which aligns with the current claim that error rates are tiny; the others concern different tax-enforcement topics.\",\"followUp\":\"On 2021-12-01 you said, \\\"The rates of compliance for income streams that have third-party reporting to the IRS, like wages and salaries, 95, 97, 98, something like that, percentage of income is reported and taxes are paid as due.\\\" When you now say \\\"The error rates are absolutely tiny,\\\" are you describing the same third-party-reported wage and salary income, and what error rate are you referring to?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1921,
+    "completionTokens": 3072,
+    "totalTokens": 4993,
+    "cost": 0.0052629600000000006,
+    "finishReason": "stop"
+  }
+}

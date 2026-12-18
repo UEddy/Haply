@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg46301-s00430\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00542\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00704\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00465\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00182\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00539\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00353\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00150\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg46301-s00430\", \"reason\": \"Powell's current remark that 'this is a different economy, different forces' echoes his earlier sworn statement that 'it has been a different economy and a different financial system for some time,' making the same substantive point that economic conditions have shifted from those underlying older frameworks.\", \"followUp\": \"On 2021-12-01 you testified that 'it has been a different economy and a different financial system for some time' — if the economy was already different when the 2020 framework was adopted, why did the Fed design a framework premised on inflation not rising even with unemployment well below 4 percent?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1739,
+    "completionTokens": 644,
+    "totalTokens": 2383,
+    "cost": 0.005268200000000001,
+    "finishReason": "stop"
+  }
+}

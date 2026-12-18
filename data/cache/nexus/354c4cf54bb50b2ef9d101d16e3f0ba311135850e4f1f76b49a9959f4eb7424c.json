@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"public investment\", \"supply chains\", \"national security\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 474,
+    "completionTokens": 333,
+    "totalTokens": 807,
+    "cost": 0.0006772499999999999,
+    "finishReason": "stop"
+  }
+}

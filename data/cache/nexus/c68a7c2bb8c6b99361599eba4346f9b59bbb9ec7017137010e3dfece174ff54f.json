@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00216\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00940\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117hhrg46301-s00303\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00954\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg51633-s00204\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s00214\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01065\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52248-s01074\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00261\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00220\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117hhrg46301-s00303\",\n  \"reason\": \"The current sentence matches earlier statements on continuing the Child Tax Credit, lowering prescription drug costs, and investing in affordable housing; no earlier statement is contradicted.\",\n  \"followUp\": \"On 2021-12-01 you said, \\\"An important aspect of Build Back Better is what it does for children and households with children: 2 years of universal early childhood education for 3- and 4-year-olds and subsidies for childcare to make quality childcare affordable for the great majority of households, along with a continuation, at least for a year, of the child tax credit that has made it possible for so many families to support the needs of their children, keep roofs over their heads, and diminish food insecurity.\\\" Do you still support continuing the Child Tax Credit as part of the measures you described today?\"\n}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2118,
+    "completionTokens": 7052,
+    "totalTokens": 9170,
+    "cost": 0.01131492,
+    "finishReason": "stop"
+  }
+}

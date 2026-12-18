@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not that high\",\"currentPhrase\":\"40-year highs in inflation\",\"reason\":\"The earlier line characterized the inflation forecasts as not that high, while the current line characterizes inflation as at 40-year highs and points toward restrictive policy.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 749,
+    "completionTokens": 1280,
+    "totalTokens": 2029,
+    "cost": 0.0022008749999999997,
+    "finishReason": "stop"
+  }
+}

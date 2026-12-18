@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"positional\": true, \"topics\": [\"balance sheet\"]}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 545,
+    "completionTokens": 268,
+    "totalTokens": 813,
+    "cost": 0.00058212,
+    "finishReason": "stop"
+  }
+}

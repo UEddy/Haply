@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00385\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00727\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00456\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00658\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00672\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00491\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00449\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01212\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00626\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00385\",\"reason\":\"The current statement continues Powell's earlier distinction between enforcing fair-lending laws and allocating credit, while the other candidates concern unrelated regulatory topics.\",\"followUp\":\"On 2021-02-23 you said, \\\"We can combat housing discrimination and things like that in lending, but I do not think we are in a position of being able to allocate credit to worthy beneficiaries.\\\" How will the Fed continue to enforce fair credit laws as interest rates rise without allocating credit?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1908,
+    "completionTokens": 1240,
+    "totalTokens": 3148,
+    "cost": 0.0025754999999999997,
+    "finishReason": "stop"
+  }
+}

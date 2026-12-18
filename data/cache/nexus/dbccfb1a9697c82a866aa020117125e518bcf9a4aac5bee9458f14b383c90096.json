@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117hhrg47131-s01113\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00421\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00337\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00310\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00266\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg55794-s00164\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00349\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01188\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg47083-s00421\",\"primaryConsistentId\":\"CHRG-117hhrg47131-s01113\",\"reason\":\"The current sentence directly abandons the transitory/temporary expectation stated in Candidate 2, while Candidate 1 already acknowledged the same mistake.\",\"followUp\":\"On 2021-03-24 you said, 'We expect that they will be transitory or temporary.' You now say that expectation was a mistake and has been abandoned; what specifically led you to abandon it?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1796,
+    "completionTokens": 6146,
+    "totalTokens": 7942,
+    "cost": 0.0098925,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"\",\"currentPhrase\":\"robust recovery\",\"reason\":\"No earlier statement is provided, so there is no earlier last line to compare; the current last line characterizes the recovery as robust.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 783,
+    "completionTokens": 1553,
+    "totalTokens": 2336,
+    "cost": 0.002623125,
+    "finishReason": "stop"
+  }
+}

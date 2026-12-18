@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00870\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00752\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00341\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00128\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00557\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00753\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00337\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00160\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00558\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52248-s00341\",\"reason\":\"The current commitment to work with the senator and coordinate staff echoes Yellen's earlier willingness to work with the senator to identify additional flexibilities; the other candidates concern different housing programs or administrative actions.\",\"followUp\":\"On 2021-11-30 you said, \\\"So those are two forms of flexibility we think will help, and we would be glad to work with you to see if we can identify more.\\\" Will your staff work with mine specifically to identify whether Treasury's final rule can permit the LIFELINE Act loan structure?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2223,
+    "completionTokens": 1344,
+    "totalTokens": 3567,
+    "cost": 0.0028496249999999997,
+    "finishReason": "stop"
+  }
+}

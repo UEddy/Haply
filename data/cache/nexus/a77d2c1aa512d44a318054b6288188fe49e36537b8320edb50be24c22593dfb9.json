@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00459\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01031\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00883\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s01246\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00214\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00451\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00652\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg47131-s00611\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00372\",\"reason\":\"The current statement about medium- and longer-term congressional supply actions aligns with the earlier statement that federal basic-science investment yields productivity benefits over time; the other candidates concern different fiscal or economic subjects.\",\"followUp\":\"On 2021-02-23 you said: \\\"I also think it is important for businesses as well that they have a climate where they can trust, you know, that inflation is going to be under control and that business conditions are going to be good and that they can invest, and I think the Federal Government investing in basic science over time has produced a lot of productivity-enhancing things.\\\" Is that basic-science investment one of the medium- and longer-term supply measures you have in mind, rather than a short-term fix?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 1775,
+    "completionTokens": 4817,
+    "totalTokens": 6592,
+    "cost": 0.007891124999999999,
+    "finishReason": "stop"
+  }
+}

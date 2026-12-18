@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg47083-s00314\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00120\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s01203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00042\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00824\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00239\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00137\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00134\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00218\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117hhrg46301-s00239\",\"reason\":\"The current sentence echoes Yellen's earlier characterization that the most significant risk was a shortage of jobs and a scarring downturn; no candidate contradicts it.\",\"followUp\":\"On 2021-12-01 you said, 'We were very concerned that the most significant risk facing the American economy was a shortage of jobs and a prolonged downturn that would scar many people, particularly the most—'; do you still characterize the greatest risk at the start of the administration as a shortage of jobs and a scarring downturn rather than an overheated economy?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2201,
+    "completionTokens": 5476,
+    "totalTokens": 7677,
+    "cost": 0.009039374999999999,
+    "finishReason": "stop"
+  }
+}

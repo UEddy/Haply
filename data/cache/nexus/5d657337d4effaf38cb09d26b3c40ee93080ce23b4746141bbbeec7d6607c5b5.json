@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52248-s00830\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00075\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00420\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00502\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00692\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00203\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00069\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00597\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01094\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00075\",\"reason\":\"The current sentence matches the earlier claim that the budget pays for itself through fairer tax-code reform, while the other candidates are only topically related or concern different proposals.\",\"followUp\":\"On 2021-06-16, you said, \\\"It pays for itself through a long-overdue reformation of the tax code that will make it fairer, without touching the vast majority of Americans, those who earn less than $400,000 a year.\\\" How does that align with your current statement that the budget’s investments are more than fully paid for through tax code reforms requiring corporations and the wealthiest Americans to pay their fair share?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2311,
+    "completionTokens": 3942,
+    "totalTokens": 6253,
+    "cost": 0.006722295,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg51633-s00555\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117hhrg46301-s00718\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52248-s00907\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00416\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00586\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00724\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg51633-s00882\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00621\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg51633-s00416\",\"reason\":\"The current fairness claim about low-income workers aligns with Yellen's earlier fairness principle for workers versus wealthy capital income; the other candidates concern different tax topics or enforcement mechanics.\",\"followUp\":\"On 2021-06-16 you said, \\\"He proposes to raise rates on dividends and capital gains on the principle that it is not fair for workers to pay a larger share of their wage income than wealthy individuals pay on their rewards, their income from capital.\\\" How does that principle bear on the audit disparity for low-income workers you described today?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2149,
+    "completionTokens": 3420,
+    "totalTokens": 5569,
+    "cost": 0.005935875,
+    "finishReason": "stop"
+  }
+}

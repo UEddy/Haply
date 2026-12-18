@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg47131-s01415\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00349\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00134\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00162\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00405\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s01016\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00372\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00324\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00189\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg48918-s00405\", \"primaryConsistentId\": \"CHRG-117hhrg46301-s00162\", \"reason\": \"Powell now describes input shortages and high fertilizer prices as making agriculture a 'very, very difficult time,' which contradicts his earlier expectation that raw material shortages, high prices, and bottlenecks would probably abate, while remaining consistent with his earlier acknowledgment that supply problems were making production difficult.\", \"followUp\": \"In July 2021 you said 'The raw material shortages and high prices and bottlenecks will probably abate over time' (2021-07-15); given that farmers are now facing very high fertilizer prices and difficulty getting all kinds of inputs, why did that expected abatement fail to materialize, and what does that failure tell us about how long these input pressures will persist?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1913,
+    "completionTokens": 1937,
+    "totalTokens": 3850,
+    "cost": 0.01111322,
+    "finishReason": "stop"
+  }
+}

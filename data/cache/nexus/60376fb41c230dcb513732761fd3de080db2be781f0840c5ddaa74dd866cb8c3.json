@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117hhrg47131-s00825\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg46301-s00526\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00194\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52248-s00375\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00390\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00200\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00812\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00675\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00160\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117hhrg47131-s00359\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117hhrg47131-s00825\", \"reason\": \"The current sentence reasserts the same commitment made repeatedly earlier that the Fed has the tools and will accomplish restoring price stability, with no walk-back.\", \"followUp\": \"On 2022-03-02 you said, \\\"We are using our tools to bring inflation back down to levels of price stability and we will accomplish that task.\\\" — what has changed since March that now makes you say you only \\\"hopefully\\\" have the judgment to accomplish it?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1637,
+    "completionTokens": 806,
+    "totalTokens": 2443,
+    "cost": 0.00397316,
+    "finishReason": "stop"
+  }
+}
