@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { findVerbatim, type Corpus, type Sentence, type Turn } from "./verify";
@@ -334,6 +334,93 @@ function percentile(sorted: number[], p: number): number | null {
   if (sorted.length === 0) return null;
   const idx = Math.min(sorted.length - 1, Math.max(0, Math.ceil(p * sorted.length) - 1));
   return sorted[idx];
+}
+
+// ---------------------------------------------------------------------------
+// Held-out cases
+// ---------------------------------------------------------------------------
+export interface HeldoutPrior {
+  sentenceId: string;
+  sentenceIds?: string[];
+}
+
+export interface HeldoutCardLike {
+  label: string;
+  prior?: { sentenceId?: string | null } | null;
+}
+
+// Caught means a "Position changed" card whose prior is one of the case's
+// accepted priors.
+export function heldoutCaught(
+  card: HeldoutCardLike | null | undefined,
+  acceptedPriors: HeldoutPrior[],
+): boolean {
+  if (!card || card.label !== "Position changed") return false;
+  const priorId = card.prior?.sentenceId ?? null;
+  if (!priorId) return false;
+  return acceptedPriors.some(
+    (p) => p.sentenceId === priorId || (p.sentenceIds ?? []).includes(priorId),
+  );
+}
+
+interface HeldoutCaseFile {
+  id: string;
+  hearing: string;
+  speaker: string;
+  current: { sentenceId: string };
+  acceptedPriors: {
+    sentenceId: string;
+    sentenceIds?: string[];
+    hearing: string;
+    date: string;
+    page: number;
+    text: string;
+    quote: string;
+  }[];
+}
+
+interface HeldoutFile {
+  lockedBeforeTask?: string;
+  headCommit?: string;
+  cases: HeldoutCaseFile[];
+}
+
+// First commit that added data/evals/heldout.json (task 006a), confirmed with
+// git log --follow -- data/evals/heldout.json on a full clone. Used when the
+// checkout is shallow or git history is unavailable.
+const HELDOUT_LOCK_COMMIT_FALLBACK = "ba6c9aebc6d4519524dd1a9e0de374e65c7effd9";
+
+function heldoutLockCommit(): string {
+  try {
+    const shallow = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+      cwd: root,
+      encoding: "utf8",
+    }).trim();
+    if (shallow === "true") return HELDOUT_LOCK_COMMIT_FALLBACK;
+    const hashes = execFileSync(
+      "git",
+      ["log", "--follow", "--format=%H", "--", "data/evals/heldout.json"],
+      { cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 },
+    )
+      .split("\n")
+      .map((line) => line.trim())
+      .filter(Boolean);
+    if (hashes.length > 0) return hashes[hashes.length - 1];
+  } catch {
+    // Fall through to the constant.
+  }
+  return HELDOUT_LOCK_COMMIT_FALLBACK;
+}
+
+const SHORT_MONTHS = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
+function fmtShortDate(iso: string): string {
+  const [year, month, day] = iso.split("-").map(Number);
+  if (!year || !month || !day || month < 1 || month > 12) return iso;
+  return `${SHORT_MONTHS[month - 1]} ${day}, ${year}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -709,6 +796,11 @@ async function main(): Promise<void> {
           mediumPrimaryChangedIdMatches?: boolean;
         }[];
       })
+    : null;
+
+  const heldoutPath = resolve(evalsDir, "heldout.json");
+  const heldoutFile = existsSync(heldoutPath)
+    ? (JSON.parse(readFileSync(heldoutPath, "utf8")) as HeldoutFile)
     : null;
 
   const savingsPath = resolve(evalsDir, "savings.json");
@@ -1618,6 +1710,121 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
+  lines.push("## Held-out hearings (locked in task 006a, run once in 006c)");
+  lines.push("");
+  if (!heldoutFile) {
+    lines.push("- No heldout.json was found.");
+  } else {
+    lines.push(
+      `The held-out file \`data/evals/heldout.json\` was locked and committed in task 006a, before tasks 006b and 006c changed or ran anything. Task 006a recorded \`headCommit\` \`${heldoutFile.headCommit ?? "not recorded"}\` (HEAD when task 006a started); in this repository snapshot the file is carried in commit \`${heldoutLockCommit()}\`. No prompt, \`maxTokens\`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed or tuned after these results. Each held-out replay was run once with \`--fresh\` and was not rerun.`,
+    );
+    lines.push("");
+    lines.push("### H1 to H3");
+    lines.push("");
+    lines.push("| Case | Hearing | Speaker | Current sentence | Card label | Prior used | Caught |");
+    lines.push("|---|---|---|---|---|---|---|");
+    const heldoutRows = heldoutFile.cases.map((hc) => {
+      const replay = loadReplayFile(`${hc.hearing}-${hc.speaker}-fresh.json`);
+      const event = replay?.events.find((e) => e.sentenceId === hc.current.sentenceId) ?? null;
+      const changedCard = event?.card && event.card.label === "Position changed" ? event.card : null;
+      const caught = heldoutCaught(event?.card ?? null, hc.acceptedPriors);
+      return { hc, event, changedCard, caught };
+    });
+    for (const { hc, event, changedCard, caught } of heldoutRows) {
+      const prior = changedCard
+        ? `${changedCard.prior.hearing} ${changedCard.prior.date} p.${changedCard.prior.page} (${changedCard.prior.sentenceId})`
+        : "none";
+      lines.push(
+        `| ${hc.id} | ${hc.hearing} | ${hc.speaker} | ${hc.current.sentenceId} | ${event?.card?.label ?? "no card"} | ${prior} | ${caught ? "yes" : "no"} |`,
+      );
+    }
+    lines.push("");
+    for (const { hc, changedCard } of heldoutRows) {
+      if (changedCard) {
+        lines.push(
+          `- ${hc.id} prior used: "${changedCard.prior.text}" (${changedCard.prior.hearing}, ${changedCard.prior.date}, page ${changedCard.prior.page}, ${changedCard.prior.sentenceId})`,
+        );
+      }
+    }
+    lines.push("");
+    const heldoutCaughtCount = heldoutRows.filter((r) => r.caught).length;
+    const heldoutTotal = heldoutRows.length;
+    const firstCaseId = heldoutFile.cases[0]?.id ?? "H1";
+    const lastCaseId = heldoutFile.cases[heldoutFile.cases.length - 1]?.id ?? "H3";
+    lines.push(
+      `Held-out recall on ${firstCaseId} to ${lastCaseId}: ${heldoutCaughtCount} of ${heldoutTotal} (${fmtPct(heldoutTotal > 0 ? heldoutCaughtCount / heldoutTotal : null)})`,
+    );
+    lines.push("");
+    lines.push(
+      `Cases A to D (not held out, shown separately and never merged into the held-out figure): ${results.catchRate.caught} of ${results.catchRate.total} (${fmtPct(results.catchRate.total > 0 ? results.catchRate.caught / results.catchRate.total : null)}).`,
+    );
+    lines.push("");
+    lines.push("### Held-out replays");
+    lines.push("");
+    lines.push(
+      "These hearings have no video file, so each replay uses the word-count clock (`simulated-150wpm`, 150 words per minute), as recorded in each replay's metrics.",
+    );
+    lines.push("");
+    lines.push(
+      "| Replay | Clock | Sentences | Escalated | Cards | Position changed | p50 ms to card | p95 ms to card | Total cost | Cost per card | Models served |",
+    );
+    lines.push("|---|---|---|---|---|---|---|---|---|---|---|");
+    const heldoutHearings = new Set(heldoutFile.cases.map((c) => c.hearing));
+    const heldoutReplayNames = readdirSync(replaysDir)
+      .filter(
+        (name) =>
+          name.endsWith("-fresh.json") &&
+          [...heldoutHearings].some((hearing) => name.startsWith(`${hearing}-`)),
+      )
+      .sort();
+    const heldoutReplays = heldoutReplayNames
+      .map((name) => loadReplayFile(name))
+      .filter((file): file is ReplayFile => file !== null);
+    const heldoutReplayLabel = (file: ReplayFile): string =>
+      `${file.hearing.packageId} ${file.speaker} (${fmtShortDate(file.hearing.date)})`;
+    for (const file of heldoutReplays) {
+      const m = file.metrics;
+      const clock = file.timeline?.clock ?? "simulated-150wpm";
+      const clockCell =
+        clock === "simulated-150wpm" ? "simulated-150wpm (word-count clock)" : clock;
+      const models = Object.entries(m.modelsServed)
+        .map(([model, count]) => `${model} (${count})`)
+        .join(", ");
+      lines.push(
+        `| ${heldoutReplayLabel(file)} | ${clockCell} | ${m.sentencesScreened} | ${m.escalatedCount} | ${m.cardsTotal} | ${m.cardsByLabel["Position changed"] ?? 0} | ${m.p50MsToCard ?? "null"} | ${m.p95MsToCard ?? "null"} | ${m.totalCost ?? "null"} | ${m.costPerCard ?? "null"} | ${models} |`,
+      );
+    }
+    lines.push("");
+    lines.push("### Position changed cards on the held-out replays");
+    lines.push("");
+    const heldoutChanged: { replayLabel: string; event: ReplayEvent }[] = [];
+    for (const file of heldoutReplays) {
+      const replayLabel = heldoutReplayLabel(file);
+      for (const e of file.events) {
+        if (e.card && e.card.label === "Position changed") {
+          heldoutChanged.push({ replayLabel, event: e });
+        }
+      }
+    }
+    lines.push(`Count: ${heldoutChanged.length}`);
+    lines.push("");
+    if (heldoutChanged.length === 0) {
+      lines.push("- None.");
+    } else {
+      heldoutChanged.forEach(({ replayLabel, event }, i) => {
+        const card = event.card!;
+        lines.push(`${i + 1}. Replay ${replayLabel}, sentence ${event.sentenceId}`);
+        lines.push(
+          `   Current: "${card.current.text}" (${card.current.hearing}, ${card.current.date}, page ${card.current.page})`,
+        );
+        lines.push(
+          `   Prior: "${card.prior.text}" (${card.prior.hearing}, ${card.prior.date}, page ${card.prior.page})`,
+        );
+        lines.push(`   Follow-up: "${card.followUp}"`);
+      });
+    }
+  }
+  lines.push("");
   lines.push("## Possible missed reversals");
   lines.push("");
   lines.push(
@@ -1862,6 +2069,54 @@ async function main(): Promise<void> {
     ].join("; ")}. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.`,
   );
   lines.push("");
+  const prevStageFile = loadReplayFile("CHRG-117shrg52248-powell-fresh-005c.json");
+  if (prevStageFile && freshFile) {
+    const before = prevStageFile.metrics;
+    const after = freshFile.metrics;
+    const stages = ["screen", "retrieval", "judge", "check", "gate", "queue", "other"] as const;
+    const stagePairs = stages.map(
+      (stage) => `${stage} ${rms(before.stageMs?.[stage]?.median)} to ${rms(after.stageMs?.[stage]?.median)}`,
+    );
+    const ttftPairs = [
+      `screen ${rms(before.stageTtftMs?.screen.p50)} to ${rms(after.stageTtftMs?.screen.p50)} ms`,
+      `judge ${rms(before.stageTtftMs?.judge.p50)} to ${rms(after.stageTtftMs?.judge.p50)} ms`,
+    ];
+    const tokenStages = ["screen", "judge", "check"] as const;
+    const tokenPairs = tokenStages.map(
+      (stage) =>
+        `${stage} ${rms(before.stageCompletionTokensMedian?.[stage])} to ${rms(after.stageCompletionTokensMedian?.[stage])}`,
+    );
+    const tokensAboutSame = tokenStages.every((stage) => {
+      const prevTokens = before.stageCompletionTokensMedian?.[stage] ?? null;
+      const curTokens = after.stageCompletionTokensMedian?.[stage] ?? null;
+      return (
+        prevTokens !== null &&
+        curTokens !== null &&
+        prevTokens !== 0 &&
+        Math.abs(curTokens - prevTokens) / prevTokens <= 0.1
+      );
+    });
+    const ttftRose =
+      (before.stageTtftMs?.screen.p50 ?? null) !== null &&
+      (after.stageTtftMs?.screen.p50 ?? null) !== null &&
+      (before.stageTtftMs?.judge.p50 ?? null) !== null &&
+      (after.stageTtftMs?.judge.p50 ?? null) !== null &&
+      after.stageTtftMs!.screen.p50! > before.stageTtftMs!.screen.p50! &&
+      after.stageTtftMs!.judge.p50! > before.stageTtftMs!.judge.p50!;
+    const stagesRose = tokenStages.every((stage) => {
+      const prevMs = before.stageMs?.[stage]?.median ?? null;
+      const curMs = after.stageMs?.[stage]?.median ?? null;
+      return prevMs !== null && curMs !== null && curMs > prevMs;
+    });
+    const conclusion =
+      tokensAboutSame && ttftRose && stagesRose
+        ? "Completion token counts are about the same while time to first token and stage times rose, so the slower run produced about the same output more slowly."
+        : "Completion token counts and times changed as shown above.";
+    lines.push(
+      `Comparing the 005e run (\`data/replays/CHRG-117shrg52248-powell-fresh-005c.json\`) with the latest Nov 30 run, task 006b (\`data/replays/CHRG-117shrg52248-powell-fresh.json\`), from each replay file's metrics: per-stage median ms ${stagePairs.join(", ")}; time to first token p50 ${ttftPairs.join(", ")}; median completion tokens ${tokenPairs.join(", ")}. ${conclusion}`,
+    );
+    lines.push("");
+  }
   lines.push("## Comparison with previous run");
   lines.push("");
   if (!previousRun) {
@@ -2892,7 +3147,11 @@ async function main(): Promise<void> {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const isMain =
+  process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));
+if (isMain) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

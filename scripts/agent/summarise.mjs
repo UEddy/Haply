@@ -27,5 +27,5 @@ if (result) {
 }
 out.push("", "## Models chosen by Nexus Auto", "", "| Model | Messages |", "|---|---|");
 for (const [m, n] of [...models].sort((a, b) => b[1] - a[1])) out.push(`| ${m} | ${n} |`);
-out.push("", "## Agent's final report", "", (result && typeof result.result === "string" ? result.result : "(none)").slice(0, 6000));
+out.push("", "## Agent's final report", "", (result && typeof result.result === "string" ? result.result : "(none)"));
 console.log(out.join("\n"));

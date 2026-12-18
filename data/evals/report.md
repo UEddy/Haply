@@ -2,7 +2,7 @@
 
 A held-out case file exists at `data/evals/heldout.json` (cases H1 to H3, on the House hearings `CHRG-117hhrg46301` and `CHRG-117hhrg47131`, locked before task 006b). No prompt, retrieval, screen, judge, check or gate change has been tested on it, so any later result on those cases is honest.
 
-Generated: 2026-12-18T05:59:07.321Z
+Generated: 2026-12-18T10:28:29.109Z
 Model requested on every call: `auto`
 Cached calls in this run: 3284 of 3284
 This report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.
@@ -46,7 +46,7 @@ Catch rate: 2 of 4 (50.0%)
 
 ## Held-out hearings (locked in task 006a, run once in 006c)
 
-The held-out file `data/evals/heldout.json` was locked and committed in task 006a, before tasks 006b and 006c changed or ran anything. Task 006a recorded `headCommit` `bdf7fc1069deca40ca8f85e4992dee806ee0d70e` (HEAD when task 006a started); in this repository snapshot the file is carried in commit `d7498057fed3733034a932aedbec2b247d96f8ae`. No prompt, `maxTokens`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed or tuned after these results. Each held-out replay was run once with `--fresh` and was not rerun.
+The held-out file `data/evals/heldout.json` was locked and committed in task 006a, before tasks 006b and 006c changed or ran anything. Task 006a recorded `headCommit` `bdf7fc1069deca40ca8f85e4992dee806ee0d70e` (HEAD when task 006a started); in this repository snapshot the file is carried in commit `ba6c9aebc6d4519524dd1a9e0de374e65c7effd9`. No prompt, `maxTokens`, reasoning effort, retrieval, screen, judge, check, gate or speculation setting was changed or tuned after these results. Each held-out replay was run once with `--fresh` and was not rerun.
 
 ### H1 to H3
 
@@ -420,32 +420,34 @@ p50 ms to card, p95 ms to card, the share of cards that appeared before the answ
 | Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 | 21 of 24 |
 | Position changed cards, control-powell-48918 | 6 | 6 | 6 | 6 | 6 |
 | Position changed cards, control-yellen-52157 | 0 | 0 | 0 | 0 | 0 |
-| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | 12 | 13 |
-| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 126 of 215 sentences (58.6%) |
-| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | 5658 | 7764 |
-| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | 12725 | 14771 |
+| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | 13 | 13 |
+| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | 126 of 215 sentences (58.6%) | 126 of 215 sentences (58.6%) |
+| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | 7764 | 7764 |
+| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | 14771 | 14771 |
 | Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | 0 | 0 |
-| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | 3272 | 3284 |
-| Calls cached (eval) | 2403 | 3272 | 3272 | 3272 | 3284 |
+| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | 3284 | 3284 |
+| Calls cached (eval) | 2403 | 3272 | 3272 | 3284 | 3284 |
 | Calls uncached (eval) | 881 | 0 | 0 | 0 | 0 |
 | Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | 0 | 0 |
 
 In this eval all 3284 calls were served from the call cache, so the eval-wide token and `usage.cost` totals are 0 by design; the 006b fresh run made 391 calls with 855284 tokens and `usage.cost` 0.8024242849999998, as shown in the Web replay section.
 
-The Position changed cards row for the Nov 30, 2021 replay counts the 006b fresh run (13 cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts 11 Position changed cards because it comes from the cached eval replays, not the fresh run.
+The Position changed cards row for the Nov 30, 2021 replay counts the 006b fresh run (13 cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts 13 Position changed cards because it comes from the cached eval replays, not the fresh run.
 
-Compared plainly with task 005e (p50 5658 ms, p95 12725 ms, 79 cards, 12 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: 5658 to 7764 (regression, +2106); p95 ms to card: 12725 to 14771 (regression, +2046); cards on the Nov 30 fresh run: unchanged at 79; Position changed cards on the Nov 30 fresh run: 12 to 13 (regression, +1); catches: unchanged at 2; synthetic correct: unchanged at 21; control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
+Compared plainly with task 005e (p50 7764 ms, p95 14771 ms, 79 cards, 13 Position changed, catches 2 of 4, synthetic 21 of 24, controls 6 and 0): p50 ms to card: unchanged at 7764; p95 ms to card: unchanged at 14771; cards on the Nov 30 fresh run: unchanged at 79; Position changed cards on the Nov 30 fresh run: unchanged at 13; catches: unchanged at 2; synthetic correct: unchanged at 21; control-powell-48918 Position changed cards: unchanged at 6; control-yellen-52157 Position changed cards: unchanged at 0. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.
+
+Comparing the 005e run (`data/replays/CHRG-117shrg52248-powell-fresh-005c.json`) with the latest Nov 30 run, task 006b (`data/replays/CHRG-117shrg52248-powell-fresh.json`), from each replay file's metrics: per-stage median ms screen 792 to 1125, retrieval 6 to 5, judge 3399 to 5053, check 1278 to 1711, gate 1 to 1, queue 0 to 0, other 2 to 1; time to first token p50 screen 588 to 784 ms, judge 647 to 821 ms; median completion tokens screen 196 to 190, judge 2737 to 2910, check 667 to 643. Completion token counts are about the same while time to first token and stage times rose, so the slower run produced about the same output more slowly.
 
 ## Comparison with previous run
 
-Previous run generated: 2026-12-17T23:41:27.843Z
-This run generated: 2026-12-18T05:59:07.321Z
+Previous run generated: 2026-12-18T05:59:07.321Z
+This run generated: 2026-12-18T10:28:29.109Z
 
 | Metric | Previous | This run |
 |---|---|---|
 | Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) |
-| Escalation, Nov 30, 2021 replay (fresh run 1) | 131 of 215 sentences (60.9%) | 126 of 215 sentences (58.6%) |
-| Escalation, all sessions | 1133 of 1805 sentences (62.8%) | 1128 of 1805 sentences (62.5%) |
+| Escalation, Nov 30, 2021 replay (fresh run 1) | 126 of 215 sentences (58.6%) | 126 of 215 sentences (58.6%) |
+| Escalation, all sessions | 1128 of 1805 sentences (62.5%) | 1128 of 1805 sentences (62.5%) |
 | Position changed cards, control-powell-48918 | 6 | 6 |
 | Position changed cards per simulated hour, control-powell-48918 | 1.74 | 1.74 |
 | Position changed cards, control-yellen-52157 | 0 | 0 |
@@ -453,7 +455,7 @@ This run generated: 2026-12-18T05:59:07.321Z
 | Prompt tokens (eval, all sessions + synthetic) | 0 | 0 |
 | Completion tokens (eval, all sessions + synthetic) | 0 | 0 |
 | Total tokens (eval, all sessions + synthetic) | 0 | 0 |
-| Calls (eval, all sessions + synthetic) | 3272 | 3284 |
+| Calls (eval, all sessions + synthetic) | 3284 | 3284 |
 
 ### Synthetic confusion table
 
@@ -580,10 +582,10 @@ Streaming adopted for every `chat` call: all 8 requests returned 200, every one 
 
 ## Account savings freshness
 
-- Figure read at: 2026-12-18T05:57:31.826Z
+- Figure read at: 2026-12-18T10:16:04.448Z
 - Range: 2026-12-14 to 2026-12-19
-- Actual total cost: 24.491747687
-- The figure is unchanged since 2026-12-18T05:57:29.440Z; the Usage Savings API can lag.
+- Actual total cost: 38.653575267
+- The figure is unchanged since 2026-12-18T10:16:04.448Z; the Usage Savings API can lag.
 
 ## Per-session summary (eval replays from cache)
 
@@ -754,26 +756,11 @@ Not adopted for the judge: not all 16 medium responses parsed; at least one medi
 
 ### Cards that were Position changed in the previous fresh run and are not now
 
-- Current: "Recent data suggest that the post-September decline in cases corresponded to a pickup in economic growth, and GDP appears on track to grow about 5 percent in 2021, the fastest pace in many years." (CHRG-117shrg52248, 2021-11-30, page 7)
-  Old prior: "In the range of 6 to 7 percent." (CHRG-117shrg44741, 2021-02-23, page 22)
-  Removed by: `judge.primaryChangedId` changed from CHRG-117shrg44741-s00607 to null the check did not run in this fresh run New outcome: card (Consistent with the record).
-- Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248, 2021-11-30, page 8)
-  Old prior: "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent." (CHRG-117shrg47083, 2021-03-24, page 16)
-  Removed by: `judge.primaryChangedId` changed from CHRG-117shrg47083-s00420 to CHRG-117shrg47083-s00421 (a different earlier sentence), so the old prior quote is no longer the card prior; the sentence still has a Position changed card against the new prior New outcome: card (Position changed).
-- Current: "So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things." (CHRG-117shrg52248, 2021-11-30, page 20)
-  Old prior: "You know, a bottleneck by definition is temporary as the supply side adjusts." (CHRG-117shrg47083, 2021-03-24, page 13)
-  Removed by: `judge.primaryChangedId` changed from CHRG-117shrg47083-s00350 to CHRG-117shrg48918-s00144 (a different earlier sentence), so the old prior quote is no longer the card prior; the sentence still has a Position changed card against the new prior New outcome: card (Position changed).
+- None.
 
 New Position changed cards in this fresh run that were not Position changed cards in the previous fresh run:
 
-- Current: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year." (CHRG-117shrg52248, 2021-11-30, page 8)
-  Prior: "We expect that they will be transitory or temporary." (CHRG-117shrg47083, 2021-03-24, page 16)
-- Current: "I think we can now see, certainly through the middle of next year, it is an expectation." (CHRG-117shrg52248, 2021-11-30, page 14)
-  Prior: "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do." (CHRG-117shrg44741, 2021-02-23, page 17)
-- Current: "So I think what we missed about inflation was we did not predict the supply side problems, and those are highly unusual and very difficult, very nonlinear, and it is really hard to predict those things." (CHRG-117shrg52248, 2021-11-30, page 20)
-  Prior: "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind." (CHRG-117shrg48918, 2021-07-15, page 6)
-- Current: "But that is really what we missed, and that is why all of the professional forecasters had much lower inflation projections." (CHRG-117shrg52248, 2021-11-30, page 20)
-  Prior: "Well, those are the classic tools that we have, and, again, I really do not expect that we will be in a situation where inflation rises to troubling levels." (CHRG-117shrg44741, 2021-02-23, page 18)
+- None.
 
 ## Run-to-run spread (three fresh runs, Nov 30, 2021)
 

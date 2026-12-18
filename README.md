@@ -42,6 +42,8 @@ Every number here comes from [`data/evals/report.md`](data/evals/report.md).
 - Models: Nexus Auto served 388 calls with `deepseek-v4p1-flash-1214-ultrafast` and 3 with `glm-5p3`.
 - Spread across three uncached runs: p50 time to card 5.2 s to 7.8 s, p95 12.2 s to 22.2 s, 77 to 79 cards, and 11 to 13 "Position changed" cards (median 13).
 
+**Account cost.** The whole Fireworks account cost for the build week (Dec 14 to Dec 19, 2026) was $38.653575267, read from the Usage Savings API at 2026-12-18T10:16:04.448Z.
+
 **Real reversals.** Four pairs, labelled by hand, with both statements under oath. Haply caught 2 of 4 (A and D). For B it showed a "Position changed" card against a different earlier sentence than the labelled one, and for C a "Consistent with the record" card, so those don't count. These cases are not held out.
 
 **Held-out cases.** `data/evals/heldout.json` was locked and committed in task 006a, before task 006b and this run changed or ran anything. Haply caught 3 of 3 (H1 to H3, 100.0%): each got a "Position changed" card against an accepted prior. The held-out recall (3 of 3) and the A to D result (2 of 4, 50.0%) are shown separately and are never merged into one number. The three held-out replays were run once each on the word-count clock: Dec 1, 2021 Powell, 167 sentences, 104 escalated, 71 cards, 8 "Position changed", p50 6.9 s, p95 16.5 s, cost $0.85; Dec 1, 2021 Yellen, 177 sentences, 99 escalated, 73 cards, 3 "Position changed", p50 6.1 s, p95 15.4 s, cost $0.77; Mar 2, 2022 Powell, 611 sentences, 380 escalated, 179 cards, 23 "Position changed", p50 6.9 s, p95 13.7 s, cost $2.55.
