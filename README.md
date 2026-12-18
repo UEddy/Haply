@@ -12,7 +12,7 @@ It never rules on truth. A card carries one of three labels:
 
 A card appears only when both quotes match the transcript text exactly. If either quote fails that check, there is no card.
 
-Live replay: _link to be added_
+Live replay: https://ueddy.github.io/Haply/
 
 ## The demo
 
