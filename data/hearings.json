@@ -70,5 +70,23 @@
     "title": "The President's Fiscal Year 2023 Budget",
     "note": "Yellen, S. Hrg. 117-428",
     "foundVia": "govinfo search API: collection:CHRG \"117-428\" (data/cache/search_117-428.json)"
+  },
+  {
+    "packageId": "CHRG-117hhrg46301",
+    "committee": "House Financial Services",
+    "date": "2021-12-01",
+    "shrg": null,
+    "title": "OVERSIGHT OF THE TREASURY DEPARTMENT’S AND FEDERAL RESERVE’S PANDEMIC RESPONSE",
+    "note": "Powell and Yellen, pandemic response oversight, Serial No. 117-62",
+    "foundVia": "provided in task"
+  },
+  {
+    "packageId": "CHRG-117hhrg47131",
+    "committee": "House Financial Services",
+    "date": "2022-03-02",
+    "shrg": null,
+    "title": "MONETARY POLICY AND THE STATE OF THE ECONOMY",
+    "note": "Powell, Monetary Policy Report, Serial No. 117-72",
+    "foundVia": "provided in task"
   }
 ]

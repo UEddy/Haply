@@ -107,3 +107,55 @@ describe("sworn-record corpus", () => {
     }
   });
 });
+
+describe("house hearing speaker labels", () => {
+  const houseHearings = ["CHRG-117hhrg46301", "CHRG-117hhrg47131"];
+
+  it("maps Mr. POWELL and Secretary YELLEN to powell and yellen with the same roles as Senate hearings", () => {
+    for (const packageId of houseHearings) {
+      const corpus = loadCorpus(packageId);
+      const spoken = corpus.turns.filter((t) => t.kind === "spoken");
+      const powell = spoken.filter((t) => t.speakerLabel === "Mr. POWELL");
+      expect(powell.length, `${packageId} has no Mr. POWELL spoken turns`).toBeGreaterThan(0);
+      for (const t of powell) {
+        expect(t.speaker, `${packageId} ${t.id}`).toBe("powell");
+        expect(t.speakerRole, `${packageId} ${t.id}`).toBe(
+          "Chair, Board of Governors of the Federal Reserve System",
+        );
+      }
+      const yellen = spoken.filter((t) => t.speakerLabel === "Secretary YELLEN");
+      for (const t of yellen) {
+        expect(t.speaker, `${packageId} ${t.id}`).toBe("yellen");
+        expect(t.speakerRole, `${packageId} ${t.id}`).toBe("Secretary of the Treasury");
+      }
+      // No spoken turn may reach powell or yellen through any other label.
+      for (const t of spoken) {
+        if (t.speaker === "powell") {
+          expect(t.speakerLabel, `${packageId} ${t.id}`).toBe("Mr. POWELL");
+        }
+        if (t.speaker === "yellen") {
+          expect(t.speakerLabel, `${packageId} ${t.id}`).toBe("Secretary YELLEN");
+        }
+      }
+    }
+  });
+
+  it("keeps every Mr. POWELL and Secretary YELLEN speaker line as a spoken turn", () => {
+    // Counts of "Mr. POWELL." / "Secretary YELLEN." speaker lines measured on the
+    // source transcripts (pdftotext -layout over data/raw/CHRG-117hhrg46301.pdf
+    // and data/raw/CHRG-117hhrg47131.pdf). A dropped turn changes these counts.
+    const expectedTurns: Record<string, { powell: number; yellen: number }> = {
+      "CHRG-117hhrg46301": { powell: 50, yellen: 61 },
+      "CHRG-117hhrg47131": { powell: 137, yellen: 0 },
+    };
+    for (const packageId of houseHearings) {
+      const corpus = loadCorpus(packageId);
+      const spoken = corpus.turns.filter(
+        (t) => t.kind === "spoken" && (t.speaker === "powell" || t.speaker === "yellen"),
+      );
+      expect(spoken.length, packageId).toBe(
+        expectedTurns[packageId].powell + expectedTurns[packageId].yellen,
+      );
+    }
+  });
+});

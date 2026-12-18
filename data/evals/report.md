@@ -1,5 +1,7 @@
 # Eval report
 
+A held-out case file now exists at `data/evals/heldout.json` (cases H1 to H3, on the House hearings `CHRG-117hhrg46301` and `CHRG-117hhrg47131`, locked before task 006b). No prompt, retrieval, screen, judge, check or gate change has been tested on it, so any later result on those cases is honest.
+
 Generated: 2026-12-17T23:41:27.843Z
 Model requested on every call: `auto`
 Cached calls in this run: 3272 of 3272

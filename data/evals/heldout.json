@@ -1,0 +1,295 @@
+{
+  "lockedBeforeTask": "006b",
+  "createdAt": "2026-12-18T05:21:59.842Z",
+  "headCommit": "bdf7fc1069deca40ca8f85e4992dee806ee0d70e",
+  "cases": [
+    {
+      "id": "H1",
+      "hearing": "CHRG-117hhrg46301",
+      "speaker": "powell",
+      "source": "AP, Dec 1, 2021: Fed 'not at all sure' inflation will fade next year, Powell says (news4jax.com/business/2021/12/01/powell-fed-not-at-all-sure-inflation-will-fade-next-year/)",
+      "current": {
+        "quote": "Inflation has been more persistent and higher than we have expected",
+        "sentenceId": "CHRG-117hhrg46301-s00516",
+        "sentenceIds": [
+          "CHRG-117hhrg46301-s00516"
+        ],
+        "text": "Inflation has been more persistent and higher than we have expected, and we have to use our policy to address the range of plausible outcomes, not just the most likely one, which is that one.",
+        "date": "2021-12-01",
+        "page": 19,
+        "hearing": "CHRG-117hhrg46301"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "it does not seem likely that would result in very large increases or that they would be persistent",
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00313"
+          ],
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.",
+          "date": "2021-02-23",
+          "page": 13,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "I do not think that those effects should either be large or persistent",
+          "sentenceId": "CHRG-117shrg44741-s00441",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00441"
+          ],
+          "text": "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.",
+          "date": "2021-02-23",
+          "page": 17,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "sentenceId": "CHRG-117shrg47083-s00420",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00420"
+          ],
+          "text": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "We expect that they will be transitory or temporary.",
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00421"
+          ],
+          "text": "We expect that they will be transitory or temporary.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "a bottleneck by definition is temporary as the supply side adjusts",
+          "sentenceId": "CHRG-117shrg47083-s00350",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00350"
+          ],
+          "text": "You know, a bottleneck by definition is temporary as the supply side adjusts.",
+          "date": "2021-03-24",
+          "page": 13,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "we think that those things are clearly temporary",
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "sentenceIds": [
+            "CHRG-117shrg48918-s00688"
+          ],
+          "text": "So—and we think that those things are clearly temporary.",
+          "date": "2021-07-15",
+          "page": 24,
+          "hearing": "CHRG-117shrg48918"
+        },
+        {
+          "quote": "We do believe that it will.",
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "sentenceIds": [
+            "CHRG-117shrg52157-s00301"
+          ],
+          "text": "We do believe that it will.",
+          "date": "2021-09-28",
+          "page": 11,
+          "hearing": "CHRG-117shrg52157"
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "hearing": "CHRG-117hhrg46301",
+      "speaker": "powell",
+      "source": "AP, Dec 1, 2021: Fed 'not at all sure' inflation will fade next year, Powell says (news4jax.com/business/2021/12/01/powell-fed-not-at-all-sure-inflation-will-fade-next-year/)",
+      "current": {
+        "quote": "the risk of persistent higher inflation has clearly risen",
+        "sentenceId": "CHRG-117hhrg46301-s00199",
+        "sentenceIds": [
+          "CHRG-117hhrg46301-s00199"
+        ],
+        "text": "I would also add, though, that it has spread more broadly in the economy, and I think that the risk of persistent higher inflation has clearly risen.",
+        "date": "2021-12-01",
+        "page": 8,
+        "hearing": "CHRG-117hhrg46301"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "it does not seem likely that would result in very large increases or that they would be persistent",
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00313"
+          ],
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.",
+          "date": "2021-02-23",
+          "page": 13,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "I do not think that those effects should either be large or persistent",
+          "sentenceId": "CHRG-117shrg44741-s00441",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00441"
+          ],
+          "text": "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.",
+          "date": "2021-02-23",
+          "page": 17,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "sentenceId": "CHRG-117shrg47083-s00420",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00420"
+          ],
+          "text": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "We expect that they will be transitory or temporary.",
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00421"
+          ],
+          "text": "We expect that they will be transitory or temporary.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "a bottleneck by definition is temporary as the supply side adjusts",
+          "sentenceId": "CHRG-117shrg47083-s00350",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00350"
+          ],
+          "text": "You know, a bottleneck by definition is temporary as the supply side adjusts.",
+          "date": "2021-03-24",
+          "page": 13,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "we think that those things are clearly temporary",
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "sentenceIds": [
+            "CHRG-117shrg48918-s00688"
+          ],
+          "text": "So—and we think that those things are clearly temporary.",
+          "date": "2021-07-15",
+          "page": 24,
+          "hearing": "CHRG-117shrg48918"
+        },
+        {
+          "quote": "We do believe that it will.",
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "sentenceIds": [
+            "CHRG-117shrg52157-s00301"
+          ],
+          "text": "We do believe that it will.",
+          "date": "2021-09-28",
+          "page": 11,
+          "hearing": "CHRG-117shrg52157"
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "hearing": "CHRG-117hhrg47131",
+      "speaker": "powell",
+      "source": "Washington Times, Mar 2, 2022 (washingtontimes.com/news/2022/mar/2/jerome-powell-tells-congress-that-fed-will-raise-r/)",
+      "current": {
+        "quote": "the supply-side constraints have been much, much more durable and persistent than we had expected",
+        "sentenceId": "CHRG-117hhrg47131-s00355",
+        "sentenceIds": [
+          "CHRG-117hhrg47131-s00355"
+        ],
+        "text": "And it is not like, as a practical matter, what was wrong was not the theory, it was just in reality, the supply-side constraints have been much, much more durable and persistent than we had expected.",
+        "date": "2022-03-02",
+        "page": 13,
+        "hearing": "CHRG-117hhrg47131"
+      },
+      "acceptedPriors": [
+        {
+          "quote": "it does not seem likely that would result in very large increases or that they would be persistent",
+          "sentenceId": "CHRG-117shrg44741-s00313",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00313"
+          ],
+          "text": "And I would just say that essentially it does not seem likely that would result in very large increases or that they would be persistent.",
+          "date": "2021-02-23",
+          "page": 13,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "I do not think that those effects should either be large or persistent",
+          "sentenceId": "CHRG-117shrg44741-s00441",
+          "sentenceIds": [
+            "CHRG-117shrg44741-s00441"
+          ],
+          "text": "I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.",
+          "date": "2021-02-23",
+          "page": 17,
+          "hearing": "CHRG-117shrg44741"
+        },
+        {
+          "quote": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "sentenceId": "CHRG-117shrg47083-s00420",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00420"
+          ],
+          "text": "We do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "We expect that they will be transitory or temporary.",
+          "sentenceId": "CHRG-117shrg47083-s00421",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00421"
+          ],
+          "text": "We expect that they will be transitory or temporary.",
+          "date": "2021-03-24",
+          "page": 16,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "a bottleneck by definition is temporary as the supply side adjusts",
+          "sentenceId": "CHRG-117shrg47083-s00350",
+          "sentenceIds": [
+            "CHRG-117shrg47083-s00350"
+          ],
+          "text": "You know, a bottleneck by definition is temporary as the supply side adjusts.",
+          "date": "2021-03-24",
+          "page": 13,
+          "hearing": "CHRG-117shrg47083"
+        },
+        {
+          "quote": "we think that those things are clearly temporary",
+          "sentenceId": "CHRG-117shrg48918-s00688",
+          "sentenceIds": [
+            "CHRG-117shrg48918-s00688"
+          ],
+          "text": "So—and we think that those things are clearly temporary.",
+          "date": "2021-07-15",
+          "page": 24,
+          "hearing": "CHRG-117shrg48918"
+        },
+        {
+          "quote": "We do believe that it will.",
+          "sentenceId": "CHRG-117shrg52157-s00301",
+          "sentenceIds": [
+            "CHRG-117shrg52157-s00301"
+          ],
+          "text": "We do believe that it will.",
+          "date": "2021-09-28",
+          "page": 11,
+          "hearing": "CHRG-117shrg52157"
+        }
+      ]
+    }
+  ]
+}
