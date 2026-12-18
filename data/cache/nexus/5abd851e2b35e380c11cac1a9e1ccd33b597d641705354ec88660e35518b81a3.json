@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"substantial further progress\",\"currentPhrase\":\"substantial further progress\",\"reason\":\"The earlier line states the plan to continue bond buying until substantial further progress; the current line reaffirms that same condition while explaining the program's purpose, without departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 758,
+    "completionTokens": 1676,
+    "totalTokens": 2434,
+    "cost": 0.0027982499999999995,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"supply chain\"]}",
+    "content": "{\"positional\": true, \"topics\": [\"supp",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 524,
-    "completionTokens": 258,
-    "totalTokens": 782,
-    "cost": 0.00043870499999999995,
-    "finishReason": "stop"
+    "completionTokens": 400,
+    "totalTokens": 924,
+    "cost": 0.0006517049999999999,
+    "finishReason": "length"
   }
 }

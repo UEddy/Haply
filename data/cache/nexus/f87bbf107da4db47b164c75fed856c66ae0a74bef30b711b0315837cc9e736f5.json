@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"continue until we make significant further progress toward our goals\",\"currentPhrase\":\"wrap up those purchases a little earlier\",\"reason\":\"The earlier statement planned to continue asset purchases until significant further progress; the current statement says the Fed will discuss ending them sooner, revising that timeline.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 752,
+    "completionTokens": 1109,
+    "totalTokens": 1861,
+    "cost": 0.0019454999999999997,
+    "finishReason": "stop"
+  }
+}

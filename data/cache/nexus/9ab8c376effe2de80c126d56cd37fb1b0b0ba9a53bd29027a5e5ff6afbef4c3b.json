@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"my expectation will be that inflation will probably be a bit volatile over the next year or so\",\"currentPhrase\":\"right into the middle of next year, and that is our expectation\",\"reason\":\"The earlier line expected inflation to be volatile over the next year or so, while the current line expects inflation pressures to persist right into the middle of next year, replacing the earlier characterization and extending the timeframe.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 661,
+    "completionTokens": 2213,
+    "totalTokens": 2874,
+    "cost": 0.003567375,
+    "finishReason": "stop"
+  }
+}

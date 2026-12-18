@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"we would use our tools to bring inflation back down to 2 percent\",\"currentPhrase\":\"we will use our tools both to support the economy and a strong labor market and to prevent higher inflation from becoming entrenched\",\"reason\":\"The earlier line states a conditional plan to use policy tools against materially high inflation; the current line states a broader commitment to price stability and using tools to prevent entrenched inflation, which is consistent rather than a departure, though not merely a rewording.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 718,
+    "completionTokens": 2199,
+    "totalTokens": 2917,
+    "cost": 0.0035677499999999997,
+    "finishReason": "stop"
+  }
+}

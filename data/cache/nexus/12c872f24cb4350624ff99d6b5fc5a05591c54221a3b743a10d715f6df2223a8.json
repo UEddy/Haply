@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"risks to the outlook remain\",\"currentPhrase\":\"a risk to the baseline\",\"reason\":\"Both last lines characterize the virus-related uncertainty as a continuing risk to the economic outlook/baseline; the current line restates the same judgment in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 848,
+    "completionTokens": 841,
+    "totalTokens": 1689,
+    "cost": 0.0015795,
+    "finishReason": "stop"
+  }
+}

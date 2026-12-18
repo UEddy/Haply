@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01029\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00458\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current statement concerns credit risk in Treasuries, while the earlier candidates address different subjects such as risk appetite, Treasury market functioning, financial stability, or cyber risk.\",\"followUp\":\"\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01065\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01139\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00205\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01029\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01082\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00929\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00150\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00457\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01058\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01075\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current statement concerns the absence of credit risk in Treasuries, while none of the earlier statements address that same subject or conflict with it.\",\"followUp\":\"\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1941,
-    "completionTokens": 1307,
-    "totalTokens": 3248,
-    "cost": 0.002022465,
+    "completionTokens": 891,
+    "totalTokens": 2832,
+    "cost": 0.0020643750000000002,
     "finishReason": "stop"
   }
 }

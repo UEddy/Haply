@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"get the economy reopen\",\"currentPhrase\":\"economy has continued to strengthen\",\"reason\":\"The earlier line states a conditional expectation about reopening the economy, while the current line reports newer economic conditions without withdrawing or changing that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 674,
+    "completionTokens": 807,
+    "totalTokens": 1481,
+    "cost": 0.00146325,
+    "finishReason": "stop"
+  }
+}

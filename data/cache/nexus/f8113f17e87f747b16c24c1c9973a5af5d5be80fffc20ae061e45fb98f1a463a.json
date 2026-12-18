@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"trading\",\"currentPhrase\":\"Vice Chair for Supervision\",\"reason\":\"The earlier last line concerns reviewing trading for compliance, while the current last line concerns not blocking proposals from reaching the Board; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 781,
+    "completionTokens": 650,
+    "totalTokens": 1431,
+    "cost": 0.001267875,
+    "finishReason": "stop"
+  }
+}

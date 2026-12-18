@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"s01055\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00838\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s01017\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"s01055\",\"reason\":\"The current sentence echoes Powell's earlier acknowledgment of global low interest rates and structural economic forces, while the other candidates concern different topics.\",\"followUp\":\"On 2021-02-23, you said, 'Beyond that, I think the advanced economies have issues around growth, around an aging population and low interest rates, low inflation, low growth, low productivity worldwide, the United States to a lesser extent than many other advanced economies.' How do those long-running global forces relate to your statement today that they are leading to lower sustained interest rates?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00399\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00127\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00329\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00838\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00335\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00174\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00386\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01017\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":null,\"reason\":\"The current sentence concerns long-running global forces producing lower sustained interest rates; the earlier statements address other economic outlook, growth, savings, collateral, or market-condition topics and neither make essentially the same claim nor conflict with it.\",\"followUp\":\"\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1882,
-    "completionTokens": 3754,
-    "totalTokens": 5636,
-    "cost": 0.00569289,
+    "completionTokens": 4622,
+    "totalTokens": 6504,
+    "cost": 0.00763875,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"separate test for raising interest rates\",\"currentPhrase\":\"still a three-part test\",\"reason\":\"The earlier line characterizes the rate-hike test as separate and higher, while the current line confirms that the three-part test still exists; the position is unchanged.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 694,
+    "completionTokens": 3677,
+    "totalTokens": 4371,
+    "cost": 0.00556848,
+    "finishReason": "stop"
+  }
+}

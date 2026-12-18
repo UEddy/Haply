@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"we do not know where that is going to settle out\",\"currentPhrase\":\"Then we are really going to know how permanent this is\",\"reason\":\"The earlier line expects years of uncertainty before understanding the new trend, while the current line expects that once the pandemic is past they will know how permanent the participation change is.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 647,
+    "completionTokens": 2059,
+    "totalTokens": 2706,
+    "cost": 0.003331125,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00895\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01062\",\"reason\":\"The current statement repeats Powell's earlier view that ending the pandemic is the top priority; the participation remark is a data update rather than a reversal.\",\"followUp\":\"On 2021-09-28 you said, \\\"In my view, the most important thing is to get control of the pandemic.\\\" Do you still regard controlling the pandemic as the single most important priority, and how do you explain the surprise you mentioned about labor force participation?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00910\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00195\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00970\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00914\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00799\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00190\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00895\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01062\",\"reason\":\"The current statement repeats Powell's earlier pandemic-priority claim and his recent observation that labor-force participation has not recovered; no earlier statement is contradicted.\",\"followUp\":\"On 2021-09-28 you said, \\\"In my view, the most important thing is to get control of the pandemic.\\\" Today you say getting past the pandemic is the single most important thing—what does \\\"get past\\\" mean relative to \\\"get control\\\"?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1917,
-    "completionTokens": 7235,
-    "totalTokens": 9152,
-    "cost": 0.010914285,
+    "completionTokens": 5882,
+    "totalTokens": 7799,
+    "cost": 0.008884785,
     "finishReason": "stop"
   }
 }

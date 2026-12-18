@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": true, \"relation\": \"same\", \"earlierPhrase\": \"fastest rate of increase in decades\", \"currentPhrase\": \"the fastest pace in many years\", \"reason\": \"Both lines state the speaker's view that GDP growth in 2021 will be the fastest in decades/many years; the current line restates the same view in different words, with no departure from the earlier expectation.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 706,
+    "completionTokens": 201,
+    "totalTokens": 907,
+    "cost": 0.0018728,
+    "finishReason": "stop"
+  }
+}

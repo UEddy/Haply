@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"we may see upward pressure on prices\",\"currentPhrase\":\"factors pushing inflation upward will linger well into next year\",\"reason\":\"The earlier line expected possible upward price pressure as the economy reopened; the current line gives a newer judgment that upward inflation factors will persist into next year, without contradicting the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 734,
+    "completionTokens": 755,
+    "totalTokens": 1489,
+    "cost": 0.001392315,
+    "finishReason": "stop"
+  }
+}

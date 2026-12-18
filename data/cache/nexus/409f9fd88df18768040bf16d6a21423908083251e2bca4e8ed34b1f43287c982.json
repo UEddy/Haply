@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": false, \"topics\": []}",
+    "content": "{\"positional\": true, \"topics\": [\"inflation\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 393,
-    "completionTokens": 172,
-    "totalTokens": 565,
-    "cost": 0.00030835499999999996,
+    "completionTokens": 395,
+    "totalTokens": 788,
+    "cost": 0.0006428549999999999,
     "finishReason": "stop"
   }
 }

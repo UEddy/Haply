@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"upward pressure on prices\",\"currentPhrase\":\"most recent data\",\"reason\":\"The earlier last line reports then-current price pressure, while the current last line reports newer data and conditions, including inflation, labor-market improvement, and strong spending; it does not withdraw or replace an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 856,
+    "completionTokens": 1042,
+    "totalTokens": 1898,
+    "cost": 0.0018839999999999998,
+    "finishReason": "stop"
+  }
+}

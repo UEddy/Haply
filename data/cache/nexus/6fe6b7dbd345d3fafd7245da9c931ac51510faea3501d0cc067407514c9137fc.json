@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"employment and inflation goals\",\"currentPhrase\":\"made progress on the economy\",\"reason\":\"The earlier line says the economy remains far from the Fed's goals and substantial further progress will take time; the current line denies the suggestion that no economic progress has been made. These concern different points and do not contradict each other.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 880,
+    "completionTokens": 839,
+    "totalTokens": 1719,
+    "cost": 0.0015884999999999999,
+    "finishReason": "stop"
+  }
+}

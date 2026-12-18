@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"We expect\",\"currentPhrase\":\"since the last meeting, we have seen basically elevated inflation pressures\",\"reason\":\"The earlier last line states an expectation about progress returning and moving carefully; the current last line reports newer inflation, labor-market, and spending conditions rather than stating a view or departing from the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 764,
+    "completionTokens": 526,
+    "totalTokens": 1290,
+    "cost": 0.0010755,
+    "finishReason": "stop"
+  }
+}

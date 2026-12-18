@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"slight increase in inflation in a few months\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier line expected only a slight near-term inflation increase due to base effects, while the current line states that inflationary pressures are now sustained well into next year, a changed inflation outlook.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 749,
+    "completionTokens": 577,
+    "totalTokens": 1326,
+    "cost": 0.0011463749999999998,
+    "finishReason": "stop"
+  }
+}

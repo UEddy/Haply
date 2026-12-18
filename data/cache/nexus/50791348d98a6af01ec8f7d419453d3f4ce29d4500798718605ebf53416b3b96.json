@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"Delta variant has led to a surge in cases\",\"currentPhrase\":\"we will see more about the development of the Omicron variant\",\"reason\":\"The earlier last line reports the Delta variant's effects, while the current last line forecasts future information about Omicron; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 770,
+    "completionTokens": 1093,
+    "totalTokens": 1863,
+    "cost": 0.0019282499999999998,
+    "finishReason": "stop"
+  }
+}

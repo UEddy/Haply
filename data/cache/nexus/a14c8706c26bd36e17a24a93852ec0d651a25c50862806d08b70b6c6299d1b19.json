@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"our focus\",\"currentPhrase\":\"focused on maximum employment and price stability\",\"reason\":\"Both last lines state the same focus on maximum employment and price stability; the current line adds policy adaptation but does not revise that focus.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 854,
+    "completionTokens": 581,
+    "totalTokens": 1435,
+    "cost": 0.00119175,
+    "finishReason": "stop"
+  }
+}

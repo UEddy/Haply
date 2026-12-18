@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "",
-    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
-    "promptTokens": 1973,
-    "completionTokens": 9600,
-    "totalTokens": 11573,
-    "cost": 0.014462204999999999,
-    "finishReason": "length"
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00419\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00195\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00131\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00312\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00315\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00142\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00197\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00421\", \"relation\": \"changed\"}], \"primaryChangedId\": \"CHRG-117shrg47083-s00421\", \"primaryConsistentId\": \"CHRG-117shrg52157-s00195\", \"reason\": \"Powell now says upward inflation factors will linger well into next year, walking away from his earlier characterization that the effects would be transitory or temporary, while remaining consistent with his September statement that elevated inflation would persist for months before moderating.\", \"followUp\": \"Chair Powell, on March 24, 2021 you told this committee, \\\"We expect that they will be transitory or temporary.\\\" Given that you now say factors pushing inflation upward will linger well into next year, do you still consider inflation transitory, and if not, why did the Fed maintain that characterization for so long?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 2014,
+    "completionTokens": 1544,
+    "totalTokens": 3558,
+    "cost": 0.00731838,
+    "finishReason": "stop"
   }
 }

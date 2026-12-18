@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"use our tools\",\"currentPhrase\":\"use our tools\",\"reason\":\"Both lines commit to using policy tools to keep inflation consistent with the price-stability goal; the current line restates that commitment while also mentioning support for the labor market, without departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 709,
+    "completionTokens": 932,
+    "totalTokens": 1641,
+    "cost": 0.001663875,
+    "finishReason": "stop"
+  }
+}

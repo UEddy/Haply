@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"relations\":[{\"priorSentenceId\":\"s00975\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00350\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00367\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00300\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00297\",\"relation\":\"changed\"},{\"priorSentenceId\":\"s00846\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"s00346\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"s00297\",\"primaryConsistentId\":\"s00846\",\"reason\":\"Current sentence downplays supply-chain causes of inflation, conflicting with earlier 'at the heart' and 'major factor' statements, while a combination-of-factors statement remains compatible.\",\"followUp\":\"On 2021-09-28 you said, 'Mainly what we have seen is that the supply side restrictions that are so much at the heart of the inflation we are seeing have not only not gotten better, they have actually, in some cases, gotten worse.' Today you say it is not really a supply chain issue, mostly, but some of it is. Which characterization do you stand by, and what changed?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2095,
+    "completionTokens": 9324,
+    "totalTokens": 11419,
+    "cost": 0.01404912,
+    "finishReason": "stop"
+  }
+}

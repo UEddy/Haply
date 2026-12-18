@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"would move through headline inflation\",\"currentPhrase\":\"driving up headline inflation\",\"reason\":\"Both last lines state the expectation that higher energy prices pass through to and raise headline inflation; the current line restates the same view in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 636,
+    "completionTokens": 1128,
+    "totalTokens": 1764,
+    "cost": 0.0019305,
+    "finishReason": "stop"
+  }
+}

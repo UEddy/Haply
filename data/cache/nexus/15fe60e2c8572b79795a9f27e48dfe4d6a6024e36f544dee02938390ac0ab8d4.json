@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We change interest rates\",\"currentPhrase\":\"asset purchases work through much the same channels\",\"reason\":\"The earlier last line characterizes how interest-rate changes transmit through the economy, while the current last line makes a distinct claim about asset purchases working through similar channels; it neither repeats nor revises the earlier point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 725,
+    "completionTokens": 1783,
+    "totalTokens": 2508,
+    "cost": 0.0029463749999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"reopen the economy\",\"currentPhrase\":\"hard to model\",\"reason\":\"The earlier last line concerns the unprecedented reopening of the economy and the need to be guided by data; the current last line concerns the difficulty of modeling nonlinear, infrequent phenomena, a different point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 805,
+    "completionTokens": 2301,
+    "totalTokens": 3106,
+    "cost": 0.0037533749999999998,
+    "finishReason": "stop"
+  }
+}

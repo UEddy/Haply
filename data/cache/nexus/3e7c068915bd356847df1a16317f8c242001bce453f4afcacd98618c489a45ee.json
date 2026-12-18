@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"upward pressure\",\"currentPhrase\":\"move back down\",\"reason\":\"The earlier last line expected possible upward price pressure as the economy reopened, while the current last line expects inflation to move back down over the next year toward target.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 832,
+    "completionTokens": 933,
+    "totalTokens": 1765,
+    "cost": 0.0017115,
+    "finishReason": "stop"
+  }
+}

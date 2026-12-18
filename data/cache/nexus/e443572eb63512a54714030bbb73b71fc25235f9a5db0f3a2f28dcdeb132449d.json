@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"positional\": true, \"topics\": [\"treasury market functioning\", \"financial stability\"]}",
+    "content": "{\"positional\": true, \"topics\": [\"treasury market functioning\", \"financial stability\", \"market conditions\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 424,
-    "completionTokens": 345,
-    "totalTokens": 769,
-    "cost": 0.0005684549999999999,
+    "completionTokens": 198,
+    "totalTokens": 622,
+    "cost": 0.000347955,
     "finishReason": "stop"
   }
 }

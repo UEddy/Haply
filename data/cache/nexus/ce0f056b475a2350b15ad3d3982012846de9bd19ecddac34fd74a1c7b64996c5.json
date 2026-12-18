@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"do not have, you know, another example\",\"currentPhrase\":\"no precedent really for it\",\"reason\":\"Both last lines characterize the situation as lacking any prior example or precedent, so the speaker's position is unchanged.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 797,
+    "completionTokens": 1285,
+    "totalTokens": 2082,
+    "cost": 0.002226375,
+    "finishReason": "stop"
+  }
+}

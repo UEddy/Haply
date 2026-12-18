@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"will put independence at risk\",\"currentPhrase\":\"I do not think\",\"reason\":\"The earlier line gives a judgment about Fed independence and mandate risk, while the current line denies having used the term “defer”; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 688,
+    "completionTokens": 623,
+    "totalTokens": 1311,
+    "cost": 0.0011925,
+    "finishReason": "stop"
+  }
+}

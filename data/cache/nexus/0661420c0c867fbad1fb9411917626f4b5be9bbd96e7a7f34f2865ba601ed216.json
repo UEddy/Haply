@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"economy recover quickly\",\"currentPhrase\":\"hard to model something\",\"reason\":\"The earlier line gives a view about rapid economic recovery filling offices and hotels, while the current line gives a separate judgment about the difficulty of modeling nonlinear, infrequent events.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 826,
+    "completionTokens": 579,
+    "totalTokens": 1405,
+    "cost": 0.0011782499999999998,
+    "finishReason": "stop"
+  }
+}

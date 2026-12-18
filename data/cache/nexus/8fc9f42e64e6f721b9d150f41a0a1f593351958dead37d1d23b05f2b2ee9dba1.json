@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"report\", \"currentStatesView\": false, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"we saw lots of virtuous effects in the labor market\", \"currentPhrase\": \"Those searches are just getting going now\", \"reason\": \"The earlier statement describes past labor market conditions; the current last line is about job searches just beginning, a different point.\"}",
+    "modelServed": "glm-5p3-flash",
+    "promptTokens": 752,
+    "completionTokens": 91,
+    "totalTokens": 843,
+    "cost": 0.0001583,
+    "finishReason": "stop"
+  }
+}

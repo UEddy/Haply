@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"threaten different kinds of stability\",\"currentPhrase\":\"issues to address in the capital markets\",\"reason\":\"The earlier line characterizes broad economic issues as threatening different kinds of stability, while the current line assesses capital-market issues as not rising to grave systemic importance; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 682,
+    "completionTokens": 999,
+    "totalTokens": 1681,
+    "cost": 0.0017542499999999997,
+    "finishReason": "stop"
+  }
+}

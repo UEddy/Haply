@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"when it will be appropriate for us to taper\",\"currentPhrase\":\"wrapping up the taper\",\"reason\":\"Earlier the speaker was still evaluating when to begin tapering; now he says it is appropriate to consider ending the taper sooner, a changed policy-timing view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 914,
+    "completionTokens": 1926,
+    "totalTokens": 2840,
+    "cost": 0.0032317500000000002,
+    "finishReason": "stop"
+  }
+}

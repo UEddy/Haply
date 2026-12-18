@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"risk cycle\",\"currentPhrase\":\"credit risk\",\"reason\":\"The earlier line characterizes the risk cycle and people's multi-year economic outlook, while the current line addresses credit risk in Treasuries; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 757,
+    "completionTokens": 801,
+    "totalTokens": 1558,
+    "cost": 0.001485375,
+    "finishReason": "stop"
+  }
+}

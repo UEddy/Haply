@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00203\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01065\",\"reason\":\"The current emphasis on more vaccination and boosters as the key is consistent with Powell's earlier statement that getting vaccination and immunity higher is central to controlling the pandemic.\",\"followUp\":\"On 2021-09-28 you said, \\\"So it is really all about, at this point, getting the Delta variant and really frankly getting vaccination and immunity up higher which is not something we can do.\\\" Today you say more vaccination and boosters are the key—how does that square with the Fed's limited role in that effort?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00203\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00699\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01061\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00179\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01065\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00198\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00182\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00187\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s01065\",\"reason\":\"The current sentence echoes Powell's earlier emphasis on vaccination and immunity as key to controlling the pandemic, with no conflict with his earlier sworn statements.\",\"followUp\":\"On 2021-09-28 you said, \\\"So it is really all about, at this point, getting the Delta variant and really frankly getting vaccination and immunity up higher which is not something we can do.\\\" How does that square with your statement today that more vaccination and more boosters are the key?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1886,
-    "completionTokens": 2451,
-    "totalTokens": 4337,
-    "cost": 0.0037384199999999997,
+    "completionTokens": 3585,
+    "totalTokens": 5471,
+    "cost": 0.0054394199999999995,
     "finishReason": "stop"
   }
 }

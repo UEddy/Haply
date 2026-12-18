@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"tending to our main mandate\",\"currentPhrase\":\"grave systemic importance\",\"reason\":\"The earlier last line states a plan to balance the main mandate with financial stability, while the current last line gives a distinct judgment about capital-market issues and systemic importance.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 681,
+    "completionTokens": 1499,
+    "totalTokens": 2180,
+    "cost": 0.002503875,
+    "finishReason": "stop"
+  }
+}

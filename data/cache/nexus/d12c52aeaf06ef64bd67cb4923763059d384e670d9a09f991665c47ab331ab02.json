@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00449\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00444\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00733\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01063\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01074\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00639\",\"reason\":\"The current sentence reiterates the need to return to a sustainable fiscal path and assigns timing and means to fiscal authorities, consistent with earlier statements and not contradicting any.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Do you still think that is the right path, and who should decide the timing and means?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00639\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00449\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00215\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01018\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00444\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01078\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01211\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00732\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01073\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg44741-s00639\",\"reason\":\"The current statement repeats the earlier view that the U.S. must return to a sustainable fiscal path, while adding that the timing and means are not the Fed's decision.\",\"followUp\":\"On 2021-02-23 you said, \\\"I think that we will need to get back on a sustainable fiscal path, and the way that has worked when it is successful is you just get the economy growing faster than the debt.\\\" Do you still believe that is the way to return to a sustainable fiscal path?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2004,
-    "completionTokens": 6281,
-    "totalTokens": 8285,
-    "cost": 0.009484305,
+    "completionTokens": 3494,
+    "totalTokens": 5498,
+    "cost": 0.005303805,
     "finishReason": "stop"
   }
 }

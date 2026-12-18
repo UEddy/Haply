@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"inflation expectations are de-anchored\",\"currentPhrase\":\"risk of persistent high inflation is also a major risk to getting back to such a labor market\",\"reason\":\"The earlier last line frames the key uncertainty as whether inflation expectations de-anchor and inflation becomes persistent; the current last line makes a different judgment that persistent high inflation threatens labor-market recovery. It states",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 719,
+    "completionTokens": 2400,
+    "totalTokens": 3119,
+    "cost": 0.003869625,
+    "finishReason": "length"
+  }
+}

@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-17T22:51:39.288Z",
+  "generatedAt": "2026-12-18T05:49:51.330Z",
   "modelRequested": "auto",
   "judgeMaxTokens": 9600,
   "selection": "Judge requests whose 005 fresh replay events produced cards; the 005 fresh replay has 17 Position changed cards, so 16 of them were taken in replay order under the 16-request cap.",
+  "sourceReplay": "data/replays/CHRG-117shrg52248-powell-fresh-005.json",
+  "mediumNote": "Task 006b: the medium requests use the same bodies as the low probe with only reasoning_effort changed to \"medium\"; they were sent streamed (stream: true, stream_options: {include_usage: true}) so TTFT could be recorded. The stored default-effort (as-is) and low results are reused as recorded by the earlier probe.",
   "summary": {
     "requested": 16,
     "completed": 16,
@@ -15,7 +17,17 @@
     "completionTokensDropFraction": 0.41469594594594594,
     "primaryChangedIdMatches": 9,
     "total": 16,
-    "adoptReasoningEffortLow": false
+    "mediumAll200": true,
+    "mediumAllParsed": false,
+    "mediumAnyCutAtTokenLimit": true,
+    "asIsMedianMs": 5859,
+    "mediumMedianCompletionTokens": 4669,
+    "mediumMedianMs": 6346.5,
+    "mediumPrimaryChangedIdMatches": 11,
+    "mediumTtftP50": 927,
+    "adoptReasoningEffortLow": false,
+    "adoptReasoningEffortMedium": false,
+    "mediumAdoptionRule": "Adopt reasoning_effort medium for the judge only if at least 14 of 16 medium primaryChangedId values match the default-effort result, no medium request is cut at the token limit, and median completion tokens and median ms are both lower than the default."
   },
   "requests": [
     {
@@ -43,7 +55,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg44741-s00607"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 6090,
+        "ms": 7424,
+        "ttftMs": 810,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00607"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00189",
@@ -70,7 +95,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg47083-s00420"
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "glm-5p3",
+        "completionTokens": 1178,
+        "ms": 5569,
+        "ttftMs": 710,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00420"
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": false
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00264",
@@ -97,7 +135,20 @@
         "parsed": true,
         "primaryChangedId": "s00421"
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4935,
+        "ms": 6933,
+        "ttftMs": 1610,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00267",
@@ -124,7 +175,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg48918-s00688"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2315,
+        "ms": 3570,
+        "ttftMs": 1021,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s00688"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00317",
@@ -151,7 +215,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg48918-s01178"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4846,
+        "ms": 6176,
+        "ttftMs": 611,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s01178"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00322",
@@ -178,7 +255,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 2806,
+        "ms": 3753,
+        "ttftMs": 1102,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": false
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00371",
@@ -205,7 +295,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg47083-s00420"
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5707,
+        "ms": 6517,
+        "ttftMs": 993,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg47083-s00420"
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": false
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00373",
@@ -232,7 +335,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3740,
+        "ms": 5359,
+        "ttftMs": 1014,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00374",
@@ -259,7 +375,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3314,
+        "ms": 4062,
+        "ttftMs": 674,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00379",
@@ -286,7 +415,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 5631,
+        "ms": 7383,
+        "ttftMs": 855,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00441"
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00381",
@@ -313,7 +455,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg44741-s00441"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3091,
+        "ms": 4158,
+        "ttftMs": 812,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg44741-s00441"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00408",
@@ -340,7 +495,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg52157-s00250"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 4492,
+        "ms": 7045,
+        "ttftMs": 933,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00544",
@@ -367,7 +535,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg48918-s00144"
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 8496,
+        "ms": 9534,
+        "ttftMs": 921,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg48918-s00142"
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": false
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00545",
@@ -394,7 +575,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": false
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 9600,
+        "ms": 10280,
+        "ttftMs": 880,
+        "finishReason": "length",
+        "contentEmpty": true,
+        "parsed": false,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": false,
+      "mediumPrimaryChangedIdMatches": false
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00549",
@@ -421,7 +615,20 @@
         "parsed": true,
         "primaryChangedId": "CHRG-117shrg52157-s00250"
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 8090,
+        "ms": 12422,
+        "ttftMs": 1070,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": "CHRG-117shrg52157-s00250"
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     },
     {
       "sentenceId": "CHRG-117shrg52248-s00952",
@@ -448,7 +655,20 @@
         "parsed": true,
         "primaryChangedId": null
       },
-      "primaryChangedIdMatches": true
+      "medium": {
+        "status": 200,
+        "error": null,
+        "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+        "completionTokens": 3105,
+        "ms": 5204,
+        "ttftMs": 1155,
+        "finishReason": "stop",
+        "contentEmpty": false,
+        "parsed": true,
+        "primaryChangedId": null
+      },
+      "primaryChangedIdMatches": true,
+      "mediumPrimaryChangedIdMatches": true
     }
   ]
 }

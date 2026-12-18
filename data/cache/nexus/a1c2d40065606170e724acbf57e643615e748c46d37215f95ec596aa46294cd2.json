@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"Nobody has elected us to make those decisions\",\"currentPhrase\":\"that would be my general intent\",\"reason\":\"The earlier line denies authority to make decisions, while the current line confirms an intent to bring a matter before the full board; these concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 598,
+    "completionTokens": 1511,
+    "totalTokens": 2109,
+    "cost": 0.00249075,
+    "finishReason": "stop"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00232\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00790\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00820\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00821\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00232\",\"reason\":\"The current fragment aligns with the earlier statement that these matters belong to Congress, while the other candidates concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, \\\"Again, these matters are for Congress, for elected representatives, not for us. Nobody has elected us to make those decisions.\\\" Today you say you respect the authority to bring these proposals—what authority do you mean, and does the decision belong to Congress?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s01048\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01153\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00232\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00789\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00790\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s01054\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00820\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00821\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00232\",\"reason\":\"The current sentence echoes Powell's earlier statement that these matters belong to Congress rather than the Fed; the other candidates concern different subjects.\",\"followUp\":\"On 2021-03-24 you said, 'Again, these matters are for Congress, for elected representatives, not for us.' How does that square with your current statement that you respect the authority to bring these proposals?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1788,
-    "completionTokens": 2462,
-    "totalTokens": 4250,
-    "cost": 0.0037541849999999997,
+    "completionTokens": 2350,
+    "totalTokens": 4138,
+    "cost": 0.003586185,
     "finishReason": "stop"
   }
 }

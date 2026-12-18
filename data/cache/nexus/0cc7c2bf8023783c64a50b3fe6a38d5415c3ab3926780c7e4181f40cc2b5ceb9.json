@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"very, very strong year\",\"currentPhrase\":\"recent rise in COVID–19 cases and the emergence of the Omicron variant\",\"reason\":\"The earlier line forecasts a very strong year, while the current line reports newer COVID-19 conditions and associated downside risks rather than withdrawing or replacing that forecast.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 725,
+    "completionTokens": 813,
+    "totalTokens": 1538,
+    "cost": 0.0014913749999999999,
+    "finishReason": "stop"
+  }
+}

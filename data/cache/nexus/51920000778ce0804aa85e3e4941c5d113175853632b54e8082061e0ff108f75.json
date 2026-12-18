@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"employers looking for people at the margins of the labor force\",\"currentPhrase\":\"significant increase in labor supply and it has not happened\",\"reason\":\"The earlier line reports employer recruiting behavior at the labor-force margins, while the current line states an expectation about labor supply that failed to materialize; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 671,
+    "completionTokens": 1260,
+    "totalTokens": 1931,
+    "cost": 0.00213501,
+    "finishReason": "stop"
+  }
+}

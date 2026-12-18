@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"guiding inflation\",\"currentPhrase\":\"supporting economic activity\",\"reason\":\"The earlier line characterizes the tools' purpose as guiding inflation, while the current line characterizes their recent purpose as supporting economic activity, replacing the earlier description on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 664,
+    "completionTokens": 462,
+    "totalTokens": 1126,
+    "cost": 0.0009419999999999999,
+    "finishReason": "stop"
+  }
+}

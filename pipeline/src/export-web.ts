@@ -36,6 +36,7 @@ interface ReplayEvent {
   judge: null | {
     primaryChangedId: string | null;
     primaryConsistentId: string | null;
+    followUp?: string;
   };
   check?: null | {
     cached?: boolean;
@@ -283,6 +284,9 @@ async function main(): Promise<void> {
           : e.judge?.primaryConsistentId ?? null);
       const latest = c.latestConsistent ?? null;
       const latestHearing = latest ? hearingMeta(latest.hearing) : null;
+      // The stored card follow-up is already resolved (a template when the
+      // model draft failed the rules). Re-run the rules on the raw judge draft
+      // to report which ones fired; trust the stored source when present.
       const followUpOutcome = resolveFollowUp({
         label: c.label,
         prior: {
@@ -296,7 +300,7 @@ async function main(): Promise<void> {
           committee: currentHearing?.committee ?? null,
         },
         latestConsistentText: latest ? latest.text : null,
-        modelFollowUp: c.followUp,
+        modelFollowUp: e.judge?.followUp ?? c.followUp,
       });
       if (followUpOutcome.followUpSource === "template") {
         templateSwitches.push({
@@ -305,6 +309,8 @@ async function main(): Promise<void> {
           rules: followUpOutcome.failedRules,
         });
       }
+      const finalFollowUp = c.followUpSource ? c.followUp : followUpOutcome.followUp;
+      const finalFollowUpSource = c.followUpSource ?? followUpOutcome.followUpSource;
       return {
         index,
         label: c.label,
@@ -342,8 +348,8 @@ async function main(): Promise<void> {
               sentenceId: latest.sentenceId ?? null,
             }
           : null,
-        followUp: formatFollowUpForWeb(followUpOutcome.followUp, c.prior.date),
-        followUpSource: followUpOutcome.followUpSource,
+        followUp: formatFollowUpForWeb(finalFollowUp, c.prior.date),
+        followUpSource: finalFollowUpSource,
         model: c.servedBy,
         msToCard: c.msToCard,
         appearAt: e.tEnd + c.msToCard / 1000,

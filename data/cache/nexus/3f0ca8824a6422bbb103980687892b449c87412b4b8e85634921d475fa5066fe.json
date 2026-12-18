@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"elevated level of unemployment\",\"currentPhrase\":\"That is still true\",\"reason\":\"The earlier last line reports elevated unemployment, while the current last line only confirms the preceding statement about a three-part test; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 666,
+    "completionTokens": 510,
+    "totalTokens": 1176,
+    "cost": 0.00101475,
+    "finishReason": "stop"
+  }
+}

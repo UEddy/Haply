@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"well fortified\",\"currentPhrase\":\"strong\",\"reason\":\"Both last lines characterize the banking system as strong/well fortified; the current line restates the same judgment in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 656,
+    "completionTokens": 987,
+    "totalTokens": 1643,
+    "cost": 0.0017264999999999997,
+    "finishReason": "stop"
+  }
+}

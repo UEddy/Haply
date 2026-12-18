@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"businesses are being automated\",\"currentPhrase\":\"long expansion\",\"reason\":\"The earlier last line forecasts that automation may make displaced workers struggle to find jobs; the current last line discusses labor-force participation lagging and the need for a long expansion to restore the pre-pandemic labor market. These are different points, and the current line states its own expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 672,
+    "completionTokens": 1610,
+    "totalTokens": 2282,
+    "cost": 0.002667,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"widely expected to continue at a strong pace\",\"currentPhrase\":\"the economy has continued to strengthen\",\"reason\":\"The earlier last line forecasts continued strong growth, while the current last line states that the economy has continued to strengthen amid inflation and announces a plan to discuss a faster taper; this reports newer conditions and a policy plan without contradicting the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 800,
+    "completionTokens": 1752,
+    "totalTokens": 2552,
+    "cost": 0.0029279999999999996,
+    "finishReason": "stop"
+  }
+}

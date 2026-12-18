@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"\",\"currentPhrase\":\"Recent data suggest\",\"reason\":\"No earlier statement was provided, so there is no earlier view to revise; the current last line reports recent data and states that GDP appears on track to grow about 5 percent.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 652,
+    "completionTokens": 1106,
+    "totalTokens": 1758,
+    "cost": 0.0019034999999999998,
+    "finishReason": "stop"
+  }
+}

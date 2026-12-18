@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"Yes, they have\",\"currentPhrase\":\"just getting going now\",\"reason\":\"The earlier line reports that the searches have begun and schools are closed; the current line reports a newer condition that the searches are only now getting underway, without departing from an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 720,
+    "completionTokens": 2099,
+    "totalTokens": 2819,
+    "cost": 0.0032016749999999997,
+    "finishReason": "stop"
+  }
+}

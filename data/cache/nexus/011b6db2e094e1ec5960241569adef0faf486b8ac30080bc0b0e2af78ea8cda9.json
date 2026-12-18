@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"may really struggle to find jobs\",\"currentPhrase\":\"how permanent this is\",\"reason\":\"The earlier last line forecasts that displaced workers may struggle to find jobs due to automation, while the current last line expects that after the pandemic we will learn whether the participation shortfall is permanent; these concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 661,
+    "completionTokens": 1062,
+    "totalTokens": 1723,
+    "cost": 0.001840875,
+    "finishReason": "stop"
+  }
+}

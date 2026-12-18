@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"will not go away overnight\",\"currentPhrase\":\"the risk of more persist inflation has risen\",\"reason\":\"The earlier line expected long-run inflation dynamics to remain stable and not disappear overnight; the current line judges that the risk of more persistent inflation has increased, revising the persistence-risk assessment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 913,
+    "completionTokens": 845,
+    "totalTokens": 1758,
+    "cost": 0.001609875,
+    "finishReason": "stop"
+  }
+}

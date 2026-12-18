@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"I would worry\",\"currentPhrase\":\"we will see more\",\"reason\":\"The earlier last line expresses concern that failure to vaccinate globally could foster new virulent strains; the current last line expects more information about the Omicron variant, a different point rather than a revision or repetition.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 767,
+    "completionTokens": 1637,
+    "totalTokens": 2404,
+    "cost": 0.00274239,
+    "finishReason": "stop"
+  }
+}

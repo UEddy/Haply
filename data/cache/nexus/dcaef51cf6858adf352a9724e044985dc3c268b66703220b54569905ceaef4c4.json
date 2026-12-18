@@ -5,7 +5,7 @@
     "promptTokens": 484,
     "completionTokens": 400,
     "totalTokens": 884,
-    "cost": 0.000651405,
+    "cost": 0.0007815,
     "finishReason": "length"
   }
 }

@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"trying to get back to\",\"currentPhrase\":\"not going right back to the same economy\",\"reason\":\"The earlier line states a goal of getting back to the precrisis trend, while the current line states that they are not going right back to the same economy, revising that expectation.\"}",
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"what we are trying to get back to\",\"currentPhrase\":\"not going right back to the same economy\",\"reason\":\"The earlier line states a goal of returning to the precrisis trend, while the current line states that the economy will not return to the same precrisis economy.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 647,
-    "completionTokens": 2082,
-    "totalTokens": 2729,
-    "cost": 0.00317526,
+    "completionTokens": 401,
+    "totalTokens": 1048,
+    "cost": 0.0008441249999999999,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"great uncertainty about the future\",\"currentPhrase\":\"tremendous uncertainty around our forecasts\",\"reason\":\"The earlier line reports uncertainty about the future caused by economic dislocation, while the current line states uncertainty specifically around the speaker's forecasts; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 748,
+    "completionTokens": 1112,
+    "totalTokens": 1860,
+    "cost": 0.0019485,
+    "finishReason": "stop"
+  }
+}

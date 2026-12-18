@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"inflation rises to troubling levels\",\"currentPhrase\":\"substantially lower level of inflation\",\"reason\":\"The earlier line states an expectation that inflation will not become troubling; the current line characterizes current inflation after excluding certain goods as substantially lower, without contradicting that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 640,
+    "completionTokens": 767,
+    "totalTokens": 1407,
+    "cost": 0.0013905,
+    "finishReason": "stop"
+  }
+}

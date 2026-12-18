@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00562\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00562\",\"reason\":\"The current commitment to the diversity hiring process aligns with the earlier statement that senior leadership focuses on diversity and hiring; the other candidates concern different diversity claims.\",\"followUp\":\"On 2021-09-28 you said, \\\"If you talk to any of our senior leadership, the people who do the hiring, the people in all the divisions, you will see that they talk about diversity, that they focus on diversity and hiring.\\\" Can you provide the details of the hiring process and how you are ensuring diverse candidates are identified and given every chance to win those processes?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00275\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00533\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00559\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00562\",\"relation\":\"consistent\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00562\",\"reason\":\"The current sentence expresses commitment to the diversity hiring process, which aligns with the earlier statement that senior leadership focuses on diversity and hiring; the others are only topically related.\",\"followUp\":\"On 2021-09-28 you said, \\\"If you talk to any of our senior leadership, the people who do the hiring, the people in all the divisions, you will see that they talk about diversity, that they focus on diversity and hiring.\\\" Can you describe the specific commitments and metrics you are referring to now?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1244,
-    "completionTokens": 1980,
-    "totalTokens": 3224,
-    "cost": 0.003027105,
+    "completionTokens": 1601,
+    "totalTokens": 2845,
+    "cost": 0.002458605,
     "finishReason": "stop"
   }
 }

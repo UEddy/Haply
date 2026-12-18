@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"transitory or temporary\",\"currentPhrase\":\"persistently higher inflation has grown\",\"reason\":\"The earlier statement expected upward price pressure to be transitory or temporary, while the current statement says the threat of persistently higher inflation has grown, revising that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 797,
+    "completionTokens": 371,
+    "totalTokens": 1168,
+    "cost": 0.000855375,
+    "finishReason": "stop"
+  }
+}

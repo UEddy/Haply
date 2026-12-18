@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"Those are big, big issues\", \"currentPhrase\": \"I would not say they rise to the level of grave systemic importance\", \"reason\": \"The earlier statement characterized the issues facing advanced economies as big threats to stability that policy must address, while the current statement downplays current issues as not of grave systemic importance, a departure on the same point of systemic threats to financial stability.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 671,
+    "completionTokens": 247,
+    "totalTokens": 918,
+    "cost": 0.00197832,
+    "finishReason": "stop"
+  }
+}

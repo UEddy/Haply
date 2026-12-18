@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"a bit volatile over the next year or so\",\"currentPhrase\":\"sustained well into next year\",\"reason\":\"The earlier line expected inflation to be somewhat volatile over the next year, while the current line characterizes inflationary pressures as sustained well into next year, a changed inflation outlook.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 732,
+    "completionTokens": 745,
+    "totalTokens": 1477,
+    "cost": 0.001392,
+    "finishReason": "stop"
+  }
+}

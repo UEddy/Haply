@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"inflation\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 463,
-    "completionTokens": 132,
-    "totalTokens": 595,
-    "cost": 0.00024888,
+    "completionTokens": 139,
+    "totalTokens": 602,
+    "cost": 0.00025938,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"you will hit full employment earlier\",\"currentPhrase\":\"we have seen basically elevated inflation pressures\",\"reason\":\"The earlier line states a conditional expectation about labor supply and full employment. The current line reports newer observed conditions since the last meeting rather than stating a view or departing from the earlier expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 727,
+    "completionTokens": 1128,
+    "totalTokens": 1855,
+    "cost": 0.001964625,
+    "finishReason": "stop"
+  }
+}

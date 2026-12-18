@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"can do much better in terms of labor force participation\",\"currentPhrase\":\"going to take longer to get labor force participation back\",\"reason\":\"The earlier line expresses an optimistic judgment that the U.S. can do much better on labor force participation, while the current line states a different expectation that getting participation back will take longer.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 703,
+    "completionTokens": 1013,
+    "totalTokens": 1716,
+    "cost": 0.001783125,
+    "finishReason": "stop"
+  }
+}

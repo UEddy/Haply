@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"higher inflation\",\"currentPhrase\":\"threat of persistently higher inflation has grown\",\"reason\":\"The earlier line gives a conditional expectation about labor supply and inflation; the current line states that the inflation threat has grown, reflecting changed conditions without contradicting the earlier conditional view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 780,
+    "completionTokens": 1574,
+    "totalTokens": 2354,
+    "cost": 0.0026534999999999996,
+    "finishReason": "stop"
+  }
+}

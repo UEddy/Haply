@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"for as long as it takes\",\"currentPhrase\":\"continue to adapt\",\"reason\":\"The earlier line commits to continued support for as long as needed, while the current line describes a policy that will keep adapting, shifting the stated approach to inflation risks.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 868,
+    "completionTokens": 1129,
+    "totalTokens": 1997,
+    "cost": 0.002019,
+    "finishReason": "stop"
+  }
+}

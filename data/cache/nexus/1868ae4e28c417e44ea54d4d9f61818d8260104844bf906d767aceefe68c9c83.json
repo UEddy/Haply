@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"all Americans\",\"currentPhrase\":\"respect the authority\",\"reason\":\"The earlier line states a goal about public understanding and serving all Americans, while the current line states a position about respecting authority to bring proposals; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 632,
+    "completionTokens": 412,
+    "totalTokens": 1044,
+    "cost": 0.000855,
+    "finishReason": "stop"
+  }
+}

@@ -18,6 +18,7 @@ import {
   buildTopicList,
   loadFlatPositions,
   processSentence,
+  SPECULATE_DEFAULT,
   type ProcessedSentence,
 } from "./match";
 import type { Card, JudgeResult, PriorCandidate } from "./gate";
@@ -35,6 +36,7 @@ export interface ReplayArgs {
   noScreen?: boolean;
   concurrency?: number;
   runLabel?: string;
+  speculate?: boolean;
 }
 
 function parseArgs(argv: string[]): ReplayArgs {
@@ -44,6 +46,7 @@ function parseArgs(argv: string[]): ReplayArgs {
   let noScreen = false;
   let concurrency = 8;
   let runLabel: string | undefined;
+  let speculate: boolean | undefined;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--hearing") hearing = argv[++i] ?? "";
@@ -51,6 +54,8 @@ function parseArgs(argv: string[]): ReplayArgs {
     else if (a === "--fresh") fresh = true;
     else if (a === "--no-screen") noScreen = true;
     else if (a === "--run-label") runLabel = argv[++i] ?? "";
+    else if (a === "--speculate") speculate = true;
+    else if (a === "--no-speculate") speculate = false;
     else if (a === "--concurrency") {
       const raw = argv[++i] ?? "";
       const parsed = Number(raw);
@@ -66,7 +71,15 @@ function parseArgs(argv: string[]): ReplayArgs {
   if (runLabel !== undefined && runLabel.trim().length === 0) {
     throw new Error("--run-label requires a non-empty name");
   }
-  return { hearing, speaker: speaker.toLowerCase(), fresh, noScreen, concurrency, runLabel };
+  return {
+    hearing,
+    speaker: speaker.toLowerCase(),
+    fresh,
+    noScreen,
+    concurrency,
+    runLabel,
+    speculate: speculate ?? SPECULATE_DEFAULT,
+  };
 }
 
 function wordCount(text: string): number {
@@ -263,6 +276,15 @@ interface SentenceEvent {
   };
   retrievalMs: number | null;
   gateMs: number | null;
+  speculativeChecks: null | {
+    started: number;
+    used: boolean;
+    discarded: number;
+    discardedAttempts: number;
+    discardedMsAll: number;
+    discardedTokensAll: number;
+    discardedCostAll: number | null;
+  };
   outcome: string;
   outcomeLabel: string | null;
   gateReason: string | null;
@@ -374,6 +396,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       replayDate: corpus.date,
       fresh: args.fresh,
       noScreen: args.noScreen,
+      speculate: args.speculate,
     });
 
     const screen = processed.screen;
@@ -504,6 +527,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
         : null,
       retrievalMs: processed.retrievalMs,
       gateMs: processed.gateMs,
+      speculativeChecks: processed.speculativeChecks,
       outcome: processed.outcome,
       outcomeLabel,
       gateReason: processed.reason ?? null,
@@ -568,6 +592,25 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
 
   const events = results.filter((e): e is SentenceEvent => e !== null);
   const stats = sumCallTokens(callLog);
+
+  const speculativeTotals = {
+    eventsWithSpeculation: events.filter((e) => (e.speculativeChecks?.started ?? 0) > 0).length,
+    started: events.reduce((n, e) => n + (e.speculativeChecks?.started ?? 0), 0),
+    used: events.reduce((n, e) => n + (e.speculativeChecks?.used === true ? 1 : 0), 0),
+    discarded: events.reduce((n, e) => n + (e.speculativeChecks?.discarded ?? 0), 0),
+    discardedAttempts: events.reduce((n, e) => n + (e.speculativeChecks?.discardedAttempts ?? 0), 0),
+    discardedMsAll: events.reduce((n, e) => n + (e.speculativeChecks?.discardedMsAll ?? 0), 0),
+    discardedTokensAll: events.reduce((n, e) => n + (e.speculativeChecks?.discardedTokensAll ?? 0), 0),
+    discardedCostAll: (() => {
+      let sum = 0;
+      for (const e of events) {
+        const c = e.speculativeChecks?.discardedCostAll;
+        if (c === null || c === undefined) continue;
+        sum += c;
+      }
+      return sum;
+    })(),
+  };
 
   const cardsByLabel: Record<string, number> = {
     "Consistent with the record": 0,
@@ -708,6 +751,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
       cachedCalls: stats.cachedCalls,
       uncachedCalls: stats.uncachedCalls,
     },
+    speculativeChecks: speculativeTotals,
     usageSavings: {
       before: usageBefore,
       after: usageAfter,
@@ -745,6 +789,7 @@ export async function runReplay(args: ReplayArgs): Promise<void> {
     fresh: args.fresh === true,
     ...(args.runLabel ? { runLabel: args.runLabel } : {}),
     concurrency,
+    speculate: args.speculate === true,
     ...(args.noScreen ? { noScreen: true } : {}),
     ...(usageCap
       ? {

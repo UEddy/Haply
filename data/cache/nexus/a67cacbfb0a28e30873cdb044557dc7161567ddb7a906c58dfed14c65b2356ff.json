@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"more idiosyncratic than broad across the economy\",\"currentPhrase\":\"investment that create more capacity in the economy\",\"reason\":\"The earlier line characterizes trimmed-mean inflation as idiosyncratic rather than broad, while the current line makes a separate point about investment creating economic capacity.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 851,
+    "completionTokens": 618,
+    "totalTokens": 1469,
+    "cost": 0.0012461249999999998,
+    "finishReason": "stop"
+  }
+}

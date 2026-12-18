@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"we hope they will join in\",\"currentPhrase\":\"Yes, it is.\",\"reason\":\"The earlier last line expresses a hope about the FDIC joining, while the current last line merely confirms the speaker's position on a different point about reviewing regulation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 733,
+    "completionTokens": 706,
+    "totalTokens": 1439,
+    "cost": 0.001333875,
+    "finishReason": "stop"
+  }
+}

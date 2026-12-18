@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"do not expect that that upward pressure will produce substantially higher prices or that the effects will be persistent\",\"currentPhrase\":\"threat of persistently higher inflation has grown\",\"reason\":\"The earlier statement expected upward price pressure not to be persistent, while the current statement says the threat of persistently higher inflation has grown, revising the earlier expectation on the same point.\"}",
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"We do not expect\",\"currentPhrase\":\"threat of persistently higher inflation has grown\",\"reason\":\"The earlier statement expected upward price pressure not to be persistent, while the current statement says the threat of persistently higher inflation has grown.\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 796,
-    "completionTokens": 695,
-    "totalTokens": 1491,
-    "cost": 0.001341,
+    "completionTokens": 437,
+    "totalTokens": 1233,
+    "cost": 0.000954,
     "finishReason": "stop"
   }
 }

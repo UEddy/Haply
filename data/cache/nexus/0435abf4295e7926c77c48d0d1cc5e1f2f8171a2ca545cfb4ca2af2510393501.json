@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"conditions in the labor market have continued to improve\",\"currentPhrase\":\"very surprising\",\"reason\":\"The earlier last line reports labor-market conditions, while the current last line gives a judgment that something is surprising; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 615,
+    "completionTokens": 606,
+    "totalTokens": 1221,
+    "cost": 0.001139625,
+    "finishReason": "stop"
+  }
+}

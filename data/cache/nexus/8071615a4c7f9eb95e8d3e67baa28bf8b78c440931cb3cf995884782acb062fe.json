@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"spend some of that going forward\",\"currentPhrase\":\"blame our models\",\"reason\":\"The earlier line forecasts spending of forced savings, while the current line is a judgment about blaming models or tools; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 781,
+    "completionTokens": 515,
+    "totalTokens": 1296,
+    "cost": 0.001065375,
+    "finishReason": "stop"
+  }
+}

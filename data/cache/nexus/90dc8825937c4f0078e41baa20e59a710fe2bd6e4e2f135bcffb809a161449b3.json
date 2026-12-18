@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00437\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00477\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00185\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01157\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00441\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00474\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00868\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00478\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg44741-s00441\",\"primaryConsistentId\":null,\"reason\":\"The current expectation that inflation pressures linger through mid-2022 conflicts with Powell's earlier statement that pandemic-related inflation effects should not be persistent; the other candidates are different subjects or only topical overlap.\",\"followUp\":\"On 2021-02-23 you said, \\\"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations, meaning that we have had a very volatile economy for the last 15 years, and inflation has just kind of done what it was going to do.\\\" How do you reconcile that with your expectation today that inflation pressures will linger through the middle of next year?\"}",
-    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
-    "promptTokens": 1907,
-    "completionTokens": 3987,
-    "totalTokens": 5894,
-    "cost": 0.00604221,
+    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg44741-s00437\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00475\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00400\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s00185\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01150\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00441\", \"relation\": \"changed\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00186\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00474\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00868\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00478\", \"relation\": \"unrelated\"}], \"primaryChangedId\": \"CHRG-117shrg44741-s00441\", \"primaryConsistentId\": null, \"reason\": \"Powell now expects inflation pressures to persist well into next year, stepping away from his February 2021 statement that pandemic-related inflation effects should not be large or persistent.\", \"followUp\": \"In February 2021 you testified, \\\"I do not think that those effects should either be large or persistent, and the real reason for that is that we have had decades of well-anchored inflation expectations\\\" (2021-02-23) — why did that expectation not hold, and what does it say about whether inflation expectations remain anchored?\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1941,
+    "completionTokens": 872,
+    "totalTokens": 2813,
+    "cost": 0.0043426,
     "finishReason": "stop"
   }
 }

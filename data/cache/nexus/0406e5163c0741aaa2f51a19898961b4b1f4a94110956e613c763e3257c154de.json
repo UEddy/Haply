@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"will likely remain so in coming months before moderating\",\"currentPhrase\":\"most recent data\",\"reason\":\"The earlier line forecasts inflation staying elevated before moderating. The current line reports newer data and signals strong growth, without withdrawing or contradicting that inflation view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 856,
+    "completionTokens": 1178,
+    "totalTokens": 2034,
+    "cost": 0.002088,
+    "finishReason": "stop"
+  }
+}

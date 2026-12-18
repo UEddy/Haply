@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\": [{\"priorSentenceId\": \"CHRG-117shrg48918-s00231\", \"relation\": \"consistent\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00786\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg47083-s00855\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg52157-s01062\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00862\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s00675\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00372\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg48918-s01155\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s00319\", \"relation\": \"unrelated\"}, {\"priorSentenceId\": \"CHRG-117shrg44741-s01051\", \"relation\": \"unrelated\"}], \"primaryChangedId\": null, \"primaryConsistentId\": \"CHRG-117shrg48918-s00231\", \"reason\": \"Powell's current point that we will only know how permanent the participation shortfall is after the pandemic matches his earlier sworn statement that significant retirements have occurred and it will take years to understand where the new trend settles.\", \"followUp\": \"In July you said \\\"the truth is we do not know where that is going to settle out, and it will take a period of years for us to really understand what the new trend is\\\" (2021-07-15); given that participation has recovered less than you expected, do you now believe the retirement-driven shortfall is more likely to be permanent than you suggested then?\"}",
-    "modelServed": "glm-5p3",
-    "promptTokens": 2278,
-    "completionTokens": 784,
-    "totalTokens": 3062,
-    "cost": 0.006551019999999999,
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00231\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00786\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00855\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s01062\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00864\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00675\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00372\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s01158\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00319\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01051\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00231\",\"reason\":\"The current remark about learning how permanent the participation shift is aligns with Powell's earlier statement that the retirement trend will take years to settle; the rest concern different subjects.\",\"followUp\":\"On 2021-07-15 you said, \\\"So the truth is we do not know where that is going to settle out, and it will take a period of years for us to really understand what the new trend is.\\\" When you say we will really know how permanent this is after getting past the pandemic, do you still expect it to take years to understand the new trend?\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 2249,
+    "completionTokens": 2706,
+    "totalTokens": 4955,
+    "cost": 0.0049023750000000005,
     "finishReason": "stop"
   }
 }

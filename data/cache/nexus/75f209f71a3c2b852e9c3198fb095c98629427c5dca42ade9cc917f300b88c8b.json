@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"create accommodative or less accommodative monetary policy\",\"currentPhrase\":\"supporting economic activity\",\"reason\":\"The earlier last line characterizes the tools as creating accommodative or less accommodative monetary policy, while the current last line characterizes their recent purpose as mainly supporting economic activity, replacing the earlier description on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 681,
+    "completionTokens": 1944,
+    "totalTokens": 2625,
+    "cost": 0.0031713749999999997,
+    "finishReason": "stop"
+  }
+}

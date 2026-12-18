@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"temporarily boosted by base effects\",\"currentPhrase\":\"what really happened was this demand came and hit a kind of a hard constraint in the form of these supply constraints\",\"reason\":\"The earlier line characterized inflation as temporarily boosted by base effects, while the current line says forecasters missed supply constraints as what really happened, revising the causal characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 871,
+    "completionTokens": 2379,
+    "totalTokens": 3250,
+    "cost": 0.0036224399999999998,
+    "finishReason": "stop"
+  }
+}

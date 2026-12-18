@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"posing upside risks to inflation\",\"currentPhrase\":\"major risk to getting back to such a labor market\",\"reason\":\"The earlier last line forecasts that reopening constraints may pose upside risks to inflation, while the current last line judges persistent high inflation as a risk to labor-market recovery; these concern different specific points, and the current line states its own judgment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 700,
+    "completionTokens": 1271,
+    "totalTokens": 1971,
+    "cost": 0.002169,
+    "finishReason": "stop"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:41:27.843Z",
+  "generatedAt": "2026-12-18T05:59:07.321Z",
   "modelRequested": "auto",
   "pairs": [
     {
@@ -54,7 +54,7 @@
           "relation": "unrelated"
         },
         {
-          "priorSentenceId": "CHRG-117shrg44741-s00987",
+          "priorSentenceId": "CHRG-117shrg44741-s00167",
           "relation": "unrelated"
         },
         {
@@ -63,6 +63,10 @@
         },
         {
           "priorSentenceId": "CHRG-117shrg48918-s00955",
+          "relation": "unrelated"
+        },
+        {
+          "priorSentenceId": "CHRG-117shrg44741-s00988",
           "relation": "unrelated"
         },
         {
@@ -78,11 +82,7 @@
           "relation": "unrelated"
         },
         {
-          "priorSentenceId": "CHRG-117shrg47083-s00424",
-          "relation": "unrelated"
-        },
-        {
-          "priorSentenceId": "CHRG-117shrg44741-s00480",
+          "priorSentenceId": "CHRG-117shrg44741-s00800",
           "relation": "unrelated"
         }
       ],
@@ -125,13 +125,13 @@
       "eventFound": true,
       "screenPositional": true,
       "escalated": true,
-      "judgeLabel": "consistent",
-      "judgePrimaryChangedId": null,
-      "judgePrimaryConsistentId": "CHRG-117shrg52157-s00297",
+      "judgeLabel": "changed",
+      "judgePrimaryChangedId": "CHRG-117shrg48918-s00144",
+      "judgePrimaryConsistentId": null,
       "judgeRelations": [
         {
           "priorSentenceId": "CHRG-117shrg52157-s00297",
-          "relation": "consistent"
+          "relation": "unrelated"
         },
         {
           "priorSentenceId": "CHRG-117shrg44741-s00367",
@@ -143,7 +143,7 @@
         },
         {
           "priorSentenceId": "CHRG-117shrg47083-s00350",
-          "relation": "unrelated"
+          "relation": "changed"
         },
         {
           "priorSentenceId": "CHRG-117shrg44741-s00480",
@@ -167,12 +167,20 @@
         },
         {
           "priorSentenceId": "CHRG-117shrg48918-s00144",
-          "relation": "unrelated"
+          "relation": "changed"
         }
       ],
-      "cardLabel": "Consistent with the record",
-      "cardPriorSentenceId": null,
-      "cardPriorUsed": null,
+      "cardLabel": "Position changed",
+      "cardPriorSentenceId": "CHRG-117shrg48918-s00144",
+      "cardPriorUsed": {
+        "sentenceId": "CHRG-117shrg48918-s00144",
+        "hearing": "CHRG-117shrg48918",
+        "date": "2021-07-15",
+        "page": 6,
+        "text": "In addition, strong demand in sectors where production bottlenecks or other supply constraints have limited production has led to especially rapid price increases for some goods and services, which should partially reverse as the effects of the bottlenecks unwind.",
+        "accepted": false,
+        "acceptedQuote": null
+      },
       "cardLatestConsistent": null,
       "caught": false,
       "outcome": "card",
@@ -378,7 +386,7 @@
             "hearing": "CHRG-117shrg47083"
           },
           "priorSentenceId": "CHRG-117shrg47083-s00272",
-          "msToCard": 21,
+          "msToCard": 25,
           "beatsTheAnswer": true
         },
         {
@@ -396,7 +404,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00441",
-          "msToCard": 24,
+          "msToCard": 25,
           "beatsTheAnswer": true
         },
         {
@@ -414,7 +422,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00440",
-          "msToCard": 25,
+          "msToCard": 27,
           "beatsTheAnswer": true
         },
         {
@@ -432,7 +440,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00640",
-          "msToCard": 14,
+          "msToCard": 17,
           "beatsTheAnswer": false
         },
         {
@@ -450,7 +458,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00310",
-          "msToCard": 25,
+          "msToCard": 28,
           "beatsTheAnswer": true
         },
         {
@@ -468,7 +476,7 @@
             "hearing": "CHRG-117shrg44741"
           },
           "priorSentenceId": "CHRG-117shrg44741-s00572",
-          "msToCard": 21,
+          "msToCard": 24,
           "beatsTheAnswer": true
         }
       ]
@@ -613,8 +621,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 10,
-        "msToCard": 10
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-r02",
@@ -744,8 +752,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-r03",
@@ -1126,8 +1134,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 8,
-        "msToCard": 8
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-r06",
@@ -1258,8 +1266,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 8,
-        "msToCard": 8
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-r07",
@@ -1524,8 +1532,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 6,
-        "msToCard": 6
+        "msTotal": 7,
+        "msToCard": 7
       },
       {
         "id": "syn-c01",
@@ -1777,8 +1785,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 9,
-        "msToCard": 9
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-c03",
@@ -1895,8 +1903,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 10,
-        "msToCard": 10
+        "msTotal": 8,
+        "msToCard": 8
       },
       {
         "id": "syn-c04",
@@ -2023,8 +2031,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 7,
-        "msToCard": 7
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-c05",
@@ -2256,8 +2264,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 7,
-        "msToCard": 7
+        "msTotal": 9,
+        "msToCard": 9
       },
       {
         "id": "syn-c07",
@@ -2377,8 +2385,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": true,
-        "msTotal": 7,
-        "msToCard": 7
+        "msTotal": 6,
+        "msToCard": 6
       },
       {
         "id": "syn-c08",
@@ -2630,8 +2638,8 @@
         "outcome": "card",
         "gateReason": null,
         "correct": false,
-        "msTotal": 8,
-        "msToCard": 8
+        "msTotal": 10,
+        "msToCard": 10
       },
       {
         "id": "syn-u02",
@@ -2840,18 +2848,18 @@
   "escalation": {
     "before": {
       "sentencesScreened": 215,
-      "escalatedCount": 131,
-      "escalationRate": 0.6093023255813953
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907
     },
     "after": {
       "sentencesScreened": 215,
-      "escalatedCount": 131,
-      "escalationRate": 0.6093023255813953
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907
     },
     "allSessions": {
       "sentencesScreened": 1805,
-      "escalatedCount": 1133,
-      "escalationRate": 0.6277008310249308
+      "escalatedCount": 1128,
+      "escalationRate": 0.6249307479224376
     }
   },
   "sessions": [
@@ -2859,12 +2867,12 @@
       "hearing": "CHRG-117shrg52248",
       "speaker": "powell",
       "sentencesScreened": 215,
-      "escalatedCount": 131,
-      "escalationRate": 0.6093023255813953,
-      "cardsTotal": 78,
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907,
+      "cardsTotal": 79,
       "cardsByLabel": {
-        "Consistent with the record": 67,
-        "Position changed": 11
+        "Consistent with the record": 66,
+        "Position changed": 13
       },
       "screenFailures": 0,
       "screenFailureSentenceIds": [],
@@ -2873,25 +2881,25 @@
         "promptTokens": 0,
         "completionTokens": 0,
         "totalTokens": 0,
-        "calls": 379,
-        "cachedCalls": 379,
+        "calls": 391,
+        "cachedCalls": 391,
         "uncachedCalls": 0
       },
       "perCallCostSum": 0,
       "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 376,
+        "deepseek-v4p1-flash-1214-ultrafast": 388,
         "glm-5p3": 3
       },
       "priorRunMetrics": {
         "sentencesScreened": 215,
-        "escalatedCount": 131,
-        "escalationRate": 0.6093023255813953,
-        "cardsTotal": 78,
+        "escalatedCount": 126,
+        "escalationRate": 0.586046511627907,
+        "cardsTotal": 79,
         "cardsByLabel": {
-          "Consistent with the record": 67,
-          "Position changed": 11
+          "Consistent with the record": 66,
+          "Position changed": 13
         },
-        "noPriorStatementCount": 2,
+        "noPriorStatementCount": 4,
         "screenFailures": 0,
         "screenFailureSentenceIds": [],
         "p50MsToCard": null,
@@ -2909,8 +2917,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 4.717017000000169,
-            "p95": 6.655488999999989
+            "median": 4.6548839999999245,
+            "p95": 6.1808280000000195
           },
           "judge": {
             "median": 0,
@@ -2921,16 +2929,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 0.9480349999998907,
-            "p95": 2.6309369999999035
+            "median": 0.9718410000000404,
+            "p95": 2.1954330000000937
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 25.783750000000055,
-            "p95": 47.736459999999965
+            "median": 23.39342099999999,
+            "p95": 42.921765999999934
           }
         },
         "stageTtftMs": {
@@ -2955,7 +2963,7 @@
         "costPerHearingHour": 0,
         "costPerCard": 0,
         "modelsServed": {
-          "deepseek-v4p1-flash-1214-ultrafast": 376,
+          "deepseek-v4p1-flash-1214-ultrafast": 388,
           "glm-5p3": 3
         },
         "modelsRequested": {
@@ -2965,9 +2973,19 @@
           "promptTokens": 0,
           "completionTokens": 0,
           "totalTokens": 0,
-          "calls": 379,
-          "cachedCalls": 379,
+          "calls": 391,
+          "cachedCalls": 391,
           "uncachedCalls": 0
+        },
+        "speculativeChecks": {
+          "eventsWithSpeculation": 0,
+          "started": 0,
+          "used": 0,
+          "discarded": 0,
+          "discardedAttempts": 0,
+          "discardedMsAll": 0,
+          "discardedTokensAll": 0,
+          "discardedCostAll": 0
         },
         "usageSavings": {
           "before": {
@@ -2975,180 +2993,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -3162,180 +3124,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -3402,8 +3308,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 5.6193740000003345,
-            "p95": 7.570034000000305
+            "median": 5.516165999999885,
+            "p95": 6.802764000000025
           },
           "judge": {
             "median": 0,
@@ -3414,16 +3320,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.2583239999999023,
-            "p95": 2.748109999999997
+            "median": 1.2344910000001619,
+            "p95": 2.2876329999999143
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 31.993128999999954,
-            "p95": 48.054739000000154
+            "median": 31.203350000000228,
+            "p95": 45.70892099999992
           }
         },
         "stageTtftMs": {
@@ -3462,186 +3368,140 @@
           "cachedCalls": 914,
           "uncachedCalls": 0
         },
+        "speculativeChecks": {
+          "eventsWithSpeculation": 0,
+          "started": 0,
+          "used": 0,
+          "discarded": 0,
+          "discardedAttempts": 0,
+          "discardedMsAll": 0,
+          "discardedTokensAll": 0,
+          "discardedCostAll": 0
+        },
         "usageSavings": {
           "before": {
             "ok": true,
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -3655,180 +3515,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -3895,8 +3699,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 4.487707999999657,
-            "p95": 5.939027000000351
+            "median": 4.4239809999999125,
+            "p95": 5.543951000000561
           },
           "judge": {
             "median": 0,
@@ -3907,16 +3711,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.1877299999996467,
-            "p95": 2.5430069999993066
+            "median": 1.0482719999999972,
+            "p95": 2.224349999999504
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 26.21661200000017,
-            "p95": 38.952040000000125
+            "median": 24.301613000000543,
+            "p95": 36.63446699999986
           }
         },
         "stageTtftMs": {
@@ -3955,186 +3759,140 @@
           "cachedCalls": 698,
           "uncachedCalls": 0
         },
+        "speculativeChecks": {
+          "eventsWithSpeculation": 0,
+          "started": 0,
+          "used": 0,
+          "discarded": 0,
+          "discardedAttempts": 0,
+          "discardedMsAll": 0,
+          "discardedTokensAll": 0,
+          "discardedCostAll": 0
+        },
         "usageSavings": {
           "before": {
             "ok": true,
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -4148,180 +3906,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -4388,8 +4090,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 2.4547560000000885,
-            "p95": 3.677787999999964
+            "median": 2.4339740000004895,
+            "p95": 3.472628000000441
           },
           "judge": {
             "median": 0,
@@ -4400,16 +4102,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.2237119999999777,
-            "p95": 2.4225790000000416
+            "median": 1.2519499999998516,
+            "p95": 2.1896529999994527
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 14.996777999999722,
-            "p95": 22.308868000000075
+            "median": 15.136509000000842,
+            "p95": 22.408478999999716
           }
         },
         "stageTtftMs": {
@@ -4448,186 +4150,140 @@
           "cachedCalls": 783,
           "uncachedCalls": 0
         },
+        "speculativeChecks": {
+          "eventsWithSpeculation": 0,
+          "started": 0,
+          "used": 0,
+          "discarded": 0,
+          "discardedAttempts": 0,
+          "discardedMsAll": 0,
+          "discardedTokensAll": 0,
+          "discardedCostAll": 0
+        },
         "usageSavings": {
           "before": {
             "ok": true,
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -4641,180 +4297,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -4882,8 +4482,8 @@
             "p95": 0
           },
           "retrieval": {
-            "median": 2.5655299999998533,
-            "p95": 4.176837999999407
+            "median": 2.5138030000007348,
+            "p95": 4.034657000000152
           },
           "judge": {
             "median": 0,
@@ -4894,16 +4494,16 @@
             "p95": 0
           },
           "gate": {
-            "median": 1.0800099999996746,
-            "p95": 2.9980909999994765
+            "median": 0.936928999999509,
+            "p95": 1.1736680000003616
           },
           "queue": {
             "median": 0,
             "p95": 0
           },
           "other": {
-            "median": 12.634754999999132,
-            "p95": 21.43450799999846
+            "median": 11.784817999999177,
+            "p95": 20.65165700000034
           }
         },
         "stageTtftMs": {
@@ -4943,186 +4543,140 @@
           "cachedCalls": 443,
           "uncachedCalls": 0
         },
+        "speculativeChecks": {
+          "eventsWithSpeculation": 0,
+          "started": 0,
+          "used": 0,
+          "discarded": 0,
+          "discardedAttempts": 0,
+          "discardedMsAll": 0,
+          "discardedTokensAll": 0,
+          "discardedCostAll": 0
+        },
         "usageSavings": {
           "before": {
             "ok": true,
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -5136,180 +4690,124 @@
             "error": null,
             "accountFound": true,
             "range": {
-              "start": "2026-12-16",
-              "end": "2026-12-19"
+              "start": "2026-12-17",
+              "end": "2026-12-20"
             },
-            "totalCostUsd": 19.287672423,
+            "totalCostUsd": 21.924336453,
             "total": {
-              "costUsd": 19.287672423,
+              "costUsd": 21.924336453,
               "actualTotalCost": {
-                "units": 19,
-                "nanos": 287672423,
+                "units": 21,
+                "nanos": 924336453,
                 "currencyCode": "USD",
-                "usd": 19.287672423
+                "usd": 21.924336453
               },
               "baselineCost": {
-                "units": 522,
-                "nanos": 230117400,
+                "units": 666,
+                "nanos": 627683200,
                 "currencyCode": "USD",
-                "usd": 522.2301174
+                "usd": 666.6276832
               },
               "estimatedSavings": {
-                "units": 502,
-                "nanos": 942444977,
+                "units": 644,
+                "nanos": 703346747,
                 "currencyCode": "USD",
-                "usd": 502.942444977
+                "usd": 644.703346747
               },
-              "estimatedSavingsFraction": 0.9630667175630802,
-              "cacheHitRateFraction": 0.8119409607224842,
-              "inputTokens": 15649685,
-              "cacheReadInputTokens": 67567187,
+              "estimatedSavingsFraction": 0.9671115721631045,
+              "cacheHitRateFraction": 0.8064865022856398,
+              "inputTokens": 19544388,
+              "cacheReadInputTokens": 81453156,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22305897
+              "outputTokens": 28607975
             },
             "byModel": [
               {
                 "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 15.562921919,
+                "costUsd": 20.150792633000002,
                 "actualTotalCost": {
-                  "units": 15,
-                  "nanos": 562921919,
+                  "units": 20,
+                  "nanos": 150792633,
                   "currencyCode": "USD",
-                  "usd": 15.562921919
+                  "usd": 20.150792633000002
                 },
                 "baselineCost": {
-                  "units": 508,
-                  "nanos": 726652400,
+                  "units": 660,
+                  "nanos": 839466000,
                   "currencyCode": "USD",
-                  "usd": 508.7266524
+                  "usd": 660.839466
                 },
                 "estimatedSavings": {
-                  "units": 493,
-                  "nanos": 163730481,
+                  "units": 640,
+                  "nanos": 688673367,
                   "currencyCode": "USD",
-                  "usd": 493.163730481
+                  "usd": 640.688673367
                 },
-                "estimatedSavingsFraction": 0.9694080861586878,
-                "cacheHitRateFraction": 0.7607308535685332,
-                "inputTokens": 14713843,
-                "cacheReadInputTokens": 46781102,
+                "estimatedSavingsFraction": 0.9695072802552624,
+                "cacheHitRateFraction": 0.8101583986732573,
+                "inputTokens": 18930722,
+                "cacheReadInputTokens": 80787790,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 22025753
+                "outputTokens": 28447951
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 1.15727717,
+                "costUsd": 1.77286497,
                 "actualTotalCost": {
                   "units": 1,
-                  "nanos": 157277170,
+                  "nanos": 772864970,
                   "currencyCode": "USD",
-                  "usd": 1.15727717
+                  "usd": 1.77286497
                 },
                 "baselineCost": {
-                  "units": 3,
-                  "nanos": 501740600,
+                  "units": 5,
+                  "nanos": 765181200,
                   "currencyCode": "USD",
-                  "usd": 3.5017405999999998
+                  "usd": 5.7651812
                 },
                 "estimatedSavings": {
-                  "units": 2,
-                  "nanos": 344463430,
+                  "units": 3,
+                  "nanos": 992316230,
                   "currencyCode": "USD",
-                  "usd": 2.3444634300000002
+                  "usd": 3.99231623
                 },
-                "estimatedSavingsFraction": 0.669513735540548,
-                "cacheHitRateFraction": 0.6080810697057014,
-                "inputTokens": 423682,
-                "cacheReadInputTokens": 657363,
+                "estimatedSavingsFraction": 0.692487554424135,
+                "cacheHitRateFraction": 0.5210493878883892,
+                "inputTokens": 611607,
+                "cacheReadInputTokens": 665366,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 83777
+                "outputTokens": 159284
               },
               {
                 "model": "accounts/fireworks/models/glm-5p3-flash",
-                "costUsd": 0.0000621,
+                "costUsd": 0.00067885,
                 "actualTotalCost": {
                   "units": 0,
-                  "nanos": 62100,
+                  "nanos": 678850,
                   "currencyCode": "USD",
-                  "usd": 0.0000621
+                  "usd": 0.00067885
                 },
                 "baselineCost": {
                   "units": 0,
-                  "nanos": 2016000,
+                  "nanos": 23036000,
                   "currencyCode": "USD",
-                  "usd": 0.002016
+                  "usd": 0.023036
                 },
                 "estimatedSavings": {
                   "units": 0,
-                  "nanos": 1953900,
+                  "nanos": 22357150,
                   "currencyCode": "USD",
-                  "usd": 0.0019539
+                  "usd": 0.02235715
                 },
-                "estimatedSavingsFraction": 0.9691964285714286,
+                "estimatedSavingsFraction": 0.970530908143775,
                 "cacheHitRateFraction": 0,
-                "inputTokens": 234,
+                "inputTokens": 2059,
                 "cacheReadInputTokens": 0,
                 "cacheWriteInputTokens": 0,
-                "outputTokens": 54
-              },
-              {
-                "model": "accounts/fireworks/models/glm-5p3",
-                "costUsd": 2.40788144,
-                "actualTotalCost": {
-                  "units": 2,
-                  "nanos": 407881440,
-                  "currencyCode": "USD",
-                  "usd": 2.40788144
-                },
-                "baselineCost": {
-                  "units": 3,
-                  "nanos": 705796800,
-                  "currencyCode": "USD",
-                  "usd": 3.7057968
-                },
-                "estimatedSavings": {
-                  "units": 1,
-                  "nanos": 297915360,
-                  "currencyCode": "USD",
-                  "usd": 1.29791536
-                },
-                "estimatedSavingsFraction": 0.35023921441132444,
-                "cacheHitRateFraction": 0.9759719304228047,
-                "inputTokens": 171368,
-                "cacheReadInputTokens": 6960624,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 81410
-              },
-              {
-                "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-                "costUsd": 0.159529794,
-                "actualTotalCost": {
-                  "units": 0,
-                  "nanos": 159529794,
-                  "currencyCode": "USD",
-                  "usd": 0.159529794
-                },
-                "baselineCost": {
-                  "units": 6,
-                  "nanos": 293911600,
-                  "currencyCode": "USD",
-                  "usd": 6.2939116
-                },
-                "estimatedSavings": {
-                  "units": 6,
-                  "nanos": 134381806,
-                  "currencyCode": "USD",
-                  "usd": 6.134381806
-                },
-                "estimatedSavingsFraction": 0.9746533151180579,
-                "cacheHitRateFraction": 0.9747896459869879,
-                "inputTokens": 340558,
-                "cacheReadInputTokens": 13168098,
-                "cacheWriteInputTokens": 0,
-                "outputTokens": 114903
+                "outputTokens": 740
               }
             ],
-            "rawTotalSize": 5,
+            "rawTotalSize": 3,
             "basis": {
               "baselineModelId": "claude-opus-5-5",
               "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -5328,22 +4826,23 @@
     "p95MsToCard": null,
     "cardsConsideredForMs": 0,
     "cardsBeatingAnswer": 0,
-    "cardsTotal": 510,
+    "cardsTotal": 511,
     "shareCardsBeatAnswer": 0,
     "tokens": {
       "promptTokens": 0,
       "completionTokens": 0,
       "totalTokens": 0,
-      "calls": 3272,
-      "cachedCalls": 3272,
+      "calls": 3284,
+      "cachedCalls": 3284,
       "uncachedCalls": 0
     },
     "usageCostSum": 0,
     "modelsServed": {
-      "deepseek-v4p1-flash-1214-ultrafast": 3247,
+      "deepseek-v4p1-flash-1214-ultrafast": 3259,
       "glm-5p3": 24,
       "glm-5p3-flash": 1
-    }
+    },
+    "possibleMissedReversals": 6
   },
   "topics": {
     "powell": {
@@ -5407,7 +4906,7 @@
     }
   },
   "previousRun": {
-    "generatedAt": "2026-12-17T23:35:11.805Z",
+    "generatedAt": "2026-12-17T23:41:27.843Z",
     "catchRate": {
       "caught": 2,
       "total": 4
@@ -5456,7 +4955,7 @@
               "hearing": "CHRG-117shrg47083"
             },
             "priorSentenceId": "CHRG-117shrg47083-s00272",
-            "msToCard": 26,
+            "msToCard": 21,
             "beatsTheAnswer": true
           },
           {
@@ -5474,7 +4973,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00441",
-            "msToCard": 28,
+            "msToCard": 24,
             "beatsTheAnswer": true
           },
           {
@@ -5492,7 +4991,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00440",
-            "msToCard": 30,
+            "msToCard": 25,
             "beatsTheAnswer": true
           },
           {
@@ -5510,7 +5009,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00640",
-            "msToCard": 17,
+            "msToCard": 14,
             "beatsTheAnswer": false
           },
           {
@@ -5528,7 +5027,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00310",
-            "msToCard": 30,
+            "msToCard": 25,
             "beatsTheAnswer": true
           },
           {
@@ -5546,7 +5045,7 @@
               "hearing": "CHRG-117shrg44741"
             },
             "priorSentenceId": "CHRG-117shrg44741-s00572",
-            "msToCard": 25,
+            "msToCard": 21,
             "beatsTheAnswer": true
           }
         ]
@@ -26639,8 +26138,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 5.838162999999895,
-              "p95": 6.742453999999952
+              "median": 4.717017000000169,
+              "p95": 6.655488999999989
             },
             "judge": {
               "median": 0,
@@ -26651,16 +26150,16 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.064015000000154,
-              "p95": 1.923230999999987
+              "median": 0.9480349999998907,
+              "p95": 2.6309369999999035
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 28.258731000000125,
-              "p95": 56.58562499999971
+              "median": 25.783750000000055,
+              "p95": 47.736459999999965
             }
           },
           "stageTtftMs": {
@@ -27132,8 +26631,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 6.83076600000004,
-              "p95": 7.569410000000062
+              "median": 5.6193740000003345,
+              "p95": 7.570034000000305
             },
             "judge": {
               "median": 0,
@@ -27144,16 +26643,16 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.407959000000119,
-              "p95": 2.134172999999919
+              "median": 1.2583239999999023,
+              "p95": 2.748109999999997
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 36.11236800000006,
-              "p95": 54.016173000000435
+              "median": 31.993128999999954,
+              "p95": 48.054739000000154
             }
           },
           "stageTtftMs": {
@@ -27625,8 +27124,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 5.4991399999998976,
-              "p95": 6.227372999999716
+              "median": 4.487707999999657,
+              "p95": 5.939027000000351
             },
             "judge": {
               "median": 0,
@@ -27637,16 +27136,16 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.1895230000000083,
-              "p95": 1.8263959999994768
+              "median": 1.1877299999996467,
+              "p95": 2.5430069999993066
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 28.1570270000002,
-              "p95": 43.61978100000033
+              "median": 26.21661200000017,
+              "p95": 38.952040000000125
             }
           },
           "stageTtftMs": {
@@ -28118,8 +27617,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 3.088082000000213,
-              "p95": 3.716828999999052
+              "median": 2.4547560000000885,
+              "p95": 3.677787999999964
             },
             "judge": {
               "median": 0,
@@ -28130,16 +27629,16 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.464748000000327,
-              "p95": 1.903874999999971
+              "median": 1.2237119999999777,
+              "p95": 2.4225790000000416
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 17.856503000000885,
-              "p95": 27.517619000000195
+              "median": 14.996777999999722,
+              "p95": 22.308868000000075
             }
           },
           "stageTtftMs": {
@@ -28612,8 +28111,8 @@
               "p95": 0
             },
             "retrieval": {
-              "median": 3.1997300000002724,
-              "p95": 3.920635000000402
+              "median": 2.5655299999998533,
+              "p95": 4.176837999999407
             },
             "judge": {
               "median": 0,
@@ -28624,16 +28123,16 @@
               "p95": 0
             },
             "gate": {
-              "median": 1.0943950000000768,
-              "p95": 1.7513999999991938
+              "median": 1.0800099999996746,
+              "p95": 2.9980909999994765
             },
             "queue": {
               "median": 0,
               "p95": 0
             },
             "other": {
-              "median": 13.991470999999365,
-              "p95": 23.64824100000078
+              "median": 12.634754999999132,
+              "p95": 21.43450799999846
             }
           },
           "stageTtftMs": {
@@ -29055,93 +28554,103 @@
     ]
   },
   "freshReplay": {
-    "generatedAt": "2026-12-17T23:19:20.879Z",
+    "generatedAt": "2026-12-18T05:57:12.266Z",
     "metrics": {
       "sentencesScreened": 215,
-      "escalatedCount": 131,
-      "escalationRate": 0.6093023255813953,
+      "escalatedCount": 126,
+      "escalationRate": 0.586046511627907,
       "cardsTotal": 79,
       "cardsByLabel": {
-        "Consistent with the record": 67,
-        "Position changed": 12
+        "Consistent with the record": 66,
+        "Position changed": 13
       },
-      "noPriorStatementCount": 2,
+      "noPriorStatementCount": 4,
       "screenFailures": 0,
       "screenFailureSentenceIds": [],
-      "p50MsToCard": 5658,
-      "p95MsToCard": 12725,
-      "p50MsToCardWork": 5658,
-      "p95MsToCardWork": 12725,
-      "cardsBeatingAnswer": 52,
-      "cardsBeatingAnswerWork": 52,
-      "shareCardsBeatAnswer": 0.6582278481012658,
-      "shareCardsBeatAnswerWork": 0.6582278481012658,
+      "p50MsToCard": 7764,
+      "p95MsToCard": 14771,
+      "p50MsToCardWork": 7764,
+      "p95MsToCardWork": 14771,
+      "cardsBeatingAnswer": 48,
+      "cardsBeatingAnswerWork": 48,
+      "shareCardsBeatAnswer": 0.6075949367088608,
+      "shareCardsBeatAnswerWork": 0.6075949367088608,
       "cardsTimedCount": 79,
       "stageMs": {
         "screen": {
-          "median": 792,
-          "p95": 1330
+          "median": 1125,
+          "p95": 1902
         },
         "retrieval": {
-          "median": 6.472748000000138,
-          "p95": 9.241752000001725
+          "median": 5.069453000003705,
+          "p95": 6.829931000000215
         },
         "judge": {
-          "median": 3399,
-          "p95": 9243
+          "median": 5053,
+          "p95": 12147
         },
         "check": {
-          "median": 1278,
-          "p95": 2392
+          "median": 1711,
+          "p95": 4318
         },
         "gate": {
-          "median": 1.177865000001475,
-          "p95": 2.00162999999975
+          "median": 1.1544060000014724,
+          "p95": 2.2862480000003416
         },
         "queue": {
           "median": 0,
           "p95": 0
         },
         "other": {
-          "median": 1.6500099999975646,
-          "p95": 7.124844000005396
+          "median": 1.140640000005078,
+          "p95": 2.721994999999879
         }
       },
       "stageTtftMs": {
         "screen": {
-          "p50": 588,
-          "p95": 799
+          "p50": 784,
+          "p95": 1349
         },
         "judge": {
-          "p50": 647,
-          "p95": 950
+          "p50": 821,
+          "p95": 1281
         }
       },
       "stageCompletionTokensMedian": {
-        "screen": 196,
-        "judge": 2737,
-        "check": 667
+        "screen": 190,
+        "judge": 2910,
+        "check": 643
       },
       "anyQueueWait": false,
-      "totalCost": 0.8433711099999996,
-      "perCallCostSum": 0.8433711099999996,
+      "totalCost": 0.8024242849999998,
+      "perCallCostSum": 0.8024242849999998,
       "simulatedDurationSeconds": 9972.1386875,
-      "costPerHearingHour": 0.3044618703313635,
-      "costPerCard": 0.010675583670886071,
+      "costPerHearingHour": 0.28967982862302116,
+      "costPerCard": 0.010157269430379746,
       "modelsServed": {
-        "deepseek-v4p1-flash-1214-ultrafast": 394,
+        "deepseek-v4p1-flash-1214-ultrafast": 388,
         "glm-5p3": 3
       },
       "modelsRequested": {
         "auto": "auto"
       },
       "tokens": {
-        "promptTokens": 373803,
-        "completionTokens": 503373,
-        "totalTokens": 877176,
-        "calls": 397,
+        "promptTokens": 362678,
+        "completionTokens": 492606,
+        "totalTokens": 855284,
+        "calls": 391,
         "cachedCalls": 0,
-        "uncachedCalls": 397
+        "uncachedCalls": 391
+      },
+      "speculativeChecks": {
+        "eventsWithSpeculation": 0,
+        "started": 0,
+        "used": 0,
+        "discarded": 0,
+        "discardedAttempts": 0,
+        "discardedMsAll": 0,
+        "discardedTokensAll": 0,
+        "discardedCostAll": 0
       },
       "usageSavings": {
         "before": {
@@ -29149,180 +28658,124 @@
           "error": null,
           "accountFound": true,
           "range": {
-            "start": "2026-12-16",
-            "end": "2026-12-19"
+            "start": "2026-12-17",
+            "end": "2026-12-20"
           },
-          "totalCostUsd": 19.287672423,
+          "totalCostUsd": 21.924336453,
           "total": {
-            "costUsd": 19.287672423,
+            "costUsd": 21.924336453,
             "actualTotalCost": {
-              "units": 19,
-              "nanos": 287672423,
+              "units": 21,
+              "nanos": 924336453,
               "currencyCode": "USD",
-              "usd": 19.287672423
+              "usd": 21.924336453
             },
             "baselineCost": {
-              "units": 522,
-              "nanos": 230117400,
+              "units": 666,
+              "nanos": 627683200,
               "currencyCode": "USD",
-              "usd": 522.2301174
+              "usd": 666.6276832
             },
             "estimatedSavings": {
-              "units": 502,
-              "nanos": 942444977,
+              "units": 644,
+              "nanos": 703346747,
               "currencyCode": "USD",
-              "usd": 502.942444977
+              "usd": 644.703346747
             },
-            "estimatedSavingsFraction": 0.9630667175630802,
-            "cacheHitRateFraction": 0.8119409607224842,
-            "inputTokens": 15649685,
-            "cacheReadInputTokens": 67567187,
+            "estimatedSavingsFraction": 0.9671115721631045,
+            "cacheHitRateFraction": 0.8064865022856398,
+            "inputTokens": 19544388,
+            "cacheReadInputTokens": 81453156,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 22305897
+            "outputTokens": 28607975
           },
           "byModel": [
             {
               "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 15.562921919,
+              "costUsd": 20.150792633000002,
               "actualTotalCost": {
-                "units": 15,
-                "nanos": 562921919,
+                "units": 20,
+                "nanos": 150792633,
                 "currencyCode": "USD",
-                "usd": 15.562921919
+                "usd": 20.150792633000002
               },
               "baselineCost": {
-                "units": 508,
-                "nanos": 726652400,
+                "units": 660,
+                "nanos": 839466000,
                 "currencyCode": "USD",
-                "usd": 508.7266524
+                "usd": 660.839466
               },
               "estimatedSavings": {
-                "units": 493,
-                "nanos": 163730481,
+                "units": 640,
+                "nanos": 688673367,
                 "currencyCode": "USD",
-                "usd": 493.163730481
+                "usd": 640.688673367
               },
-              "estimatedSavingsFraction": 0.9694080861586878,
-              "cacheHitRateFraction": 0.7607308535685332,
-              "inputTokens": 14713843,
-              "cacheReadInputTokens": 46781102,
+              "estimatedSavingsFraction": 0.9695072802552624,
+              "cacheHitRateFraction": 0.8101583986732573,
+              "inputTokens": 18930722,
+              "cacheReadInputTokens": 80787790,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22025753
+              "outputTokens": 28447951
             },
             {
               "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 1.15727717,
+              "costUsd": 1.77286497,
               "actualTotalCost": {
                 "units": 1,
-                "nanos": 157277170,
+                "nanos": 772864970,
                 "currencyCode": "USD",
-                "usd": 1.15727717
+                "usd": 1.77286497
               },
               "baselineCost": {
-                "units": 3,
-                "nanos": 501740600,
+                "units": 5,
+                "nanos": 765181200,
                 "currencyCode": "USD",
-                "usd": 3.5017405999999998
+                "usd": 5.7651812
               },
               "estimatedSavings": {
-                "units": 2,
-                "nanos": 344463430,
+                "units": 3,
+                "nanos": 992316230,
                 "currencyCode": "USD",
-                "usd": 2.3444634300000002
+                "usd": 3.99231623
               },
-              "estimatedSavingsFraction": 0.669513735540548,
-              "cacheHitRateFraction": 0.6080810697057014,
-              "inputTokens": 423682,
-              "cacheReadInputTokens": 657363,
+              "estimatedSavingsFraction": 0.692487554424135,
+              "cacheHitRateFraction": 0.5210493878883892,
+              "inputTokens": 611607,
+              "cacheReadInputTokens": 665366,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 83777
+              "outputTokens": 159284
             },
             {
               "model": "accounts/fireworks/models/glm-5p3-flash",
-              "costUsd": 0.0000621,
+              "costUsd": 0.00067885,
               "actualTotalCost": {
                 "units": 0,
-                "nanos": 62100,
+                "nanos": 678850,
                 "currencyCode": "USD",
-                "usd": 0.0000621
+                "usd": 0.00067885
               },
               "baselineCost": {
                 "units": 0,
-                "nanos": 2016000,
+                "nanos": 23036000,
                 "currencyCode": "USD",
-                "usd": 0.002016
+                "usd": 0.023036
               },
               "estimatedSavings": {
                 "units": 0,
-                "nanos": 1953900,
+                "nanos": 22357150,
                 "currencyCode": "USD",
-                "usd": 0.0019539
+                "usd": 0.02235715
               },
-              "estimatedSavingsFraction": 0.9691964285714286,
+              "estimatedSavingsFraction": 0.970530908143775,
               "cacheHitRateFraction": 0,
-              "inputTokens": 234,
+              "inputTokens": 2059,
               "cacheReadInputTokens": 0,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 54
-            },
-            {
-              "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 2.40788144,
-              "actualTotalCost": {
-                "units": 2,
-                "nanos": 407881440,
-                "currencyCode": "USD",
-                "usd": 2.40788144
-              },
-              "baselineCost": {
-                "units": 3,
-                "nanos": 705796800,
-                "currencyCode": "USD",
-                "usd": 3.7057968
-              },
-              "estimatedSavings": {
-                "units": 1,
-                "nanos": 297915360,
-                "currencyCode": "USD",
-                "usd": 1.29791536
-              },
-              "estimatedSavingsFraction": 0.35023921441132444,
-              "cacheHitRateFraction": 0.9759719304228047,
-              "inputTokens": 171368,
-              "cacheReadInputTokens": 6960624,
-              "cacheWriteInputTokens": 0,
-              "outputTokens": 81410
-            },
-            {
-              "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 0.159529794,
-              "actualTotalCost": {
-                "units": 0,
-                "nanos": 159529794,
-                "currencyCode": "USD",
-                "usd": 0.159529794
-              },
-              "baselineCost": {
-                "units": 6,
-                "nanos": 293911600,
-                "currencyCode": "USD",
-                "usd": 6.2939116
-              },
-              "estimatedSavings": {
-                "units": 6,
-                "nanos": 134381806,
-                "currencyCode": "USD",
-                "usd": 6.134381806
-              },
-              "estimatedSavingsFraction": 0.9746533151180579,
-              "cacheHitRateFraction": 0.9747896459869879,
-              "inputTokens": 340558,
-              "cacheReadInputTokens": 13168098,
-              "cacheWriteInputTokens": 0,
-              "outputTokens": 114903
+              "outputTokens": 740
             }
           ],
-          "rawTotalSize": 5,
+          "rawTotalSize": 3,
           "basis": {
             "baselineModelId": "claude-opus-5-5",
             "baselineProvider": "PROVIDER_ANTHROPIC",
@@ -29336,180 +28789,124 @@
           "error": null,
           "accountFound": true,
           "range": {
-            "start": "2026-12-16",
-            "end": "2026-12-19"
+            "start": "2026-12-17",
+            "end": "2026-12-20"
           },
-          "totalCostUsd": 19.287672423,
+          "totalCostUsd": 21.924336453,
           "total": {
-            "costUsd": 19.287672423,
+            "costUsd": 21.924336453,
             "actualTotalCost": {
-              "units": 19,
-              "nanos": 287672423,
+              "units": 21,
+              "nanos": 924336453,
               "currencyCode": "USD",
-              "usd": 19.287672423
+              "usd": 21.924336453
             },
             "baselineCost": {
-              "units": 522,
-              "nanos": 230117400,
+              "units": 666,
+              "nanos": 627683200,
               "currencyCode": "USD",
-              "usd": 522.2301174
+              "usd": 666.6276832
             },
             "estimatedSavings": {
-              "units": 502,
-              "nanos": 942444977,
+              "units": 644,
+              "nanos": 703346747,
               "currencyCode": "USD",
-              "usd": 502.942444977
+              "usd": 644.703346747
             },
-            "estimatedSavingsFraction": 0.9630667175630802,
-            "cacheHitRateFraction": 0.8119409607224842,
-            "inputTokens": 15649685,
-            "cacheReadInputTokens": 67567187,
+            "estimatedSavingsFraction": 0.9671115721631045,
+            "cacheHitRateFraction": 0.8064865022856398,
+            "inputTokens": 19544388,
+            "cacheReadInputTokens": 81453156,
             "cacheWriteInputTokens": 0,
-            "outputTokens": 22305897
+            "outputTokens": 28607975
           },
           "byModel": [
             {
               "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 15.562921919,
+              "costUsd": 20.150792633000002,
               "actualTotalCost": {
-                "units": 15,
-                "nanos": 562921919,
+                "units": 20,
+                "nanos": 150792633,
                 "currencyCode": "USD",
-                "usd": 15.562921919
+                "usd": 20.150792633000002
               },
               "baselineCost": {
-                "units": 508,
-                "nanos": 726652400,
+                "units": 660,
+                "nanos": 839466000,
                 "currencyCode": "USD",
-                "usd": 508.7266524
+                "usd": 660.839466
               },
               "estimatedSavings": {
-                "units": 493,
-                "nanos": 163730481,
+                "units": 640,
+                "nanos": 688673367,
                 "currencyCode": "USD",
-                "usd": 493.163730481
+                "usd": 640.688673367
               },
-              "estimatedSavingsFraction": 0.9694080861586878,
-              "cacheHitRateFraction": 0.7607308535685332,
-              "inputTokens": 14713843,
-              "cacheReadInputTokens": 46781102,
+              "estimatedSavingsFraction": 0.9695072802552624,
+              "cacheHitRateFraction": 0.8101583986732573,
+              "inputTokens": 18930722,
+              "cacheReadInputTokens": 80787790,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 22025753
+              "outputTokens": 28447951
             },
             {
               "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 1.15727717,
+              "costUsd": 1.77286497,
               "actualTotalCost": {
                 "units": 1,
-                "nanos": 157277170,
+                "nanos": 772864970,
                 "currencyCode": "USD",
-                "usd": 1.15727717
+                "usd": 1.77286497
               },
               "baselineCost": {
-                "units": 3,
-                "nanos": 501740600,
+                "units": 5,
+                "nanos": 765181200,
                 "currencyCode": "USD",
-                "usd": 3.5017405999999998
+                "usd": 5.7651812
               },
               "estimatedSavings": {
-                "units": 2,
-                "nanos": 344463430,
+                "units": 3,
+                "nanos": 992316230,
                 "currencyCode": "USD",
-                "usd": 2.3444634300000002
+                "usd": 3.99231623
               },
-              "estimatedSavingsFraction": 0.669513735540548,
-              "cacheHitRateFraction": 0.6080810697057014,
-              "inputTokens": 423682,
-              "cacheReadInputTokens": 657363,
+              "estimatedSavingsFraction": 0.692487554424135,
+              "cacheHitRateFraction": 0.5210493878883892,
+              "inputTokens": 611607,
+              "cacheReadInputTokens": 665366,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 83777
+              "outputTokens": 159284
             },
             {
               "model": "accounts/fireworks/models/glm-5p3-flash",
-              "costUsd": 0.0000621,
+              "costUsd": 0.00067885,
               "actualTotalCost": {
                 "units": 0,
-                "nanos": 62100,
+                "nanos": 678850,
                 "currencyCode": "USD",
-                "usd": 0.0000621
+                "usd": 0.00067885
               },
               "baselineCost": {
                 "units": 0,
-                "nanos": 2016000,
+                "nanos": 23036000,
                 "currencyCode": "USD",
-                "usd": 0.002016
+                "usd": 0.023036
               },
               "estimatedSavings": {
                 "units": 0,
-                "nanos": 1953900,
+                "nanos": 22357150,
                 "currencyCode": "USD",
-                "usd": 0.0019539
+                "usd": 0.02235715
               },
-              "estimatedSavingsFraction": 0.9691964285714286,
+              "estimatedSavingsFraction": 0.970530908143775,
               "cacheHitRateFraction": 0,
-              "inputTokens": 234,
+              "inputTokens": 2059,
               "cacheReadInputTokens": 0,
               "cacheWriteInputTokens": 0,
-              "outputTokens": 54
-            },
-            {
-              "model": "accounts/fireworks/models/glm-5p3",
-              "costUsd": 2.40788144,
-              "actualTotalCost": {
-                "units": 2,
-                "nanos": 407881440,
-                "currencyCode": "USD",
-                "usd": 2.40788144
-              },
-              "baselineCost": {
-                "units": 3,
-                "nanos": 705796800,
-                "currencyCode": "USD",
-                "usd": 3.7057968
-              },
-              "estimatedSavings": {
-                "units": 1,
-                "nanos": 297915360,
-                "currencyCode": "USD",
-                "usd": 1.29791536
-              },
-              "estimatedSavingsFraction": 0.35023921441132444,
-              "cacheHitRateFraction": 0.9759719304228047,
-              "inputTokens": 171368,
-              "cacheReadInputTokens": 6960624,
-              "cacheWriteInputTokens": 0,
-              "outputTokens": 81410
-            },
-            {
-              "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-              "costUsd": 0.159529794,
-              "actualTotalCost": {
-                "units": 0,
-                "nanos": 159529794,
-                "currencyCode": "USD",
-                "usd": 0.159529794
-              },
-              "baselineCost": {
-                "units": 6,
-                "nanos": 293911600,
-                "currencyCode": "USD",
-                "usd": 6.2939116
-              },
-              "estimatedSavings": {
-                "units": 6,
-                "nanos": 134381806,
-                "currencyCode": "USD",
-                "usd": 6.134381806
-              },
-              "estimatedSavingsFraction": 0.9746533151180579,
-              "cacheHitRateFraction": 0.9747896459869879,
-              "inputTokens": 340558,
-              "cacheReadInputTokens": 13168098,
-              "cacheWriteInputTokens": 0,
-              "outputTokens": 114903
+              "outputTokens": 740
             }
           ],
-          "rawTotalSize": 5,
+          "rawTotalSize": 3,
           "basis": {
             "baselineModelId": "claude-opus-5-5",
             "baselineProvider": "PROVIDER_ANTHROPIC",

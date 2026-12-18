@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"still a long way to go\",\"currentPhrase\":\"still ground to cover\",\"reason\":\"Both last lines characterize the labor market as still having substantial distance to go, so the current line restates the earlier position in different words while adding an expectation of continued progress.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 734,
+    "completionTokens": 1572,
+    "totalTokens": 2306,
+    "cost": 0.00241128,
+    "finishReason": "stop"
+  }
+}

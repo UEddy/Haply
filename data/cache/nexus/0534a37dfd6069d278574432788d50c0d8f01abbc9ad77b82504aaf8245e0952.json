@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"rise in COVID–19 cases has slowed their recovery\",\"currentPhrase\":\"emergence of the Omicron variant pose downside risks\",\"reason\":\"The earlier last line reports then-current sector conditions; the current last line gives a new risk assessment tied to newer COVID developments, without contradicting an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 716,
+    "completionTokens": 1076,
+    "totalTokens": 1792,
+    "cost": 0.0018825,
+    "finishReason": "stop"
+  }
+}

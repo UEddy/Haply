@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"investments and trading and disclosure\",\"currentPhrase\":\"stopping those kinds of proposals from reaching the Board\",\"reason\":\"The earlier last line characterizes investment and trading practices and a plan to revise them; the current last line states a view about not blocking proposals from reaching the Board, a different point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 777,
+    "completionTokens": 709,
+    "totalTokens": 1486,
+    "cost": 0.001354875,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"aim to achieve inflation moderately above 2 percent for some time\",\"currentPhrase\":\"those inflation conditions have been met\",\"reason\":\"The earlier line states the Committee's aim for inflation; the current line states the speaker's expectation that the Committee will soon say those inflation conditions have been met, reporting a newer condition rather than withdrawing the earlier aim.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 860,
+    "completionTokens": 1376,
+    "totalTokens": 2236,
+    "cost": 0.0023864999999999997,
+    "finishReason": "stop"
+  }
+}

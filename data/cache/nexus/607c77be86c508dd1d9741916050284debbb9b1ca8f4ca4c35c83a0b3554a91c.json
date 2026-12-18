@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"ground to cover\",\"currentPhrase\":\"ground to cover\",\"reason\":\"Both last lines state that substantial ground remains before maximum employment; the current line restates the same view with added detail and an expectation of continued progress.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 706,
+    "completionTokens": 2154,
+    "totalTokens": 2860,
+    "cost": 0.0034957499999999997,
+    "finishReason": "stop"
+  }
+}

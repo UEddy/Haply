@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"will likely remain so in coming months before moderating\",\"currentPhrase\":\"They are certainly feeling that\",\"reason\":\"The earlier last line forecasts inflation remaining elevated before moderating. The current last line reports that families are feeling high prices, without revising that forecast.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 659,
+    "completionTokens": 1148,
+    "totalTokens": 1807,
+    "cost": 0.001969125,
+    "finishReason": "stop"
+  }
+}

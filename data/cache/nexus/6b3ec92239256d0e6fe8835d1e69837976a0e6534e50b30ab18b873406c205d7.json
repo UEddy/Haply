@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"diversity and inclusion\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 541,
-    "completionTokens": 240,
-    "totalTokens": 781,
-    "cost": 0.00041146499999999996,
+    "completionTokens": 159,
+    "totalTokens": 700,
+    "cost": 0.000289965,
     "finishReason": "stop"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"unique in history\",\"currentPhrase\":\"no precedent\",\"reason\":\"Both last lines characterize the inflation as historically unprecedented; the current line restates the earlier view in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 789,
+    "completionTokens": 650,
+    "totalTokens": 1439,
+    "cost": 0.0012708749999999999,
+    "finishReason": "stop"
+  }
+}

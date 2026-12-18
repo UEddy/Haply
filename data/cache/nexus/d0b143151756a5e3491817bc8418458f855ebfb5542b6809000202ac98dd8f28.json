@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"big uptick in inflation\",\"currentPhrase\":\"They are certainly feeling that\",\"reason\":\"The earlier line characterizes inflation as a larger-than-expected uptick and frames the policy question; the current line asserts that families are feeling high prices, reporting conditions without revising that earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 639,
+    "completionTokens": 856,
+    "totalTokens": 1495,
+    "cost": 0.001523625,
+    "finishReason": "stop"
+  }
+}

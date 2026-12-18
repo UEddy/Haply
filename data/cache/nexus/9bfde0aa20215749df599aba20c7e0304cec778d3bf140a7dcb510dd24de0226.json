@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"supplying the demand across the curve\",\"currentPhrase\":\"very hard to say\",\"reason\":\"The earlier last line characterizes responsibility for supplying demand as belonging to the issuer, Treasury, while the current last line only expresses uncertainty about how long the forces will last; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 641,
+    "completionTokens": 783,
+    "totalTokens": 1424,
+    "cost": 0.0014112,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"we see participation expanding\",\"currentPhrase\":\"October saw job growth of 531,000\",\"reason\":\"The earlier line characterizes why unemployment was not falling further as participation expanding; the current line reports newer October labor-market data and a rebound, without revising that earlier characterization.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 692,
+    "completionTokens": 1428,
+    "totalTokens": 2120,
+    "cost": 0.0024015,
+    "finishReason": "stop"
+  }
+}

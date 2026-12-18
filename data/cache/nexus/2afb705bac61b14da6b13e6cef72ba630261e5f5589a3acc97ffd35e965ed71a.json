@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"those will happen over time\",\"currentPhrase\":\"I would expect to have a perfectly normal, good, constructive working relationship\",\"reason\":\"The earlier last line forecasts that appointments will happen over time, while the current last line states an expectation about a working relationship with the new Vice Chair; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 703,
+    "completionTokens": 577,
+    "totalTokens": 1280,
+    "cost": 0.001129125,
+    "finishReason": "stop"
+  }
+}

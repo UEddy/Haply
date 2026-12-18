@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"vaccinations\",\"currentPhrase\":\"Omicron variant\",\"reason\":\"The earlier last line concerns how vaccination progress would support normalization, while the current last line concerns future information about the Omicron variant; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 755,
+    "completionTokens": 704,
+    "totalTokens": 1459,
+    "cost": 0.0013391249999999998,
+    "finishReason": "stop"
+  }
+}

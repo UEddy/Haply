@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"we will not lose sight\",\"currentPhrase\":\"That is still true\",\"reason\":\"The earlier last line is a commitment/judgment about not losing sight of hurting Americans, while the current last line confirms a three-part test for raising interest rates; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 776,
+    "completionTokens": 551,
+    "totalTokens": 1327,
+    "cost": 0.0011175,
+    "finishReason": "stop"
+  }
+}

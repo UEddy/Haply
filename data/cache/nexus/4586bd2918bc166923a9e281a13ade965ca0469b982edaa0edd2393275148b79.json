@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"review of our practices\",\"currentPhrase\":\"hired headhunters\",\"reason\":\"The earlier line states a plan to review practices, while the current line describes the search process and its outreach; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 796,
+    "completionTokens": 606,
+    "totalTokens": 1402,
+    "cost": 0.0012075,
+    "finishReason": "stop"
+  }
+}

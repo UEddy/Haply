@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"inflation will probably be a bit volatile over the next year or so\",\"currentPhrase\":\"factors pushing inflation upward will linger well into next year\",\"reason\":\"The earlier line expected inflation to be volatile over the next year, while the current line expects upward inflation factors to persist well into next year, a revised expectation about the inflation outlook.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 699,
+    "completionTokens": 1980,
+    "totalTokens": 2679,
+    "cost": 0.0032321249999999998,
+    "finishReason": "stop"
+  }
+}

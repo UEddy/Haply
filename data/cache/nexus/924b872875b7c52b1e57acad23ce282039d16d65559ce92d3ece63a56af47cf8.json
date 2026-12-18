@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"much more quickly than we had feared\",\"currentPhrase\":\"what I think we missed\",\"reason\":\"The earlier line expected a faster recovery than feared; the current line acknowledges that the speaker and forecasters missed something, departing from that optimistic expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 855,
+    "completionTokens": 881,
+    "totalTokens": 1736,
+    "cost": 0.001642125,
+    "finishReason": "stop"
+  }
+}

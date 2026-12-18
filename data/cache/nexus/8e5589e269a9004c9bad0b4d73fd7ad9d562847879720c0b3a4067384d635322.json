@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg52157-s00200\",\"reason\":\"The current sentence aligns with earlier commitments to respond to sustained or persistent inflation and keep it from becoming entrenched; the other candidates concern different topics.\",\"followUp\":\"On 2021-09-28 you said, 'If sustained higher inflation were to become a serious concern, we would certainly respond and use our tools to ensure levels that are consistent with our goal.' How does that commitment guide your role now in making sure higher inflation does not become entrenched?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00921\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00518\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00422\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00822\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00815\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00480\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00923\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00252\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00383\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg47083-s00422\",\"reason\":\"The current sentence is consistent with earlier commitments to respond if inflation becomes sustained or persistent; no candidate contradicts it.\",\"followUp\":\"On 2021-03-24, you said: \\\"If it turns out that we do see substantially higher inflation, you know, that would risk persistent inflation materially above our goal, then, of course, we would use our tools to bring inflation back down to 2 percent.\\\" How does that commitment guide your role today in preventing higher inflation from becoming entrenched?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1653,
-    "completionTokens": 3001,
-    "totalTokens": 4654,
-    "cost": 0.004561304999999999,
+    "completionTokens": 2343,
+    "totalTokens": 3996,
+    "cost": 0.003574305,
     "finishReason": "stop"
   }
 }

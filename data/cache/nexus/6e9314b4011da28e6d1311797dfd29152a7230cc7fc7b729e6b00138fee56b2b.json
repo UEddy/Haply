@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00322\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"The current sentence restates the same substantial-further-progress condition and support rationale for asset purchases; no earlier statement is contradicted.\",\"followUp\":\"On 2021-07-15 you said, \\\"These purchases have materially eased financial conditions and are providing substantial support to the economy.\\\" How does that support rationale compare with the purposes you described today for continuing the bond-buying program?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg44741-s00254\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00157\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00172\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00321\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00232\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg48918-s00574\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01013\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00196\",\"relation\":\"unrelated\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":\"CHRG-117shrg48918-s00157\",\"reason\":\"Powell's current explanation of continued asset purchases until substantial progress and to support the economy aligns with earlier asset-purchase statements, but his September 2021 statement that the Fed would keep adding accommodation until well into mid-2022 conflicts with the taper now underway.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" With the taper now beginning, what changed in your assessment?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 2137,
-    "completionTokens": 8214,
-    "totalTokens": 10351,
-    "cost": 0.012384435,
+    "completionTokens": 8087,
+    "totalTokens": 10224,
+    "cost": 0.012193935,
     "finishReason": "stop"
   }
 }

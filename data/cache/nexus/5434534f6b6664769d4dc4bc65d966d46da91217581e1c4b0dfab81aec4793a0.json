@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"keeping people out\",\"currentPhrase\":\"get more data\",\"reason\":\"The earlier last line describes a current condition keeping people out, while the current last line forecasts learning more about the new variant; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 598,
+    "completionTokens": 959,
+    "totalTokens": 1557,
+    "cost": 0.00166275,
+    "finishReason": "stop"
+  }
+}

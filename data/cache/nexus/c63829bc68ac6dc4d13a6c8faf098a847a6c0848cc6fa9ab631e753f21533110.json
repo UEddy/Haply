@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"would take so much risk\",\"currentPhrase\":\"I think we are going to know\",\"reason\":\"The earlier line characterizes ending the pandemic as removing financial and economic risk; the current line gives an expectation about when answers on variant transmissibility, vaccine efficacy, and severity will be known. They concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 848,
+    "completionTokens": 1104,
+    "totalTokens": 1952,
+    "cost": 0.001974,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"labor force participation was high\",\"currentPhrase\":\"it has not happened\",\"reason\":\"The earlier last line reports historical labor-market conditions, while the current last line states the speaker's judgment that a post-pandemic labor-supply increase failed to materialize; this is a newer condition rather than a departure from a view stated earlier.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 686,
+    "completionTokens": 1958,
+    "totalTokens": 2644,
+    "cost": 0.00319425,
+    "finishReason": "stop"
+  }
+}

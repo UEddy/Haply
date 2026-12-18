@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"above 2 percent for some time\",\"currentPhrase\":\"above 2 percent for some time\",\"reason\":\"The earlier line states the FOMC's goal of inflation moderately above 2 percent for some time; the current line restates that goal and expects the Committee to find those inflation conditions met, without departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 763,
+    "completionTokens": 1421,
+    "totalTokens": 2184,
+    "cost": 0.0024176249999999996,
+    "finishReason": "stop"
+  }
+}

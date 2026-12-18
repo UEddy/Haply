@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"higher wages and higher inflation\",\"currentPhrase\":\"wages are rising at a brisk pace\",\"reason\":\"The earlier line states a conditional expectation that lower structural labor supply would produce higher wages and inflation. The current line reports current labor-market conditions and wage growth rather than revising that expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 709,
+    "completionTokens": 682,
+    "totalTokens": 1391,
+    "cost": 0.001280055,
+    "finishReason": "stop"
+  }
+}

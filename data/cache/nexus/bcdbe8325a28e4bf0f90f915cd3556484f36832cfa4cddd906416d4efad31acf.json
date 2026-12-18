@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"maximum employment and price stability\",\"currentPhrase\":\"support a full recovery in employment and achieve our price-stability goal\",\"reason\":\"Both last lines state the Fed's commitment to employment and price-stability goals; the current line restates the same position in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 674,
+    "completionTokens": 574,
+    "totalTokens": 1248,
+    "cost": 0.00091383,
+    "finishReason": "stop"
+  }
+}

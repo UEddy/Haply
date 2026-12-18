@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"you would see that in the form of higher wages and higher inflation\",\"currentPhrase\":\"Our role is to make sure that this higher inflation does not become entrenched\",\"reason\":\"The earlier line gives a conditional expectation that lower labor supply would produce higher wages and inflation; the current line states a policy role to prevent existing higher inflation from becoming entrenched, a different specific point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 648,
+    "completionTokens": 2014,
+    "totalTokens": 2662,
+    "cost": 0.003264,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"we want people to get back to work\",\"currentPhrase\":\"Greater concerns about the virus could reduce people’s willingness to work in person\",\"reason\":\"The earlier last line states a goal to get people back to work; the current last line forecasts a new downside risk from virus concerns to labor-market progress, without withdrawing that goal.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 736,
+    "completionTokens": 588,
+    "totalTokens": 1324,
+    "cost": 0.001158,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"slight increase in inflation in a few months\",\"currentPhrase\":\"inflation will move back down over the course of next year\",\"reason\":\"The earlier line forecasts a short-term base-effect increase, while the current line forecasts a later return toward target; they concern different horizons rather than the same specific expectation.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 814,
+    "completionTokens": 1108,
+    "totalTokens": 1922,
+    "cost": 0.00196725,
+    "finishReason": "stop"
+  }
+}

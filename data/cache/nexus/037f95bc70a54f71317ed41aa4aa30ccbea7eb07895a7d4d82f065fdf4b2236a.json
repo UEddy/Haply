@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"price stability\",\"currentPhrase\":\"price stability\",\"reason\":\"The earlier line characterizes Fed policy as guided by a mandate that includes price stability, while the current line states that price stability is needed; this agrees on price stability without departing from the earlier view, though the wording and scope differ.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 752,
+    "completionTokens": 1414,
+    "totalTokens": 2166,
+    "cost": 0.002174415,
+    "finishReason": "stop"
+  }
+}

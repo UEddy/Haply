@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": false, \"wordingOnly\": false, \"relation\": \"new_conditions\", \"earlierPhrase\": \"investing time and labor in\", \"currentPhrase\": \"It has been a very busy time\", \"reason\": \"The earlier line states a plan/commitment to invest time and labor; the current line only reports that it has been a busy time (a condition), without departing from or restating that view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 680,
+    "completionTokens": 188,
+    "totalTokens": 868,
+    "cost": 0.0017700799999999998,
+    "finishReason": "stop"
+  }
+}

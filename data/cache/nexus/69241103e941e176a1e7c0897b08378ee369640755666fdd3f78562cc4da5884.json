@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"second half of the year\",\"currentPhrase\":\"second half of next year\",\"reason\":\"The earlier statement allowed for the second half of that year, while the current statement expects the pressures to subside in the second half of next year, shifting the timing.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 729,
+    "completionTokens": 740,
+    "totalTokens": 1469,
+    "cost": 0.0013657349999999999,
+    "finishReason": "stop"
+  }
+}

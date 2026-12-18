@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"used to have the highest female labor force participation rate\",\"currentPhrase\":\"the U.S. has fallen behind\",\"reason\":\"The earlier line reports a past condition, while the current line states the speaker's view based on newer research that the U.S. has fallen behind; this does not revise a view stated in the earlier line.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 607,
+    "completionTokens": 757,
+    "totalTokens": 1364,
+    "cost": 0.001363125,
+    "finishReason": "stop"
+  }
+}

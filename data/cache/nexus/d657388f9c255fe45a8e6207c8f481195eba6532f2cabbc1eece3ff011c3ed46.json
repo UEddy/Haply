@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"guided by our mandate\",\"currentPhrase\":\"not well-supported\",\"reason\":\"The earlier line characterizes the Fed’s response as mandate-guided, while the current line gives a judgment on whether quantitative easing promotes inequality; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 815,
+    "completionTokens": 556,
+    "totalTokens": 1371,
+    "cost": 0.001139625,
+    "finishReason": "stop"
+  }
+}

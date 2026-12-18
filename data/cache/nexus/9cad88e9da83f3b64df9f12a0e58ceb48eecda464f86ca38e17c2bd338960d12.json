@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"really broad range of things\",\"currentPhrase\":\"cyber risk\",\"reason\":\"The earlier line characterizes the broad scope of financial-stability analysis, while the current line gives a judgment about cyber risk; they address different points and neither revises the other.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 678,
+    "completionTokens": 669,
+    "totalTokens": 1347,
+    "cost": 0.00125775,
+    "finishReason": "stop"
+  }
+}

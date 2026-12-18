@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"report\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"computers and automated answers are becoming more and more common\", \"currentPhrase\": \"we are going to need a long expansion to get that\", \"reason\": \"The earlier line reports on automation displacing workers, while the current line states a view about needing a long expansion to restore labor force participation—different specific points.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 662,
+    "completionTokens": 174,
+    "totalTokens": 836,
+    "cost": 0.0016923999999999997,
+    "finishReason": "stop"
+  }
+}

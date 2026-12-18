@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"most important thing is to get control of the pandemic\",\"currentPhrase\":\"on participation it has been a bit of a surprise that we have not had more of a recovery\",\"reason\":\"The earlier line states a priority as a view. The current line states a view and reports a newer participation condition while retaining the pandemic priority, so it does not depart from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 604,
+    "completionTokens": 5383,
+    "totalTokens": 5987,
+    "cost": 0.008126805,
+    "finishReason": "stop"
+  }
+}

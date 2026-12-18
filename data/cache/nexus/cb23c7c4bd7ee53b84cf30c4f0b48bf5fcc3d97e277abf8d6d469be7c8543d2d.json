@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"slight increase in inflation in a few months\",\"currentPhrase\":\"will linger well into next year\",\"reason\":\"The earlier line expected only a slight, short-lived inflation increase from base effects, while the current line expects upward inflation factors to persist well into next year.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 716,
+    "completionTokens": 560,
+    "totalTokens": 1276,
+    "cost": 0.0011085,
+    "finishReason": "stop"
+  }
+}

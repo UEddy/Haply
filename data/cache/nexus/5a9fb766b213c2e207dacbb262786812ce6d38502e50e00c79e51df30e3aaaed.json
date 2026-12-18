@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"report\", \"currentStatesView\": true, \"wordingOnly\": true, \"relation\": \"same\", \"earlierPhrase\": \"supported by accommodative monetary and fiscal policy\", \"currentPhrase\": \"continue to support aggregate demand\", \"reason\": \"Both lines state that fiscal and monetary policy are supporting economic demand/growth, just with different wording; the speaker's position did not change.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 677,
+    "completionTokens": 162,
+    "totalTokens": 839,
+    "cost": 0.0016606,
+    "finishReason": "stop"
+  }
+}

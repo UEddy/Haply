@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"We need to get it right\",\"currentPhrase\":\"trying to get it right\",\"reason\":\"Both last lines characterize the Fed as prioritizing getting the digital-currency work right and spending time on it; the current line restates that same view in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 696,
+    "completionTokens": 670,
+    "totalTokens": 1366,
+    "cost": 0.001266,
+    "finishReason": "stop"
+  }
+}

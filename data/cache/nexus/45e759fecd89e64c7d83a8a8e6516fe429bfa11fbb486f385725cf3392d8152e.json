@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"digital currency policy review\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 413,
-    "completionTokens": 250,
-    "totalTokens": 663,
-    "cost": 0.000425505,
+    "completionTokens": 233,
+    "totalTokens": 646,
+    "cost": 0.000400005,
     "finishReason": "stop"
   }
 }

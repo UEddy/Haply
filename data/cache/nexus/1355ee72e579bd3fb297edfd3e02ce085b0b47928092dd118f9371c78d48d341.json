@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": false, \"wordingOnly\": false, \"relation\": \"new_conditions\", \"earlierPhrase\": \"you would see that in the form of higher wages and higher inflation\", \"currentPhrase\": \"we have lower inflation trend\", \"reason\": \"The earlier line states a conditional expectation that lower labor supply would produce higher wages and inflation. The current line reports current conditions (a lower inflation trend for now) without stating or withdrawing that earlier view, so it is newer data rather than a revision.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 629,
+    "completionTokens": 207,
+    "totalTokens": 836,
+    "cost": 0.00174352,
+    "finishReason": "stop"
+  }
+}

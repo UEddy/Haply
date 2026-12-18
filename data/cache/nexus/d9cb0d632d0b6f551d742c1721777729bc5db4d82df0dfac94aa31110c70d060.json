@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"has to happen all around the world\",\"currentPhrase\":\"clearly linked to the ongoing pandemic\",\"reason\":\"The earlier line states a judgment about the need for a global end to the pandemic; the current line gives a newer characterization of labor-supply uncertainty as linked to the ongoing pandemic, without contradicting the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 745,
+    "completionTokens": 1211,
+    "totalTokens": 1956,
+    "cost": 0.002095875,
+    "finishReason": "stop"
+  }
+}

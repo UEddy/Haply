@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"we are looking carefully\",\"currentPhrase\":\"coming weeks\",\"reason\":\"The earlier last line reports that the Fed and other central banks are examining whether to issue a digital dollar; it states no expectation about the timing of a Fed report. The current last line gives a new expectation that the report will come in the coming weeks, so the two lines concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 685,
+    "completionTokens": 882,
+    "totalTokens": 1567,
+    "cost": 0.001579875,
+    "finishReason": "stop"
+  }
+}

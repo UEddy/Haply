@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"no one has any experience\",\"currentPhrase\":\"not at all thinking that we have not made progress on the economy\",\"reason\":\"The earlier line characterizes reopening the economy as unprecedented and calls for data-guided views; the current line rejects the suggestion that the speaker thinks no economic progress has been made. These concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 842,
+    "completionTokens": 648,
+    "totalTokens": 1490,
+    "cost": 0.00128775,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"our job does not change\",\"currentPhrase\":\"convince the other members of the Board\",\"reason\":\"The earlier line reports that the job and personnel do not change at the start of the Administration, while the current line states an expectation about how a Vice Chair for Supervision must persuade other Board members; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 630,
+    "completionTokens": 2307,
+    "totalTokens": 2937,
+    "cost": 0.00369675,
+    "finishReason": "stop"
+  }
+}

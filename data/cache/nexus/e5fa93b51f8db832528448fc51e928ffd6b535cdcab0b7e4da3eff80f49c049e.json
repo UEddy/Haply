@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"everybody’s voice heard around the table\",\"currentPhrase\":\"pretty committed to\",\"reason\":\"The earlier line states a view about inclusive voices, including Black women, while the current line states commitment to a hiring process for diverse candidates; these are different points, and the current line itself states the commitment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 823,
+    "completionTokens": 914,
+    "totalTokens": 1737,
+    "cost": 0.0016796250000000001,
+    "finishReason": "stop"
+  }
+}

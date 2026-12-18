@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00607\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00128\",\"reason\":\"The current GDP-on-track-fastest characterization matches Powell's earlier July statement, while the other candidates are different topics or weaker possibilities.\",\"followUp\":\"On 2021-07-15 you said, 'Real GDP this year appears to be on track to post its fastest rate of increase in decades.' Today you say GDP is on track to grow about 5 percent, the fastest pace in many years—how do you reconcile 'decades' with 'many years'?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s00128\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00183\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00400\",\"relation\":\"consistent\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00607\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00132\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00130\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00184\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00186\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00145\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s01055\",\"relation\":\"unrelated\"}],\"primaryChangedId\":null,\"primaryConsistentId\":\"CHRG-117shrg48918-s00128\",\"reason\":\"The current GDP-growth statement matches Powell's July statement that real GDP was on track for its fastest increase in decades; the other candidates are either compatible but less direct or concern different subjects or older conditional forecasts.\",\"followUp\":\"On 2021-07-15 you said, \\\"Real GDP this year appears to be on track to post its fastest rate of increase in decades.\\\" How does that compare with your current statement that GDP appears on track to grow about 5 percent in 2021?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1775,
-    "completionTokens": 8369,
-    "totalTokens": 10144,
-    "cost": 0.012614219999999999,
+    "completionTokens": 4872,
+    "totalTokens": 6647,
+    "cost": 0.007973625,
     "finishReason": "stop"
   }
 }

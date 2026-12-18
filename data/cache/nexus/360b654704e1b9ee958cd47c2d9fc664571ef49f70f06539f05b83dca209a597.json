@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"Continued progress on vaccinations\",\"currentPhrase\":\"more vaccination, more boosters\",\"reason\":\"The earlier line is a conditional expectation that vaccination progress supports a return to normal conditions. The current line states the speaker's own view that more vaccination and boosters are key, consistent with the earlier vaccination view but not a mere rephrasing or a revision.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 659,
+    "completionTokens": 2986,
+    "totalTokens": 3645,
+    "cost": 0.004726124999999999,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"address that topic directly in a couple of weeks\",\"currentPhrase\":\"discuss that at our upcoming meeting in a couple of weeks\",\"reason\":\"Both last lines state the same plan/expectation to address the taper topic at an upcoming meeting in a couple of weeks.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 918,
+    "completionTokens": 459,
+    "totalTokens": 1377,
+    "cost": 0.00103275,
+    "finishReason": "stop"
+  }
+}

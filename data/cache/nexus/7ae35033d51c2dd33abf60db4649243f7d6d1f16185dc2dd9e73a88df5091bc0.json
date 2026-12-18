@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We see that every day.\",\"currentPhrase\":\"pretty committed to\",\"reason\":\"The earlier last line reports an ongoing observation about benefiting from diverse perspectives, while the current last line states a commitment to a hiring process; they address different points and neither revises nor repeats the other.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 819,
+    "completionTokens": 836,
+    "totalTokens": 1655,
+    "cost": 0.001561125,
+    "finishReason": "stop"
+  }
+}

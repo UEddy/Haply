@@ -1,9 +1,58 @@
+import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { queryUsageSavings } from "./nexus";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+
+// The earliest recorded read with this same total, walking the git history of
+// data/evals/savings.json. The current file's own chain can start later than
+// the true first equal read (an intermediate file may have recorded a later
+// unchangedSince), so history is the source of truth. Falls back to the given
+// value when git or the history is unavailable (for example a shallow clone).
+export function earliestEqualReadInHistory(
+  total: number | null | undefined,
+  fallback: string | null,
+): string | null {
+  if (total === null || total === undefined) return fallback;
+  const relativePath = "data/evals/savings.json";
+  try {
+    const hashes = execFileSync("git", ["log", "--format=%H", "--", relativePath], {
+      cwd: root,
+      encoding: "utf8",
+      maxBuffer: 16 * 1024 * 1024,
+    })
+      .split("\n")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    let earliest: string | null = null;
+    for (const h of hashes) {
+      let raw: string;
+      try {
+        raw = execFileSync("git", ["show", `${h}:${relativePath}`], {
+          cwd: root,
+          encoding: "utf8",
+          maxBuffer: 16 * 1024 * 1024,
+        });
+      } catch {
+        continue;
+      }
+      let parsed: { queriedAt?: string; generatedAt?: string; totalCostUsd?: number | null };
+      try {
+        parsed = JSON.parse(raw) as typeof parsed;
+      } catch {
+        continue;
+      }
+      if (parsed.totalCostUsd !== total) continue;
+      const at = parsed.queriedAt ?? parsed.generatedAt ?? null;
+      if (at && (earliest === null || at < earliest)) earliest = at;
+    }
+    return earliest ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
 const evalsDir = resolve(root, "data/evals");
 
 // Build week starts 2026-12-14. The end date is exclusive: the day after the run date.
@@ -46,9 +95,13 @@ async function main(): Promise<void> {
     previousTotal !== null &&
     snapshot.totalCostUsd === previousTotal;
   const previousQueriedAt = previous?.queriedAt ?? previous?.generatedAt ?? null;
-  const unchangedSince = unchanged
-    ? previous?.unchangedSince ?? previousQueriedAt ?? queriedAt
-    : queriedAt;
+  // unchangedSince is the earliest recorded read with the same total, taken
+  // from the git history of this file rather than the chain in the current
+  // file, which can start later than the true first equal read.
+  const unchangedSince = earliestEqualReadInHistory(
+    snapshot.totalCostUsd,
+    unchanged ? previous?.unchangedSince ?? previousQueriedAt ?? queriedAt : queriedAt,
+  );
   const out = {
     generatedAt: queriedAt,
     queriedAt,
@@ -76,7 +129,11 @@ async function main(): Promise<void> {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const isMain =
+  process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));
+if (isMain) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

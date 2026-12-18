@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"fed governance\", \"diversity and inclusion\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 492,
-    "completionTokens": 304,
-    "totalTokens": 796,
-    "cost": 0.0006169799999999999,
+    "completionTokens": 366,
+    "totalTokens": 858,
+    "cost": 0.000600465,
     "finishReason": "stop"
   }
 }

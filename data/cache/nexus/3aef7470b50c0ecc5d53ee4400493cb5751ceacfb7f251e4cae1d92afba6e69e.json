@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"the economy could be very good\",\"currentPhrase\":\"not going right back to the same economy\",\"reason\":\"The earlier line forecast a strong post-pandemic economy once vaccination and control succeeded; the current line instead characterizes the recovery as structurally different and slower, revising the earlier outlook.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 715,
+    "completionTokens": 1070,
+    "totalTokens": 1785,
+    "cost": 0.0018731249999999998,
+    "finishReason": "stop"
+  }
+}

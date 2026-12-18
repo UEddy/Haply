@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"focused entirely on the state of the economy and the path to maximum employment and price stability\",\"currentPhrase\":\"focused on maximum employment and price stability\",\"reason\":\"Both last lines state the same core focus on maximum employment and price stability; the current line adds policy adaptation without departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 865,
+    "completionTokens": 1037,
+    "totalTokens": 1902,
+    "cost": 0.001879875,
+    "finishReason": "stop"
+  }
+}

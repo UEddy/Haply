@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"need to do that\",\"currentPhrase\":\"need to return to a more sustainable fiscal path\",\"reason\":\"Both last lines affirm the need to return to a sustainable fiscal path; the current line adds a caveat about who controls timing and means rather than departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 686,
+    "completionTokens": 1291,
+    "totalTokens": 1977,
+    "cost": 0.00219375,
+    "finishReason": "stop"
+  }
+}

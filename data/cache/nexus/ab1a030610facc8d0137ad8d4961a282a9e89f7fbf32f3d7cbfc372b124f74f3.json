@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We would be able to see that\",\"currentPhrase\":\"high inflation imposes significant burdens\",\"reason\":\"The earlier line expresses an expectation about observing wage and inflation effects from reduced labor supply; the current line states a judgment about the burdens of high inflation, a different point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 699,
+    "completionTokens": 520,
+    "totalTokens": 1219,
+    "cost": 0.001031835,
+    "finishReason": "stop"
+  }
+}

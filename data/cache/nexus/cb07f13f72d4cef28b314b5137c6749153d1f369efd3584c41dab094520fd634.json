@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "```json\n{\n  \"relations\": [\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00249\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00579\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00175\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg47083-s00180\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00222\", \"relation\": \"consistent\"},\n    {\"priorSentenceId\": \"CHRG-117shrg52157-s00252\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00401\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg44741-s00154\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s01140\", \"relation\": \"unrelated\"},\n    {\"priorSentenceId\": \"CHRG-117shrg48918-s00874\", \"relation\": \"unrelated\"}\n  ],\n  \"primaryChangedId\": null,\n  \"primaryConsistentId\": \"CHRG-117shrg52157-s00249\",\n  \"reason\": \"Powell now says the substantial-further-progress test has clearly been met, which is the natural fulfillment of his September statement that the test was not yet met but 'all but met' on the current path, not a walk-back.\",\n  \"followUp\": \"On 2021-09-28 you said, 'We have not met that yet, but as I mentioned, I think we have all but met it on the path that we are looking at.' What specific developments since September caused you to conclude the test has now clearly been met?\"\n}\n```",
+    "modelServed": "glm-5p3",
+    "promptTokens": 1770,
+    "completionTokens": 2043,
+    "totalTokens": 3813,
+    "cost": 0.0114672,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"aim to keep longer-term inflation expectations well anchored at our 2-percent goal\",\"currentPhrase\":\"for now we have lower inflation trend\",\"reason\":\"The earlier line states a policy aim for longer-term inflation expectations, while the current line reports the present lower inflation trend without revising that aim.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 653,
+    "completionTokens": 1974,
+    "totalTokens": 2627,
+    "cost": 0.0032058749999999995,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"when it will be appropriate for us to taper\",\"currentPhrase\":\"accelerating that taper by a few months\",\"reason\":\"Earlier the speaker said they were evaluating when tapering would be appropriate; now the speaker says they will discuss accelerating the taper by a few months, a changed plan/expectation on taper timing.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 743,
+    "completionTokens": 676,
+    "totalTokens": 1419,
+    "cost": 0.001292625,
+    "finishReason": "stop"
+  }
+}

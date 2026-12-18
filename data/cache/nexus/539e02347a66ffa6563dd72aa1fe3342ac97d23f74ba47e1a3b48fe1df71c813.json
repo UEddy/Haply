@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"we are buying $120 billion worth of securities every month\",\"currentPhrase\":\"we now look at an economy that is very strong and inflationary pressures that are high\",\"reason\":\"The earlier last line reports current securities purchases and their accommodative effect. The current last line states the speaker's current characterization of the economy and inflation, reflecting newer conditions rather than revising an earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 739,
+    "completionTokens": 849,
+    "totalTokens": 1588,
+    "cost": 0.001550625,
+    "finishReason": "stop"
+  }
+}

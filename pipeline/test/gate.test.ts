@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { gateCard, type JudgeResult, type PriorCandidate } from "../src/gate";
+import {
+  followUpFailureRules,
+  gateCard,
+  resolveFollowUp,
+  type FollowUpCardInput,
+  type JudgeResult,
+  type PriorCandidate,
+} from "../src/gate";
 import type { Corpus, Sentence, Turn } from "../src/verify";
 
 function makeCorpus(opts: {
@@ -511,5 +518,139 @@ describe("gateCard", () => {
         'On 2021-09-28, you testified: "We do believe that it will." Does that still hold today, and what would change it?',
       );
     }
+  });
+});
+
+const consistentInput = (currentText: string): FollowUpCardInput => ({
+  label: "Consistent with the record",
+  prior: {
+    text: "We would continue to add accommodation, not subtract it, until well into the middle of next year.",
+    date: "2021-09-28",
+    committee: "Senate Banking",
+  },
+  current: { text: currentText, date: "2021-11-30", committee: "Senate Banking" },
+  latestConsistentText: null,
+  modelFollowUp: "",
+});
+
+describe("followUpFailureRules: widened Consistent rule (task 006b)", () => {
+  it("replaces a consistent follow-up that asks how to reconcile", () => {
+    const input = consistentInput("Yes.");
+    input.modelFollowUp =
+      'On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." How do you reconcile that with the pace of tapering you described today?';
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("template");
+    expect(outcome.failedRules).toContain("consistent_asks_what_changed");
+    expect(outcome.followUp).toBe(
+      'On 2021-09-28, you told this committee: "We would continue to add accommodation, not subtract it, until well into the middle of next year." Does that still hold today, and what would change it?',
+    );
+  });
+
+  it("replaces a consistent follow-up that asks what led the speaker to raise an assessment", () => {
+    const input = consistentInput("Yes.");
+    input.modelFollowUp =
+      'On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." What led you to raise your assessment of inflation pressures?';
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("template");
+    expect(outcome.failedRules).toContain("consistent_asks_what_changed");
+  });
+
+  it("replaces a consistent follow-up that asks why the speaker lowered an assessment", () => {
+    const input = consistentInput("Yes.");
+    input.modelFollowUp =
+      'On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." Why did you lower your assessment of growth?';
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("template");
+    expect(outcome.failedRules).toContain("consistent_asks_what_changed");
+  });
+
+  it("keeps a changed follow-up that asks how to reconcile", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          'On 2021-07-15 you said, "And we think that those things are clearly temporary." Today you say they are not. How do you reconcile those statements?',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) {
+      expect(res.card.followUpSource).toBe("model");
+      expect(res.card.followUp).toContain("How do you reconcile those statements?");
+    }
+  });
+});
+
+describe("followUpFailureRules: unquoted claims about today (task 006b)", () => {
+  it("replaces a follow-up that says what the speaker stands by today when the current sentence does not carry it", () => {
+    const input = consistentInput("Yes.");
+    input.modelFollowUp =
+      "Today you stand by inflation pressures lingering well into next year.";
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("template");
+    expect(outcome.failedRules).toContain("unquoted_today_claim");
+    expect(outcome.followUp).toBe(
+      'On 2021-09-28, you told this committee: "We would continue to add accommodation, not subtract it, until well into the middle of next year." Does that still hold today, and what would change it?',
+    );
+  });
+
+  it("replaces a changed follow-up that says what the speaker now says when the current sentence does not carry it", () => {
+    const input: FollowUpCardInput = {
+      label: "Position changed",
+      prior: {
+        text: "And we think that those things are clearly temporary.",
+        date: "2021-07-15",
+        committee: "Senate Banking",
+      },
+      current: { text: "Yes.", date: "2021-11-30", committee: "Senate Banking" },
+      latestConsistentText: null,
+      modelFollowUp:
+        'On 2021-07-15 you said, "And we think that those things are clearly temporary." You now say inflation pressures will linger well into next year. What changed?',
+    };
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("template");
+    expect(outcome.failedRules).toContain("unquoted_today_claim");
+    expect(outcome.followUp).toContain('Today you said: "Yes."');
+  });
+
+  it("keeps a changed follow-up whose claim about today is carried by the current sentence", () => {
+    const input: FollowUpCardInput = {
+      label: "Position changed",
+      prior: {
+        text: "And we think that those things are clearly temporary.",
+        date: "2021-07-15",
+        committee: "Senate Banking",
+      },
+      current: {
+        text: "It is difficult to predict the persistence and effects of supply constraints, but it now appears that factors pushing inflation upward will linger well into next year.",
+        date: "2021-11-30",
+        committee: "Senate Banking",
+      },
+      latestConsistentText: null,
+      modelFollowUp:
+        'On 2021-07-15 you said, "And we think that those things are clearly temporary." Today you say factors pushing inflation upward will linger well into next year.',
+    };
+    const outcome = resolveFollowUp(input);
+    expect(outcome.followUpSource).toBe("model");
+    expect(outcome.failedRules).toEqual([]);
+  });
+
+  it("keeps a follow-up whose claim about today quotes the current sentence", () => {
+    const res = gateCard({
+      ...baseArgs,
+      judge: judge({
+        followUp:
+          'On 2021-07-15 you said, "And we think that those things are clearly temporary." Today you said: "I think it is probably a good time to retire that word and try to explain more clearly what we mean."',
+      }),
+    });
+    expect(res.ok).toBe(true);
+    if (res.ok) expect(res.card.followUpSource).toBe("model");
+  });
+
+  it("ignores a today claim that sits inside a quotation", () => {
+    const input = consistentInput("Yes.");
+    input.modelFollowUp =
+      'On 2021-09-28 you said, "We would continue to add accommodation, not subtract it, until well into the middle of next year." You told the committee "today you see it differently". Does that still hold?';
+    const rules = followUpFailureRules(input, input.modelFollowUp);
+    expect(rules).not.toContain("unquoted_today_claim");
   });
 });

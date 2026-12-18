@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"may be difficult\",\"currentPhrase\":\"moved sideways\",\"reason\":\"The earlier last line expresses a judgment that returning to the workforce may be difficult. The current last line reports newer participation conditions—moving sideways—and calls that surprising, without revising the earlier judgment.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 669,
+    "completionTokens": 1061,
+    "totalTokens": 1730,
+    "cost": 0.001842375,
+    "finishReason": "stop"
+  }
+}

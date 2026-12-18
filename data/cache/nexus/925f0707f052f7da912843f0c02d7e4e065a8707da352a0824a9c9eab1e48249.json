@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"remain weak\",\"currentPhrase\":\"Greater concerns about the virus\",\"reason\":\"The earlier line reports then-current labor-market conditions, while the current line forecasts a new downside risk from virus concerns rather than revising that report.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 750,
+    "completionTokens": 748,
+    "totalTokens": 1498,
+    "cost": 0.00139002,
+    "finishReason": "stop"
+  }
+}

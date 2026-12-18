@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"Household spending is rising at an especially rapid pace\",\"currentPhrase\":\"GDP appears on track to grow about 5 percent in 2021\",\"reason\":\"The earlier last line reports household spending conditions, while the current last line states an expectation about GDP growth, a different specific point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 739,
+    "completionTokens": 1561,
+    "totalTokens": 2300,
+    "cost": 0.00239445,
+    "finishReason": "stop"
+  }
+}

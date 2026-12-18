@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"accommodative\",\"currentPhrase\":\"adapt\",\"reason\":\"The earlier line characterized policy as accommodative and needing to remain so; the current line says policy has adapted and will continue to adapt, replacing the earlier stance description.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 824,
+    "completionTokens": 685,
+    "totalTokens": 1509,
+    "cost": 0.0013365,
+    "finishReason": "stop"
+  }
+}

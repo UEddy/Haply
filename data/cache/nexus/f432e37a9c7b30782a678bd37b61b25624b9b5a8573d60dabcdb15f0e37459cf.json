@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"should be a very strong year\",\"currentPhrase\":\"a risk to the baseline\",\"reason\":\"The earlier line gives a growth expectation while acknowledging risks; the current line characterizes a newer risk to the baseline without withdrawing the earlier growth view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 873,
+    "completionTokens": 1161,
+    "totalTokens": 2034,
+    "cost": 0.00204315,
+    "finishReason": "stop"
+  }
+}

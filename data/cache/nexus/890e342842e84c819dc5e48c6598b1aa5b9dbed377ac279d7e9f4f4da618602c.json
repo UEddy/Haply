@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"the economy has continued to strengthen\",\"currentPhrase\":\"continued significant inflationary pressures\",\"reason\":\"The earlier last line reports that the economy had continued to strengthen. The current last line reports continued strengthening and significant inflationary pressures, and states the speaker's view that the need for bond buying has diminished and that a faster taper will be discussed; it does not withdraw or replace a view stated in the earlier last line.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 772,
+    "completionTokens": 667,
+    "totalTokens": 1439,
+    "cost": 0.00129,
+    "finishReason": "stop"
+  }
+}

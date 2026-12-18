@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"have materially eased financial conditions\",\"currentPhrase\":\"now look at an economy that is very strong\",\"reason\":\"The earlier last line reports the effects of asset purchases at that time, while the current last line characterizes the economy and inflation as they now stand; it does not contradict the earlier report.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 850,
+    "completionTokens": 792,
+    "totalTokens": 1642,
+    "cost": 0.00150675,
+    "finishReason": "stop"
+  }
+}

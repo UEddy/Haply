@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"would see that in the form of higher wages and higher inflation\",\"currentPhrase\":\"We understand that high inflation imposes significant burdens\",\"reason\":\"The earlier last line gives a conditional expectation that reduced labor supply would lead to higher wages and inflation. The current last line states a judgment about the burdens imposed by high inflation, which is a different point rather than a revision or repetition.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 708,
+    "completionTokens": 1798,
+    "totalTokens": 2506,
+    "cost": 0.0029625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"not think they will have much of an effect on monetary transmission\",\"currentPhrase\":\"support economic activity through many of the same channels\",\"reason\":\"The earlier statement downplayed the effect on monetary transmission, while the current statement says lower long-term rates will support economic activity through many of the same channels.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 689,
+    "completionTokens": 1334,
+    "totalTokens": 2023,
+    "cost": 0.0022593749999999997,
+    "finishReason": "stop"
+  }
+}

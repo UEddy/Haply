@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"we should ideally get authorization\", \"currentPhrase\": \"I would think very soon\", \"reason\": \"The earlier statement expresses a view about seeking congressional authorization for a CBDC; the current statement gives a view on the timing of the Fed's discussion-paper report. These are different specific points.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 671,
+    "completionTokens": 132,
+    "totalTokens": 803,
+    "cost": 0.00151108,
+    "finishReason": "stop"
+  }
+}

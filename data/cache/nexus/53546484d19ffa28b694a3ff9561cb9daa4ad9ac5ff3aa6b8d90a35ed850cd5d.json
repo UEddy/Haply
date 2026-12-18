@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"getting the Delta variant and really frankly getting vaccination and immunity up higher\",\"currentPhrase\":\"we are going to get more data and we are going to learn more about the new variant\",\"reason\":\"The earlier last line characterizes the priority as getting the Delta variant and raising vaccination and immunity; the current last line forecasts getting more data and learning about the new variant, a different point rather than a revision or repetition.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 645,
+    "completionTokens": 1573,
+    "totalTokens": 2218,
+    "cost": 0.002601375,
+    "finishReason": "stop"
+  }
+}

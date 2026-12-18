@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"substantially higher\",\"currentPhrase\":\"three-part test\",\"reason\":\"The earlier line characterizes the rate-hike test as substantially higher, while the current line states that a three-part test still exists; these concern different aspects of the test and neither repeats nor revises the other.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 677,
+    "completionTokens": 3106,
+    "totalTokens": 3783,
+    "cost": 0.004912875,
+    "finishReason": "stop"
+  }
+}

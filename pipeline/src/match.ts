@@ -327,6 +327,24 @@ function cleanRelation(raw: unknown): string {
 export const JUDGE_MAX_TOKENS = 9600;
 export const CHECK_MAX_TOKENS = 2400;
 
+// Reasoning effort sent on judge requests only. Set to "medium" by the task
+// 006b probe (data/evals/probe-effort.json) only if its adoption rule passed;
+// undefined keeps the account default. The screen and the check never set it.
+export const JUDGE_REASONING_EFFORT: "low" | "medium" | "high" | undefined = undefined;
+
+// Speculative checks: when a sentence escalates, checks are started on this
+// many prior sentences (candidates in retrieval order, sentences in candidate
+// order) while the judge runs. 3 is the cap allowed by task 006b and covers
+// the most judge picks in the 005c fresh run 1 measurement.
+export const SPECULATIVE_CHECK_COUNT = 3;
+
+// Whether processSentence speculates by default. Task 006b adoption rule:
+// default on only if one fresh Nov 30 run showed p50 ms to card down at least
+// 20 percent and total cost up at most 35 percent against 005c fresh run 1.
+// The measured run did not meet the p50 rule, so the default stays off and
+// --speculate opts in.
+export const SPECULATE_DEFAULT = false;
+
 
 export function buildJudgeMessages(args: {
   speaker: string;
@@ -397,6 +415,9 @@ export async function judgeCandidates(args: {
     maxTokens: JUDGE_MAX_TOKENS,
     temperature: 0,
     fresh: args.fresh,
+    ...(JUDGE_REASONING_EFFORT !== undefined
+      ? { reasoningEffort: JUDGE_REASONING_EFFORT }
+      : {}),
     messages: buildJudgeMessages(args),
   });
 
@@ -655,6 +676,16 @@ function priorContextSentences(
   return out;
 }
 
+export interface SpeculativeCheckStats {
+  started: number;
+  used: boolean;
+  discarded: number;
+  discardedAttempts: number;
+  discardedMsAll: number;
+  discardedTokensAll: number;
+  discardedCostAll: number | null;
+}
+
 export interface ProcessedSentence {
   screen: ScreenResult;
   candidates: PriorCandidate[];
@@ -673,6 +704,7 @@ export interface ProcessedSentence {
   retrievalMs: number | null;
   gateMs: number | null;
   msTotal: number;
+  speculativeChecks: SpeculativeCheckStats | null;
 }
 
 export async function processSentence(args: {
@@ -687,6 +719,7 @@ export async function processSentence(args: {
   replayDate: string;
   fresh?: boolean;
   noScreen?: boolean;
+  speculate?: boolean;
 }): Promise<ProcessedSentence> {
   const started = Date.now();
   let screen: ScreenResult | null = null;
@@ -786,6 +819,7 @@ export async function processSentence(args: {
   let reason: string | undefined = screenFailure;
   let retrievalMs: number | null = null;
   let gateMs: number | null = null;
+  let speculativeChecks: SpeculativeCheckStats | null = null;
 
   if (screen.positional) {
     const queryText = args.sentence.text;
@@ -805,6 +839,44 @@ export async function processSentence(args: {
       outcome = "no_prior_statement";
     } else {
       escalated = true;
+      // Speculative checks: start checks on the top prior sentences (candidates
+      // in retrieval order, sentences in candidate order) while the judge runs.
+      // The check request body for a given prior sentence is byte-identical to
+      // the sequential path's, so cached results match.
+      const specTargets: { sentenceId: string; candidate: PriorCandidate }[] = [];
+      if (args.speculate === true) {
+        outer: for (const c of candidates) {
+          for (const s of c.sentences) {
+            if (specTargets.length >= SPECULATIVE_CHECK_COUNT) break outer;
+            if (specTargets.some((t) => t.sentenceId === s.id)) continue;
+            specTargets.push({ sentenceId: s.id, candidate: c });
+          }
+        }
+      }
+      const specChecks = specTargets.map((t, i) => ({
+        ...t,
+        promise: checkRelation({
+          currentSentenceText: args.sentence.text,
+          currentContext: args.contextSentences,
+          currentDate: args.replayDate,
+          priorSentenceText:
+            t.candidate.sentences.find((s) => s.id === t.sentenceId)?.text ??
+            args.corporaByPackage
+              .get(t.candidate.hearing)
+              ?.sentences.find((s) => s.id === t.sentenceId)?.text ??
+            "",
+          priorContext: priorContextSentences(
+            args.corporaByPackage,
+            t.candidate,
+            t.sentenceId,
+          ),
+          priorDate: t.candidate.date,
+          question: args.question,
+          tag: `relation:${args.sentence.id}:spec-${i + 1}`,
+          fresh: args.fresh,
+        }),
+      }));
+      let specUsedId: string | null = null;
       try {
         const judged = await judgeCandidates({
           speaker: args.speaker,
@@ -837,52 +909,65 @@ export async function processSentence(args: {
             priorSentence?.text ??
             priorCorpus?.sentences.find((s) => s.id === changedId)?.text ??
             "";
-          try {
-            const checked = await checkRelation({
-              currentSentenceText: args.sentence.text,
-              currentContext: args.contextSentences,
-              currentDate: args.replayDate,
-              priorSentenceText: priorText,
-              priorContext: priorContextSentences(
-                args.corporaByPackage,
-                priorCandidate,
-                changedId,
-              ),
-              priorDate,
-              question: args.question,
-              tag: `relation:${args.sentence.id}`,
-              fresh: args.fresh,
-            });
-            check = {
-              earlierKind: checked.earlierKind,
-              currentStatesView: checked.currentStatesView,
-              wordingOnly: checked.wordingOnly,
-              relation: checked.relation,
-              earlierPhrase: checked.earlierPhrase,
-              currentPhrase: checked.currentPhrase,
-              earlierPhraseMatched: checked.earlierPhraseMatched,
-              currentPhraseMatched: checked.currentPhraseMatched,
-              reason: checked.reason,
-              record: checked.record,
-              attempts: checked.attempts,
-              retryWaitMs: checked.retryWaitMs,
-            };
-          } catch (err) {
-            if (err instanceof UsageCapError) throw err;
-            check = {
-              earlierKind: "",
-              currentStatesView: null,
-              wordingOnly: null,
-              relation: "",
-              earlierPhrase: "",
-              currentPhrase: "",
-              earlierPhraseMatched: false,
-              currentPhraseMatched: false,
-              reason: `check_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
-              record: null,
-              attempts: err instanceof ChatJsonError ? err.attempts : [],
-              retryWaitMs: 0,
-            };
+          const toCheckResult = (checked: Awaited<ReturnType<typeof checkRelation>>): CheckResult => ({
+            earlierKind: checked.earlierKind,
+            currentStatesView: checked.currentStatesView,
+            wordingOnly: checked.wordingOnly,
+            relation: checked.relation,
+            earlierPhrase: checked.earlierPhrase,
+            currentPhrase: checked.currentPhrase,
+            earlierPhraseMatched: checked.earlierPhraseMatched,
+            currentPhraseMatched: checked.currentPhraseMatched,
+            reason: checked.reason,
+            record: checked.record,
+            attempts: checked.attempts,
+            retryWaitMs: checked.retryWaitMs,
+          });
+          const errorCheck = (err: unknown): CheckResult => ({
+            earlierKind: "",
+            currentStatesView: null,
+            wordingOnly: null,
+            relation: "",
+            earlierPhrase: "",
+            currentPhrase: "",
+            earlierPhraseMatched: false,
+            currentPhraseMatched: false,
+            reason: `check_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`,
+            record: null,
+            attempts: err instanceof ChatJsonError ? err.attempts : [],
+            retryWaitMs: 0,
+          });
+          const spec = changedId === null ? undefined : specChecks.find((t) => t.sentenceId === changedId);
+          if (spec) {
+            specUsedId = changedId;
+            try {
+              check = toCheckResult(await spec.promise);
+            } catch (err) {
+              if (err instanceof UsageCapError) throw err;
+              check = errorCheck(err);
+            }
+          } else {
+            try {
+              const checked = await checkRelation({
+                currentSentenceText: args.sentence.text,
+                currentContext: args.contextSentences,
+                currentDate: args.replayDate,
+                priorSentenceText: priorText,
+                priorContext: priorContextSentences(
+                  args.corporaByPackage,
+                  priorCandidate,
+                  changedId,
+                ),
+                priorDate,
+                question: args.question,
+                tag: `relation:${args.sentence.id}`,
+                fresh: args.fresh,
+              });
+              check = toCheckResult(checked);
+            } catch (err) {
+              if (err instanceof UsageCapError) throw err;
+              check = errorCheck(err);
+            }
           }
           const revisedAccepted =
             check.earlierKind === "view" &&
@@ -937,6 +1022,50 @@ export async function processSentence(args: {
         outcome = "no_card";
         reason = `judge_error:${err instanceof Error ? err.message.slice(0, 160) : String(err)}`;
       }
+      // Await the discarded speculative checks so their cost is counted. The
+      // card's msToCard was already fixed before this await, so waiting here
+      // does not change any reported latency to card.
+      let discardedAttempts = 0;
+      let discardedMsAll = 0;
+      let discardedTokensAll = 0;
+      let discardedCostAll = 0;
+      let anyCost = false;
+      let missingCost = false;
+      for (const t of specChecks) {
+        if (specUsedId !== null && t.sentenceId === specUsedId) continue;
+        const countAttempt = (a: CallRecord): void => {
+          discardedAttempts++;
+          discardedMsAll += a.ms;
+          discardedTokensAll += a.totalTokens;
+          if (a.cost === null) {
+            missingCost = true;
+          } else {
+            discardedCostAll += a.cost;
+            anyCost = true;
+          }
+        };
+        try {
+          const r = await t.promise;
+          for (const a of r.attempts) countAttempt(a);
+        } catch (err) {
+          if (err instanceof UsageCapError) throw err;
+          if (err instanceof ChatJsonError) for (const a of err.attempts) countAttempt(a);
+        }
+      }
+      speculativeChecks = {
+        started: specChecks.length,
+        used: specUsedId !== null,
+        discarded: specChecks.length - (specUsedId !== null ? 1 : 0),
+        discardedAttempts,
+        discardedMsAll,
+        discardedTokensAll,
+        discardedCostAll:
+          specChecks.length - (specUsedId !== null ? 1 : 0) === 0
+            ? 0
+            : anyCost && !missingCost
+              ? discardedCostAll
+              : null,
+      };
     }
   }
 
@@ -958,5 +1087,6 @@ export async function processSentence(args: {
     retrievalMs,
     gateMs,
     msTotal: Date.now() - started,
+    speculativeChecks,
   };
 }

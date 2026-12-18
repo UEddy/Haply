@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"report\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"revised\", \"earlierPhrase\": \"not at all different from the forecasts\", \"currentPhrase\": \"the word ‘‘transitory’’ has different meanings to different people\", \"reason\": \"The earlier line reported forecast data showing inflation expectations essentially unchanged, supporting the 'transitory' framing; the current line expresses a new view that 'transitory' is ambiguous, departing from that earlier characterization.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 805,
+    "completionTokens": 340,
+    "totalTokens": 1145,
+    "cost": 0.00257398,
+    "finishReason": "stop"
+  }
+}

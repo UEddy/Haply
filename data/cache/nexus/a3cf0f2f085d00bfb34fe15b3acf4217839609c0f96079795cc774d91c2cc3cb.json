@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"farther and farther from the kinds of inequality that we focus on\",\"currentPhrase\":\"does not bear up under scrutiny\",\"reason\":\"The earlier line characterized the inequality concern as outside the Fed's focus and tools, while the current line instead judges that the inequality point itself does not withstand scrutiny, replacing the earlier characterization on the same point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 699,
+    "completionTokens": 896,
+    "totalTokens": 1595,
+    "cost": 0.001606125,
+    "finishReason": "stop"
+  }
+}

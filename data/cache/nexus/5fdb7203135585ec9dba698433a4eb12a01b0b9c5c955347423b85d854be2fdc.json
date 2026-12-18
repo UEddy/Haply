@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"If sustained higher inflation were to become a serious concern\",\"currentPhrase\":\"We will use our tools\",\"reason\":\"The earlier line made action conditional on sustained higher inflation becoming a serious concern, while the current line states an unconditional commitment to use tools to prevent inflation from becoming entrenched.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 815,
+    "completionTokens": 1727,
+    "totalTokens": 2542,
+    "cost": 0.002896125,
+    "finishReason": "stop"
+  }
+}

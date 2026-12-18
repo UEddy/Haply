@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"we are in the process of creating ideas and recommendations\", \"currentPhrase\": \"it will involve extensive outreach\", \"reason\": \"The earlier line describes a plan to reform investment/trading disclosure practices; the current line describes a hiring search process for candidates. They concern different points.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 818,
+    "completionTokens": 137,
+    "totalTokens": 955,
+    "cost": 0.0017001199999999998,
+    "finishReason": "stop"
+  }
+}

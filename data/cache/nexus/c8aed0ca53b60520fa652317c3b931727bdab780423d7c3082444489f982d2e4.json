@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"I also think it is important for businesses\",\"currentPhrase\":\"I think the economic effects over time will diminish\",\"reason\":\"The earlier last line is a judgment about business conditions, inflation, and science investment; the current last line is an expectation about diminishing economic effects, a different point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 921,
+    "completionTokens": 1427,
+    "totalTokens": 2348,
+    "cost": 0.0024858750000000002,
+    "finishReason": "stop"
+  }
+}

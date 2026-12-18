@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"broad range of indicators\",\"currentPhrase\":\"lagging indicator\",\"reason\":\"The earlier last line characterizes the range of indicators the speaker considers, while the current last line characterizes labor force participation as lagging; they address different points and neither repeats nor revises the other.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 648,
+    "completionTokens": 1822,
+    "totalTokens": 2470,
+    "cost": 0.002976,
+    "finishReason": "stop"
+  }
+}

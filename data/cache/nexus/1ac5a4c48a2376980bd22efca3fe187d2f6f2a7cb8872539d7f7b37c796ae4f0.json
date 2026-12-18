@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"Demand for labor is very strong\",\"currentPhrase\":\"have continued to improve\",\"reason\":\"The earlier line reports then-current labor demand and job gains, while the current line characterizes a newer improvement in labor-market conditions without withdrawing the earlier report.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 683,
+    "completionTokens": 848,
+    "totalTokens": 1531,
+    "cost": 0.001528125,
+    "finishReason": "stop"
+  }
+}

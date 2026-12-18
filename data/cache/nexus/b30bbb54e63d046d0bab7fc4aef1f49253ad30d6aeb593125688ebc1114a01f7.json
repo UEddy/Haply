@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"continue what we can do\",\"currentPhrase\":\"continue to do that\",\"reason\":\"The earlier last line states a plan to keep supporting the economy with patience; the current last line states a plan to keep adapting policy. Both express continued policy support, though not in identical terms.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 885,
+    "completionTokens": 2166,
+    "totalTokens": 3051,
+    "cost": 0.003580875,
+    "finishReason": "stop"
+  }
+}

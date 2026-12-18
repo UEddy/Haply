@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"Sometime during the year\",\"currentPhrase\":\"second half of next year\",\"reason\":\"The earlier statement expected the subsidence sometime during 2021, while the current statement expects it in the second half of 2022, so the timing expectation was revised.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 712,
+    "completionTokens": 738,
+    "totalTokens": 1450,
+    "cost": 0.0013739999999999998,
+    "finishReason": "stop"
+  }
+}

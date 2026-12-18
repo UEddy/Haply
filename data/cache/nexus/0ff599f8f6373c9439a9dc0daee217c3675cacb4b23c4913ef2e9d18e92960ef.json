@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":null,\"reason\":\"The current yes to considering a faster taper conflicts with Powell's September statement that the Fed would keep adding accommodation until well into mid-2022; the other candidates are only topically related.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" Given that you are now considering increasing the pace of tapering, how do you reconcile that with your earlier statement?\"}",
+    "content": "{\"relations\":[{\"priorSentenceId\":\"CHRG-117shrg48918-s01141\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00249\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg47083-s00180\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg44741-s00126\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00200\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00204\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00219\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00222\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00246\",\"relation\":\"unrelated\"},{\"priorSentenceId\":\"CHRG-117shrg52157-s00250\",\"relation\":\"changed\"}],\"primaryChangedId\":\"CHRG-117shrg52157-s00250\",\"primaryConsistentId\":null,\"reason\":\"Powell now says the Fed is considering increasing the pace of tapering, which conflicts with his September statement that it would keep adding accommodation until well into next year.\",\"followUp\":\"On 2021-09-28 you said, \\\"We would continue to add accommodation, not subtract it, until well into the middle of next year.\\\" Now that you are considering increasing the pace of tapering, what changed?\"}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 1720,
-    "completionTokens": 4980,
-    "totalTokens": 6700,
-    "cost": 0.007530675,
+    "completionTokens": 2414,
+    "totalTokens": 4134,
+    "cost": 0.004222635,
     "finishReason": "stop"
   }
 }

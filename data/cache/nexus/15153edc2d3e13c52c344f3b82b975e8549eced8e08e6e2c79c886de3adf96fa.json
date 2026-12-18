@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We want the public to understand\",\"currentPhrase\":\"that would be my general intent\",\"reason\":\"The earlier line states a goal about public understanding, while the current line states an intent to bring a matter before the full board even if the speaker disagrees; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 603,
+    "completionTokens": 654,
+    "totalTokens": 1257,
+    "cost": 0.0012071249999999999,
+    "finishReason": "stop"
+  }
+}

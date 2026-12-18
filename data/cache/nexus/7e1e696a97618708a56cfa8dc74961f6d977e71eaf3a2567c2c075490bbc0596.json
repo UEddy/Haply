@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"we would use our tools\",\"currentPhrase\":\"We will use our tools\",\"reason\":\"The earlier last line states a conditional plan to use policy tools against persistent inflation above target; the current last line states a plan to use the same tools to prevent higher inflation from becoming entrenched. The formulations differ, but the current plan is consistent with and agrees with the earlier commitment rather than departing from it.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 824,
+    "completionTokens": 2829,
+    "totalTokens": 3653,
+    "cost": 0.0045525,
+    "finishReason": "stop"
+  }
+}

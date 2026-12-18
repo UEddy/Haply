@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"fiscal and monetary policy actions\",\"currentPhrase\":\"part of the toolkit\",\"reason\":\"The earlier last line characterizes the recovery as due to fiscal and monetary policy support, while the current last line characterizes bond purchases as part of the toolkit; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 748,
+    "completionTokens": 826,
+    "totalTokens": 1574,
+    "cost": 0.0015194999999999998,
+    "finishReason": "stop"
+  }
+}

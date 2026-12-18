@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"single most important economic growth thing\",\"currentPhrase\":\"a bit of a surprise that we have not had more of a recovery\",\"reason\":\"The earlier line characterizes getting past the pandemic as the most important growth factor. The current line reports a newer participation condition—less recovery than expected—while still saying getting past the pandemic is most important, so it adds conditions without revising the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 645,
+    "completionTokens": 1775,
+    "totalTokens": 2420,
+    "cost": 0.002904375,
+    "finishReason": "stop"
+  }
+}

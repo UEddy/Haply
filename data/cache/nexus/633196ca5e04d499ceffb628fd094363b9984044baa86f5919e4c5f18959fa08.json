@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"we really can do it as a country\",\"currentPhrase\":\"we are going to know\",\"reason\":\"The earlier line expresses confidence that the country can end the pandemic quickly, while the current line expects to know more about new-variant transmissibility, vaccine effectiveness, and severity within about a month; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 890,
+    "completionTokens": 593,
+    "totalTokens": 1483,
+    "cost": 0.00122325,
+    "finishReason": "stop"
+  }
+}

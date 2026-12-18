@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"the single most important thing for your service sector employees is to get the pandemic behind us\",\"currentPhrase\":\"it has been a bit of a surprise that we have not had more of a recovery\",\"reason\":\"The earlier line states the priority of getting past the pandemic; the current line still says that is most important but adds a newer observation that participation has not recovered as much as expected, without departing from the earlier view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 667,
+    "completionTokens": 870,
+    "totalTokens": 1537,
+    "cost": 0.0015551249999999999,
+    "finishReason": "stop"
+  }
+}

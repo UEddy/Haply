@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"strong economic growth\",\"currentPhrase\":\"Recent data suggest\",\"reason\":\"The earlier line reports first-half growth conditions, while the current line cites newer data and gives a current growth outlook; it does not revise a view stated in the earlier last line.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 733,
+    "completionTokens": 732,
+    "totalTokens": 1465,
+    "cost": 0.001372875,
+    "finishReason": "stop"
+  }
+}

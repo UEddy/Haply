@@ -12,11 +12,17 @@ import {
   UsageCapError,
 } from "./nexus";
 import { loadCorpora } from "./positions";
-import { buildTopicList, loadFlatPositions, processSentence } from "./match";
+import {
+  buildTopicList,
+  loadFlatPositions,
+  processSentence,
+  SPECULATIVE_CHECK_COUNT,
+  SPECULATE_DEFAULT,
+} from "./match";
 import { runReplay } from "./replay";
 import { ensureTopicMap } from "./topics";
 import type { Card, JudgeResult, PriorCandidate } from "./gate";
-import { resolveFollowUp } from "./gate";
+import { DISPLAY_LABELS, quotedSpans, resolveFollowUp } from "./gate";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const corpusDir = resolve(root, "data/corpus");
@@ -306,6 +312,16 @@ interface ReplayFile {
       calls: number;
       cachedCalls?: number;
       uncachedCalls?: number;
+    };
+    speculativeChecks?: {
+      eventsWithSpeculation: number;
+      started: number;
+      used: number;
+      discarded: number;
+      discardedAttempts: number;
+      discardedMsAll: number;
+      discardedTokensAll: number;
+      discardedCostAll: number;
     };
   };
 }
@@ -627,6 +643,7 @@ async function main(): Promise<void> {
         modelRequested?: string;
         judgeMaxTokens?: number;
         selection?: string;
+        mediumNote?: string;
         summary: {
           requested: number;
           completed: number;
@@ -640,6 +657,16 @@ async function main(): Promise<void> {
           primaryChangedIdMatches: number;
           total: number;
           adoptReasoningEffortLow: boolean;
+          mediumAll200?: boolean;
+          mediumAllParsed?: boolean;
+          mediumAnyCutAtTokenLimit?: boolean;
+          asIsMedianMs?: number | null;
+          mediumMedianCompletionTokens?: number | null;
+          mediumMedianMs?: number | null;
+          mediumPrimaryChangedIdMatches?: number;
+          mediumTtftP50?: number | null;
+          adoptReasoningEffortMedium?: boolean;
+          mediumAdoptionRule?: string;
         };
         requests: {
           sentenceId: string;
@@ -666,7 +693,20 @@ async function main(): Promise<void> {
             parsed: boolean;
             primaryChangedId: string | null;
           };
+          medium?: {
+            status: number;
+            error: string | null;
+            modelServed: string | null;
+            completionTokens: number | null;
+            ms: number;
+            ttftMs?: number | null;
+            finishReason: string | null;
+            contentEmpty: boolean | null;
+            parsed: boolean;
+            primaryChangedId: string | null;
+          };
           primaryChangedIdMatches: boolean;
+          mediumPrimaryChangedIdMatches?: boolean;
         }[];
       })
     : null;
@@ -984,6 +1024,62 @@ async function main(): Promise<void> {
   // 5. Synthetic cases.
   const corpora = loadCorpora();
   const corporaByPackage = new Map(corpora.map((c) => [c.packageId, c]));
+
+  // Possible missed reversals (task 006b): a "Consistent with the record"
+  // card whose model-drafted follow-up (the judge's raw draft, before any
+  // template replacement) quotes a different earlier sentence of the same
+  // speaker and asks what changed or how to reconcile. No model calls: this
+  // reads the cached eval replays.
+  const REVERSAL_ASK_PATTERN = /\b(what changed|reconcile[sd]?|reconciling|no longer)\b/i;
+  const possibleMissedReversals: {
+    session: string;
+    currentSentenceId: string;
+    currentText: string;
+    quotedSentenceId: string;
+    quotedText: string;
+    quotedHearing: string;
+    quotedDate: string;
+    quotedPage: number;
+    followUp: string;
+  }[] = [];
+  for (const s of sessions) {
+    const key = `${s.hearing}:${s.speaker}`;
+    const file = replayFiles.get(key);
+    if (!file) continue;
+    for (const e of file.events) {
+      if (!e.card || e.card.label !== DISPLAY_LABELS.consistent) continue;
+      const followUp = e.judge?.followUp ?? "";
+      if (!followUp || !REVERSAL_ASK_PATTERN.test(followUp)) continue;
+      for (const span of quotedSpans(followUp)) {
+        if (span.text.length <= 20) continue;
+        if (
+          e.card.prior.text.includes(span.text) ||
+          e.card.current.text.includes(span.text)
+        ) {
+          continue;
+        }
+        for (const corpus of corpora) {
+          if (corpus.date >= file.hearing.date) continue;
+          const matches = findVerbatim(corpus, s.speaker, span.text, ["spoken"]);
+          if (matches && matches.length > 0) {
+            possibleMissedReversals.push({
+              session: key,
+              currentSentenceId: e.sentenceId,
+              currentText: e.text,
+              quotedSentenceId: matches[0].id,
+              quotedText: matches[0].text,
+              quotedHearing: corpus.packageId,
+              quotedDate: corpus.date,
+              quotedPage: matches[0].page,
+              followUp,
+            });
+            break;
+          }
+        }
+      }
+    }
+  }
+
   resetCallLog();
   let syntheticResults: SyntheticResult[] = [];
   if (capHit) {
@@ -1207,6 +1303,7 @@ async function main(): Promise<void> {
       },
       usageCostSum: anyCost ? costSum : null,
       modelsServed,
+      possibleMissedReversals: possibleMissedReversals.length,
     },
     topics: topicMaps,
     previousRun,
@@ -1430,12 +1527,16 @@ async function main(): Promise<void> {
   const lines: string[] = [];
   lines.push("# Eval report");
   lines.push("");
+  lines.push(
+    "A held-out case file exists at `data/evals/heldout.json` (cases H1 to H3, on the House hearings `CHRG-117hhrg46301` and `CHRG-117hhrg47131`, locked before task 006b). No prompt, retrieval, screen, judge, check or gate change has been tested on it, so any later result on those cases is honest.",
+  );
+  lines.push("");
   lines.push(`Generated: ${results.generatedAt}`);
   lines.push(`Model requested on every call: \`${NEXUS_AUTO_MODEL}\``);
   lines.push(`Cached calls in this run: ${cachedCalls} of ${calls}`);
   if (calls > 0 && cachedCalls === calls) {
     lines.push(
-      "Task 005e made no model calls: this report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.",
+      "This report was regenerated from the existing replays and the call cache, and every call in this run was served from the cache.",
     );
   }
   if (webReplayDashes) {
@@ -1514,6 +1615,25 @@ async function main(): Promise<void> {
       lines.push(
         `- ${p.id} prior used: "${p.cardPriorUsed.text}" (${p.cardPriorUsed.hearing}, ${p.cardPriorUsed.date}, page ${p.cardPriorUsed.page})`,
       );
+    }
+  }
+  lines.push("");
+  lines.push("## Possible missed reversals");
+  lines.push("");
+  lines.push(
+    `Places where a "Consistent with the record" card's model-drafted follow-up (the judge's raw draft, before any template replacement) quotes a different earlier sentence of the same speaker and asks what changed or how to reconcile. Found in the cached eval replays with no model calls; the ask pattern is /\\b(what changed|reconcile[sd]?|reconciling|no longer)\\b/i and the quote must be verbatim in an earlier hearing's spoken sentence by the same speaker. Count: ${possibleMissedReversals.length}.`,
+  );
+  lines.push("");
+  if (possibleMissedReversals.length === 0) {
+    lines.push("- None.");
+  } else {
+    for (const r of possibleMissedReversals) {
+      lines.push(`- ${r.session}`);
+      lines.push(`  Current (${r.currentSentenceId}): "${mdCell(r.currentText)}"`);
+      lines.push(
+        `  Quoted earlier (${r.quotedSentenceId}, ${r.quotedHearing}, ${r.quotedDate}, page ${r.quotedPage}): "${mdCell(r.quotedText)}"`,
+      );
+      lines.push(`  Model-drafted follow-up: "${mdCell(r.followUp)}"`);
     }
   }
   lines.push("");
@@ -1608,10 +1728,10 @@ async function main(): Promise<void> {
     }
   }
   lines.push("");
-  lines.push("## Comparison: task 004, task 004b, task 004c, task 004d, task 004e, task 005, this run");
+  lines.push("## Comparison: task 005b, task 005c, task 005d, task 005e, this run (006b)");
   lines.push("");
   lines.push(
-    "Task 004, task 004b, task 004c, task 004d, task 004e and task 005 values are taken from git history of the report (`data/evals/report.md`; the committed report and results supply those columns). Task 005d values come from `data/evals/results.json` as it stood before this run. This run (005e) values come from this eval run, with the Nov 30, 2021 replay figures from fresh run 1. Neither task 004 nor task 004b had the call cache, so their cached calls are 0.",
+    "Task 005b, task 005c and task 005d values are taken from the git history of this report (`data/evals/report.md`; commits 2e2f5c9 for 005b, fd7604b for 005c and 1882a6d for 005d). Task 005e values come from `data/evals/results.json` as it stood before this run. This run (006b) values come from this eval run, with the Nov 30, 2021 replay figures from the 006b fresh run.",
   );
   lines.push("");
   lines.push(
@@ -1622,8 +1742,8 @@ async function main(): Promise<void> {
     `p50 ms to card, p95 ms to card, the share of cards that appeared before the answer ended and escalation for this run come from one uncached run of the Nov 30, 2021 replay (CHRG-117shrg52248, powell) on ${freshDate ?? "a date not recorded"}. Latency is not estimated for cached calls.`,
   );
   lines.push("");
-  lines.push("| Metric | Task 004 | Task 004b | Task 004c | Task 004d | Task 004e | Task 005 | This run (005d) | This run (005e) |");
-  lines.push("|---|---|---|---|---|---|---|---|---|");
+  lines.push("| Metric | Task 005b | Task 005c | Task 005d | Task 005e | This run (006b) |");
+  lines.push("|---|---|---|---|---|---|");
   const fmtCatch = (c: { caught: number; total: number } | null | undefined): string =>
     c ? `${c.caught} of ${c.total} (${fmtPct(c.total > 0 ? c.caught / c.total : null)})` : "null";
   const fmtEsc = (
@@ -1665,44 +1785,44 @@ async function main(): Promise<void> {
         }
       : previousRun?.escalation?.after ?? null;
   lines.push(
-    `| Catch rate | 1 of 4 (25.0%) | 2 of 4 (50.0%) | 0 of 4 (0.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${fmtCatch(prevCatch)} | ${fmtCatch(results.catchRate)} |`,
+    `| Catch rate | 2 of 4 (50.0%) | 2 of 4 (50.0%) | 2 of 4 (50.0%) | ${fmtCatch(prevCatch)} | ${fmtCatch(results.catchRate)} |`,
   );
   lines.push(
-    `| Synthetic correct | 23 of 24 | 19 of 24 | 21 of 24 | 22 of 24 | 22 of 24 | 22 of 24 | ${prevSynth ? `${prevSynth.correct} of ${prevSynth.total}` : "null"} | ${curSynth} |`,
+    `| Synthetic correct | 21 of 24 | 21 of 24 | 21 of 24 | ${prevSynth ? `${prevSynth.correct} of ${prevSynth.total}` : "null"} | ${curSynth} |`,
   );
-  lines.push(`| Position changed cards, control-powell-48918 | 3 | 7 | 1 | 5 | 5 | 5 | ${prevControl("control-powell-48918")} | ${curControl("control-powell-48918")} |`);
-  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 1 | 0 | 1 | 0 | 0 | ${prevControl("control-yellen-52157")} | ${curControl("control-yellen-52157")} |`);
-  lines.push(`| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 8 | 15 | 0 | 18 | 16 | 12 | ${prevNov30Changed} | ${curNov30Changed} |`);
+  lines.push(`| Position changed cards, control-powell-48918 | 6 | 6 | 6 | ${prevControl("control-powell-48918")} | ${curControl("control-powell-48918")} |`);
+  lines.push(`| Position changed cards, control-yellen-52157 | 0 | 0 | 0 | ${prevControl("control-yellen-52157")} | ${curControl("control-yellen-52157")} |`);
+  lines.push(`| Position changed cards, Nov 30, 2021 replay (fresh run 1) | 12 | 12 | 12 | ${prevNov30Changed} | ${curNov30Changed} |`);
   lines.push(
-    `| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 141 of 215 sentences (65.6%) | 128 of 215 sentences (59.5%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 129 of 215 sentences (60.0%) | 126 of 215 sentences (58.6%) | ${fmtEsc(prevEscForRow)} | ${fmtEsc(reportEscalation)} |`,
-  );
-  lines.push(
-    `| p50 ms to card (fresh run 1) | 2547 | 8807 | 9086 | null | 10387 | 9330 | ${rms(prevFreshMetrics?.p50MsToCard)} | ${rms(reportP50)} |`,
+    `| Escalation rate, Nov 30, 2021 replay (fresh run 1) | 132 of 215 sentences (61.4%) | 131 of 215 sentences (60.9%) | 131 of 215 sentences (60.9%) | ${fmtEsc(prevEscForRow)} | ${fmtEsc(reportEscalation)} |`,
   );
   lines.push(
-    `| p95 ms to card (fresh run 1) | 7332 | 17082 | 21603 | null | 24615 | 28896 | ${rms(prevFreshMetrics?.p95MsToCard)} | ${rms(reportP95)} |`,
+    `| p50 ms to card (fresh run 1) | 5258 | 5658 | 5658 | ${rms(prevFreshMetrics?.p50MsToCard)} | ${rms(reportP50)} |`,
   );
   lines.push(
-    `| Tokens (eval, all sessions + synthetic) | 4365216 | 11244793 | 9142340 | 101706 | 106228 | 233695 | ${prevTokens?.totalTokens ?? "null"} | ${results.metrics.tokens.totalTokens} |`,
+    `| p95 ms to card (fresh run 1) | 12813 | 12725 | 12725 | ${rms(prevFreshMetrics?.p95MsToCard)} | ${rms(reportP95)} |`,
   );
   lines.push(
-    `| Calls (eval, all sessions + synthetic) | 3401 | 4285 | 4037 | 4045 | 4083 | 4064 | ${prevTokens?.calls ?? "null"} | ${results.metrics.tokens.calls} |`,
+    `| Tokens (eval, all sessions + synthetic) | 3728927 | 0 | 0 | ${prevTokens?.totalTokens ?? "null"} | ${results.metrics.tokens.totalTokens} |`,
   );
   lines.push(
-    `| Calls cached (eval) | 0 | 0 | 497 | 3951 | 4005 | 3938 | ${prevTokens?.cachedCalls ?? "null"} | ${results.metrics.tokens.cachedCalls} |`,
+    `| Calls (eval, all sessions + synthetic) | 3284 | 3272 | 3272 | ${prevTokens?.calls ?? "null"} | ${results.metrics.tokens.calls} |`,
   );
   lines.push(
-    `| Calls uncached (eval) | 3401 | 4285 | 3540 | 94 | 78 | 126 | ${prevTokens?.uncachedCalls ?? "null"} | ${results.metrics.tokens.uncachedCalls} |`,
+    `| Calls cached (eval) | 2403 | 3272 | 3272 | ${prevTokens?.cachedCalls ?? "null"} | ${results.metrics.tokens.cachedCalls} |`,
   );
   lines.push(
-    `| Sum of usage.cost (eval, all sessions + synthetic) | 3.4291047750000008 | 10.199053379999992 | 8.882569244999997 | 0.099166935 | 0.10271478499999999 | 0.21002528999999995 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
+    `| Calls uncached (eval) | 881 | 0 | 0 | ${prevTokens?.uncachedCalls ?? "null"} | ${results.metrics.tokens.uncachedCalls} |`,
+  );
+  lines.push(
+    `| Sum of usage.cost (eval, all sessions + synthetic) | 3.787350035 | 0 | 0 | ${previousRun?.metrics?.usageCostSum ?? "null"} | ${results.metrics.usageCostSum ?? "null"} |`,
   );
   lines.push("");
-  // Plain comparison against task 005c.
-  const b005c = {
-    p50: previousRun?.freshReplay?.metrics?.p50MsToCard ?? 5258,
-    p95: previousRun?.freshReplay?.metrics?.p95MsToCard ?? 12813,
-    cards: previousRun?.freshReplay?.metrics?.cardsTotal ?? 81,
+  // Plain comparison against task 005e.
+  const b005e = {
+    p50: previousRun?.freshReplay?.metrics?.p50MsToCard ?? 5658,
+    p95: previousRun?.freshReplay?.metrics?.p95MsToCard ?? 12725,
+    cards: previousRun?.freshReplay?.metrics?.cardsTotal ?? 79,
     changed: previousRun?.freshReplay?.metrics?.cardsByLabel?.["Position changed"] ?? previousRun?.sessions?.find((x) => x.hearing === "CHRG-117shrg52248" && x.speaker === "powell")?.cardsByLabel?.["Position changed"] ?? 12,
     catchCaught: previousRun?.catchRate?.caught ?? 2,
     catchTotal: previousRun?.catchRate?.total ?? 4,
@@ -1716,29 +1836,29 @@ async function main(): Promise<void> {
   const curCards = freshFile ? runMetricsOf(freshFile).cards : null;
   const curChanged = freshFile ? freshChanged.length : null;
   const cmpText = (name: string, prev: number | null, cur: number | null, higherIsWorse: boolean): string => {
-    if (prev === null || cur === null) return `${name}: 005c ${prev ?? "null"} to ${cur ?? "null"}`;
+    if (prev === null || cur === null) return `${name}: 005e ${prev ?? "null"} to ${cur ?? "null"}`;
     if (cur === prev) return `${name}: unchanged at ${cur}`;
     const worse = higherIsWorse ? cur > prev : cur < prev;
     return `${name}: ${prev} to ${cur} (${worse ? "regression" : "improvement"}, ${cur > prev ? "+" : ""}${cur - prev})`;
   };
   lines.push(
-    `In this eval all ${results.metrics.tokens.calls} calls were served from the call cache, so the eval-wide token and \`usage.cost\` totals are 0 by design; fresh run 1 made ${freshFile ? freshFile.metrics.tokens.calls : "null"} uncached calls with ${freshFile ? freshFile.metrics.tokens.totalTokens : "null"} tokens and \`usage.cost\` ${freshFile ? freshFile.metrics.totalCost : "null"}, as shown in the Web replay section.`,
+    `In this eval ${results.metrics.tokens.uncachedCalls === 0 ? `all ${results.metrics.tokens.calls} calls were served from the call cache, so the eval-wide token and \`usage.cost\` totals are 0 by design` : `${results.metrics.tokens.uncachedCalls} of ${results.metrics.tokens.calls} calls were not served from the call cache (changed request bodies)`}; the 006b fresh run made ${freshFile ? freshFile.metrics.tokens.calls : "null"} calls with ${freshFile ? freshFile.metrics.tokens.totalTokens : "null"} tokens and \`usage.cost\` ${freshFile ? freshFile.metrics.totalCost : "null"}, as shown in the Web replay section.`,
   );
   lines.push("");
   lines.push(
-    `The Position changed cards row for the Nov 30, 2021 replay counts fresh run 1 (${curChanged ?? "null"} cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts ${prevNov30?.cardsByLabel?.["Position changed"] ?? "null"} Position changed cards because it comes from the cached eval replays, not fresh run 1.`,
+    `The Position changed cards row for the Nov 30, 2021 replay counts the 006b fresh run (${curChanged ?? "null"} cards), the same count used in the plain comparison below. The per-session summary row for CHRG-117shrg52248 counts ${prevNov30?.cardsByLabel?.["Position changed"] ?? "null"} Position changed cards because it comes from the cached eval replays, not the fresh run.`,
   );
   lines.push("");
   lines.push(
-    `Compared plainly with task 005d (p50 ${b005c.p50} ms, p95 ${b005c.p95} ms, ${b005c.cards} cards, ${b005c.changed} Position changed, catches ${b005c.catchCaught} of ${b005c.catchTotal}, synthetic ${b005c.synthCorrect} of ${b005c.synthTotal}, controls ${b005c.controlPowell} and ${b005c.controlYellen}): ${[
-      cmpText("p50 ms to card", b005c.p50, reportP50, true),
-      cmpText("p95 ms to card", b005c.p95, reportP95, true),
-      cmpText("cards on the Nov 30 fresh run 1", b005c.cards, curCards, true),
-      cmpText("Position changed cards on the Nov 30 fresh run 1", b005c.changed, curChanged, true),
-      cmpText("catches", b005c.catchCaught, results.catchRate.caught, false),
-      cmpText("synthetic correct", b005c.synthCorrect, results.synthetic.correct, false),
-      cmpText("control-powell-48918 Position changed cards", b005c.controlPowell, curPowellControl, true),
-      cmpText("control-yellen-52157 Position changed cards", b005c.controlYellen, curYellenControl, true),
+    `Compared plainly with task 005e (p50 ${b005e.p50} ms, p95 ${b005e.p95} ms, ${b005e.cards} cards, ${b005e.changed} Position changed, catches ${b005e.catchCaught} of ${b005e.catchTotal}, synthetic ${b005e.synthCorrect} of ${b005e.synthTotal}, controls ${b005e.controlPowell} and ${b005e.controlYellen}): ${[
+      cmpText("p50 ms to card", b005e.p50, reportP50, true),
+      cmpText("p95 ms to card", b005e.p95, reportP95, true),
+      cmpText("cards on the Nov 30 fresh run", b005e.cards, curCards, true),
+      cmpText("Position changed cards on the Nov 30 fresh run", b005e.changed, curChanged, true),
+      cmpText("catches", b005e.catchCaught, results.catchRate.caught, false),
+      cmpText("synthetic correct", b005e.synthCorrect, results.synthetic.correct, false),
+      cmpText("control-powell-48918 Position changed cards", b005e.controlPowell, curPowellControl, true),
+      cmpText("control-yellen-52157 Position changed cards", b005e.controlYellen, curYellenControl, true),
     ].join("; ")}. No prompt, maxTokens, retrieval, screen, judge or check was tuned to recover any case.`,
   );
   lines.push("");
@@ -1902,6 +2022,148 @@ async function main(): Promise<void> {
     `Check stage TTFT is computed from the \`ttftMs\` already stored on the ${checkTtft.count} check records of fresh run 1: p50 ${rms(checkTtft.p50)} ms, p95 ${rms(checkTtft.p95)} ms.`,
   );
   lines.push("");
+  // Speculative checks (task 006b): measurement, trial run and decision.
+  lines.push("## Speculative checks (task 006b)");
+  lines.push("");
+  const specBaseline = loadReplayFile("CHRG-117shrg52248-powell-fresh-005c.json");
+  const specTrial = loadReplayFile("CHRG-117shrg52248-powell-fresh-spec.json");
+  if (!specBaseline) {
+    lines.push(
+      "- Measurement source missing: `data/replays/CHRG-117shrg52248-powell-fresh-005c.json` (the 005c fresh run 1, preserved before the 006b fresh run overwrote `CHRG-117shrg52248-powell-fresh.json`) was not found.",
+    );
+  } else {
+    const picked = specBaseline.events.filter((e) => e.judge?.primaryChangedId);
+    let flat1 = 0, flat2 = 0, flat3 = 0, cand1 = 0, cand2 = 0, cand3 = 0, inCands = 0;
+    for (const e of picked) {
+      const pick = e.judge!.primaryChangedId!;
+      const cIdx = e.candidates.findIndex((c) => c.sentenceIds.includes(pick));
+      if (cIdx < 0) continue;
+      inCands++;
+      if (cIdx < 1) cand1++;
+      if (cIdx < 2) cand2++;
+      if (cIdx < 3) cand3++;
+      let flat = 0;
+      let hit = -1;
+      outer: for (const c of e.candidates) {
+        for (const sid of c.sentenceIds) {
+          flat++;
+          if (sid === pick) {
+            hit = flat;
+            break outer;
+          }
+        }
+      }
+      if (hit > 0) {
+        if (hit <= 1) flat1++;
+        if (hit <= 2) flat2++;
+        if (hit <= 3) flat3++;
+      }
+    }
+    const n = picked.length;
+    lines.push(
+      `Measurement on the 005c fresh run 1 (CHRG-117shrg52248, powell; ${n} sentences whose judge returned a primaryChangedId, ${inCands} of them in the retrieved candidates): by retrieval order over prior sentences (candidates in retrieval order, each candidate's sentences in order),`,
+    );
+    lines.push("");
+    lines.push(`- top-1 prior sentence: ${flat1} of ${n} (${fmtPct(n > 0 ? flat1 / n : null)})`);
+    lines.push(`- within the top-2 prior sentences: ${flat2} of ${n} (${fmtPct(n > 0 ? flat2 / n : null)})`);
+    lines.push(`- within the top-3 prior sentences: ${flat3} of ${n} (${fmtPct(n > 0 ? flat3 / n : null)})`);
+    lines.push("");
+    lines.push(
+      `By candidate instead (a candidate can hold several sentences): top-1 ${cand1} of ${n} (${fmtPct(n > 0 ? cand1 / n : null)}), within top-2 ${cand2} of ${n} (${fmtPct(n > 0 ? cand2 / n : null)}), within top-3 ${cand3} of ${n} (${fmtPct(n > 0 ? cand3 / n : null)}).`,
+    );
+    lines.push("");
+    lines.push(
+      `N was set to ${SPECULATIVE_CHECK_COUNT} (the cap task 006b allows): the check runs on one sentence, so the sentence-level rates are the ones that matter, and the third sentence adds coverage over the second.`,
+    );
+    lines.push("");
+    // Upper bound on the p50 win: subtract each used check's ms from its card's
+    // msToCard, which is what a perfect speculative hit would save.
+    const baselineCards = specBaseline.events.filter(
+      (e) => e.card && e.msToCard !== null && e.allCallsUncached !== false,
+    );
+    const baselineP50 = specBaseline.metrics.p50MsToCard;
+    const adjusted = baselineCards.map((e) => {
+      const rawMs = (e.check as unknown as { ms?: number } | undefined)?.ms;
+      const checkMs = typeof rawMs === "number" ? rawMs : 0;
+      return e.msToCard! - checkMs;
+    });
+    const boundP50 = percentile(adjusted.sort((a, b) => a - b), 0.5);
+    lines.push(
+      `Upper bound on the win: in the 005c fresh run 1, ${baselineCards.filter((e) => e.check).length} of ${baselineCards.length} timed cards carried a used check, and subtracting every such check's ms from its card's msToCard moves the p50 from ${rms(baselineP50)} to ${rms(boundP50)} ms. The check sits off the p50 path, so no speculative hit rate can move the p50 by 20 percent.`,
+    );
+    lines.push("");
+    if (!specTrial) {
+      lines.push(
+        "- No speculative fresh run file was found (`data/replays/CHRG-117shrg52248-powell-fresh-spec.json`).",
+      );
+    } else {
+      const bm = specBaseline.metrics;
+      const tm = specTrial.metrics;
+      const p50Drop =
+        bm.p50MsToCard != null && tm.p50MsToCard != null && bm.p50MsToCard > 0
+          ? 1 - tm.p50MsToCard / bm.p50MsToCard
+          : null;
+      const costRise =
+        bm.totalCost != null && tm.totalCost != null && bm.totalCost > 0
+          ? tm.totalCost / bm.totalCost - 1
+          : null;
+      const spec = tm.speculativeChecks as
+        | {
+            eventsWithSpeculation: number;
+            started: number;
+            used: number;
+            discarded: number;
+            discardedAttempts: number;
+            discardedCostAll: number;
+          }
+        | undefined;
+      lines.push(
+        `One fresh Nov 30 run with speculation on (\`--speculate\`, written to \`data/replays/CHRG-117shrg52248-powell-fresh-spec.json\`), against the 005c fresh run 1:`,
+      );
+      lines.push("");
+      lines.push("| Measure | 005c fresh run 1 | Speculative fresh run |");
+      lines.push("|---|---|---|");
+      lines.push(`| p50 ms to card | ${rms(bm.p50MsToCard)} | ${rms(tm.p50MsToCard)} |`);
+      lines.push(`| p95 ms to card | ${rms(bm.p95MsToCard)} | ${rms(tm.p95MsToCard)} |`);
+      lines.push(`| Sum of \`usage.cost\` | ${bm.totalCost ?? "null"} | ${tm.totalCost ?? "null"} |`);
+      lines.push(`| Calls | ${bm.tokens.calls} | ${tm.tokens.calls} |`);
+      lines.push(
+        `| Position changed cards | ${bm.cardsByLabel["Position changed"] ?? 0} | ${tm.cardsByLabel["Position changed"] ?? 0} |`,
+      );
+      lines.push(
+        `| Cards (all labels) | ${bm.cardsTotal} | ${tm.cardsTotal} |`,
+      );
+      if (spec) {
+        lines.push(
+          `| Speculative checks started / used / discarded | 0 / 0 / 0 | ${spec.started} / ${spec.used} / ${spec.discarded} |`,
+        );
+      }
+      lines.push("");
+      lines.push(
+        `p50 ms to card: ${p50Drop === null ? "null" : `${p50Drop >= 0 ? "drop" : "rise"} of ${Math.abs(p50Drop * 100).toFixed(1)}%`} (rule: drop of at least 20%); total cost: ${costRise === null ? "null" : `${costRise >= 0 ? "rise" : "drop"} of ${Math.abs(costRise * 100).toFixed(1)}%`} (rule: rise of at most 35%); extra calls: ${tm.tokens.calls - bm.tokens.calls}${spec ? ` (${spec.discarded} discarded speculative checks, cost ${spec.discardedCostAll.toFixed(6)})` : ""}.`,
+      );
+      lines.push("");
+      const adopted =
+        p50Drop !== null && p50Drop >= 0.2 && costRise !== null && costRise <= 0.35;
+      lines.push(
+        adopted
+          ? "Adopted as the default: the p50 dropped by at least 20 percent and total cost rose by at most 35 percent. A `--no-speculate` flag keeps the sequential path available."
+          : `Not adopted as the default: ${[
+              p50Drop !== null && p50Drop >= 0.2
+                ? null
+                : `p50 did not drop by 20 percent (${p50Drop === null ? "null" : `${p50Drop >= 0 ? "drop" : "rise"} of ${Math.abs(p50Drop * 100).toFixed(1)}%`})`,
+              costRise !== null && costRise <= 0.35
+                ? null
+                : `total cost rose by more than 35 percent (${costRise === null ? "null" : `${costRise >= 0 ? "rise" : "drop"} of ${Math.abs(costRise * 100).toFixed(1)}%`})`,
+            ].filter((x): x is string => x !== null).join("; ")}. The sequential path stays the default (\`SPECULATE_DEFAULT = ${SPECULATE_DEFAULT}\`); \`--speculate\` opts in and \`--no-speculate\` opts out.`,
+      );
+    }
+  }
+  lines.push("");
+  lines.push(
+    "Labels cannot change under speculation by construction: the speculative check on the judge's pick uses a request body byte-identical to the sequential path's (proven by a unit test that runs both paths on fixed fake model outputs, `pipeline/test/speculate.test.ts`), a miss runs the sequential check after the judge, and a judge result with no primaryChangedId runs no check on either path. Discarded speculative checks are still counted in the run's calls and cost.",
+  );
+  lines.push("");
   lines.push("## Streaming probe");
   lines.push("");
   if (!probeStream) {
@@ -2034,7 +2296,7 @@ async function main(): Promise<void> {
     );
   }
   lines.push("");
-  lines.push("## Probe: reasoning_effort low on judge requests");
+  lines.push("## Probe: reasoning_effort low and medium on judge requests");
   lines.push("");
   if (!probeEffort) {
     lines.push("- No probe-effort.json was found.");
@@ -2043,6 +2305,10 @@ async function main(): Promise<void> {
     lines.push(
       `Generated: ${probeEffort.generatedAt ?? "not recorded"}. Model requested: \`${probeEffort.modelRequested ?? "auto"}\`. Judge maxTokens: ${probeEffort.judgeMaxTokens ?? "not recorded"}. ${probeEffort.selection ?? ""}`,
     );
+    if (probeEffort.mediumNote) {
+      lines.push("");
+      lines.push(probeEffort.mediumNote);
+    }
     lines.push("");
     lines.push("| Sentence | Card label | As-is status | Low status | As-is model | Low model | As-is tokens | Low tokens | As-is ms | Low ms | As-is finish | Low finish | As-is empty | Low empty | As-is parsed | Low parsed | primaryChangedId match |");
     lines.push("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|");
@@ -2077,6 +2343,52 @@ async function main(): Promise<void> {
             ps.primaryChangedIdMatches >= 14 ? null : `primaryChangedId matched in only ${ps.primaryChangedIdMatches} of 16`,
           ].filter((x): x is string => x !== null).join("; ")}.`,
     );
+    const mediumRows = probeEffort.requests.filter((r) => r.medium !== undefined);
+    if (mediumRows.length > 0) {
+      lines.push("");
+      lines.push(
+        "Default-effort (as-is) versus `reasoning_effort: \"medium\"` on the same 16 judge request bodies, with only that field changed. The stored default-effort and low results are the ones recorded by the earlier probe; the medium requests were sent streamed so TTFT could be recorded.",
+      );
+      lines.push("");
+      lines.push(
+        "| Sentence | Card label | Default status | Medium status | Default model | Medium model | Default tokens | Medium tokens | Default ms | Medium ms | Medium TTFT ms | Default finish | Medium finish | Default parsed | Medium parsed | primaryChangedId match |",
+      );
+      lines.push("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|");
+      for (const r of mediumRows) {
+        const m = r.medium!;
+        lines.push(
+          `| ${mdCell(r.sentenceId)} | ${mdCell(r.cardLabel)} | ${r.asIs.status} | ${m.status} | ${mdCell(r.asIs.modelServed ?? "null")} | ${mdCell(m.modelServed ?? "null")} | ${r.asIs.completionTokens ?? "null"} | ${m.completionTokens ?? "null"} | ${rms(r.asIs.ms)} | ${rms(m.ms)} | ${rms(m.ttftMs ?? null)} | ${mdCell(r.asIs.finishReason ?? "null")} | ${mdCell(m.finishReason ?? "null")} | ${r.asIs.parsed ? "yes" : "no"} | ${m.parsed ? "yes" : "no"} | ${r.mediumPrimaryChangedIdMatches ? "yes" : "no"} |`,
+        );
+      }
+      for (const r of mediumRows) {
+        if (r.medium!.status !== 200) {
+          lines.push("");
+          lines.push(`- Medium error for ${r.sentenceId}: HTTP ${r.medium!.status} ${mdCell(r.medium!.error ?? "")}`);
+        }
+      }
+      lines.push("");
+      lines.push(
+        `Medium summary: all HTTP 200: ${ps.mediumAll200 ? "yes" : "no"}; all parsed: ${ps.mediumAllParsed ? "yes" : "no"}; any cut at the token limit (\`finishReason\` "length"): ${ps.mediumAnyCutAtTokenLimit ? "yes" : "no"}; median completion tokens default ${rms(ps.asIsMedianCompletionTokens)}, medium ${rms(ps.mediumMedianCompletionTokens ?? null)}; median ms default ${rms(ps.asIsMedianMs ?? null)}, medium ${rms(ps.mediumMedianMs ?? null)}; medium TTFT p50 ${rms(ps.mediumTtftP50 ?? null)} ms; primaryChangedId matched ${ps.mediumPrimaryChangedIdMatches ?? "null"} of ${ps.total}.`,
+      );
+      lines.push("");
+      lines.push(
+        `Rule: ${ps.mediumAdoptionRule ?? "adopt reasoning_effort medium for the judge only if at least 14 of 16 medium primaryChangedId values match the default-effort result, no medium request is cut at the token limit, and median completion tokens and median ms are both lower than the default."}`,
+      );
+      lines.push("");
+      lines.push(
+        ps.adoptReasoningEffortMedium
+          ? 'Adopted `reasoning_effort: "medium"` for the judge only (the screen and the check keep the account default): at least 14 of 16 primaryChangedId values matched the default-effort result, no medium request was cut at the token limit, and median completion tokens and median ms were both lower than the default.'
+          : `Not adopted for the judge: ${[
+              ps.completed === 16 ? null : `only ${ps.completed} of 16 requests completed`,
+              ps.mediumAll200 ? null : "not every medium request returned 200",
+              ps.mediumAllParsed ? null : "not all 16 medium responses parsed",
+              ps.mediumAnyCutAtTokenLimit ? "at least one medium request was cut at the token limit" : null,
+              (ps.mediumPrimaryChangedIdMatches ?? 0) >= 14 ? null : `primaryChangedId matched in only ${ps.mediumPrimaryChangedIdMatches ?? "null"} of 16`,
+              ps.mediumMedianCompletionTokens !== null && ps.mediumMedianCompletionTokens !== undefined && ps.mediumMedianCompletionTokens < (ps.asIsMedianCompletionTokens ?? 0) ? null : "median completion tokens were not lower than the default",
+              ps.mediumMedianMs !== null && ps.mediumMedianMs !== undefined && ps.mediumMedianMs < (ps.asIsMedianMs ?? 0) ? null : "median ms was not lower than the default",
+            ].filter((x): x is string => x !== null).join("; ")}. The judge keeps the account default; the screen and the check never set reasoning_effort.`,
+      );
+    }
   }
   lines.push("");
   lines.push("## Web replay (uncached run)");
@@ -2161,7 +2473,10 @@ async function main(): Promise<void> {
           committee: corporaByPackage.get(c.current.hearing)?.committee ?? null,
         },
         latestConsistentText: c.latestConsistent?.text ?? null,
-        modelFollowUp: c.followUp,
+        // The stored card follow-up is already resolved (a template when the
+        // model draft failed the rules), so the rules are re-run on the raw
+        // judge draft to report which ones fired.
+        modelFollowUp: e.judge?.followUp ?? c.followUp,
       }).followUp;
     };
     for (const e of freshChanged) {
@@ -2201,7 +2516,7 @@ async function main(): Promise<void> {
           committee: corporaByPackage.get(c.current.hearing)?.committee ?? null,
         },
         latestConsistentText: c.latestConsistent?.text ?? null,
-        modelFollowUp: c.followUp,
+        modelFollowUp: e.judge?.followUp ?? c.followUp,
       });
       if (outcome.followUpSource === "template") {
         followUpSwitches.push({

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"the unemployment rate remains elevated in June, at 5.9 percent\",\"currentPhrase\":\"There is still ground to cover to reach maximum employment for both employment and labor force participation\",\"reason\":\"The earlier last line reports June labor-market conditions, while the current last line gives a forward-looking assessment and expectation of continued progress without contradicting the earlier report.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 737,
+    "completionTokens": 1070,
+    "totalTokens": 1807,
+    "cost": 0.0018813749999999998,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"guided by our dual mandate\",\"currentPhrase\":\"our actions affect communities, families, and businesses\",\"reason\":\"The earlier line characterizes Fed policy as guided by its dual mandate and financial stability responsibilities, while the current line states an understanding that Fed actions affect communities, families, and businesses; these are different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 697,
+    "completionTokens": 446,
+    "totalTokens": 1143,
+    "cost": 0.000923025,
+    "finishReason": "stop"
+  }
+}

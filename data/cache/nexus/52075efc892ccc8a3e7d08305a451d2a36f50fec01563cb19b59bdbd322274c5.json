@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We are committed to using our full range of tools\",\"currentPhrase\":\"we understand that our actions affect communities\",\"reason\":\"The earlier line states a commitment/plan to use Fed tools to support the recovery, while the current line states an understanding that Fed actions affect communities; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 721,
+    "completionTokens": 589,
+    "totalTokens": 1310,
+    "cost": 0.001153875,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"having a hard time\",\"currentPhrase\":\"just getting going now\",\"reason\":\"The earlier last line describes caretakers' difficulty reentering the labor force at that time; the current last line reports that searches are only now getting underway, a newer condition rather than a changed view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 740,
+    "completionTokens": 3421,
+    "totalTokens": 4161,
+    "cost": 0.005409,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"until substantial further progress has been made\",\"currentPhrase\":\"until substantial further progress was made\",\"reason\":\"The earlier line states a plan to continue purchases until substantial further progress; the current line recalls that same commitment and explains its purpose, without departing from it.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 880,
+    "completionTokens": 1678,
+    "totalTokens": 2558,
+    "cost": 0.0028367099999999997,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"I do not really see that happening\",\"currentPhrase\":\"I would not expect that there would be\",\"reason\":\"Both last lines express the speaker's expectation that the referenced credit-risk scenario will not occur; the current line restates that view in different words.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 671,
+    "completionTokens": 2542,
+    "totalTokens": 3213,
+    "cost": 0.004064625,
+    "finishReason": "stop"
+  }
+}

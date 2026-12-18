@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"a separate test for raising interest rates\",\"currentPhrase\":\"the test that we have articulated I think clearly has been met now\",\"reason\":\"The earlier last line concerns the separate, higher test for raising interest rates, while the current last line says a different articulated test has now been met.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 795,
+    "completionTokens": 3561,
+    "totalTokens": 4356,
+    "cost": 0.005639625,
+    "finishReason": "stop"
+  }
+}

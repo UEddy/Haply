@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"confidence on the part of markets\",\"currentPhrase\":\"confidence in our forecast\",\"reason\":\"The earlier line characterizes markets' confidence in a recovery, while the current line states the speaker's own lack of great confidence in its forecast; these concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 756,
+    "completionTokens": 1593,
+    "totalTokens": 2349,
+    "cost": 0.0026729999999999996,
+    "finishReason": "stop"
+  }
+}

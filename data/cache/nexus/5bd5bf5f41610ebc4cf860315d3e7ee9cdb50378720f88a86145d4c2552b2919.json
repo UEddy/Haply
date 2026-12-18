@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"nothing really changes\",\"currentPhrase\":\"that is what the job is\",\"reason\":\"The earlier line characterizes the effect of the election, while the current line describes the legislative grant and role of the Vice Chair for Supervision; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 669,
+    "completionTokens": 718,
+    "totalTokens": 1387,
+    "cost": 0.001327875,
+    "finishReason": "stop"
+  }
+}

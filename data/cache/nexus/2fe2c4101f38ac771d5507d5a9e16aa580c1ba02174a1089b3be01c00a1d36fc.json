@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"maximum employment and stable prices\",\"currentPhrase\":\"maximum employment and price stability\",\"reason\":\"Both last lines state that policy is guided by or focused on the same dual-mandate goals of maximum employment and price stability; the current line adds adaptation but does not depart from that view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 877,
+    "completionTokens": 947,
+    "totalTokens": 1824,
+    "cost": 0.0017449649999999998,
+    "finishReason": "stop"
+  }
+}

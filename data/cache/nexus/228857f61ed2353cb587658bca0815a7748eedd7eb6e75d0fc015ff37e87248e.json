@@ -3,9 +3,9 @@
     "content": "{\"positional\": true, \"topics\": [\"economic outlook\", \"fiscal policy\", \"monetary policy\"]}",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 399,
-    "completionTokens": 220,
-    "totalTokens": 619,
-    "cost": 0.0003804,
+    "completionTokens": 160,
+    "totalTokens": 559,
+    "cost": 0.00029039999999999996,
     "finishReason": "stop"
   }
 }

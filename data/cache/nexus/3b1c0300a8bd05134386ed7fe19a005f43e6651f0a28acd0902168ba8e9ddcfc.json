@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"very much in line with public forecasts\", \"currentPhrase\": \"not really baked into our forecast\", \"reason\": \"The earlier line characterizes a growth forecast as in line with public forecasts; the current line states that a risk is not baked into the forecast. They concern different points (alignment of a forecast vs. inclusion of a risk), so no revision or repetition of the earlier view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 797,
+    "completionTokens": 224,
+    "totalTokens": 1021,
+    "cost": 0.00209228,
+    "finishReason": "stop"
+  }
+}

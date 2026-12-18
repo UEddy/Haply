@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":true,\"relation\":\"same\",\"earlierPhrase\":\"economy has continued to strengthen\",\"currentPhrase\":\"economy has continued to strengthen\",\"reason\":\"Both last lines report that the economy has continued to strengthen; the current line repeats the earlier claim without changing the position.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 635,
+    "completionTokens": 1031,
+    "totalTokens": 1666,
+    "cost": 0.001784625,
+    "finishReason": "stop"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":false,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"economy has continued to strengthen\",\"currentPhrase\":\"economy is strong and inflationary pressures are high\",\"reason\":\"The earlier last line reports then-current economic conditions, while the current last line reports newer conditions of a strong economy and high inflation; it does not revise a view stated in the earlier last line.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 745,
+    "completionTokens": 1192,
+    "totalTokens": 1937,
+    "cost": 0.0020673749999999998,
+    "finishReason": "stop"
+  }
+}

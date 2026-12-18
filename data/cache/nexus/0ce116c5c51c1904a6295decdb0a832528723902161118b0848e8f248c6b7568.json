@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": true, \"relation\": \"same\", \"earlierPhrase\": \"bringing the pandemic to an end ... would take so much risk ... off the table\", \"currentPhrase\": \"a big part of it is clearly linked to the ongoing pandemic\", \"reason\": \"The earlier line expresses the view that decisively ending the pandemic would remove risk; the current line states the view that ongoing pandemic is a big part of the uncertainty. Both attribute the problem to the pandemic's status, saying the same thing in different words, so the position did not change.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 645,
+    "completionTokens": 249,
+    "totalTokens": 894,
+    "cost": 0.00198948,
+    "finishReason": "stop"
+  }
+}

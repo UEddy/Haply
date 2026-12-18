@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"Black women\",\"currentPhrase\":\"diverse candidates\",\"reason\":\"The earlier line concerns including Black women’s voices around the table, while the current line concerns identifying diverse candidates in search processes; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 805,
+    "completionTokens": 739,
+    "totalTokens": 1544,
+    "cost": 0.001410375,
+    "finishReason": "stop"
+  }
+}

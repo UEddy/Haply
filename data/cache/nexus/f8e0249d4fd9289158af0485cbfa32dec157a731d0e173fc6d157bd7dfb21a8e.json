@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"it should be a very strong year from a growth standpoint\",\"currentPhrase\":\"for now, it is a risk\",\"reason\":\"The earlier line forecasts a very strong growth year while acknowledging risks; the current line characterizes the new variant's economic impact as a risk for now, without withdrawing the earlier growth view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 880,
+    "completionTokens": 598,
+    "totalTokens": 1478,
+    "cost": 0.001227,
+    "finishReason": "stop"
+  }
+}

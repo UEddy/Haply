@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"has not moved up\",\"currentPhrase\":\"moved sideways\",\"reason\":\"The earlier last line reports then-current labor-market data, including that participation had not moved up. The current last line gives a newer characterization that participation moved sideways and was surprising, without revising an earlier stated view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 689,
+    "completionTokens": 1561,
+    "totalTokens": 2250,
+    "cost": 0.0025998749999999998,
+    "finishReason": "stop"
+  }
+}

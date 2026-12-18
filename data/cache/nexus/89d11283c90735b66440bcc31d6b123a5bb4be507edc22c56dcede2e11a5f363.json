@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"would be able to see that\",\"currentPhrase\":\"threat of persistently higher inflation has grown\",\"reason\":\"The earlier line expresses an expectation about observing structural labor-supply effects in wages and inflation; the current line expresses a judgment that the inflation threat has grown, a different point.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 771,
+    "completionTokens": 645,
+    "totalTokens": 1416,
+    "cost": 0.001256625,
+    "finishReason": "stop"
+  }
+}

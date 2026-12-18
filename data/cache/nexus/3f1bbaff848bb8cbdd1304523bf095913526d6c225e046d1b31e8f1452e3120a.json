@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"We think it is\",\"currentPhrase\":\"That supports economic activity\",\"reason\":\"The earlier last line gives a view on continuing accommodative policy, while the current last line characterizes the economic effect of bond purchases; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 731,
+    "completionTokens": 504,
+    "totalTokens": 1235,
+    "cost": 0.001030125,
+    "finishReason": "stop"
+  }
+}

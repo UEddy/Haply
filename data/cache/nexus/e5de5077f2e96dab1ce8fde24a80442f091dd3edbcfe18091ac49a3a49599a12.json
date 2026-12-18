@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": false, \"wordingOnly\": false, \"relation\": \"new_conditions\", \"earlierPhrase\": \"We would be able to see that\", \"currentPhrase\": \"wages are rising at a brisk pace\", \"reason\": \"The earlier line states a view that higher wages would be a visible sign of structural inflation pressure; the current line reports newer labor market conditions (brisk wage growth) without departing from that view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 681,
+    "completionTokens": 219,
+    "totalTokens": 900,
+    "cost": 0.0019169999999999999,
+    "finishReason": "stop"
+  }
+}

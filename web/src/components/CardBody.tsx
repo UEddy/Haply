@@ -72,7 +72,12 @@ export function CardBody({ card }: { card: CardData }) {
 
       <section className="followup" aria-label="Drafted follow-up">
         <div className="followup-head">
-          <span className="followup-label">Drafted follow-up</span>
+          <span className="followup-head-left">
+            <span className="followup-label">Drafted follow-up</span>
+            {card.followUpSource === "template" ? (
+              <span className="followup-source">Template question</span>
+            ) : null}
+          </span>
           <CopyButton text={card.followUp} />
         </div>
         <p className="followup-text">{card.followUp}</p>

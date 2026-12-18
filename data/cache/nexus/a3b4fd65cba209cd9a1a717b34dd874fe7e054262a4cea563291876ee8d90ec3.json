@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"turned up recently\",\"currentPhrase\":\"supports economic activity\",\"reason\":\"The earlier last line reports recent movement in economic and employment indicators, while the current last line states a judgment about how the described policy actions support economic activity; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 735,
+    "completionTokens": 535,
+    "totalTokens": 1270,
+    "cost": 0.0010781249999999999,
+    "finishReason": "stop"
+  }
+}

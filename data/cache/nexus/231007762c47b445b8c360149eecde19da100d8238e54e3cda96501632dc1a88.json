@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"legitimately undecided\",\"currentPhrase\":\"certainly in coming weeks\",\"reason\":\"The earlier line states the speaker's undecided view on CBDC benefits versus costs, while the current line gives an expectation about the timing of the Fed report; they concern different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 639,
+    "completionTokens": 577,
+    "totalTokens": 1216,
+    "cost": 0.001105125,
+    "finishReason": "stop"
+  }
+}

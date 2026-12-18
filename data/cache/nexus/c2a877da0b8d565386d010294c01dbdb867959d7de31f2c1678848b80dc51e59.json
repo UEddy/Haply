@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"essence of our work\",\"currentPhrase\":\"my general intent\",\"reason\":\"The earlier line characterizes sustaining public trust as central to the work, while the current line states an intent to bring a matter before the full board; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 589,
+    "completionTokens": 531,
+    "totalTokens": 1120,
+    "cost": 0.001017375,
+    "finishReason": "stop"
+  }
+}

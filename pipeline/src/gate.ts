@@ -203,7 +203,7 @@ interface QuotedSpan {
   end: number;
 }
 
-function quotedSpans(text: string): QuotedSpan[] {
+export function quotedSpans(text: string): QuotedSpan[] {
   const spans: QuotedSpan[] = [];
   const re = new RegExp(QUOTE_PATTERN.source, "g");
   let match: RegExpExecArray | null;
@@ -300,6 +300,77 @@ export function consistentFollowUpTemplate(
   return `On ${priorDate}, ${committeeAddress(priorCommittee, currentCommittee)}: "${priorText}" Does that still hold today, and what would change it?`;
 }
 
+const TODAY_CLAIM_PATTERN = /\b(today you|you now|now you say|you now say)\b/gi;
+
+const TODAY_CLAIM_STOPWORDS = new Set([
+  "today", "you", "your", "now", "say", "says", "said", "saying", "stand",
+  "stands", "by", "the", "a", "an", "and", "or", "of", "to", "in", "into",
+  "on", "for", "with", "that", "this", "those", "these", "it", "is", "are",
+  "was", "were", "be", "been", "we", "our", "they", "their", "he", "she",
+  "his", "her", "i", "me", "my", "do", "does", "did", "not", "no", "so",
+  "as", "at", "from", "will", "would", "can", "could", "should", "have",
+  "has", "had", "what", "when", "where", "which", "who", "how", "why",
+  "than", "then", "there", "here", "well", "just", "also", "very", "more",
+  "most", "some", "any", "all", "about", "such", "but", "if", "because",
+  "while", "up", "down", "out", "over", "under", "again", "once", "only",
+  "own", "same", "still",
+]);
+
+function claimWordVariants(word: string): string[] {
+  const variants = new Set<string>([word]);
+  if (word.endsWith("ies") && word.length > 4) variants.add(word.slice(0, -3) + "y");
+  if (word.endsWith("s") && !word.endsWith("ss") && word.length > 3) variants.add(word.slice(0, -1));
+  if (word.endsWith("ing") && word.length > 5) {
+    variants.add(word.slice(0, -3));
+    variants.add(word.slice(0, -3) + "e");
+  }
+  if (word.endsWith("ed") && word.length > 4) {
+    variants.add(word.slice(0, -2));
+    variants.add(word.slice(0, -2) + "e");
+  }
+  return [...variants];
+}
+
+function claimWords(text: string): string[] {
+  const raw = text.toLowerCase().match(/[a-z0-9]+/g) ?? [];
+  const out: string[] = [];
+  for (const t of raw) {
+    if (t.length < 2 || TODAY_CLAIM_STOPWORDS.has(t)) continue;
+    out.push(t);
+  }
+  return out;
+}
+
+function todayClaimOutsideQuotes(followUp: string, spans: QuotedSpan[], currentText: string): boolean {
+  const insideQuote = new Array<boolean>(followUp.length).fill(false);
+  for (const span of spans) {
+    for (let i = span.start; i < span.end && i < insideQuote.length; i++) insideQuote[i] = true;
+  }
+  const currentWords = new Set<string>();
+  for (const w of claimWords(normWs(currentText))) {
+    for (const v of claimWordVariants(w)) currentWords.add(v);
+  }
+  for (const match of followUp.matchAll(TODAY_CLAIM_PATTERN)) {
+    const start = match.index ?? 0;
+    if (start >= insideQuote.length || insideQuote[start]) continue;
+    // The clause runs to the next sentence-ending punctuation outside quotes.
+    let end = followUp.length;
+    for (let i = start; i < followUp.length; i++) {
+      if (insideQuote[i]) continue;
+      if (/[.?!]/.test(followUp[i])) {
+        end = i + 1;
+        break;
+      }
+    }
+    const clause = followUp.slice(start, end);
+    const words = claimWords(clause);
+    if (words.length === 0) continue;
+    const present = words.filter((w) => claimWordVariants(w).some((v) => currentWords.has(v)));
+    if (present.length < words.length / 2) return true;
+  }
+  return false;
+}
+
 export function followUpFailureRules(
   input: FollowUpCardInput,
   followUp: string,
@@ -319,6 +390,10 @@ export function followUpFailureRules(
   const badDate = extractDates(followUp).some((date) => !allowedDates.has(date));
   if (badDate) rules.push("date_not_on_card");
 
+  if (todayClaimOutsideQuotes(followUp, spans, input.current.text)) {
+    rules.push("unquoted_today_claim");
+  }
+
   if (input.label === DISPLAY_LABELS.consistent) {
     let outside = "";
     let cursor = 0;
@@ -327,7 +402,11 @@ export function followUpFailureRules(
       cursor = span.end;
     }
     if (cursor < followUp.length) outside += followUp.slice(cursor);
-    if (/\b(changed|no longer|reversed|retire[sd]?|retiring)\b/i.test(outside)) {
+    if (
+      /\b(changed|no longer|reversed|retire[sd]?|retiring|reconcile[sd]?|reconciling|rais(e|es|ed|ing)|lower(s|ed|ing)?)\b/i.test(
+        outside,
+      )
+    ) {
       rules.push("consistent_asks_what_changed");
     }
   }

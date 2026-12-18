@@ -1,11 +1,11 @@
 {
   "response": {
-    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"supply side restrictions\",\"currentPhrase\":\"not really a supply chain issue\",\"reason\":\"The earlier line reports that supply-side restrictions were central and worsening, while the current line characterizes inflation as mostly not a supply-chain issue, departing from that characterization.\"}",
+    "content": "",
     "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
     "promptTokens": 675,
-    "completionTokens": 620,
-    "totalTokens": 1295,
-    "cost": 0.00098247,
-    "finishReason": "stop"
+    "completionTokens": 2400,
+    "totalTokens": 3075,
+    "cost": 0.00365247,
+    "finishReason": "length"
   }
 }

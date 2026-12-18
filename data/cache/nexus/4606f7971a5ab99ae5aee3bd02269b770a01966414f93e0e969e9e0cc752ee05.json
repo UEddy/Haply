@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"same\",\"earlierPhrase\":\"maximum employment and price stability\",\"currentPhrase\":\"support the economy and a strong labor market and to prevent higher inflation from becoming entrenched\",\"reason\":\"The earlier line states a commitment to the dual monetary-policy goals; the current line restates that commitment by supporting the labor market and price stability, while adding a plan to use policy tools. It does not withdraw or revise the earlier view, but it is more than a mere rewording.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 709,
+    "completionTokens": 1975,
+    "totalTokens": 2684,
+    "cost": 0.003228375,
+    "finishReason": "stop"
+  }
+}

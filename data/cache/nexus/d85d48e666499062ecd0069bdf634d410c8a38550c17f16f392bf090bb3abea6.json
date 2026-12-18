@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"report\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"revised\",\"earlierPhrase\":\"has not fallen equally on all Americans\",\"currentPhrase\":\"does not bear up under scrutiny\",\"reason\":\"The earlier line describes an unequal downturn burden, while the current line rejects the inequality point as not holding up under scrutiny.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 718,
+    "completionTokens": 489,
+    "totalTokens": 1207,
+    "cost": 0.00100275,
+    "finishReason": "stop"
+  }
+}

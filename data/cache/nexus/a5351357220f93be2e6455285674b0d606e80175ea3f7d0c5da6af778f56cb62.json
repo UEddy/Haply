@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"get control of the pandemic\",\"currentPhrase\":\"get more data\",\"reason\":\"The earlier line states a priority for controlling the pandemic, while the current line forecasts learning more about the new variant from additional data; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 575,
+    "completionTokens": 509,
+    "totalTokens": 1084,
+    "cost": 0.000979125,
+    "finishReason": "stop"
+  }
+}

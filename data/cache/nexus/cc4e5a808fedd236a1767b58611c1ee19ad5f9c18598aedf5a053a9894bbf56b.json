@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"unrelated\",\"earlierPhrase\":\"getting the Delta variant\",\"currentPhrase\":\"We will know something\",\"reason\":\"The earlier last line characterizes the problem as getting the Delta variant and vaccination/immunity up, while the current last line forecasts when the speaker will know something; they address different points.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 857,
+    "completionTokens": 655,
+    "totalTokens": 1512,
+    "cost": 0.001303875,
+    "finishReason": "stop"
+  }
+}

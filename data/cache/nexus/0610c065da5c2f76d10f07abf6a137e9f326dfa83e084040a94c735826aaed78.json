@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": false, \"relation\": \"unrelated\", \"earlierPhrase\": \"keep longer-term inflation expectations well anchored at our 2-percent goal\", \"currentPhrase\": \"high inflation imposes significant burdens\", \"reason\": \"The earlier line states a plan/goal of anchoring inflation expectations at 2 percent, while the current line expresses a view about the burden high inflation places on households; they address different points, so the current line neither departs from nor repeats the earlier view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 691,
+    "completionTokens": 246,
+    "totalTokens": 937,
+    "cost": 0.0020498,
+    "finishReason": "stop"
+  }
+}

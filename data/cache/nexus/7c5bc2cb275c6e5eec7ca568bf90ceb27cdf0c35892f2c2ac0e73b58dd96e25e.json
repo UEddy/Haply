@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\":\"view\",\"currentStatesView\":true,\"wordingOnly\":false,\"relation\":\"new_conditions\",\"earlierPhrase\":\"would not be appropriate to react to it\",\"currentPhrase\":\"risk of more persist inflation has risen\",\"reason\":\"The earlier line states a conditional view that reacting is inappropriate if inflation is temporary; the current line gives a newer assessment that the risk of more persistent inflation has risen, without withdrawing that conditional view.\"}",
+    "modelServed": "deepseek-v4p1-flash-1214-ultrafast",
+    "promptTokens": 814,
+    "completionTokens": 2108,
+    "totalTokens": 2922,
+    "cost": 0.00346725,
+    "finishReason": "stop"
+  }
+}

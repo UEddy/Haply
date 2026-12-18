@@ -1,0 +1,11 @@
+{
+  "response": {
+    "content": "{\"earlierKind\": \"view\", \"currentStatesView\": true, \"wordingOnly\": true, \"relation\": \"same\", \"earlierPhrase\": \"due in part to unprecedented fiscal and monetary actions\", \"currentPhrase\": \"Fiscal and monetary policy ... continue to support aggregate demand\", \"reason\": \"Both lines state the view that fiscal and monetary policy is supporting the recovery/demand, just with different wording; no departure from the earlier view.\"}",
+    "modelServed": "glm-5p3",
+    "promptTokens": 681,
+    "completionTokens": 142,
+    "totalTokens": 823,
+    "cost": 0.00156908,
+    "finishReason": "stop"
+  }
+}
